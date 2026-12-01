@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-11-23T18:47:55.451Z",
+  "browser": "chromium",
+  "version": "151.0.7922.34",
+  "sources": {
+    "src/reading-history.js": "26b7f9d2bf6a0401b83e8e42e469a6da891a4c38e7011d66b1f2d2458b76276f",
+    "src/book-navigation.js": "c12d1865917547d84551a73ea9ee1701a81244d5fd2415a1256c8133e718ec6e",
+    "index.html": "b24444c85ce4575ffeeacda795ce9ada3bba09ffb4caeb084e028a91334bb9dc",
+    "public/docs/navbar.md": "ad8697ca4f72eca6f689046c895490b3fc674d16a47054cf2296e0fc2c5ffc5e",
+    "../home/index.html": "19cfa22bb6daefb7e9832bef21dd7a39ca1f5065cbfdefbec3e8d2528d17eed3"
+  },
+  "requested": 4,
+  "results": [
+    {
+      "mode": "standalone",
+      "fragment": "",
+      "steps": [
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "expectedTop": 1400,
+          "actualTop": 1400,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4352/tp-books/",
+          "actualUrl": "http://127.0.0.1:4352/tp-books/",
+          "expectedTop": 120,
+          "actualTop": 0,
+          "passed": false
+        }
+      ],
+      "error": "Reading position did not survive forward",
+      "passed": false
+    },
+    {
+      "mode": "standalone",
+      "fragment": "#foreword",
+      "steps": [
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "expectedTop": 1400,
+          "actualTop": 1400,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4352/tp-books/",
+          "actualUrl": "http://127.0.0.1:4352/tp-books/",
+          "expectedTop": 120,
+          "actualTop": 0,
+          "passed": false
+        }
+      ],
+      "error": "Reading position did not survive forward",
+      "passed": false
+    },
+    {
+      "mode": "integrated",
+      "fragment": "",
+      "steps": [
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "expectedTop": 1400,
+          "actualTop": 1400,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4347/",
+          "actualUrl": "http://127.0.0.1:4347/",
+          "expectedTop": 120,
+          "actualTop": 0,
+          "passed": false
+        }
+      ],
+      "error": "Reading position did not survive forward",
+      "passed": false
+    },
+    {
+      "mode": "integrated",
+      "fragment": "#foreword",
+      "steps": [
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "expectedTop": 1400,
+          "actualTop": 1400,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4347/",
+          "actualUrl": "http://127.0.0.1:4347/",
+          "expectedTop": 120,
+          "actualTop": 0,
+          "passed": false
+        }
+      ],
+      "error": "Reading position did not survive forward",
+      "passed": false
+    }
+  ]
+}

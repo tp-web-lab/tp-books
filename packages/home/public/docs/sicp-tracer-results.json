@@ -1,0 +1,2669 @@
+{
+  "date": "2026-11-26T16:38:12.700Z",
+  "results": [
+    {
+      "signature": "ea07243fa84140ca13c75de72e3e14367c319445803c7fc99891999a4e7cb58a",
+      "id": "example-001",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 270,
+      "actual": "486\n666\n495\n2\n12.7\n",
+      "queryOutput": "486\n666\n495\n2\n12.7\n",
+      "steps": 76,
+      "rawSteps": 76,
+      "highlightedSteps": 76,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "df173eb0c5a42e10eee8e6d446b7d8878222861a189790dbc3066d0d5a933fa2",
+      "id": "example-002",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 228,
+      "actual": "75\n1200\n",
+      "queryOutput": "75\n1200\n",
+      "steps": 28,
+      "rawSteps": 28,
+      "highlightedSteps": 28,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "c4ca0ebf102d6faaea26144ad7a077d7b764f7c29a77d79117abf13f865ff043",
+      "id": "example-003",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 240,
+      "actual": "19\n",
+      "queryOutput": "19\n",
+      "steps": 7,
+      "rawSteps": 7,
+      "highlightedSteps": 7,
+      "events": [
+        "step_line",
+        "expression",
+        "result"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "ffd1190788dfaf34a2e5fb888c8f02dd28d1e5d29b6dc4f5296e81050b569aad",
+      "id": "example-004",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 275,
+      "actual": "2\n10\n",
+      "queryOutput": "2\n10\n",
+      "steps": 29,
+      "rawSteps": 29,
+      "highlightedSteps": 29,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "752cba4d0d096799f81d53621cc2ce54f7d8bbc4eea274c5b9f83766a31cb33b",
+      "id": "example-005",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 262,
+      "actual": "314.159\n",
+      "queryOutput": "314.159\n",
+      "steps": 17,
+      "rawSteps": 17,
+      "highlightedSteps": 17,
+      "events": [
+        "step_line",
+        "expression",
+        "result"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "80ea6589708d210e30db64dd25e05479e60e827b36b968012ed5331355c0d414",
+      "id": "example-006",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 220,
+      "actual": "62.8318\n",
+      "queryOutput": "62.8318\n",
+      "steps": 18,
+      "rawSteps": 18,
+      "highlightedSteps": 18,
+      "events": [
+        "step_line",
+        "expression",
+        "result"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "a4da0abbd218ab4b30e9af4e6bf61fc2e32209b80f07727bcff51a633b2c0ce5",
+      "id": "example-007",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 231,
+      "actual": "441\n49\n81\n",
+      "queryOutput": "441\n49\n81\n",
+      "steps": 66,
+      "rawSteps": 66,
+      "highlightedSteps": 66,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "ce42ded3d1b9ef1d70bcb9d0e20fc10ad4d03573faa48e5e7143007e7a8884f2",
+      "id": "example-008",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 240,
+      "actual": "25\n",
+      "queryOutput": "25\n",
+      "steps": 47,
+      "rawSteps": 47,
+      "highlightedSteps": 47,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "3df899667b2d9de18661d92314c7f0c57f69fe4dc20caec3874df0e717c41dcd",
+      "id": "example-009",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 286,
+      "actual": "136\n",
+      "queryOutput": "136\n",
+      "steps": 57,
+      "rawSteps": 57,
+      "highlightedSteps": 57,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "0505f1d4096df8793f339daebca789cd7f4368bacf719e1526732e969d2ab986",
+      "id": "example-010",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 368,
+      "actual": "3.00009155413138\n11.704699917758145\n1.7739279023207892\n1000.000369924366\n",
+      "queryOutput": "3.00009155413138\n11.704699917758145\n1.7739279023207892\n1000.000369924366\n",
+      "steps": 1320,
+      "rawSteps": 1320,
+      "highlightedSteps": 1320,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "56ca466776d8e5d67510cdd097e76191ba4efc412a80ac2900426c093ec128fd",
+      "id": "example-011",
+      "page": "07-1-1-the-elements-of-programming.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 231,
+      "actual": "5\n0\n",
+      "queryOutput": "5\n0\n",
+      "steps": 42,
+      "rawSteps": 42,
+      "highlightedSteps": 42,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "b211f130bfa0c1424ae2ca9f76cc4f53ccca3e5ae23d07cdef385840ee11e8c8",
+      "id": "example-012",
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 4066,
+      "actual": "",
+      "queryOutput": "",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 43 and column 0 in tp-scheme-tracer.scm",
+      "steps": 12001,
+      "rawSteps": 12001,
+      "highlightedSteps": 6011,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "7e8298ef5b0cc99231d3e81c153cea7d6a3f17e327f7fee8feae557564e11546",
+      "id": "example-013",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 250,
+      "actual": "3025\n",
+      "queryOutput": "3025\n",
+      "steps": 250,
+      "rawSteps": 250,
+      "highlightedSteps": 250,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "ce8c1eef30ec8ad2ce598523e4412cd2ee46e8c28204e30a468e9d93fa9a7940",
+      "id": "example-014",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 242,
+      "actual": "55\n",
+      "queryOutput": "55\n",
+      "steps": 224,
+      "rawSteps": 224,
+      "highlightedSteps": 224,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "155ef52aafb522ceda74438890697c0df776d1ee25eb25afcecc62879ed1898e",
+      "id": "example-015",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": false,
+      "recordingPassed": true,
+      "milliseconds": 3848,
+      "actual": "3.139592655589783\n",
+      "queryOutput": "3.139592655589783\n",
+      "steps": 6524,
+      "rawSteps": 6524,
+      "highlightedSteps": 6524,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "2c25b9d76c7a6edc8bdcef6188aba65d6a8c05f6668f90633ed138877e5934ac",
+      "id": "example-016",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 14299,
+      "actual": "0.24998750000000042\n",
+      "queryOutput": "0.24998750000000042\n",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 22 and column 0 in tp-scheme-tracer.scm",
+      "steps": 12001,
+      "rawSteps": 12001,
+      "highlightedSteps": 12001,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "b67eff1725998d4b753495a8970692549491ac887acd498a322553cf05606d32",
+      "id": "example-017",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 211,
+      "actual": "12\n",
+      "queryOutput": "12\n",
+      "steps": 27,
+      "rawSteps": 27,
+      "highlightedSteps": 27,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "0f0faf5cc06312e4382e21d6002dac827a8b3a503862fa3aac053a177b493d63",
+      "id": "example-018",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 210,
+      "actual": "4\n6\n",
+      "queryOutput": "4\n6\n",
+      "steps": 54,
+      "rawSteps": 54,
+      "highlightedSteps": 54,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "c2d6db242e71c3ef047192f61edba8d824151ac2b53ddc8ab6860d49272fbe93",
+      "id": "example-019",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 1058,
+      "actual": "0.7390822985224023\n",
+      "queryOutput": "0.7390822985224023\n",
+      "steps": 693,
+      "rawSteps": 693,
+      "highlightedSteps": 693,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "e67facf513d911fc852e7500c308f4c6437d568185ff97f69b36363cc69d5bba",
+      "id": "example-020",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 1539,
+      "actual": "1.2587315962971173\n",
+      "queryOutput": "1.2587315962971173\n",
+      "steps": 807,
+      "rawSteps": 807,
+      "highlightedSteps": 807,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "58530b1c782df3ca48c010ef3a89ccf7dd4fa52477522abbd5de1164e195b9c3",
+      "id": "example-021",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 212,
+      "actual": "55\n",
+      "queryOutput": "55\n",
+      "steps": 38,
+      "rawSteps": 38,
+      "highlightedSteps": 38,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "2a1895df5a18d77cee2be4caee447bfe39319d8653052adcc2e82c26b07d0c5a",
+      "id": "example-022",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 208,
+      "actual": "75.00014999664018\n",
+      "queryOutput": "75.00014999664018\n",
+      "steps": 40,
+      "rawSteps": 40,
+      "highlightedSteps": 40,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "a2bbc93ae3bc76b4893d0689b15dd19807e2fd0e96ca107008c999d202d75c02",
+      "id": "example-023",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 209,
+      "actual": "49\n",
+      "queryOutput": "49\n",
+      "steps": 26,
+      "rawSteps": 26,
+      "highlightedSteps": 22,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "dfc07b48de6f2af5427f659ec4721e729680b8b9f147f04f74fb02502a433a8e",
+      "id": "example-024",
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 218,
+      "actual": "625\n",
+      "queryOutput": "625\n",
+      "steps": 68,
+      "rawSteps": 68,
+      "highlightedSteps": 68,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "107ed3696c887cf2873d30c2336cd1f9b7e33b6f8398d55d205f7b56712f67ce",
+      "id": "example-025",
+      "page": "11-2-1-introduction-to-data-abstraction.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 207,
+      "actual": "1\n2\n",
+      "queryOutput": "1\n2\n",
+      "steps": 33,
+      "rawSteps": 33,
+      "highlightedSteps": 33,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "e17017f9832d7c4658b7320a6336438317f3a152a9bc430dde702a398cc7f9f0",
+      "id": "example-026",
+      "page": "11-2-1-introduction-to-data-abstraction.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 219,
+      "actual": "1\n3\n",
+      "queryOutput": "1\n3\n",
+      "steps": 70,
+      "rawSteps": 70,
+      "highlightedSteps": 70,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "133ccdf0d0e7657e0f3c9f57e9f9452a4363ba0075eaa782cca85123b86b5475",
+      "id": "example-027",
+      "page": "11-2-1-introduction-to-data-abstraction.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 214,
+      "actual": "\n1/2",
+      "queryOutput": "\n1/2",
+      "steps": 48,
+      "rawSteps": 48,
+      "highlightedSteps": 48,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "cc55f6f15cabc0267122714261e292869c212bcace71f4f67755460150546d96",
+      "id": "example-028",
+      "page": "11-2-1-introduction-to-data-abstraction.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 249,
+      "actual": "\n5/6\n1/6\n6/9",
+      "queryOutput": "\n5/6\n1/6\n6/9",
+      "steps": 300,
+      "rawSteps": 300,
+      "highlightedSteps": 300,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "b2b2bacc05c8b77019054af2da7169901ef8fe595a3ff9092e344130b4042526",
+      "id": "example-029",
+      "page": "11-2-1-introduction-to-data-abstraction.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 226,
+      "actual": "\n2/3",
+      "queryOutput": "\n2/3",
+      "steps": 149,
+      "rawSteps": 149,
+      "highlightedSteps": 149,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "23cbbaf0ebd98a9a48b8c408d3f828d9ea834ab0e33bb3f49c0490fed4a39158",
+      "id": "example-030",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 209,
+      "actual": "(1 2 3 4)\n",
+      "queryOutput": "(1 2 3 4)\n",
+      "steps": 8,
+      "rawSteps": 8,
+      "highlightedSteps": 8,
+      "events": [
+        "step_line",
+        "expression",
+        "result"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "89bd58b4a10971121e23d7eba6368d3251d2f3d80c5200744e43c7e37dcc9840",
+      "id": "example-031",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 229,
+      "actual": "1\n(2 3 4)\n2\n(10 1 2 3 4)\n(5 1 2 3 4)\n",
+      "queryOutput": "1\n(2 3 4)\n2\n(10 1 2 3 4)\n(5 1 2 3 4)\n",
+      "steps": 83,
+      "rawSteps": 83,
+      "highlightedSteps": 83,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "ecfa6cf9c1b15f2b56b6a4861694113c160a7c8bcc63257dae5376b1a9770e04",
+      "id": "example-032",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 213,
+      "actual": "16\n",
+      "queryOutput": "16\n",
+      "steps": 54,
+      "rawSteps": 54,
+      "highlightedSteps": 54,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "94a2883ca8a6ea4019b2bd1906f01d77637414db5d5c8b8933c29a7d353787d6",
+      "id": "example-033",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 224,
+      "actual": "(1 4 9 16 25 1 3 5 7)\n(1 3 5 7 1 4 9 16 25)\n",
+      "queryOutput": "(1 4 9 16 25 1 3 5 7)\n(1 3 5 7 1 4 9 16 25)\n",
+      "steps": 178,
+      "rawSteps": 178,
+      "highlightedSteps": 178,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "3bc775349b23f82651cafbd40021c5ad82fde34c15747f5f7c6af3083ed7ac77",
+      "id": "example-034",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 210,
+      "actual": "(34)\n",
+      "queryOutput": "(34)\n",
+      "steps": 49,
+      "rawSteps": 49,
+      "highlightedSteps": 49,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "2850fb1836afad60ec6af6dffde0f71cccbabd423b4c7dce575da473c6c58273",
+      "id": "example-035",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 203,
+      "actual": "(25 16 9 4 1)\n",
+      "queryOutput": "(25 16 9 4 1)\n",
+      "steps": 5,
+      "rawSteps": 5,
+      "highlightedSteps": 5,
+      "events": [
+        "step_line",
+        "expression",
+        "result"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "66c083d651fcb1b6cd87f11fb2d757ba3b5e1d01e0f17724d0838c4ae19a08f4",
+      "id": "example-036",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 730,
+      "actual": "292\n",
+      "queryOutput": "292\n",
+      "steps": 1212,
+      "rawSteps": 1213,
+      "highlightedSteps": 635,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "c467a4e2dc139aeec3aa024cabca2c9f2eca054d06a02bbd654c8c2f4889a5fe",
+      "id": "example-037",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 224,
+      "actual": "(1 3 5 7)\n(2 4 6)\n",
+      "queryOutput": "(1 3 5 7)\n(2 4 6)\n",
+      "steps": 134,
+      "rawSteps": 134,
+      "highlightedSteps": 112,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "02e16aaa2a2bd93411859fe7773ea9ff89b029a2b716ead7c262532e79a6b1ee",
+      "id": "example-038",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 219,
+      "actual": "(10 20 30 40 50)\n",
+      "queryOutput": "(10 20 30 40 50)\n",
+      "steps": 97,
+      "rawSteps": 97,
+      "highlightedSteps": 97,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "10d4b1d77dd1daa538c6509f54b82c51d64d84368d6474bc213b781e3ca4d85b",
+      "id": "example-039",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 232,
+      "actual": "(10 2.5 11.6 17)\n(1 4 9 16)\n",
+      "queryOutput": "(10 2.5 11.6 17)\n(1 4 9 16)\n",
+      "steps": 214,
+      "rawSteps": 214,
+      "highlightedSteps": 214,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "2174902ed144934b6c7e9f0ed6cdc0bdaf9e6edd3414f584a0897d6a409b0491",
+      "id": "example-040",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 220,
+      "actual": "(1 4 9 16)\n",
+      "queryOutput": "(1 4 9 16)\n",
+      "steps": 39,
+      "rawSteps": 39,
+      "highlightedSteps": 31,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "aae3de6c5d4bc2af4d23648ea7b739b941360aeda28b70b3776f961ab4e9f33b",
+      "id": "example-041",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 221,
+      "actual": "\n57\n321\n88",
+      "queryOutput": "\n57\n321\n88",
+      "steps": 32,
+      "rawSteps": 32,
+      "highlightedSteps": 26,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "64d6737bb5b7f7079d65715dbe1def487e814cede9d8eb0db9b2e3f987ee5a2e",
+      "id": "example-042",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 247,
+      "actual": "3\n4\n(((1 2) 3 4) ((1 2) 3 4))\n2\n8\n",
+      "queryOutput": "3\n4\n(((1 2) 3 4) ((1 2) 3 4))\n2\n8\n",
+      "steps": 235,
+      "rawSteps": 235,
+      "highlightedSteps": 167,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "7ea2071f139fcb17223e6987863ad2941eb7e76e6f7d85d21d8ea41b4a025446",
+      "id": "example-043",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 235,
+      "actual": "((1 2) (3 4))\n((3 4) (1 2))\n((4 3) (2 1))\n",
+      "queryOutput": "((1 2) (3 4))\n((3 4) (1 2))\n((4 3) (2 1))\n",
+      "steps": 107,
+      "rawSteps": 107,
+      "highlightedSteps": 95,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "fca75e0610fad593f832e7a550365752b2a16a823e528430b9caf42a64a234b3",
+      "id": "example-044",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 257,
+      "actual": "(1 2 3 4)\n(1 2 3 4 1 2 3 4)\n",
+      "queryOutput": "(1 2 3 4)\n(1 2 3 4 1 2 3 4)\n",
+      "steps": 209,
+      "rawSteps": 209,
+      "highlightedSteps": 129,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "a44faa9283159d4bf939f84c7f6a56b4a58ba9088ea05a2ff6f27f80a03904fa",
+      "id": "example-045",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 224,
+      "actual": "(10 (20 (30 40) 50) (60 70))\n",
+      "queryOutput": "(10 (20 (30 40) 50) (60 70))\n",
+      "steps": 107,
+      "rawSteps": 107,
+      "highlightedSteps": 67,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "c3e1cc681a9cf1edbd8939c9aad6ae5a3b8c34ea1e341ffa51fd9602f5e697b3",
+      "id": "example-046",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 234,
+      "actual": "(1 (4 (9 16) 25) (36 49))\n",
+      "queryOutput": "(1 (4 (9 16) 25) (36 49))\n",
+      "steps": 134,
+      "rawSteps": 134,
+      "highlightedSteps": 87,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "b5bf74da6a2937b8600c1c52be0c0a0c1c8869d12d7c9750544577c8acfda58c",
+      "id": "example-047",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 229,
+      "actual": "(1 4 9 16 25)\n",
+      "queryOutput": "(1 4 9 16 25)\n",
+      "steps": 125,
+      "rawSteps": 125,
+      "highlightedSteps": 125,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "86ceed7cbb7fe3a05ad8290fd4e36f16c11019d4b43ebca928a81087770481ce",
+      "id": "example-048",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 247,
+      "actual": "(1 3 5)\n",
+      "queryOutput": "(1 3 5)\n",
+      "steps": 77,
+      "rawSteps": 77,
+      "highlightedSteps": 59,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "d225d1e0f9c3c885d2b42f8623691a17582b78fe44b6b251e640d14a061e9c8f",
+      "id": "example-049",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 252,
+      "actual": "15\n120\n(1 2 3 4 5)\n",
+      "queryOutput": "15\n120\n(1 2 3 4 5)\n",
+      "steps": 283,
+      "rawSteps": 283,
+      "highlightedSteps": 283,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "f087e12b25b3f2d5964a18757e19c60bd1e6794f2b489209f3536e578452b67e",
+      "id": "example-050",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 224,
+      "actual": "(2 3 4 5 6 7)\n",
+      "queryOutput": "(2 3 4 5 6 7)\n",
+      "steps": 87,
+      "rawSteps": 87,
+      "highlightedSteps": 87,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "696e027904ed61b5b7bc59c71225d9904c66bb904df4993d62ecff8662aa3a9c",
+      "id": "example-051",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 226,
+      "actual": "(1 2 3 4 5)\n",
+      "queryOutput": "(1 2 3 4 5)\n",
+      "steps": 75,
+      "rawSteps": 75,
+      "highlightedSteps": 47,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "59a254117cc5aa2b6f7209415e75978208edcae0db0d8661b15829f95620643c",
+      "id": "example-052",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": false,
+      "recordingPassed": true,
+      "milliseconds": 564,
+      "actual": "(0 1 1 4 9 25 64 169 441 1156 3025)\n",
+      "queryOutput": "(0 1 1 4 9 25 64 169 441 1156 3025)\n",
+      "steps": 2193,
+      "rawSteps": 2193,
+      "highlightedSteps": 1265,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "ab5ecf52a32dfe4e2a01178abdd7cfb7627574ca7af9988f290eb13736b34440",
+      "id": "example-053",
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 229,
+      "actual": "225\n",
+      "queryOutput": "225\n",
+      "steps": 154,
+      "rawSteps": 154,
+      "highlightedSteps": 130,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "d7481ffd1daa89b1026d5d2a36c02950b9cd1c6f5a6bd26b355c49525d1b45b5",
+      "id": "example-054",
+      "page": "13-2-3-symbolic-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 213,
+      "actual": "(1 2)\n(a b)\n(a 2)\n",
+      "queryOutput": "(1 2)\n(a b)\n(a 2)\n",
+      "steps": 56,
+      "rawSteps": 56,
+      "highlightedSteps": 56,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "af208036ad141af6f5974ece63c3776b9c6c6d9679e0bc21f65fee1d28ab1313",
+      "id": "example-055",
+      "page": "13-2-3-symbolic-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 209,
+      "actual": "a\n(b c)\n",
+      "queryOutput": "a\n(b c)\n",
+      "steps": 28,
+      "rawSteps": 28,
+      "highlightedSteps": 28,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "1fd98f84329b146ce5c04b987b96002df5fe31e13f93e2e59ee6659faea83730",
+      "id": "example-056",
+      "page": "13-2-3-symbolic-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 249,
+      "actual": "(+ 1 0)\n(+ (* x 0) (* 1 y))\n(+ (* (* x y) (+ 1 0)) (* (+ (* x 0) (* 1 y)) (+ x 3)))\n",
+      "queryOutput": "(+ 1 0)\n(+ (* x 0) (* 1 y))\n(+ (* (* x y) (+ 1 0)) (* (+ (* x 0) (* 1 y)) (+ x 3)))\n",
+      "steps": 385,
+      "rawSteps": 385,
+      "highlightedSteps": 239,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "8709e81192d3732dd1cbc15d9a0f198187d7a273da3e1f50f9a0bd9e30b93c9a",
+      "id": "example-057",
+      "page": "13-2-3-symbolic-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 286,
+      "actual": "1\ny\n(+ (* x y) (* y (+ x 3)))\n",
+      "queryOutput": "1\ny\n(+ (* x y) (* y (+ x 3)))\n",
+      "steps": 498,
+      "rawSteps": 498,
+      "highlightedSteps": 300,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "c3b353ee87354ce2ffe8aad58677d8ba0e0d7c250d3eb35ccf49b96d38fd20ae",
+      "id": "example-058",
+      "page": "14-2-4-multiple-representations-for-abstract-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 241,
+      "actual": "(+ (* (* x y) (+ 1 0)) (* (+ (* x 0) (* 1 y)) (+ x 4)))\n",
+      "queryOutput": "(+ (* (* x y) (+ 1 0)) (* (+ (* x 0) (* 1 y)) (+ x 4)))\n",
+      "steps": 218,
+      "rawSteps": 218,
+      "highlightedSteps": 134,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "ff4530f6833ffab701f1f58bb48eddf0798fccdbf0df1b80b137a34cf3530c95",
+      "id": "example-059",
+      "page": "17-3-1-assignment-and-local-state.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 226,
+      "actual": "75\n50\n\"Insufficient funds\"\n35\n",
+      "queryOutput": "75\n50\n\"Insufficient funds\"\n35\n",
+      "steps": 113,
+      "rawSteps": 113,
+      "highlightedSteps": 113,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "8299087843e6a985a0b6b1815acefe2771d9132fa97c85af2ee2fbeb218680d7",
+      "id": "example-060",
+      "page": "17-3-1-assignment-and-local-state.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 225,
+      "actual": "50\n30\n\"Insufficient funds\"\n10\n",
+      "queryOutput": "50\n30\n\"Insufficient funds\"\n10\n",
+      "steps": 140,
+      "rawSteps": 140,
+      "highlightedSteps": 140,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "b0b198ba153de01aa9b60db42dbc09b06927bec864c2a539fd0b31246677332f",
+      "id": "example-061",
+      "page": "17-3-1-assignment-and-local-state.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 221,
+      "actual": "50\n\"Insufficient funds\"\n90\n30\n",
+      "queryOutput": "50\n\"Insufficient funds\"\n90\n30\n",
+      "steps": 135,
+      "rawSteps": 135,
+      "highlightedSteps": 135,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "d9e79bd5c2e5214af95c29ba063084d8963fc95b60c10a8f5c5f234be2f81f58",
+      "id": "example-062",
+      "page": "17-3-1-assignment-and-local-state.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 210,
+      "actual": "15\n25\n",
+      "queryOutput": "15\n25\n",
+      "steps": 54,
+      "rawSteps": 54,
+      "highlightedSteps": 54,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "0993a4bf23b82e4211a2e5dba203bca6108c5e1318e6df6af983cd5bac93a2ed",
+      "id": "example-063",
+      "page": "17-3-1-assignment-and-local-state.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 221,
+      "actual": "10\n1\n",
+      "queryOutput": "10\n1\n",
+      "steps": 35,
+      "rawSteps": 35,
+      "highlightedSteps": 35,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "34edc4be6108fb6d22ec0f8edf0d05e0b0fa7d1a38c369f56dcc8780c9ceed41",
+      "id": "example-064",
+      "page": "17-3-1-assignment-and-local-state.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 225,
+      "actual": "60\n\"Incorrect password\"\n",
+      "queryOutput": "60\n\"Incorrect password\"\n",
+      "steps": 65,
+      "rawSteps": 65,
+      "highlightedSteps": 65,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "36bc8440ab51011b4a3b20929faa56755b221596932519355d9d993097ab6bbd",
+      "id": "example-065",
+      "page": "17-3-1-assignment-and-local-state.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 282,
+      "actual": "5\n-5\n",
+      "queryOutput": "5\n-5\n",
+      "steps": 51,
+      "rawSteps": 51,
+      "highlightedSteps": 51,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "5f567d8536877dcd5520d6bbbed0e3a6eed4d49654edbce0a7af3231b9d88160",
+      "id": "example-066",
+      "page": "17-3-1-assignment-and-local-state.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 210,
+      "actual": "5\n15\n",
+      "queryOutput": "5\n15\n",
+      "steps": 47,
+      "rawSteps": 47,
+      "highlightedSteps": 47,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "1c7548b5d810b40a661d89e8c8e18f4c553685e492ec857128e6f86d6de7c4c6",
+      "id": "example-067",
+      "page": "17-3-1-assignment-and-local-state.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 225,
+      "actual": "5\n-15\n5\n",
+      "queryOutput": "5\n-15\n5\n",
+      "steps": 100,
+      "rawSteps": 100,
+      "highlightedSteps": 100,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "a6985485f9dba927f1b8065ace27a9d37edbde8127ba41bde40a3e493be9a8c9",
+      "id": "example-068",
+      "page": "18-3-2-the-environment-model-of-evaluation.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 219,
+      "actual": "50\n",
+      "queryOutput": "50\n",
+      "steps": 48,
+      "rawSteps": 48,
+      "highlightedSteps": 48,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "a6985485f9dba927f1b8065ace27a9d37edbde8127ba41bde40a3e493be9a8c9",
+      "id": "example-069",
+      "page": "18-3-2-the-environment-model-of-evaluation.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 224,
+      "actual": "50\n",
+      "queryOutput": "50\n",
+      "steps": 48,
+      "rawSteps": 48,
+      "highlightedSteps": 48,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "1c3bb2daaee97cd009e34a3d914c3bc94ad9c0525f6ce25af084bebdf2f57d49",
+      "id": "example-070",
+      "page": "18-3-2-the-environment-model-of-evaluation.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 228,
+      "actual": "90\n30\n",
+      "queryOutput": "90\n30\n",
+      "steps": 125,
+      "rawSteps": 125,
+      "highlightedSteps": 125,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "249f6907b5dab9f4d5592b7618b32cc52bb8672b3b43f24daf54c2b5bc8ef528",
+      "id": "example-071",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 222,
+      "actual": "(a b c d)\n(b)\n",
+      "queryOutput": "(a b c d)\n(b)\n",
+      "steps": 54,
+      "rawSteps": 54,
+      "highlightedSteps": 54,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "exercise-result"
+      }
+    },
+    {
+      "signature": "bd428b18970918f110b209606047dbdcfbe2b75cb12eba2d5113e33c6920d9d6",
+      "id": "example-072",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 215,
+      "actual": "(a b c d)\n(b c d)\n",
+      "queryOutput": "(a b c d)\n(b c d)\n",
+      "steps": 96,
+      "rawSteps": 96,
+      "highlightedSteps": 96,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "exercise-result"
+      }
+    },
+    {
+      "signature": "93e9dd616398c12051d7c146df365ee3cdf6166cdd7569e0a7e1a66782ea791f",
+      "id": "example-073",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 219,
+      "actual": "((a b) a b)\n((wow b) wow b)\n((a b) a b)\n((wow b) a b)\n",
+      "queryOutput": "((a b) a b)\n((wow b) wow b)\n((a b) a b)\n((wow b) a b)\n",
+      "steps": 107,
+      "rawSteps": 107,
+      "highlightedSteps": 107,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "8a1475c3199f2d0bfb0f0f593de5c558c7484f97e79527ea26de4fdee4225363",
+      "id": "example-074",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 204,
+      "actual": "17\n",
+      "queryOutput": "17\n",
+      "steps": 26,
+      "rawSteps": 26,
+      "highlightedSteps": 26,
+      "events": [
+        "step_line",
+        "expression",
+        "result"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "e3ea3d35b1e4d4da2fa3c6a3346bdabb9dd556333d6e409a4fc0d50f5a0071d9",
+      "id": "example-075",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 229,
+      "actual": "((a) a)\n((a b) b)\n((b) b)\n(() b)\n",
+      "queryOutput": "((a) a)\n((a b) b)\n((b) b)\n(() b)\n",
+      "steps": 200,
+      "rawSteps": 200,
+      "highlightedSteps": 176,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "a31e8960c6cde3e4580927b8b244b49918c5e00c4aaf868f612a38c3595080cb",
+      "id": "example-076",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 431,
+      "actual": "ok\nok\nok\nok\n",
+      "queryOutput": "ok\nok\nok\nok\n",
+      "steps": 1387,
+      "rawSteps": 1387,
+      "highlightedSteps": 1329,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "f54a2e7773f3ac6c31f62389899fec2ae6d820ef74d5b61e126c74f7c6891ad9",
+      "id": "example-077",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 256,
+      "actual": "\nsum 0  New-value = 0\ncarry 0  New-value = 0",
+      "queryOutput": "\nsum 0  New-value = 0\ncarry 0  New-value = 0",
+      "steps": 262,
+      "rawSteps": 262,
+      "highlightedSteps": 262,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "65b4241300ce12955c378683e44b6c30cc9db9f2f97744b5df03a6abc2f044c8",
+      "id": "example-078",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 1025,
+      "actual": "\nsum 0  New-value = 0\ncarry 0  New-value = 0ok\ndone\n\nsum 8  New-value = 1\ndone\n",
+      "queryOutput": "ok\ndone\n\nsum 8  New-value = 1\ndone\n",
+      "steps": 4454,
+      "rawSteps": 4454,
+      "highlightedSteps": 4288,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "d9712fca3f2760dfb18ec79b1e73524415ab10a422f8b7ef285bed683ec67e71",
+      "id": "example-079",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 1223,
+      "actual": "\nsum 0  New-value = 0\ncarry 0  New-value = 0\nsum 8  New-value = 1done\n\ncarry 11  New-value = 1\nsum 16  New-value = 0\ndone\n",
+      "queryOutput": "done\n\ncarry 11  New-value = 1\nsum 16  New-value = 0\ndone\n",
+      "steps": 6007,
+      "rawSteps": 6007,
+      "highlightedSteps": 5785,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "f7c6fb3e862c956c06c2b1584c66b942cb8b617a8376e2c17ce0cc817023e9a6",
+      "id": "example-080",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 405,
+      "actual": "ok\n",
+      "queryOutput": "ok\n",
+      "steps": 953,
+      "rawSteps": 953,
+      "highlightedSteps": 903,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "405df8b519719cbe79d9625059c4f0d1effc027e0931f1a7689de83e3a99abda",
+      "id": "example-081",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 515,
+      "actual": "\nProbe: Celsius temp = 25\nProbe: Fahrenheit temp = 77\ndone\n",
+      "queryOutput": "\nProbe: Celsius temp = 25\nProbe: Fahrenheit temp = 77\ndone\n",
+      "steps": 1517,
+      "rawSteps": 1517,
+      "highlightedSteps": 1408,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "4ac78d3421bd1a1965f9d80da244b77f49e6d76f51f0b59a36bc3cb17062d472",
+      "id": "example-082",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 545,
+      "actual": "\nProbe: Celsius temp = 25\nProbe: Fahrenheit temp = 77Error! Contradiction (77 212)\n",
+      "queryOutput": "Error! Contradiction (77 212)\n",
+      "error": "Contradiction",
+      "steps": 1557,
+      "rawSteps": 1557,
+      "highlightedSteps": 1446,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return",
+        "exception"
+      ],
+      "comparison": {
+        "status": "expected-error",
+        "reason": "The book intentionally raises this contradiction."
+      }
+    },
+    {
+      "signature": "23fe8dc981ee4ca27de769e4a9d4320c45de32f8f7c165ddc95efad988e73eec",
+      "id": "example-083",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 611,
+      "actual": "\nProbe: Celsius temp = 25\nProbe: Fahrenheit temp = 77\nProbe: Celsius temp = ?\nProbe: Fahrenheit temp = ?\ndone\n",
+      "queryOutput": "\nProbe: Celsius temp = ?\nProbe: Fahrenheit temp = ?\ndone\n",
+      "steps": 1963,
+      "rawSteps": 1963,
+      "highlightedSteps": 1816,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "cf032d63f60afc85f4b610ce64bd7ee823fe8699730625f538d9af5d51179902",
+      "id": "example-084",
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 725,
+      "actual": "\nProbe: Celsius temp = 25\nProbe: Fahrenheit temp = 77\nProbe: Celsius temp = ?\nProbe: Fahrenheit temp = ?\nProbe: Fahrenheit temp = 212\nProbe: Celsius temp = 100\ndone\n",
+      "queryOutput": "\nProbe: Fahrenheit temp = 212\nProbe: Celsius temp = 100\ndone\n",
+      "steps": 2359,
+      "rawSteps": 2359,
+      "highlightedSteps": 2155,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "da565b1ba47c8bd25909ac65612d107188ab103705245a5683aa8cbd2388642f",
+      "id": "example-085",
+      "page": "20-3-4-concurrency-time-is-of-the-essence.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 212,
+      "actual": "75\n50\n",
+      "queryOutput": "75\n50\n",
+      "steps": 63,
+      "rawSteps": 63,
+      "highlightedSteps": 63,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "0f3862a513dfc6798b5957914441b05da770bd08bb76075b1721a8802804f629",
+      "id": "example-086",
+      "page": "21-3-5-streams.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 211,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 14).",
+      "steps": 16,
+      "rawSteps": 16,
+      "highlightedSteps": 16,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "92a730a0bc4897276eeb637fc72219908e4d961825f17f942ac86fc09263ee26",
+      "id": "example-087",
+      "page": "21-3-5-streams.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 223,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 10).",
+      "steps": 10,
+      "rawSteps": 10,
+      "highlightedSteps": 10,
+      "events": [
+        "step_line",
+        "expression",
+        "result",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "50f025a20bc5256097a25801dccff62f61a0bd99ff0a528c6d7e23fec187dffe",
+      "id": "example-088",
+      "page": "21-3-5-streams.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 247,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 38).",
+      "steps": 32,
+      "rawSteps": 33,
+      "highlightedSteps": 31,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "96ab3c58927d318ecb8186360673f7ba95817b6acdbd6b25839e85c686068328",
+      "id": "example-089",
+      "page": "21-3-5-streams.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 249,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 40).",
+      "steps": 35,
+      "rawSteps": 36,
+      "highlightedSteps": 34,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "ed4786c38755202376b613654e2c24e3b4be98657a6a7cb92b4ffbbda31b76b8",
+      "id": "example-090",
+      "page": "21-3-5-streams.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 253,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 43).",
+      "steps": 35,
+      "rawSteps": 36,
+      "highlightedSteps": 34,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "532ff81c90ea6233901be9aff618bdbb4c2e2d9c1f0d0fbefc9bbb1a72ccfe5d",
+      "id": "example-091",
+      "page": "21-3-5-streams.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 254,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 40).",
+      "steps": 35,
+      "rawSteps": 36,
+      "highlightedSteps": 34,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "aaba00bb4c05f736ef63afcf69dfd29fe52fc2e2dcd299789a5ffba72551909f",
+      "id": "example-092",
+      "page": "21-3-5-streams.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 242,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 28).",
+      "steps": 23,
+      "rawSteps": 24,
+      "highlightedSteps": 22,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "0071c4cc9d8ed23ed3d5a84c5aba8c5e7f6e6ce3b8c50b29852c72c4a561cbcd",
+      "id": "example-093",
+      "page": "23-4-1-the-metacircular-evaluator.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 694,
+      "actual": ";;; M-Eval value:\nok\n",
+      "queryOutput": ";;; M-Eval value:\nok\n",
+      "steps": 1359,
+      "rawSteps": 1360,
+      "highlightedSteps": 1165,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "18b35ebbe647c0106a0f8568176039eac4a7d4f91dc8bfc925e62979f6920dea",
+      "id": "example-094",
+      "page": "23-4-1-the-metacircular-evaluator.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 2847,
+      "actual": ";;; M-Eval value:\n(a b c d e f)\n",
+      "queryOutput": ";;; M-Eval value:\n(a b c d e f)\n",
+      "steps": 7619,
+      "rawSteps": 7636,
+      "highlightedSteps": 6585,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "40489d1df6ee76e1e66e090dd53aea03335370ecc3a01a0362fcb4d2a15bbeca",
+      "id": "example-095",
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 794,
+      "actual": ";;; L-Eval input:\n(define (try a b) (if (= a 0) 1 b))\n\n;;; L-Eval value:\nok\n",
+      "queryOutput": ";;; L-Eval input:\n(define (try a b) (if (= a 0) 1 b))\n\n;;; L-Eval value:\nok\n",
+      "steps": 1424,
+      "rawSteps": 1425,
+      "highlightedSteps": 1230,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "c7107a9e23c5409501e5bb9e4d27f38b7a8c02751115c989a35b860d2efbe46f",
+      "id": "example-096",
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 1732,
+      "actual": ";;; L-Eval input:\n(square (id 10))\n\n;;; L-Eval value:\n100\n;;; L-Eval input:\ncount\n\n;;; L-Eval value:\n1\n",
+      "queryOutput": ";;; L-Eval input:\n(square (id 10))\n\n;;; L-Eval value:\n100\n;;; L-Eval input:\ncount\n\n;;; L-Eval value:\n1\n",
+      "steps": 3955,
+      "rawSteps": 3957,
+      "highlightedSteps": 3397,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "exercise-result"
+      }
+    },
+    {
+      "signature": "0efe883c7f9c68a876e4d50d8cf0960e2cf669e893ae4c71b75352af384a996a",
+      "id": "example-097",
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 4495,
+      "actual": "\n57\n321\n88\n;;; L-Eval value:\ndone\n",
+      "queryOutput": "\n57\n321\n88\n;;; L-Eval value:\ndone\n",
+      "steps": 11523,
+      "rawSteps": 11543,
+      "highlightedSteps": 9877,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "1606c2268f79b76e1cf3bdca931718dcb9ca9812993042a1d2a72f55e83aac18",
+      "id": "example-098",
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 4771,
+      "actual": "",
+      "queryOutput": "",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 444 and column 0 in tp-scheme-tracer.scm",
+      "steps": 11985,
+      "rawSteps": 12001,
+      "highlightedSteps": 10256,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "55f6f9307fa762f1a2a358d6a1c9ed745673f7bd8d9cfc8b11672ebb8c10890a",
+      "id": "example-099",
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 240,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 5).",
+      "steps": 2,
+      "rawSteps": 3,
+      "highlightedSteps": 1,
+      "events": [
+        "result",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "745b2a1cfe0c7960cd1d761940dec1ace7d71d3be5c03b189b65931c4b23202c",
+      "id": "example-100",
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 4665,
+      "actual": ";;; Starting a new problem\n",
+      "queryOutput": ";;; Starting a new problem\n",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 519 and column 0 in tp-scheme-tracer.scm",
+      "steps": 11998,
+      "rawSteps": 12001,
+      "highlightedSteps": 9911,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "745b2a1cfe0c7960cd1d761940dec1ace7d71d3be5c03b189b65931c4b23202c",
+      "id": "example-101",
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 4669,
+      "actual": ";;; Starting a new problem\n",
+      "queryOutput": ";;; Starting a new problem\n",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 519 and column 0 in tp-scheme-tracer.scm",
+      "steps": 11998,
+      "rawSteps": 12001,
+      "highlightedSteps": 9911,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "e54f0504f5aada10e717f5cef0acfed6ce3b0cd1fe75d651c99c83af9c70a5a3",
+      "id": "example-102",
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 6098,
+      "actual": "",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 519 and column 0 in tp-scheme-tracer.scm",
+      "steps": 11998,
+      "rawSteps": 12001,
+      "highlightedSteps": 9911,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "486415d1542a222d7d9cb8886cc7854ddd37b5a31368068ea746a2c75c007568",
+      "id": "example-103",
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 6344,
+      "actual": "",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 519 and column 0 in tp-scheme-tracer.scm",
+      "steps": 11998,
+      "rawSteps": 12001,
+      "highlightedSteps": 9911,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "ad1c268fcc640ee6521156202559f16037fe62ef5939eb6291cb9106553b1257",
+      "id": "example-104",
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 3668,
+      "actual": ";;; Starting a new problem\n",
+      "queryOutput": ";;; Starting a new problem\n",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 519 and column 0 in tp-scheme-tracer.scm",
+      "steps": 11998,
+      "rawSteps": 12001,
+      "highlightedSteps": 9911,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "bcbebc57fc36f279137c09db0927ed47d5cf54891e03ff1f39d0590ef266a694",
+      "id": "example-105",
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 4497,
+      "actual": "",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 521 and column 0 in tp-scheme-tracer.scm",
+      "steps": 11999,
+      "rawSteps": 12001,
+      "highlightedSteps": 9831,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "2ea825fcadaea56fc2c7df1f30176cf5c42ff1145589175f79be76499712f7c3",
+      "id": "example-106",
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 4316,
+      "actual": ";;; Starting a new problem\n",
+      "queryOutput": ";;; Starting a new problem\n",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 520 and column 0 in tp-scheme-tracer.scm",
+      "steps": 11999,
+      "rawSteps": 12001,
+      "highlightedSteps": 9814,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "3dfef25c5ad7d6a7344655b8a9f69da54e08392f5b89e7e3573e46b1bc796abd",
+      "id": "example-107",
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 4350,
+      "actual": ";;; Starting a new problem\n",
+      "queryOutput": ";;; Starting a new problem\n",
+      "error": "Trace limit: 12,000 recorded events (before grouping). at line 520 and column 0 in tp-scheme-tracer.scm",
+      "steps": 11998,
+      "rawSteps": 12001,
+      "highlightedSteps": 9837,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return",
+        "instruction_limit_reached"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "84447c1b71b53844113c9651aa63826ca00fdaccd477e108df0a2f180134ff46",
+      "id": "example-108",
+      "page": "26-4-4-logic-programming.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 307,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 9).",
+      "steps": 11,
+      "rawSteps": 12,
+      "highlightedSteps": 10,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "0ae94e4e0e0e355b6e4ecf4c6f033b4a66518175e4eeb92aba1649d0312ff792",
+      "id": "example-109",
+      "page": "26-4-4-logic-programming.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 315,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 9).",
+      "steps": 11,
+      "rawSteps": 12,
+      "highlightedSteps": 10,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "716323c6f64e9109ca9699627ee0f1482d6ddea474a60b6d6b60731e9bc15a56",
+      "id": "example-110",
+      "page": "26-4-4-logic-programming.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 307,
+      "actual": "",
+      "error": "define-syntax is outside synchronous Scheme tracing (line 9).",
+      "steps": 11,
+      "rawSteps": 12,
+      "highlightedSteps": 10,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "exception"
+      ],
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "e9d4f8cffb913943c5702561d6d8878cc6ef421abb61e6525f695b36b42ee817",
+      "id": "example-111",
+      "page": "29-5-2-a-register-machine-simulator.md",
+      "enabled": false,
+      "recordingPassed": true,
+      "milliseconds": 1588,
+      "actual": "done\ndone\ndone\n2\n",
+      "queryOutput": "done\ndone\ndone\n2\n",
+      "steps": 4016,
+      "rawSteps": 4017,
+      "highlightedSteps": 3849,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "be49b99389361034ffce2f9d1042c32d1850b38f7419dea0ba8c25673ced5d72",
+      "id": "example-112",
+      "page": "31-5-4-the-explicit-control-evaluator.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 238,
+      "actual": "",
+      "error": "Source limit: 20,000 characters.",
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "id": "example-113",
+      "page": "32-5-5-compilation.md",
+      "enabled": true,
+      "recordingPassed": true,
+      "milliseconds": 263,
+      "actual": "(1 2)\n(2 0)\nnot-found\n",
+      "queryOutput": "(1 2)\n(2 0)\nnot-found\n",
+      "steps": 226,
+      "rawSteps": 227,
+      "highlightedSteps": 188,
+      "events": [
+        "result",
+        "step_line",
+        "expression",
+        "call",
+        "return"
+      ],
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "id": "example-114",
+      "page": "32-5-5-compilation.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 219,
+      "actual": "",
+      "error": "Source limit: 20,000 characters.",
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "49114c3481405a82ee089b490f90e4a22bc7ab9c59ceea8f5d91fe862812442d",
+      "id": "example-115",
+      "page": "32-5-5-compilation.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 208,
+      "actual": "",
+      "error": "Source limit: 20,000 characters.",
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "85ba7903dc328ed2156fe5b1651f30b75fa4f406a3c19b23979582aed1c130f5",
+      "id": "example-116",
+      "page": "32-5-5-compilation.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 204,
+      "actual": "",
+      "error": "Source limit: 20,000 characters.",
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "720ead935d420898fed5fedd646494d83271bd11a59ab09dbd9ac96090d0d613",
+      "id": "example-117",
+      "page": "32-5-5-compilation.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 206,
+      "actual": "",
+      "error": "Source limit: 20,000 characters.",
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "id": "example-118",
+      "page": "32-5-5-compilation.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 208,
+      "actual": "",
+      "error": "Source limit: 20,000 characters.",
+      "comparison": {
+        "status": "error"
+      }
+    },
+    {
+      "signature": "49114c3481405a82ee089b490f90e4a22bc7ab9c59ceea8f5d91fe862812442d",
+      "id": "example-119",
+      "page": "32-5-5-compilation.md",
+      "enabled": false,
+      "recordingPassed": false,
+      "milliseconds": 219,
+      "actual": "",
+      "error": "Source limit: 20,000 characters.",
+      "comparison": {
+        "status": "error"
+      }
+    }
+  ]
+}

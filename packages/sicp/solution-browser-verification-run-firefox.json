@@ -1,0 +1,14 @@
+{
+  "startedAt": "2026-11-23T10:31:32.264Z",
+  "finishedAt": "2026-11-23T11:06:11.590Z",
+  "milliseconds": 2079302,
+  "base": "http://127.0.0.1:4345/",
+  "browser": "firefox",
+  "version": "153.0",
+  "requested": 257,
+  "completed": 257,
+  "passed": 257,
+  "failed": 0,
+  "interpreters": 160,
+  "playgrounds": 97
+}

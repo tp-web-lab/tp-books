@@ -1,0 +1,26 @@
+{
+  "startedAt": "2026-11-23T16:19:35.805Z",
+  "finishedAt": "2026-11-23T16:27:34.983Z",
+  "milliseconds": 479174,
+  "base": "http://127.0.0.1:4346/",
+  "browser": "firefox",
+  "version": "153.0",
+  "input": "Run (scheduled click)",
+  "environment": {
+    "wakeLock": {
+      "method": "caffeinate -i",
+      "active": true
+    },
+    "timingReliable": true,
+    "interruptions": []
+  },
+  "requested": 119,
+  "completed": 119,
+  "statuses": {
+    "passed": 107,
+    "equivalent": 5,
+    "exercise-result": 3,
+    "expected-error": 1,
+    "error": 3
+  }
+}

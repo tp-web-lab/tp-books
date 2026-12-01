@@ -1,0 +1,461 @@
+{
+  "startedAt": "2026-11-23T15:50:36.445Z",
+  "finishedAt": "2026-11-23T15:52:52.067Z",
+  "browser": "Firefox",
+  "version": "153.0",
+  "environment": {
+    "wakeLock": {
+      "method": "caffeinate -i",
+      "active": true
+    },
+    "timingReliable": true,
+    "interruptions": []
+  },
+  "results": [
+    {
+      "id": "example-113",
+      "round": 1,
+      "actual": "(1 2)\n(2 0)\nnot-found",
+      "executionMilliseconds": 728,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 1,
+      "status": "passed",
+      "expected": "(1 2)\n(2 0)\nnot-found",
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "milliseconds": 1185
+    },
+    {
+      "id": "example-114",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 8694,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 2,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "milliseconds": 8820
+    },
+    {
+      "id": "example-115",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 10083,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 3,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "milliseconds": 10198
+    },
+    {
+      "id": "example-116",
+      "round": 1,
+      "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "executionMilliseconds": 9354,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 4,
+      "status": "passed",
+      "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "signature": "85ba7903dc328ed2156fe5b1651f30b75fa4f406a3c19b23979582aed1c130f5",
+      "milliseconds": 9475
+    },
+    {
+      "id": "example-117",
+      "round": 1,
+      "actual": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "executionMilliseconds": 9715,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 5,
+      "status": "passed",
+      "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "signature": "d46a3d2dc2b2b26faa4ce6f7f26c1a31a736601aba5322e4cb68c4e37d839125",
+      "milliseconds": 9804
+    },
+    {
+      "id": "example-118",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 8854,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 6,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "milliseconds": 8909
+    },
+    {
+      "id": "example-119",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 10237,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "milliseconds": 10341
+    },
+    {
+      "id": "example-113",
+      "round": 2,
+      "actual": "(1 2)\n(2 0)\nnot-found",
+      "executionMilliseconds": 147,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": "(1 2)\n(2 0)\nnot-found",
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "milliseconds": 191
+    },
+    {
+      "id": "example-114",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 2511,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "milliseconds": 2539
+    },
+    {
+      "id": "example-115",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 1260,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "milliseconds": 1285
+    },
+    {
+      "id": "example-116",
+      "round": 2,
+      "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "executionMilliseconds": 2931,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "signature": "85ba7903dc328ed2156fe5b1651f30b75fa4f406a3c19b23979582aed1c130f5",
+      "milliseconds": 2965
+    },
+    {
+      "id": "example-117",
+      "round": 2,
+      "actual": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "executionMilliseconds": 1246,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "signature": "d46a3d2dc2b2b26faa4ce6f7f26c1a31a736601aba5322e4cb68c4e37d839125",
+      "milliseconds": 1277
+    },
+    {
+      "id": "example-118",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 2718,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "milliseconds": 2756
+    },
+    {
+      "id": "example-119",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 1292,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "milliseconds": 1332
+    }
+  ],
+  "phases": [
+    {
+      "id": "example-113",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:51:41.443Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "program loading",
+      "at": "2026-11-23T15:51:42.014Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:51:42.039Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query",
+      "at": "2026-11-23T15:51:42.061Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query completed",
+      "at": "2026-11-23T15:51:42.110Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:51:42.298Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "program loading",
+      "at": "2026-11-23T15:51:42.824Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:51:48.544Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query",
+      "at": "2026-11-23T15:51:48.563Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query completed",
+      "at": "2026-11-23T15:51:50.935Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:51:51.107Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "program loading",
+      "at": "2026-11-23T15:51:51.635Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:52:00.041Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query",
+      "at": "2026-11-23T15:52:00.063Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:01.136Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:52:01.311Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "program loading",
+      "at": "2026-11-23T15:52:01.800Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:52:08.165Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query",
+      "at": "2026-11-23T15:52:08.187Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:10.609Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:52:10.754Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "program loading",
+      "at": "2026-11-23T15:52:11.031Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:52:19.331Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query",
+      "at": "2026-11-23T15:52:19.350Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:20.414Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:52:20.524Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "program loading",
+      "at": "2026-11-23T15:52:20.815Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:52:26.781Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query",
+      "at": "2026-11-23T15:52:26.816Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:29.327Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:52:29.483Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "program loading",
+      "at": "2026-11-23T15:52:29.889Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:52:38.520Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query",
+      "at": "2026-11-23T15:52:38.541Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:39.664Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query",
+      "at": "2026-11-23T15:52:39.785Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:39.857Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query",
+      "at": "2026-11-23T15:52:39.960Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:42.396Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query",
+      "at": "2026-11-23T15:52:42.494Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:43.678Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query",
+      "at": "2026-11-23T15:52:43.788Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:46.640Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query",
+      "at": "2026-11-23T15:52:46.753Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:47.918Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query",
+      "at": "2026-11-23T15:52:48.040Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:50.679Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query",
+      "at": "2026-11-23T15:52:50.795Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query completed",
+      "at": "2026-11-23T15:52:52.000Z"
+    }
+  ],
+  "purpose": "Diagnostic: original book source plus injected Scheme append; not a published-source verification.",
+  "injectedSource": "; TP: Scheme append copies list spines, preserves elements and shares the final tail.\n; LIPS append deep-clones nested pairs; the compiler needs ordinary Scheme sharing.\n(define (append . lists)\n  (define (copy-spine left right)\n    (if (null? left)\n        right\n        (cons (car left) (copy-spine (cdr left) right))))\n  (define (join remaining)\n    (cond ((null? remaining) '())\n          ((null? (cdr remaining)) (car remaining))\n          (else (copy-spine (car remaining) (join (cdr remaining))))))\n  (join lists))\n"
+}

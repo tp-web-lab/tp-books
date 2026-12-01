@@ -1,0 +1,224 @@
+[
+  {
+    "id": "example-114",
+    "expected": ";;; EC-Eval value:\nok",
+    "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+    "actual": ";;; EC-Eval value:\nok",
+    "transcript": "> (machine-value '(define (factorial n) (if (= n 1) 1 (* (factorial (- n 1)) n))) #t #f #t)\n;;; EC-Eval value:\nok\n\n",
+    "sourceMatches": true,
+    "shadow": false,
+    "executionMilliseconds": 7499,
+    "queryMatches": true,
+    "status": "passed",
+    "commandTimings": [
+      {
+        "command": "/timeouts",
+        "milliseconds": 2
+      },
+      {
+        "command": "/url",
+        "milliseconds": 73
+      },
+      {
+        "command": "/execute/async",
+        "milliseconds": 12560
+      }
+    ],
+    "environment": {
+      "wakeLock": {
+        "method": "caffeinate -i",
+        "active": true
+      },
+      "timingReliable": true,
+      "interruptions": []
+    },
+    "runId": "2026-11-23T16:10:05.457Z",
+    "checkedAt": "2026-11-23T16:10:18.101Z",
+    "milliseconds": 12636
+  },
+  {
+    "id": "example-115",
+    "expected": ";;; EC-Eval value:\n120",
+    "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+    "actual": ";;; EC-Eval value:\n120",
+    "transcript": "> (machine-value '(factorial 5) #f #f #t)\n;;; EC-Eval value:\n120\n\n",
+    "sourceMatches": true,
+    "shadow": false,
+    "executionMilliseconds": 8152,
+    "queryMatches": true,
+    "status": "passed",
+    "commandTimings": [
+      {
+        "command": "/timeouts",
+        "milliseconds": 21
+      },
+      {
+        "command": "/url",
+        "milliseconds": 849
+      },
+      {
+        "command": "/execute/async",
+        "milliseconds": 11285
+      }
+    ],
+    "environment": {
+      "wakeLock": {
+        "method": "caffeinate -i",
+        "active": true
+      },
+      "timingReliable": true,
+      "interruptions": []
+    },
+    "runId": "2026-11-23T16:10:05.457Z",
+    "checkedAt": "2026-11-23T16:10:30.259Z",
+    "milliseconds": 12156
+  },
+  {
+    "id": "example-116",
+    "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+    "signature": "85ba7903dc328ed2156fe5b1651f30b75fa4f406a3c19b23979582aed1c130f5",
+    "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+    "transcript": "> (machine-value '(define (factorial n) (if (= n 1) 1 (* (factorial (- n 1)) n))) #t #t #t)\n\n(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok\n\n",
+    "sourceMatches": true,
+    "shadow": false,
+    "executionMilliseconds": 6438,
+    "queryMatches": true,
+    "status": "passed",
+    "commandTimings": [
+      {
+        "command": "/timeouts",
+        "milliseconds": 3
+      },
+      {
+        "command": "/url",
+        "milliseconds": 574
+      },
+      {
+        "command": "/execute/async",
+        "milliseconds": 10771
+      }
+    ],
+    "environment": {
+      "wakeLock": {
+        "method": "caffeinate -i",
+        "active": true
+      },
+      "timingReliable": true,
+      "interruptions": []
+    },
+    "runId": "2026-11-23T16:10:05.457Z",
+    "checkedAt": "2026-11-23T16:10:41.609Z",
+    "milliseconds": 11350
+  },
+  {
+    "id": "example-117",
+    "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+    "signature": "d46a3d2dc2b2b26faa4ce6f7f26c1a31a736601aba5322e4cb68c4e37d839125",
+    "actual": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+    "transcript": "> (machine-value '(factorial 5) #f #t #t)\n\n(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120\n\n",
+    "sourceMatches": true,
+    "shadow": false,
+    "executionMilliseconds": 7308,
+    "queryMatches": true,
+    "status": "passed",
+    "commandTimings": [
+      {
+        "command": "/timeouts",
+        "milliseconds": 7
+      },
+      {
+        "command": "/url",
+        "milliseconds": 626
+      },
+      {
+        "command": "/execute/async",
+        "milliseconds": 11661
+      }
+    ],
+    "environment": {
+      "wakeLock": {
+        "method": "caffeinate -i",
+        "active": true
+      },
+      "timingReliable": true,
+      "interruptions": []
+    },
+    "runId": "2026-11-23T16:10:05.457Z",
+    "checkedAt": "2026-11-23T16:10:53.907Z",
+    "milliseconds": 12296
+  },
+  {
+    "id": "example-118",
+    "expected": ";;; EC-Eval value:\nok",
+    "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+    "actual": ";;; EC-Eval value:\nok",
+    "transcript": "> (machine-value '(define (factorial n) (if (= n 1) 1 (* (factorial (- n 1)) n))) #t #f #t)\n;;; EC-Eval value:\nok\n\n",
+    "sourceMatches": true,
+    "shadow": false,
+    "executionMilliseconds": 5561,
+    "queryMatches": true,
+    "status": "passed",
+    "commandTimings": [
+      {
+        "command": "/timeouts",
+        "milliseconds": 1
+      },
+      {
+        "command": "/url",
+        "milliseconds": 763
+      },
+      {
+        "command": "/execute/async",
+        "milliseconds": 12565
+      }
+    ],
+    "environment": {
+      "wakeLock": {
+        "method": "caffeinate -i",
+        "active": true
+      },
+      "timingReliable": true,
+      "interruptions": []
+    },
+    "runId": "2026-11-23T16:10:05.457Z",
+    "checkedAt": "2026-11-23T16:11:07.237Z",
+    "milliseconds": 13329
+  },
+  {
+    "id": "example-119",
+    "expected": ";;; EC-Eval value:\n120",
+    "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+    "actual": ";;; EC-Eval value:\n120",
+    "transcript": "> (machine-value '(factorial 5) #f #f #t)\n;;; EC-Eval value:\n120\n\n",
+    "sourceMatches": true,
+    "shadow": false,
+    "executionMilliseconds": 5690,
+    "queryMatches": true,
+    "status": "passed",
+    "commandTimings": [
+      {
+        "command": "/timeouts",
+        "milliseconds": 1
+      },
+      {
+        "command": "/url",
+        "milliseconds": 708
+      },
+      {
+        "command": "/execute/async",
+        "milliseconds": 13486
+      }
+    ],
+    "environment": {
+      "wakeLock": {
+        "method": "caffeinate -i",
+        "active": true
+      },
+      "timingReliable": true,
+      "interruptions": []
+    },
+    "runId": "2026-11-23T16:10:05.457Z",
+    "checkedAt": "2026-11-23T16:11:21.434Z",
+    "milliseconds": 14196
+  }
+]

@@ -1,0 +1,15 @@
+; TP adaptation: TP reference implementation of the password-protected account exercise.
+(define (make-account balance password)
+  (define (withdraw amount)
+    (if (>= balance amount)
+        (begin (set! balance (- balance amount)) balance)
+        "Insufficient funds"))
+  (define (deposit amount) (set! balance (+ balance amount)) balance)
+  (lambda (supplied operation)
+    (if (not (eq? supplied password))
+        (lambda (amount) "Incorrect password")
+        (cond ((eq? operation 'withdraw) withdraw)
+              ((eq? operation 'deposit) deposit)
+              (else (error "Unknown request" operation))))))
+
+(define acc (make-account 100 'secret-password))

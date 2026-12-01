@@ -1,0 +1,1877 @@
+{
+  "pages": [
+    {
+      "page": "06-1-building-abstractions-with-procedures.md",
+      "count": 3,
+      "numbers": [
+        1,
+        2,
+        3
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "07-1-1-the-elements-of-programming.md",
+      "count": 26,
+      "numbers": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md",
+      "count": 20,
+      "numbers": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "count": 18,
+      "numbers": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "10-2-building-abstractions-with-data.md",
+      "count": 1,
+      "numbers": [
+        1
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "11-2-1-introduction-to-data-abstraction.md",
+      "count": 4,
+      "numbers": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "count": 26,
+      "numbers": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "13-2-3-symbolic-data.md",
+      "count": 11,
+      "numbers": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "14-2-4-multiple-representations-for-abstract-data.md",
+      "count": 6,
+      "numbers": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "15-2-5-systems-with-generic-operations.md",
+      "count": 14,
+      "numbers": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "17-3-1-assignment-and-local-state.md",
+      "count": 11,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "18-3-2-the-environment-model-of-evaluation.md",
+      "count": 5,
+      "numbers": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "count": 18,
+      "numbers": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "20-3-4-concurrency-time-is-of-the-essence.md",
+      "count": 18,
+      "numbers": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "21-3-5-streams.md",
+      "count": 25,
+      "numbers": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "22-4-metalinguistic-abstraction.md",
+      "count": 2,
+      "numbers": [
+        1,
+        2
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "23-4-1-the-metacircular-evaluator.md",
+      "count": 28,
+      "numbers": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+      "count": 11,
+      "numbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "count": 15,
+      "numbers": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "26-4-4-logic-programming.md",
+      "count": 24,
+      "numbers": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "28-5-1-designing-register-machines.md",
+      "count": 3,
+      "numbers": [
+        1,
+        2,
+        3
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "29-5-2-a-register-machine-simulator.md",
+      "count": 1,
+      "numbers": [
+        4
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "30-5-3-storage-allocation-and-garbage-collection.md",
+      "count": 13,
+      "numbers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "31-5-4-the-explicit-control-evaluator.md",
+      "count": 13,
+      "numbers": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tooltip": true
+    },
+    {
+      "page": "32-5-5-compilation.md",
+      "count": 22,
+      "numbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "tooltip": true
+    }
+  ],
+  "global": {
+    "groups": 25,
+    "open": 0,
+    "links": [
+      {
+        "text": "1-1",
+        "href": "#/06-1-building-abstractions-with-procedures.md#note-1-1"
+      },
+      {
+        "text": "1-2",
+        "href": "#/06-1-building-abstractions-with-procedures.md#note-1-2"
+      },
+      {
+        "text": "1-3",
+        "href": "#/06-1-building-abstractions-with-procedures.md#note-1-3"
+      },
+      {
+        "text": "1-4",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-4"
+      },
+      {
+        "text": "1-5",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-5"
+      },
+      {
+        "text": "1-6",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-6"
+      },
+      {
+        "text": "1-7",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-7"
+      },
+      {
+        "text": "1-8",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-8"
+      },
+      {
+        "text": "1-9",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-9"
+      },
+      {
+        "text": "1-10",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-10"
+      },
+      {
+        "text": "1-11",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-11"
+      },
+      {
+        "text": "1-12",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-12"
+      },
+      {
+        "text": "1-13",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-13"
+      },
+      {
+        "text": "1-14",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-14"
+      },
+      {
+        "text": "1-15",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-15"
+      },
+      {
+        "text": "1-16",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-16"
+      },
+      {
+        "text": "1-17",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-17"
+      },
+      {
+        "text": "1-18",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-18"
+      },
+      {
+        "text": "1-19",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-19"
+      },
+      {
+        "text": "1-20",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-20"
+      },
+      {
+        "text": "1-21",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-21"
+      },
+      {
+        "text": "1-22",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-22"
+      },
+      {
+        "text": "1-23",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-23"
+      },
+      {
+        "text": "1-24",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-24"
+      },
+      {
+        "text": "1-25",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-25"
+      },
+      {
+        "text": "1-26",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-26"
+      },
+      {
+        "text": "1-27",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-27"
+      },
+      {
+        "text": "1-28",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-28"
+      },
+      {
+        "text": "1-29",
+        "href": "#/07-1-1-the-elements-of-programming.md#note-1-29"
+      },
+      {
+        "text": "1-30",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-30"
+      },
+      {
+        "text": "1-31",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-31"
+      },
+      {
+        "text": "1-32",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-32"
+      },
+      {
+        "text": "1-33",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-33"
+      },
+      {
+        "text": "1-34",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-34"
+      },
+      {
+        "text": "1-35",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-35"
+      },
+      {
+        "text": "1-36",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-36"
+      },
+      {
+        "text": "1-37",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-37"
+      },
+      {
+        "text": "1-38",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-38"
+      },
+      {
+        "text": "1-39",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-39"
+      },
+      {
+        "text": "1-40",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-40"
+      },
+      {
+        "text": "1-41",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-41"
+      },
+      {
+        "text": "1-42",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-42"
+      },
+      {
+        "text": "1-43",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-43"
+      },
+      {
+        "text": "1-44",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-44"
+      },
+      {
+        "text": "1-45",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-45"
+      },
+      {
+        "text": "1-46",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-46"
+      },
+      {
+        "text": "1-47",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-47"
+      },
+      {
+        "text": "1-48",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-48"
+      },
+      {
+        "text": "1-49",
+        "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#note-1-49"
+      },
+      {
+        "text": "1-50",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-50"
+      },
+      {
+        "text": "1-51",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-51"
+      },
+      {
+        "text": "1-52",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-52"
+      },
+      {
+        "text": "1-53",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-53"
+      },
+      {
+        "text": "1-54",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-54"
+      },
+      {
+        "text": "1-55",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-55"
+      },
+      {
+        "text": "1-56",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-56"
+      },
+      {
+        "text": "1-57",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-57"
+      },
+      {
+        "text": "1-58",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-58"
+      },
+      {
+        "text": "1-59",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-59"
+      },
+      {
+        "text": "1-60",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-60"
+      },
+      {
+        "text": "1-61",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-61"
+      },
+      {
+        "text": "1-62",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-62"
+      },
+      {
+        "text": "1-63",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-63"
+      },
+      {
+        "text": "1-64",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-64"
+      },
+      {
+        "text": "1-65",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-65"
+      },
+      {
+        "text": "1-66",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-66"
+      },
+      {
+        "text": "1-67",
+        "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#note-1-67"
+      },
+      {
+        "text": "2-1",
+        "href": "#/10-2-building-abstractions-with-data.md#note-2-1"
+      },
+      {
+        "text": "2-2",
+        "href": "#/11-2-1-introduction-to-data-abstraction.md#note-2-2"
+      },
+      {
+        "text": "2-3",
+        "href": "#/11-2-1-introduction-to-data-abstraction.md#note-2-3"
+      },
+      {
+        "text": "2-4",
+        "href": "#/11-2-1-introduction-to-data-abstraction.md#note-2-4"
+      },
+      {
+        "text": "2-5",
+        "href": "#/11-2-1-introduction-to-data-abstraction.md#note-2-5"
+      },
+      {
+        "text": "2-6",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-6"
+      },
+      {
+        "text": "2-7",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-7"
+      },
+      {
+        "text": "2-8",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-8"
+      },
+      {
+        "text": "2-9",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-9"
+      },
+      {
+        "text": "2-10",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-10"
+      },
+      {
+        "text": "2-11",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-11"
+      },
+      {
+        "text": "2-12",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-12"
+      },
+      {
+        "text": "2-13",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-13"
+      },
+      {
+        "text": "2-14",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-14"
+      },
+      {
+        "text": "2-15",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-15"
+      },
+      {
+        "text": "2-16",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-16"
+      },
+      {
+        "text": "2-17",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-17"
+      },
+      {
+        "text": "2-18",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-18"
+      },
+      {
+        "text": "2-19",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-19"
+      },
+      {
+        "text": "2-20",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-20"
+      },
+      {
+        "text": "2-21",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-21"
+      },
+      {
+        "text": "2-22",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-22"
+      },
+      {
+        "text": "2-23",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-23"
+      },
+      {
+        "text": "2-24",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-24"
+      },
+      {
+        "text": "2-25",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-25"
+      },
+      {
+        "text": "2-26",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-26"
+      },
+      {
+        "text": "2-27",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-27"
+      },
+      {
+        "text": "2-28",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-28"
+      },
+      {
+        "text": "2-29",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-29"
+      },
+      {
+        "text": "2-30",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-30"
+      },
+      {
+        "text": "2-31",
+        "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#note-2-31"
+      },
+      {
+        "text": "2-32",
+        "href": "#/13-2-3-symbolic-data.md#note-2-32"
+      },
+      {
+        "text": "2-33",
+        "href": "#/13-2-3-symbolic-data.md#note-2-33"
+      },
+      {
+        "text": "2-34",
+        "href": "#/13-2-3-symbolic-data.md#note-2-34"
+      },
+      {
+        "text": "2-35",
+        "href": "#/13-2-3-symbolic-data.md#note-2-35"
+      },
+      {
+        "text": "2-36",
+        "href": "#/13-2-3-symbolic-data.md#note-2-36"
+      },
+      {
+        "text": "2-37",
+        "href": "#/13-2-3-symbolic-data.md#note-2-37"
+      },
+      {
+        "text": "2-38",
+        "href": "#/13-2-3-symbolic-data.md#note-2-38"
+      },
+      {
+        "text": "2-39",
+        "href": "#/13-2-3-symbolic-data.md#note-2-39"
+      },
+      {
+        "text": "2-40",
+        "href": "#/13-2-3-symbolic-data.md#note-2-40"
+      },
+      {
+        "text": "2-41",
+        "href": "#/13-2-3-symbolic-data.md#note-2-41"
+      },
+      {
+        "text": "2-42",
+        "href": "#/13-2-3-symbolic-data.md#note-2-42"
+      },
+      {
+        "text": "2-43",
+        "href": "#/14-2-4-multiple-representations-for-abstract-data.md#note-2-43"
+      },
+      {
+        "text": "2-44",
+        "href": "#/14-2-4-multiple-representations-for-abstract-data.md#note-2-44"
+      },
+      {
+        "text": "2-45",
+        "href": "#/14-2-4-multiple-representations-for-abstract-data.md#note-2-45"
+      },
+      {
+        "text": "2-46",
+        "href": "#/14-2-4-multiple-representations-for-abstract-data.md#note-2-46"
+      },
+      {
+        "text": "2-47",
+        "href": "#/14-2-4-multiple-representations-for-abstract-data.md#note-2-47"
+      },
+      {
+        "text": "2-48",
+        "href": "#/14-2-4-multiple-representations-for-abstract-data.md#note-2-48"
+      },
+      {
+        "text": "2-49",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-49"
+      },
+      {
+        "text": "2-50",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-50"
+      },
+      {
+        "text": "2-51",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-51"
+      },
+      {
+        "text": "2-52",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-52"
+      },
+      {
+        "text": "2-53",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-53"
+      },
+      {
+        "text": "2-54",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-54"
+      },
+      {
+        "text": "2-55",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-55"
+      },
+      {
+        "text": "2-56",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-56"
+      },
+      {
+        "text": "2-57",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-57"
+      },
+      {
+        "text": "2-58",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-58"
+      },
+      {
+        "text": "2-59",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-59"
+      },
+      {
+        "text": "2-60",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-60"
+      },
+      {
+        "text": "2-61",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-61"
+      },
+      {
+        "text": "2-62",
+        "href": "#/15-2-5-systems-with-generic-operations.md#note-2-62"
+      },
+      {
+        "text": "3-1",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-1"
+      },
+      {
+        "text": "3-2",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-2"
+      },
+      {
+        "text": "3-3",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-3"
+      },
+      {
+        "text": "3-4",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-4"
+      },
+      {
+        "text": "3-5",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-5"
+      },
+      {
+        "text": "3-6",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-6"
+      },
+      {
+        "text": "3-7",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-7"
+      },
+      {
+        "text": "3-8",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-8"
+      },
+      {
+        "text": "3-9",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-9"
+      },
+      {
+        "text": "3-10",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-10"
+      },
+      {
+        "text": "3-11",
+        "href": "#/17-3-1-assignment-and-local-state.md#note-3-11"
+      },
+      {
+        "text": "3-12",
+        "href": "#/18-3-2-the-environment-model-of-evaluation.md#note-3-12"
+      },
+      {
+        "text": "3-13",
+        "href": "#/18-3-2-the-environment-model-of-evaluation.md#note-3-13"
+      },
+      {
+        "text": "3-14",
+        "href": "#/18-3-2-the-environment-model-of-evaluation.md#note-3-14"
+      },
+      {
+        "text": "3-15",
+        "href": "#/18-3-2-the-environment-model-of-evaluation.md#note-3-15"
+      },
+      {
+        "text": "3-16",
+        "href": "#/18-3-2-the-environment-model-of-evaluation.md#note-3-16"
+      },
+      {
+        "text": "3-17",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-17"
+      },
+      {
+        "text": "3-18",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-18"
+      },
+      {
+        "text": "3-19",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-19"
+      },
+      {
+        "text": "3-20",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-20"
+      },
+      {
+        "text": "3-21",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-21"
+      },
+      {
+        "text": "3-22",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-22"
+      },
+      {
+        "text": "3-23",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-23"
+      },
+      {
+        "text": "3-24",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-24"
+      },
+      {
+        "text": "3-25",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-25"
+      },
+      {
+        "text": "3-26",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-26"
+      },
+      {
+        "text": "3-27",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-27"
+      },
+      {
+        "text": "3-28",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-28"
+      },
+      {
+        "text": "3-29",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-29"
+      },
+      {
+        "text": "3-30",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-30"
+      },
+      {
+        "text": "3-31",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-31"
+      },
+      {
+        "text": "3-32",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-32"
+      },
+      {
+        "text": "3-33",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-33"
+      },
+      {
+        "text": "3-34",
+        "href": "#/19-3-3-modeling-with-mutable-data.md#note-3-34"
+      },
+      {
+        "text": "3-35",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-35"
+      },
+      {
+        "text": "3-36",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-36"
+      },
+      {
+        "text": "3-37",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-37"
+      },
+      {
+        "text": "3-38",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-38"
+      },
+      {
+        "text": "3-39",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-39"
+      },
+      {
+        "text": "3-40",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-40"
+      },
+      {
+        "text": "3-41",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-41"
+      },
+      {
+        "text": "3-42",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-42"
+      },
+      {
+        "text": "3-43",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-43"
+      },
+      {
+        "text": "3-44",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-44"
+      },
+      {
+        "text": "3-45",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-45"
+      },
+      {
+        "text": "3-46",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-46"
+      },
+      {
+        "text": "3-47",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-47"
+      },
+      {
+        "text": "3-48",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-48"
+      },
+      {
+        "text": "3-49",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-49"
+      },
+      {
+        "text": "3-50",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-50"
+      },
+      {
+        "text": "3-51",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-51"
+      },
+      {
+        "text": "3-52",
+        "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#note-3-52"
+      },
+      {
+        "text": "3-53",
+        "href": "#/21-3-5-streams.md#note-3-53"
+      },
+      {
+        "text": "3-54",
+        "href": "#/21-3-5-streams.md#note-3-54"
+      },
+      {
+        "text": "3-55",
+        "href": "#/21-3-5-streams.md#note-3-55"
+      },
+      {
+        "text": "3-56",
+        "href": "#/21-3-5-streams.md#note-3-56"
+      },
+      {
+        "text": "3-57",
+        "href": "#/21-3-5-streams.md#note-3-57"
+      },
+      {
+        "text": "3-58",
+        "href": "#/21-3-5-streams.md#note-3-58"
+      },
+      {
+        "text": "3-59",
+        "href": "#/21-3-5-streams.md#note-3-59"
+      },
+      {
+        "text": "3-60",
+        "href": "#/21-3-5-streams.md#note-3-60"
+      },
+      {
+        "text": "3-61",
+        "href": "#/21-3-5-streams.md#note-3-61"
+      },
+      {
+        "text": "3-62",
+        "href": "#/21-3-5-streams.md#note-3-62"
+      },
+      {
+        "text": "3-63",
+        "href": "#/21-3-5-streams.md#note-3-63"
+      },
+      {
+        "text": "3-64",
+        "href": "#/21-3-5-streams.md#note-3-64"
+      },
+      {
+        "text": "3-65",
+        "href": "#/21-3-5-streams.md#note-3-65"
+      },
+      {
+        "text": "3-66",
+        "href": "#/21-3-5-streams.md#note-3-66"
+      },
+      {
+        "text": "3-67",
+        "href": "#/21-3-5-streams.md#note-3-67"
+      },
+      {
+        "text": "3-68",
+        "href": "#/21-3-5-streams.md#note-3-68"
+      },
+      {
+        "text": "3-69",
+        "href": "#/21-3-5-streams.md#note-3-69"
+      },
+      {
+        "text": "3-70",
+        "href": "#/21-3-5-streams.md#note-3-70"
+      },
+      {
+        "text": "3-71",
+        "href": "#/21-3-5-streams.md#note-3-71"
+      },
+      {
+        "text": "3-72",
+        "href": "#/21-3-5-streams.md#note-3-72"
+      },
+      {
+        "text": "3-73",
+        "href": "#/21-3-5-streams.md#note-3-73"
+      },
+      {
+        "text": "3-74",
+        "href": "#/21-3-5-streams.md#note-3-74"
+      },
+      {
+        "text": "3-75",
+        "href": "#/21-3-5-streams.md#note-3-75"
+      },
+      {
+        "text": "3-76",
+        "href": "#/21-3-5-streams.md#note-3-76"
+      },
+      {
+        "text": "3-77",
+        "href": "#/21-3-5-streams.md#note-3-77"
+      },
+      {
+        "text": "4-1",
+        "href": "#/22-4-metalinguistic-abstraction.md#note-4-1"
+      },
+      {
+        "text": "4-2",
+        "href": "#/22-4-metalinguistic-abstraction.md#note-4-2"
+      },
+      {
+        "text": "4-3",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-3"
+      },
+      {
+        "text": "4-4",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-4"
+      },
+      {
+        "text": "4-5",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-5"
+      },
+      {
+        "text": "4-6",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-6"
+      },
+      {
+        "text": "4-7",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-7"
+      },
+      {
+        "text": "4-8",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-8"
+      },
+      {
+        "text": "4-9",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-9"
+      },
+      {
+        "text": "4-10",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-10"
+      },
+      {
+        "text": "4-11",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-11"
+      },
+      {
+        "text": "4-12",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-12"
+      },
+      {
+        "text": "4-13",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-13"
+      },
+      {
+        "text": "4-14",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-14"
+      },
+      {
+        "text": "4-15",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-15"
+      },
+      {
+        "text": "4-16",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-16"
+      },
+      {
+        "text": "4-17",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-17"
+      },
+      {
+        "text": "4-18",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-18"
+      },
+      {
+        "text": "4-19",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-19"
+      },
+      {
+        "text": "4-20",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-20"
+      },
+      {
+        "text": "4-21",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-21"
+      },
+      {
+        "text": "4-22",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-22"
+      },
+      {
+        "text": "4-23",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-23"
+      },
+      {
+        "text": "4-24",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-24"
+      },
+      {
+        "text": "4-25",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-25"
+      },
+      {
+        "text": "4-26",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-26"
+      },
+      {
+        "text": "4-27",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-27"
+      },
+      {
+        "text": "4-28",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-28"
+      },
+      {
+        "text": "4-29",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-29"
+      },
+      {
+        "text": "4-30",
+        "href": "#/23-4-1-the-metacircular-evaluator.md#note-4-30"
+      },
+      {
+        "text": "4-31",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-31"
+      },
+      {
+        "text": "4-32",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-32"
+      },
+      {
+        "text": "4-33",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-33"
+      },
+      {
+        "text": "4-34",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-34"
+      },
+      {
+        "text": "4-35",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-35"
+      },
+      {
+        "text": "4-36",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-36"
+      },
+      {
+        "text": "4-37",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-37"
+      },
+      {
+        "text": "4-38",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-38"
+      },
+      {
+        "text": "4-39",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-39"
+      },
+      {
+        "text": "4-40",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-40"
+      },
+      {
+        "text": "4-41",
+        "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#note-4-41"
+      },
+      {
+        "text": "4-42",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-42"
+      },
+      {
+        "text": "4-43",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-43"
+      },
+      {
+        "text": "4-44",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-44"
+      },
+      {
+        "text": "4-45",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-45"
+      },
+      {
+        "text": "4-46",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-46"
+      },
+      {
+        "text": "4-47",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-47"
+      },
+      {
+        "text": "4-48",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-48"
+      },
+      {
+        "text": "4-49",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-49"
+      },
+      {
+        "text": "4-50",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-50"
+      },
+      {
+        "text": "4-51",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-51"
+      },
+      {
+        "text": "4-52",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-52"
+      },
+      {
+        "text": "4-53",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-53"
+      },
+      {
+        "text": "4-54",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-54"
+      },
+      {
+        "text": "4-55",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-55"
+      },
+      {
+        "text": "4-56",
+        "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#note-4-56"
+      },
+      {
+        "text": "4-57",
+        "href": "#/26-4-4-logic-programming.md#note-4-57"
+      },
+      {
+        "text": "4-58",
+        "href": "#/26-4-4-logic-programming.md#note-4-58"
+      },
+      {
+        "text": "4-59",
+        "href": "#/26-4-4-logic-programming.md#note-4-59"
+      },
+      {
+        "text": "4-60",
+        "href": "#/26-4-4-logic-programming.md#note-4-60"
+      },
+      {
+        "text": "4-61",
+        "href": "#/26-4-4-logic-programming.md#note-4-61"
+      },
+      {
+        "text": "4-62",
+        "href": "#/26-4-4-logic-programming.md#note-4-62"
+      },
+      {
+        "text": "4-63",
+        "href": "#/26-4-4-logic-programming.md#note-4-63"
+      },
+      {
+        "text": "4-64",
+        "href": "#/26-4-4-logic-programming.md#note-4-64"
+      },
+      {
+        "text": "4-65",
+        "href": "#/26-4-4-logic-programming.md#note-4-65"
+      },
+      {
+        "text": "4-66",
+        "href": "#/26-4-4-logic-programming.md#note-4-66"
+      },
+      {
+        "text": "4-67",
+        "href": "#/26-4-4-logic-programming.md#note-4-67"
+      },
+      {
+        "text": "4-68",
+        "href": "#/26-4-4-logic-programming.md#note-4-68"
+      },
+      {
+        "text": "4-69",
+        "href": "#/26-4-4-logic-programming.md#note-4-69"
+      },
+      {
+        "text": "4-70",
+        "href": "#/26-4-4-logic-programming.md#note-4-70"
+      },
+      {
+        "text": "4-71",
+        "href": "#/26-4-4-logic-programming.md#note-4-71"
+      },
+      {
+        "text": "4-72",
+        "href": "#/26-4-4-logic-programming.md#note-4-72"
+      },
+      {
+        "text": "4-73",
+        "href": "#/26-4-4-logic-programming.md#note-4-73"
+      },
+      {
+        "text": "4-74",
+        "href": "#/26-4-4-logic-programming.md#note-4-74"
+      },
+      {
+        "text": "4-75",
+        "href": "#/26-4-4-logic-programming.md#note-4-75"
+      },
+      {
+        "text": "4-76",
+        "href": "#/26-4-4-logic-programming.md#note-4-76"
+      },
+      {
+        "text": "4-77",
+        "href": "#/26-4-4-logic-programming.md#note-4-77"
+      },
+      {
+        "text": "4-78",
+        "href": "#/26-4-4-logic-programming.md#note-4-78"
+      },
+      {
+        "text": "4-79",
+        "href": "#/26-4-4-logic-programming.md#note-4-79"
+      },
+      {
+        "text": "4-80",
+        "href": "#/26-4-4-logic-programming.md#note-4-80"
+      },
+      {
+        "text": "5-1",
+        "href": "#/28-5-1-designing-register-machines.md#note-5-1"
+      },
+      {
+        "text": "5-2",
+        "href": "#/28-5-1-designing-register-machines.md#note-5-2"
+      },
+      {
+        "text": "5-3",
+        "href": "#/28-5-1-designing-register-machines.md#note-5-3"
+      },
+      {
+        "text": "5-4",
+        "href": "#/29-5-2-a-register-machine-simulator.md#note-5-4"
+      },
+      {
+        "text": "5-5",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-5"
+      },
+      {
+        "text": "5-6",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-6"
+      },
+      {
+        "text": "5-7",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-7"
+      },
+      {
+        "text": "5-8",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-8"
+      },
+      {
+        "text": "5-9",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-9"
+      },
+      {
+        "text": "5-10",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-10"
+      },
+      {
+        "text": "5-11",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-11"
+      },
+      {
+        "text": "5-12",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-12"
+      },
+      {
+        "text": "5-13",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-13"
+      },
+      {
+        "text": "5-14",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-14"
+      },
+      {
+        "text": "5-15",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-15"
+      },
+      {
+        "text": "5-16",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-16"
+      },
+      {
+        "text": "5-17",
+        "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#note-5-17"
+      },
+      {
+        "text": "5-18",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-18"
+      },
+      {
+        "text": "5-19",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-19"
+      },
+      {
+        "text": "5-20",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-20"
+      },
+      {
+        "text": "5-21",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-21"
+      },
+      {
+        "text": "5-22",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-22"
+      },
+      {
+        "text": "5-23",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-23"
+      },
+      {
+        "text": "5-24",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-24"
+      },
+      {
+        "text": "5-25",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-25"
+      },
+      {
+        "text": "5-26",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-26"
+      },
+      {
+        "text": "5-27",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-27"
+      },
+      {
+        "text": "5-28",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-28"
+      },
+      {
+        "text": "5-29",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-29"
+      },
+      {
+        "text": "5-30",
+        "href": "#/31-5-4-the-explicit-control-evaluator.md#note-5-30"
+      },
+      {
+        "text": "5-31",
+        "href": "#/32-5-5-compilation.md#note-5-31"
+      },
+      {
+        "text": "5-32",
+        "href": "#/32-5-5-compilation.md#note-5-32"
+      },
+      {
+        "text": "5-33",
+        "href": "#/32-5-5-compilation.md#note-5-33"
+      },
+      {
+        "text": "5-34",
+        "href": "#/32-5-5-compilation.md#note-5-34"
+      },
+      {
+        "text": "5-35",
+        "href": "#/32-5-5-compilation.md#note-5-35"
+      },
+      {
+        "text": "5-36",
+        "href": "#/32-5-5-compilation.md#note-5-36"
+      },
+      {
+        "text": "5-37",
+        "href": "#/32-5-5-compilation.md#note-5-37"
+      },
+      {
+        "text": "5-38",
+        "href": "#/32-5-5-compilation.md#note-5-38"
+      },
+      {
+        "text": "5-39",
+        "href": "#/32-5-5-compilation.md#note-5-39"
+      },
+      {
+        "text": "5-40",
+        "href": "#/32-5-5-compilation.md#note-5-40"
+      },
+      {
+        "text": "5-41",
+        "href": "#/32-5-5-compilation.md#note-5-41"
+      },
+      {
+        "text": "5-42",
+        "href": "#/32-5-5-compilation.md#note-5-42"
+      },
+      {
+        "text": "5-43",
+        "href": "#/32-5-5-compilation.md#note-5-43"
+      },
+      {
+        "text": "5-44",
+        "href": "#/32-5-5-compilation.md#note-5-44"
+      },
+      {
+        "text": "5-45",
+        "href": "#/32-5-5-compilation.md#note-5-45"
+      },
+      {
+        "text": "5-46",
+        "href": "#/32-5-5-compilation.md#note-5-46"
+      },
+      {
+        "text": "5-47",
+        "href": "#/32-5-5-compilation.md#note-5-47"
+      },
+      {
+        "text": "5-48",
+        "href": "#/32-5-5-compilation.md#note-5-48"
+      },
+      {
+        "text": "5-49",
+        "href": "#/32-5-5-compilation.md#note-5-49"
+      },
+      {
+        "text": "5-50",
+        "href": "#/32-5-5-compilation.md#note-5-50"
+      },
+      {
+        "text": "5-51",
+        "href": "#/32-5-5-compilation.md#note-5-51"
+      },
+      {
+        "text": "5-52",
+        "href": "#/32-5-5-compilation.md#note-5-52"
+      }
+    ]
+  },
+  "originLink": true,
+  "backHistory": true
+}

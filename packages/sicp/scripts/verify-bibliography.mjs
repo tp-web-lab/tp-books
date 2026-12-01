@@ -28,15 +28,15 @@ try {
 					(h) => h.textContent.trim() === title,
 				) &&
 				document.querySelector("tp-listof dl dt") &&
-				document.querySelectorAll('tp-ref[href^="@"]').length === count &&
-				[...document.querySelectorAll('tp-ref[href^="@"]')].every((r) =>
+				[...document.querySelectorAll('tp-ref[href^="@"]')].filter(r=>!r.closest('tp-note,tp-tooltip')).length === count &&
+				[...document.querySelectorAll('tp-ref[href^="@"]')].filter(r=>!r.closest('tp-note,tp-tooltip')).every((r) =>
 					r.querySelector("tp-tooltip")?.textContent.trim(),
 				),
 			{ count: expected.length, title: entry.title },
 			{ timeout: 30000 },
 		);
 		const state = await page.evaluate(() => {
-			const refs = [...document.querySelectorAll('tp-ref[href^="@"]')];
+			const refs = [...document.querySelectorAll('tp-ref[href^="@"]')].filter(r=>!r.closest('tp-note,tp-tooltip'));
 			return {
 				count: refs.length,
 				terms: document.querySelectorAll("tp-listof dl > dt").length,
@@ -54,7 +54,7 @@ try {
 		assert.equal(state.count, expected.length, entry.file);
 		assert.equal(state.terms, new Set(expected).size, entry.file);
 		assert.deepEqual(state.broken, []);
-		const first = page.locator('tp-ref[href^="@"] button').first();
+		const first = page.locator('tp-ref[href^="@"]:not(tp-note *,tp-tooltip *) button').first();
 		await first.hover();
 		await page
 			.locator("tp-ref tp-tooltip[open]")

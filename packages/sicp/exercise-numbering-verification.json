@@ -1,0 +1,1523 @@
+{
+  "date": "2026-11-23T06:45:45.769Z",
+  "results": [
+    {
+      "page": "07-1-1-the-elements-of-programming.md",
+      "count": 8
+    },
+    {
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md",
+      "count": 20
+    },
+    {
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "count": 18
+    },
+    {
+      "page": "11-2-1-introduction-to-data-abstraction.md",
+      "count": 16
+    },
+    {
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "count": 36
+    },
+    {
+      "page": "13-2-3-symbolic-data.md",
+      "count": 20
+    },
+    {
+      "page": "14-2-4-multiple-representations-for-abstract-data.md",
+      "count": 4
+    },
+    {
+      "page": "15-2-5-systems-with-generic-operations.md",
+      "count": 21
+    },
+    {
+      "page": "17-3-1-assignment-and-local-state.md",
+      "count": 8
+    },
+    {
+      "page": "18-3-2-the-environment-model-of-evaluation.md",
+      "count": 3
+    },
+    {
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "count": 26
+    },
+    {
+      "page": "20-3-4-concurrency-time-is-of-the-essence.md",
+      "count": 12
+    },
+    {
+      "page": "21-3-5-streams.md",
+      "count": 33
+    },
+    {
+      "page": "23-4-1-the-metacircular-evaluator.md",
+      "count": 25
+    },
+    {
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+      "count": 10
+    },
+    {
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "count": 20
+    },
+    {
+      "page": "26-4-4-logic-programming.md",
+      "count": 25
+    },
+    {
+      "page": "28-5-1-designing-register-machines.md",
+      "count": 6
+    },
+    {
+      "page": "29-5-2-a-register-machine-simulator.md",
+      "count": 13
+    },
+    {
+      "page": "30-5-3-storage-allocation-and-garbage-collection.md",
+      "count": 3
+    },
+    {
+      "page": "31-5-4-the-explicit-control-evaluator.md",
+      "count": 8
+    },
+    {
+      "page": "32-5-5-compilation.md",
+      "count": 22
+    }
+  ],
+  "links": [
+    {
+      "label": "Exercise 1.1",
+      "href": "#/07-1-1-the-elements-of-programming.md#sicp-exercise-1-1"
+    },
+    {
+      "label": "Exercise 1.2",
+      "href": "#/07-1-1-the-elements-of-programming.md#sicp-exercise-1-2"
+    },
+    {
+      "label": "Exercise 1.3",
+      "href": "#/07-1-1-the-elements-of-programming.md#sicp-exercise-1-3"
+    },
+    {
+      "label": "Exercise 1.4",
+      "href": "#/07-1-1-the-elements-of-programming.md#sicp-exercise-1-4"
+    },
+    {
+      "label": "Exercise 1.5",
+      "href": "#/07-1-1-the-elements-of-programming.md#sicp-exercise-1-5"
+    },
+    {
+      "label": "Exercise 1.6",
+      "href": "#/07-1-1-the-elements-of-programming.md#sicp-exercise-1-6"
+    },
+    {
+      "label": "Exercise 1.7",
+      "href": "#/07-1-1-the-elements-of-programming.md#sicp-exercise-1-7"
+    },
+    {
+      "label": "Exercise 1.8",
+      "href": "#/07-1-1-the-elements-of-programming.md#sicp-exercise-1-8"
+    },
+    {
+      "label": "Exercise 1.9",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-9"
+    },
+    {
+      "label": "Exercise 1.10",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-10"
+    },
+    {
+      "label": "Exercise 1.11",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-11"
+    },
+    {
+      "label": "Exercise 1.12",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-12"
+    },
+    {
+      "label": "Exercise 1.13",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-13"
+    },
+    {
+      "label": "Exercise 1.14",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-14"
+    },
+    {
+      "label": "Exercise 1.15",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-15"
+    },
+    {
+      "label": "Exercise 1.16",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-16"
+    },
+    {
+      "label": "Exercise 1.17",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-17"
+    },
+    {
+      "label": "Exercise 1.18",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-18"
+    },
+    {
+      "label": "Exercise 1.19",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-19"
+    },
+    {
+      "label": "Exercise 1.20",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-20"
+    },
+    {
+      "label": "Exercise 1.21",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-21"
+    },
+    {
+      "label": "Exercise 1.22",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-22"
+    },
+    {
+      "label": "Exercise 1.23",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-23"
+    },
+    {
+      "label": "Exercise 1.24",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-24"
+    },
+    {
+      "label": "Exercise 1.25",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-25"
+    },
+    {
+      "label": "Exercise 1.26",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-26"
+    },
+    {
+      "label": "Exercise 1.27",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-27"
+    },
+    {
+      "label": "Exercise 1.28",
+      "href": "#/08-1-2-procedures-and-the-processes-they-generate.md#sicp-exercise-1-28"
+    },
+    {
+      "label": "Exercise 1.29",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-29"
+    },
+    {
+      "label": "Exercise 1.30",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-30"
+    },
+    {
+      "label": "Exercise 1.31",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-31"
+    },
+    {
+      "label": "Exercise 1.32",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-32"
+    },
+    {
+      "label": "Exercise 1.33",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-33"
+    },
+    {
+      "label": "Exercise 1.34",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-34"
+    },
+    {
+      "label": "Exercise 1.35",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-35"
+    },
+    {
+      "label": "Exercise 1.36",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-36"
+    },
+    {
+      "label": "Exercise 1.37",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-37"
+    },
+    {
+      "label": "Exercise 1.38",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-38"
+    },
+    {
+      "label": "Exercise 1.39",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-39"
+    },
+    {
+      "label": "Exercise 1.40",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-40"
+    },
+    {
+      "label": "Exercise 1.41",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-41"
+    },
+    {
+      "label": "Exercise 1.42",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-42"
+    },
+    {
+      "label": "Exercise 1.43",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-43"
+    },
+    {
+      "label": "Exercise 1.44",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-44"
+    },
+    {
+      "label": "Exercise 1.45",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-45"
+    },
+    {
+      "label": "Exercise 1.46",
+      "href": "#/09-1-3-formulating-abstractions-with-higher-order-procedures.md#sicp-exercise-1-46"
+    },
+    {
+      "label": "Exercise 2.1",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-1"
+    },
+    {
+      "label": "Exercise 2.2",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-2"
+    },
+    {
+      "label": "Exercise 2.3",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-3"
+    },
+    {
+      "label": "Exercise 2.4",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-4"
+    },
+    {
+      "label": "Exercise 2.5",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-5"
+    },
+    {
+      "label": "Exercise 2.6",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-6"
+    },
+    {
+      "label": "Exercise 2.7",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-7"
+    },
+    {
+      "label": "Exercise 2.8",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-8"
+    },
+    {
+      "label": "Exercise 2.9",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-9"
+    },
+    {
+      "label": "Exercise 2.10",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-10"
+    },
+    {
+      "label": "Exercise 2.11",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-11"
+    },
+    {
+      "label": "Exercise 2.12",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-12"
+    },
+    {
+      "label": "Exercise 2.13",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-13"
+    },
+    {
+      "label": "Exercise 2.14",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-14"
+    },
+    {
+      "label": "Exercise 2.15",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-15"
+    },
+    {
+      "label": "Exercise 2.16",
+      "href": "#/11-2-1-introduction-to-data-abstraction.md#sicp-exercise-2-16"
+    },
+    {
+      "label": "Exercise 2.17",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-17"
+    },
+    {
+      "label": "Exercise 2.18",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-18"
+    },
+    {
+      "label": "Exercise 2.19",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-19"
+    },
+    {
+      "label": "Exercise 2.20",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-20"
+    },
+    {
+      "label": "Exercise 2.21",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-21"
+    },
+    {
+      "label": "Exercise 2.22",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-22"
+    },
+    {
+      "label": "Exercise 2.23",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-23"
+    },
+    {
+      "label": "Exercise 2.24",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-24"
+    },
+    {
+      "label": "Exercise 2.25",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-25"
+    },
+    {
+      "label": "Exercise 2.26",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-26"
+    },
+    {
+      "label": "Exercise 2.27",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-27"
+    },
+    {
+      "label": "Exercise 2.28",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-28"
+    },
+    {
+      "label": "Exercise 2.29",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-29"
+    },
+    {
+      "label": "Exercise 2.30",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-30"
+    },
+    {
+      "label": "Exercise 2.31",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-31"
+    },
+    {
+      "label": "Exercise 2.32",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-32"
+    },
+    {
+      "label": "Exercise 2.33",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-33"
+    },
+    {
+      "label": "Exercise 2.34",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-34"
+    },
+    {
+      "label": "Exercise 2.35",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-35"
+    },
+    {
+      "label": "Exercise 2.36",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-36"
+    },
+    {
+      "label": "Exercise 2.37",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-37"
+    },
+    {
+      "label": "Exercise 2.38",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-38"
+    },
+    {
+      "label": "Exercise 2.39",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-39"
+    },
+    {
+      "label": "Exercise 2.40",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-40"
+    },
+    {
+      "label": "Exercise 2.41",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-41"
+    },
+    {
+      "label": "Exercise 2.42",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-42"
+    },
+    {
+      "label": "Exercise 2.43",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-43"
+    },
+    {
+      "label": "Exercise 2.44",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-44"
+    },
+    {
+      "label": "Exercise 2.45",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-45"
+    },
+    {
+      "label": "Exercise 2.46",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-46"
+    },
+    {
+      "label": "Exercise 2.47",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-47"
+    },
+    {
+      "label": "Exercise 2.48",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-48"
+    },
+    {
+      "label": "Exercise 2.49",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-49"
+    },
+    {
+      "label": "Exercise 2.50",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-50"
+    },
+    {
+      "label": "Exercise 2.51",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-51"
+    },
+    {
+      "label": "Exercise 2.52",
+      "href": "#/12-2-2-hierarchical-data-and-the-closure-property.md#sicp-exercise-2-52"
+    },
+    {
+      "label": "Exercise 2.53",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-53"
+    },
+    {
+      "label": "Exercise 2.54",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-54"
+    },
+    {
+      "label": "Exercise 2.55",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-55"
+    },
+    {
+      "label": "Exercise 2.56",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-56"
+    },
+    {
+      "label": "Exercise 2.57",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-57"
+    },
+    {
+      "label": "Exercise 2.58",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-58"
+    },
+    {
+      "label": "Exercise 2.59",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-59"
+    },
+    {
+      "label": "Exercise 2.60",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-60"
+    },
+    {
+      "label": "Exercise 2.61",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-61"
+    },
+    {
+      "label": "Exercise 2.62",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-62"
+    },
+    {
+      "label": "Exercise 2.63",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-63"
+    },
+    {
+      "label": "Exercise 2.64",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-64"
+    },
+    {
+      "label": "Exercise 2.65",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-65"
+    },
+    {
+      "label": "Exercise 2.66",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-66"
+    },
+    {
+      "label": "Exercise 2.67",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-67"
+    },
+    {
+      "label": "Exercise 2.68",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-68"
+    },
+    {
+      "label": "Exercise 2.69",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-69"
+    },
+    {
+      "label": "Exercise 2.70",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-70"
+    },
+    {
+      "label": "Exercise 2.71",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-71"
+    },
+    {
+      "label": "Exercise 2.72",
+      "href": "#/13-2-3-symbolic-data.md#sicp-exercise-2-72"
+    },
+    {
+      "label": "Exercise 2.73",
+      "href": "#/14-2-4-multiple-representations-for-abstract-data.md#sicp-exercise-2-73"
+    },
+    {
+      "label": "Exercise 2.74",
+      "href": "#/14-2-4-multiple-representations-for-abstract-data.md#sicp-exercise-2-74"
+    },
+    {
+      "label": "Exercise 2.75",
+      "href": "#/14-2-4-multiple-representations-for-abstract-data.md#sicp-exercise-2-75"
+    },
+    {
+      "label": "Exercise 2.76",
+      "href": "#/14-2-4-multiple-representations-for-abstract-data.md#sicp-exercise-2-76"
+    },
+    {
+      "label": "Exercise 2.77",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-77"
+    },
+    {
+      "label": "Exercise 2.78",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-78"
+    },
+    {
+      "label": "Exercise 2.79",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-79"
+    },
+    {
+      "label": "Exercise 2.80",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-80"
+    },
+    {
+      "label": "Exercise 2.81",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-81"
+    },
+    {
+      "label": "Exercise 2.82",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-82"
+    },
+    {
+      "label": "Exercise 2.83",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-83"
+    },
+    {
+      "label": "Exercise 2.84",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-84"
+    },
+    {
+      "label": "Exercise 2.85",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-85"
+    },
+    {
+      "label": "Exercise 2.86",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-86"
+    },
+    {
+      "label": "Exercise 2.87",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-87"
+    },
+    {
+      "label": "Exercise 2.88",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-88"
+    },
+    {
+      "label": "Exercise 2.89",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-89"
+    },
+    {
+      "label": "Exercise 2.90",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-90"
+    },
+    {
+      "label": "Exercise 2.91",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-91"
+    },
+    {
+      "label": "Exercise 2.92",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-92"
+    },
+    {
+      "label": "Exercise 2.93",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-93"
+    },
+    {
+      "label": "Exercise 2.94",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-94"
+    },
+    {
+      "label": "Exercise 2.95",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-95"
+    },
+    {
+      "label": "Exercise 2.96",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-96"
+    },
+    {
+      "label": "Exercise 2.97",
+      "href": "#/15-2-5-systems-with-generic-operations.md#sicp-exercise-2-97"
+    },
+    {
+      "label": "Exercise 3.1",
+      "href": "#/17-3-1-assignment-and-local-state.md#sicp-exercise-3-1"
+    },
+    {
+      "label": "Exercise 3.2",
+      "href": "#/17-3-1-assignment-and-local-state.md#sicp-exercise-3-2"
+    },
+    {
+      "label": "Exercise 3.3",
+      "href": "#/17-3-1-assignment-and-local-state.md#sicp-exercise-3-3"
+    },
+    {
+      "label": "Exercise 3.4",
+      "href": "#/17-3-1-assignment-and-local-state.md#sicp-exercise-3-4"
+    },
+    {
+      "label": "Exercise 3.5",
+      "href": "#/17-3-1-assignment-and-local-state.md#sicp-exercise-3-5"
+    },
+    {
+      "label": "Exercise 3.6",
+      "href": "#/17-3-1-assignment-and-local-state.md#sicp-exercise-3-6"
+    },
+    {
+      "label": "Exercise 3.7",
+      "href": "#/17-3-1-assignment-and-local-state.md#sicp-exercise-3-7"
+    },
+    {
+      "label": "Exercise 3.8",
+      "href": "#/17-3-1-assignment-and-local-state.md#sicp-exercise-3-8"
+    },
+    {
+      "label": "Exercise 3.9",
+      "href": "#/18-3-2-the-environment-model-of-evaluation.md#sicp-exercise-3-9"
+    },
+    {
+      "label": "Exercise 3.10",
+      "href": "#/18-3-2-the-environment-model-of-evaluation.md#sicp-exercise-3-10"
+    },
+    {
+      "label": "Exercise 3.11",
+      "href": "#/18-3-2-the-environment-model-of-evaluation.md#sicp-exercise-3-11"
+    },
+    {
+      "label": "Exercise 3.12",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-12"
+    },
+    {
+      "label": "Exercise 3.13",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-13"
+    },
+    {
+      "label": "Exercise 3.14",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-14"
+    },
+    {
+      "label": "Exercise 3.15",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-15"
+    },
+    {
+      "label": "Exercise 3.16",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-16"
+    },
+    {
+      "label": "Exercise 3.17",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-17"
+    },
+    {
+      "label": "Exercise 3.18",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-18"
+    },
+    {
+      "label": "Exercise 3.19",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-19"
+    },
+    {
+      "label": "Exercise 3.20",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-20"
+    },
+    {
+      "label": "Exercise 3.21",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-21"
+    },
+    {
+      "label": "Exercise 3.22",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-22"
+    },
+    {
+      "label": "Exercise 3.23",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-23"
+    },
+    {
+      "label": "Exercise 3.24",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-24"
+    },
+    {
+      "label": "Exercise 3.25",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-25"
+    },
+    {
+      "label": "Exercise 3.26",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-26"
+    },
+    {
+      "label": "Exercise 3.27",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-27"
+    },
+    {
+      "label": "Exercise 3.28",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-28"
+    },
+    {
+      "label": "Exercise 3.29",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-29"
+    },
+    {
+      "label": "Exercise 3.30",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-30"
+    },
+    {
+      "label": "Exercise 3.31",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-31"
+    },
+    {
+      "label": "Exercise 3.32",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-32"
+    },
+    {
+      "label": "Exercise 3.33",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-33"
+    },
+    {
+      "label": "Exercise 3.34",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-34"
+    },
+    {
+      "label": "Exercise 3.35",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-35"
+    },
+    {
+      "label": "Exercise 3.36",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-36"
+    },
+    {
+      "label": "Exercise 3.37",
+      "href": "#/19-3-3-modeling-with-mutable-data.md#sicp-exercise-3-37"
+    },
+    {
+      "label": "Exercise 3.38",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-38"
+    },
+    {
+      "label": "Exercise 3.39",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-39"
+    },
+    {
+      "label": "Exercise 3.40",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-40"
+    },
+    {
+      "label": "Exercise 3.41",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-41"
+    },
+    {
+      "label": "Exercise 3.42",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-42"
+    },
+    {
+      "label": "Exercise 3.43",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-43"
+    },
+    {
+      "label": "Exercise 3.44",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-44"
+    },
+    {
+      "label": "Exercise 3.45",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-45"
+    },
+    {
+      "label": "Exercise 3.46",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-46"
+    },
+    {
+      "label": "Exercise 3.47",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-47"
+    },
+    {
+      "label": "Exercise 3.48",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-48"
+    },
+    {
+      "label": "Exercise 3.49",
+      "href": "#/20-3-4-concurrency-time-is-of-the-essence.md#sicp-exercise-3-49"
+    },
+    {
+      "label": "Exercise 3.50",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-50"
+    },
+    {
+      "label": "Exercise 3.51",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-51"
+    },
+    {
+      "label": "Exercise 3.52",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-52"
+    },
+    {
+      "label": "Exercise 3.53",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-53"
+    },
+    {
+      "label": "Exercise 3.54",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-54"
+    },
+    {
+      "label": "Exercise 3.55",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-55"
+    },
+    {
+      "label": "Exercise 3.56",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-56"
+    },
+    {
+      "label": "Exercise 3.57",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-57"
+    },
+    {
+      "label": "Exercise 3.58",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-58"
+    },
+    {
+      "label": "Exercise 3.59",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-59"
+    },
+    {
+      "label": "Exercise 3.60",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-60"
+    },
+    {
+      "label": "Exercise 3.61",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-61"
+    },
+    {
+      "label": "Exercise 3.62",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-62"
+    },
+    {
+      "label": "Exercise 3.63",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-63"
+    },
+    {
+      "label": "Exercise 3.64",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-64"
+    },
+    {
+      "label": "Exercise 3.65",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-65"
+    },
+    {
+      "label": "Exercise 3.66",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-66"
+    },
+    {
+      "label": "Exercise 3.67",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-67"
+    },
+    {
+      "label": "Exercise 3.68",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-68"
+    },
+    {
+      "label": "Exercise 3.69",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-69"
+    },
+    {
+      "label": "Exercise 3.70",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-70"
+    },
+    {
+      "label": "Exercise 3.71",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-71"
+    },
+    {
+      "label": "Exercise 3.72",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-72"
+    },
+    {
+      "label": "Exercise 3.73",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-73"
+    },
+    {
+      "label": "Exercise 3.74",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-74"
+    },
+    {
+      "label": "Exercise 3.75",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-75"
+    },
+    {
+      "label": "Exercise 3.76",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-76"
+    },
+    {
+      "label": "Exercise 3.77",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-77"
+    },
+    {
+      "label": "Exercise 3.78",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-78"
+    },
+    {
+      "label": "Exercise 3.79",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-79"
+    },
+    {
+      "label": "Exercise 3.80",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-80"
+    },
+    {
+      "label": "Exercise 3.81",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-81"
+    },
+    {
+      "label": "Exercise 3.82",
+      "href": "#/21-3-5-streams.md#sicp-exercise-3-82"
+    },
+    {
+      "label": "Exercise 4.1",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-1"
+    },
+    {
+      "label": "Exercise 4.2",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-2"
+    },
+    {
+      "label": "Exercise 4.3",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-3"
+    },
+    {
+      "label": "Exercise 4.4",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-4"
+    },
+    {
+      "label": "Exercise 4.5",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-5"
+    },
+    {
+      "label": "Exercise 4.6",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-6"
+    },
+    {
+      "label": "Exercise 4.7",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-7"
+    },
+    {
+      "label": "Exercise 4.8",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-8"
+    },
+    {
+      "label": "Exercise 4.9",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-9"
+    },
+    {
+      "label": "Exercise 4.10",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-10"
+    },
+    {
+      "label": "Exercise 4.11",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-11"
+    },
+    {
+      "label": "Exercise 4.12",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-12"
+    },
+    {
+      "label": "Exercise 4.13",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-13"
+    },
+    {
+      "label": "Exercise 4.14",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-14"
+    },
+    {
+      "label": "Exercise 4.15",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-15"
+    },
+    {
+      "label": "Exercise 4.16",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-16"
+    },
+    {
+      "label": "Exercise 4.17",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-17"
+    },
+    {
+      "label": "Exercise 4.18",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-18"
+    },
+    {
+      "label": "Exercise 4.19",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-19"
+    },
+    {
+      "label": "Exercise 4.20",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-20"
+    },
+    {
+      "label": "Exercise 4.21",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-21"
+    },
+    {
+      "label": "Exercise 4.22",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-22"
+    },
+    {
+      "label": "Exercise 4.23",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-23"
+    },
+    {
+      "label": "Exercise 4.24",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-24"
+    },
+    {
+      "label": "Exercise 4.25",
+      "href": "#/23-4-1-the-metacircular-evaluator.md#sicp-exercise-4-25"
+    },
+    {
+      "label": "Exercise 4.26",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-26"
+    },
+    {
+      "label": "Exercise 4.27",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-27"
+    },
+    {
+      "label": "Exercise 4.28",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-28"
+    },
+    {
+      "label": "Exercise 4.29",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-29"
+    },
+    {
+      "label": "Exercise 4.30",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-30"
+    },
+    {
+      "label": "Exercise 4.31",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-31"
+    },
+    {
+      "label": "Exercise 4.32",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-32"
+    },
+    {
+      "label": "Exercise 4.33",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-33"
+    },
+    {
+      "label": "Exercise 4.34",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-34"
+    },
+    {
+      "label": "Exercise 4.35",
+      "href": "#/24-4-2-variations-on-a-scheme-lazy-evaluation.md#sicp-exercise-4-35"
+    },
+    {
+      "label": "Exercise 4.36",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-36"
+    },
+    {
+      "label": "Exercise 4.37",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-37"
+    },
+    {
+      "label": "Exercise 4.38",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-38"
+    },
+    {
+      "label": "Exercise 4.39",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-39"
+    },
+    {
+      "label": "Exercise 4.40",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-40"
+    },
+    {
+      "label": "Exercise 4.41",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-41"
+    },
+    {
+      "label": "Exercise 4.42",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-42"
+    },
+    {
+      "label": "Exercise 4.43",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-43"
+    },
+    {
+      "label": "Exercise 4.44",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-44"
+    },
+    {
+      "label": "Exercise 4.45",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-45"
+    },
+    {
+      "label": "Exercise 4.46",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-46"
+    },
+    {
+      "label": "Exercise 4.47",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-47"
+    },
+    {
+      "label": "Exercise 4.48",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-48"
+    },
+    {
+      "label": "Exercise 4.49",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-49"
+    },
+    {
+      "label": "Exercise 4.50",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-50"
+    },
+    {
+      "label": "Exercise 4.51",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-51"
+    },
+    {
+      "label": "Exercise 4.52",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-52"
+    },
+    {
+      "label": "Exercise 4.53",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-53"
+    },
+    {
+      "label": "Exercise 4.54",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-54"
+    },
+    {
+      "label": "Exercise 4.55",
+      "href": "#/25-4-3-variations-on-a-scheme-nondeterministic-computing.md#sicp-exercise-4-55"
+    },
+    {
+      "label": "Exercise 4.56",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-56"
+    },
+    {
+      "label": "Exercise 4.57",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-57"
+    },
+    {
+      "label": "Exercise 4.58",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-58"
+    },
+    {
+      "label": "Exercise 4.59",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-59"
+    },
+    {
+      "label": "Exercise 4.60",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-60"
+    },
+    {
+      "label": "Exercise 4.61",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-61"
+    },
+    {
+      "label": "Exercise 4.62",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-62"
+    },
+    {
+      "label": "Exercise 4.63",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-63"
+    },
+    {
+      "label": "Exercise 4.64",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-64"
+    },
+    {
+      "label": "Exercise 4.65",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-65"
+    },
+    {
+      "label": "Exercise 4.66",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-66"
+    },
+    {
+      "label": "Exercise 4.67",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-67"
+    },
+    {
+      "label": "Exercise 4.68",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-68"
+    },
+    {
+      "label": "Exercise 4.69",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-69"
+    },
+    {
+      "label": "Exercise 4.70",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-70"
+    },
+    {
+      "label": "Exercise 4.71",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-71"
+    },
+    {
+      "label": "Exercise 4.72",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-72"
+    },
+    {
+      "label": "Exercise 4.73",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-73"
+    },
+    {
+      "label": "Exercise 4.74",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-74"
+    },
+    {
+      "label": "Exercise 4.75",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-75"
+    },
+    {
+      "label": "Exercise 4.76",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-76"
+    },
+    {
+      "label": "Exercise 4.77",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-77"
+    },
+    {
+      "label": "Exercise 4.78",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-78"
+    },
+    {
+      "label": "Exercise 4.79",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-79"
+    },
+    {
+      "label": "Exercise 4.80",
+      "href": "#/26-4-4-logic-programming.md#sicp-exercise-4-80"
+    },
+    {
+      "label": "Exercise 5.1",
+      "href": "#/28-5-1-designing-register-machines.md#sicp-exercise-5-1"
+    },
+    {
+      "label": "Exercise 5.2",
+      "href": "#/28-5-1-designing-register-machines.md#sicp-exercise-5-2"
+    },
+    {
+      "label": "Exercise 5.3",
+      "href": "#/28-5-1-designing-register-machines.md#sicp-exercise-5-3"
+    },
+    {
+      "label": "Exercise 5.4",
+      "href": "#/28-5-1-designing-register-machines.md#sicp-exercise-5-4"
+    },
+    {
+      "label": "Exercise 5.5",
+      "href": "#/28-5-1-designing-register-machines.md#sicp-exercise-5-5"
+    },
+    {
+      "label": "Exercise 5.6",
+      "href": "#/28-5-1-designing-register-machines.md#sicp-exercise-5-6"
+    },
+    {
+      "label": "Exercise 5.7",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-7"
+    },
+    {
+      "label": "Exercise 5.8",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-8"
+    },
+    {
+      "label": "Exercise 5.9",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-9"
+    },
+    {
+      "label": "Exercise 5.10",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-10"
+    },
+    {
+      "label": "Exercise 5.11",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-11"
+    },
+    {
+      "label": "Exercise 5.12",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-12"
+    },
+    {
+      "label": "Exercise 5.13",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-13"
+    },
+    {
+      "label": "Exercise 5.14",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-14"
+    },
+    {
+      "label": "Exercise 5.15",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-15"
+    },
+    {
+      "label": "Exercise 5.16",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-16"
+    },
+    {
+      "label": "Exercise 5.17",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-17"
+    },
+    {
+      "label": "Exercise 5.18",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-18"
+    },
+    {
+      "label": "Exercise 5.19",
+      "href": "#/29-5-2-a-register-machine-simulator.md#sicp-exercise-5-19"
+    },
+    {
+      "label": "Exercise 5.20",
+      "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#sicp-exercise-5-20"
+    },
+    {
+      "label": "Exercise 5.21",
+      "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#sicp-exercise-5-21"
+    },
+    {
+      "label": "Exercise 5.22",
+      "href": "#/30-5-3-storage-allocation-and-garbage-collection.md#sicp-exercise-5-22"
+    },
+    {
+      "label": "Exercise 5.23",
+      "href": "#/31-5-4-the-explicit-control-evaluator.md#sicp-exercise-5-23"
+    },
+    {
+      "label": "Exercise 5.24",
+      "href": "#/31-5-4-the-explicit-control-evaluator.md#sicp-exercise-5-24"
+    },
+    {
+      "label": "Exercise 5.25",
+      "href": "#/31-5-4-the-explicit-control-evaluator.md#sicp-exercise-5-25"
+    },
+    {
+      "label": "Exercise 5.26",
+      "href": "#/31-5-4-the-explicit-control-evaluator.md#sicp-exercise-5-26"
+    },
+    {
+      "label": "Exercise 5.27",
+      "href": "#/31-5-4-the-explicit-control-evaluator.md#sicp-exercise-5-27"
+    },
+    {
+      "label": "Exercise 5.28",
+      "href": "#/31-5-4-the-explicit-control-evaluator.md#sicp-exercise-5-28"
+    },
+    {
+      "label": "Exercise 5.29",
+      "href": "#/31-5-4-the-explicit-control-evaluator.md#sicp-exercise-5-29"
+    },
+    {
+      "label": "Exercise 5.30",
+      "href": "#/31-5-4-the-explicit-control-evaluator.md#sicp-exercise-5-30"
+    },
+    {
+      "label": "Exercise 5.31",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-31"
+    },
+    {
+      "label": "Exercise 5.32",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-32"
+    },
+    {
+      "label": "Exercise 5.33",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-33"
+    },
+    {
+      "label": "Exercise 5.34",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-34"
+    },
+    {
+      "label": "Exercise 5.35",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-35"
+    },
+    {
+      "label": "Exercise 5.36",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-36"
+    },
+    {
+      "label": "Exercise 5.37",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-37"
+    },
+    {
+      "label": "Exercise 5.38",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-38"
+    },
+    {
+      "label": "Exercise 5.39",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-39"
+    },
+    {
+      "label": "Exercise 5.40",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-40"
+    },
+    {
+      "label": "Exercise 5.41",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-41"
+    },
+    {
+      "label": "Exercise 5.42",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-42"
+    },
+    {
+      "label": "Exercise 5.43",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-43"
+    },
+    {
+      "label": "Exercise 5.44",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-44"
+    },
+    {
+      "label": "Exercise 5.45",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-45"
+    },
+    {
+      "label": "Exercise 5.46",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-46"
+    },
+    {
+      "label": "Exercise 5.47",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-47"
+    },
+    {
+      "label": "Exercise 5.48",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-48"
+    },
+    {
+      "label": "Exercise 5.49",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-49"
+    },
+    {
+      "label": "Exercise 5.50",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-50"
+    },
+    {
+      "label": "Exercise 5.51",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-51"
+    },
+    {
+      "label": "Exercise 5.52",
+      "href": "#/32-5-5-compilation.md#sicp-exercise-5-52"
+    }
+  ]
+}

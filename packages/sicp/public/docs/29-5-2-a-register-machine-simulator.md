@@ -1,22 +1,32 @@
 ---
+exerciseNumbering:
+  enabled: true
+  start: 7
+  prefix: "5."
+sectionNumbering:
+  enabled: true
+  maxLevel: 3
+  start: [5, 2]
 math: latexmath
 ---
 
-## 5.2 A Register-Machine Simulator
+## A Register-Machine Simulator:tp-ref:{href="!sicp-index-0999bc0b573aaff9" silent id="index-occ-3062" data-index-range="start"}:tp-ref:{href="!sicp-index-e24ff14c53c17bba" silent id="index-occ-3063" data-index-range="start"}:tp-ref:{href="!sicp-index-266ac78b61418895" silent id="index-occ-3064" data-index-range="start"} {#5.2-a-register-machine-simulator}
+
+<tp-toc position="end" expand-all></tp-toc>
 
 [Original PDF · page 488](original/sicp.pdf#page=488)
 
 In order to gain a good understanding of the design of register machines, we must test the machines we design to see if they perform as expected. One way to test a design is to hand-simulate the operation of the controller, as in exercise 5.5. But this is extremely tedious for all but the simplest machines. In this section we construct a simulator for machines described in the register-machine language. The simulator is a Scheme program with four interface procedures. The first uses a description of a register machine to construct a model of the machine (a data structure whose parts correspond to the parts of the machine to be simulated), and the other three allow us to simulate the machine by manipulating the model:
-- (make-machine register-names operations controller)
+- (make-machine register-names operations controller):tp-ref:{href="!sicp-index-d3371f33d9820a1d" silent id="index-occ-3065"}
 constructs and returns a model of the machine with the given registers, operations, and controller.
-- (set_register_contents machine-model register-name value)
+- (set_register_contents machine-model register-name value):tp-ref:{href="!sicp-index-f6118392b0b03fba" silent id="index-occ-3066"}
 stores a value in a simulated register in the given machine.
-- (get-register-contents machine-model, register-name)
+- (get-register-contents machine-model, register-name):tp-ref:{href="!sicp-index-48cad96cfa3ca482" silent id="index-occ-3067"}
 returns the contents of a simulated register in the given machine.
-- (start machine-model)
+- (start machine-model):tp-ref:{href="!sicp-index-aac99aac65d77f14" silent id="index-occ-3068"}
 simulates the execution of the given machine, starting from the beginning of the controller sequence and stopping when it reaches the end of the sequence.
 
-As an example of how these procedures are used, we can define `gcd-machine` to be a model of the GCD machine of section 5.1.1 as follows:
+As an example of how these procedures are used, we can define `gcd-machine` to be a model of the GCD machine of section 5.1.1 as follows::tp-ref:{href="!sicp-index-c3f8965db377b7df" silent id="index-occ-3069"}:tp-ref:{href="!sicp-index-954d4c86ab9f48a3" silent id="index-occ-3070"}
 
 ```scheme
 (define gcd-machine
@@ -37,506 +47,7 @@ The first argument to `make-machine` is a list of register names. The next argum
 
 To compute GCDs with this machine, we set the input registers, start the machine, and examine the result when the simulation terminates:
 
-::: tp-scheme {mode="simple" id="example-111" filename="example-111.scm" query="(run-example)"}
-:::: script {type="tp/scheme"}
-; TP: evaluator objects hide cyclic environments; skip LIPS pair instrumentation for these acyclic runtime values.
-#!no-cycle
-#!no-promise
-(define (set-contents! register value)
-  ((register 'set) value))
-
-(define (get-register machine reg-name)
-  ((machine 'get-register) reg-name))
-
-(define (set-register-contents! machine register-name value)
-  (set-contents! (get-register machine register-name) value)
-  'done)
-
-(define (make-register name)
-  (let ((contents '*unassigned*))
-    (define (dispatch message)
-      (cond ((eq? message 'get) contents)
-            ((eq? message 'set)
-             (lambda (value) (set! contents value)))
-            (else
-             (error "Unknown request - - REGISTER" message))))
-    dispatch))
-
-(define (make-stack)
-  (let ((s '()))
-    (define (push x)
-      (set! s (cons x s)))
-    (define (pop)
-      (if (null? s)
-          (error "Empty stack - - POP")
-          (let ((top (car s)))
-            (set! s (cdr s))
-            top)))
-    (define (initialize)
-      (set! s '())
-      'done)
-    (define (dispatch message)
-      (cond ((eq? message 'push) push)
-            ((eq? message 'pop) (pop))
-            ((eq? message 'initialize) (initialize))
-            (else (error "Unknown request - - STACK"
-                         message))))
-    dispatch))
-
-(define false #f)
-
-(define (assoc key records)
-  (cond ((null? records) false)
-        ((equal? key (caar records)) (car records))
-        (else (assoc key (cdr records)))))
-
-(define (get-contents register)
-  (register 'get))
-
-(define (instruction-execution-proc inst)
-  (cdr inst))
-
-(define (make-new-machine)
-  (let ((pc (make-register 'pc))
-        (flag (make-register 'flag))
-        (stack (make-stack))
-        (the-instruction-sequence '()))
-    (let ((the-ops
-           (list (list 'initialize-stack
-                       (lambda () (stack 'initialize)))))
-          (register-table
-           (list (list 'pc pc) (list 'flag flag))))
-      (define (allocate-register name)
-        (if (assoc name register-table)
-            (error "Multiply defined register: " name)
-            (set! register-table
-                  (cons (list name (make-register name))
-                        register-table)))
-        'register-allocated)
-      (define (lookup-register name)
-        (let ((val (assoc name register-table)))
-          (if val
-              (cadr val)
-              (error "Unknown register:" name))))
-      (define (execute)
-        (let ((insts (get-contents pc)))
-          (if (null? insts)
-              'done
-              (begin
-                ((instruction-execution-proc (car insts)))
-                (execute)))))
-      (define (dispatch message)
-        (cond ((eq? message 'start)
-               (set-contents! pc the-instruction-sequence)
-               (execute))
-              ((eq? message 'install-instruction-sequence)
-               (lambda (seq) (set! the-instruction-sequence seq)))
-              ((eq? message 'allocate-register) allocate-register)
-              ((eq? message 'get-register) lookup-register)
-              ((eq? message 'install-operations)
-               (lambda (ops) (set! the-ops (append the-ops ops))))
-              ((eq? message 'stack) stack)
-              ((eq? message 'operations) the-ops)
-              (else (error "Unknown request - - MACHINE" message))))
-      dispatch)))
-
-(define (make-label-entry label-name insts)
-  (cons label-name insts))
-
-(define (make-instruction text)
-  (cons text '()))
-
-(define (extract-labels text receive)
-   (if (null? text)
-       (receive '() '())
-       (extract-labels (cdr text)
-        (lambda (insts labels)
-          (let ((next-inst (car text)))
-            (if (symbol? next-inst)
-                (receive insts
-                         (cons (make-label-entry next-inst
-                                                 insts)
-                               labels))
-                (receive (cons (make-instruction next-inst)
-                               insts)
-                         labels)))))))
-
-(define (set-instruction-execution-proc! inst proc)
-  (set-cdr! inst proc))
-
-(define (assign-reg-name assign-instruction)
-  (cadr assign-instruction))
-
-(define (assign-value-exp assign-instruction)
-  (cddr assign-instruction))
-
-(define (tagged-list? exp tag)
-  (if (pair? exp)
-      (eq? (car exp) tag)
-      false))
-
-(define (operation-exp? exp)
-  (and (pair? exp) (tagged-list? (car exp) 'op)))
-
-(define (lookup-prim symbol operations)
-  (let ((val (assoc symbol operations)))
-    (if val
-        (cadr val)
-        (error "Unknown operation - - ASSEMBLE" symbol))))
-
-(define (operation-exp-op operation-exp)
-  (cadr (car operation-exp)))
-
-(define (constant-exp? exp) (tagged-list? exp 'const))
-
-(define (constant-exp-value exp) (cadr exp))
-
-(define (label-exp? exp) (tagged-list? exp 'label))
-
-(define (lookup-label labels label-name)
-  (let ((val (assoc label-name labels)))
-    (if val
-        (cdr val)
-        (error "Undefined label - - ASSEMBLE" label-name))))
-
-(define (label-exp-label exp) (cadr exp))
-
-(define (register-exp? exp) (tagged-list? exp 'reg))
-
-(define (register-exp-reg exp) (cadr exp))
-
-(define (make-primitive-exp exp machine labels)
-  (cond ((constant-exp? exp)
-         (let ((c (constant-exp-value exp)))
-           (lambda () c)))
-        ((label-exp? exp)
-         (let ((insts
-                (lookup-label labels
-                              (label-exp-label exp))))
-           (lambda () insts)))
-        ((register-exp? exp)
-         (let ((r (get-register machine
-                   (register-exp-reg exp))))
-           (lambda () (get-contents r))))
-        (else
-         (error "Unknown expression type - - ASSEMBLE" exp))))
-
-(define (operation-exp-operands operation-exp)
-  (cdr operation-exp))
-
-(define (make-operation-exp exp machine labels operations)
-  (let ((op (lookup-prim (operation-exp-op exp) operations))
-        (aprocs
-         (map (lambda (e)
-                (make-primitive-exp e machine labels))
-              (operation-exp-operands exp))))
-    (lambda ()
-      (apply op (map (lambda (p) (p)) aprocs)))))
-
-(define (advance-pc pc)
-  (set-contents! pc (cdr (get-contents pc))))
-
-(define (make-assign inst machine labels operations pc)
-  (let ((target
-         (get-register machine (assign-reg-name inst)))
-        (value-exp (assign-value-exp inst)))
-    (let ((value-proc
-           (if (operation-exp? value-exp)
-               (make-operation-exp
-                value-exp machine labels operations)
-               (make-primitive-exp
-                (car value-exp) machine labels))))
-      (lambda ()     ; execution procedure for assign
-        (set-contents! target (value-proc))
-        (advance-pc pc)))))
-
-(define (test-condition test-instruction)
-  (cdr test-instruction))
-
-(define (make-test inst machine labels operations flag pc)
-  (let ((condition (test-condition inst)))
-    (if (operation-exp? condition)
-        (let ((condition-proc
-               (make-operation-exp
-                condition machine labels operations)))
-          (lambda ()
-            (set-contents! flag (condition-proc))
-            (advance-pc pc)))
-        (error "Bad TEST instruction - - ASSEMBLE" inst))))
-
-(define (branch-dest branch-instruction)
-  (cadr branch-instruction))
-
-(define (make-branch inst machine labels flag pc)
-  (let ((dest (branch-dest inst)))
-    (if (label-exp? dest)
-        (let ((insts
-               (lookup-label labels (label-exp-label dest))))
-          (lambda ()
-            (if (get-contents flag)
-                (set-contents! pc insts)
-                (advance-pc pc))))
-        (error "Bad BRANCH instruction - - ASSEMBLE" inst))))
-
-(define (goto-dest goto-instruction)
-  (cadr goto-instruction))
-
-(define (make-goto inst machine labels pc)
-  (let ((dest (goto-dest inst)))
-    (cond ((label-exp? dest)
-           (let ((insts
-                  (lookup-label labels
-                                (label-exp-label dest))))
-             (lambda () (set-contents! pc insts))))
-          ((register-exp? dest)
-           (let ((reg
-                  (get-register machine
-                                (register-exp-reg dest))))
-             (lambda ()
-               (set-contents! pc (get-contents reg)))))
-          (else (error "Bad GOTO instruction - - ASSEMBLE"
-            inst)))))
-
-(define (stack-inst-reg-name stack-instruction)
-  (cadr stack-instruction))
-
-(define (push stack value)
-  ((stack 'push) value))
-
-(define (make-save inst machine stack pc)
-  (let ((reg (get-register machine
-              (stack-inst-reg-name inst))))
-    (lambda ()
-      (push stack (get-contents reg))
-      (advance-pc pc))))
-
-(define (pop stack)
-  (stack 'pop))
-
-(define (make-restore inst machine stack pc)
-  (let ((reg (get-register machine
-              (stack-inst-reg-name inst))))
-    (lambda ()
-      (set-contents! reg (pop stack))    
-      (advance-pc pc))))
-
-(define (perform-action inst) (cdr inst))
-
-(define (make-perform inst machine labels operations pc)
-  (let ((action (perform-action inst)))
-    (if (operation-exp? action)
-        (let ((action-proc
-               (make-operation-exp
-                action machine labels operations)))
-          (lambda ()
-            (action-proc)
-            (advance-pc pc)))
-        (error "Bad PERFORM instruction - - ASSEMBLE" inst))))
-
-(define (make-execution-procedure inst labels machine
-                                  pc flag stack ops)
-  (cond ((eq? (car inst) 'assign)
-         (make-assign inst machine labels ops pc))
-        ((eq? (car inst) 'test)
-         (make-test inst machine labels ops flag pc))
-        ((eq? (car inst) 'branch)
-         (make-branch inst machine labels flag pc))
-        ((eq? (car inst) 'goto)
-         (make-goto inst machine labels pc))
-        ((eq? (car inst) 'save)
-         (make-save inst machine stack pc))
-        ((eq? (car inst) 'restore)
-         (make-restore inst machine stack pc))
-        ((eq? (car inst) 'perform)
-         (make-perform inst machine labels ops pc))
-        (else (error "Unknown instruction type - - ASSEMBLE"
-                     inst))))
-
-(define (instruction-text inst)
-  (car inst))
-
-(define (update-insts! insts labels machine)
-  (let ((pc (get-register machine 'pc))
-        (flag (get-register machine 'flag))
-        (stack (machine 'stack))
-        (ops (machine 'operations)))
-    (for-each
-     (lambda (inst)
-       (set-instruction-execution-proc! 
-        inst
-        (make-execution-procedure
-         (instruction-text inst) labels machine
-         pc flag stack ops)))
-     insts)))
-
-(define (assemble controller-text machine)
-  (extract-labels controller-text
-                  (lambda (insts labels)
-                    (update-insts! insts labels machine)
-                    insts)))
-
-(define (make-machine register-names ops controller-text)
-  (let ((machine (make-new-machine)))
-    (for-each (lambda (register-name)
-                ((machine 'allocate-register) register-name))
-              register-names)
-    ((machine 'install-operations) ops)    
-    ((machine 'install-instruction-sequence)
-    (assemble controller-text machine))
-    machine))
-
-(define gcd-machine
-  (make-machine
-   '(a b t)
-   (list (list 'rem remainder) (list '= =))
-   '(test-b
-       (test (op =) (reg b) (const 0))
-       (branch (label gcd-done))
-       (assign t (op rem) (reg a) (reg b))
-       (assign a (reg b))
-       (assign b (reg t))
-       (goto (label test-b))
-     gcd-done)))
-
-(define (start machine)
-  (machine 'start))
-
-(define (get-register-contents machine register-name)
-  (get-contents (get-register machine register-name)))
-
-(define (assign-reg-name assign-instruction)
-  (cadr assign-instruction))
-
-(define (assign-value-exp assign-instruction)
-  (cddr assign-instruction))
-
-(define (make-test inst machine labels operations flag pc)
-  (let ((condition (test-condition inst)))
-    (if (operation-exp? condition)
-        (let ((condition-proc
-               (make-operation-exp
-                condition machine labels operations)))
-          (lambda ()
-            (set-contents! flag (condition-proc))
-            (advance-pc pc)))
-        (error "Bad TEST instruction - - ASSEMBLE" inst))))
-
-(define (test-condition test-instruction)
-  (cdr test-instruction))
-
-(define (make-branch inst machine labels flag pc)
-  (let ((dest (branch-dest inst)))
-    (if (label-exp? dest)
-        (let ((insts
-               (lookup-label labels (label-exp-label dest))))
-          (lambda ()
-            (if (get-contents flag)
-                (set-contents! pc insts)
-                (advance-pc pc))))
-        (error "Bad BRANCH instruction - - ASSEMBLE" inst))))
-
-(define (branch-dest branch-instruction)
-  (cadr branch-instruction))
-
-(define (register-exp? exp) (tagged-list? exp 'reg))
-
-(define (register-exp-reg exp) (cadr exp))
-
-(define (constant-exp? exp) (tagged-list? exp 'const))
-
-(define (constant-exp-value exp) (cadr exp))
-
-(define (label-exp? exp) (tagged-list? exp 'label))
-
-(define (label-exp-label exp) (cadr exp))
-
-(define (make-goto inst machine labels pc)
-  (let ((dest (goto-dest inst)))
-    (cond ((label-exp? dest)
-           (let ((insts
-                  (lookup-label labels
-                                (label-exp-label dest))))
-             (lambda () (set-contents! pc insts))))
-          ((register-exp? dest)
-           (let ((reg
-                  (get-register machine
-                                (register-exp-reg dest))))
-             (lambda ()
-               (set-contents! pc (get-contents reg)))))
-          (else (error "Bad GOTO instruction - - ASSEMBLE"
-            inst)))))
-
-(define (goto-dest goto-instruction)
-  (cadr goto-instruction))
-
-(define (pop stack)
-  (stack 'pop))
-
-(define (push stack value)
-  ((stack 'push) value))
-
-(define (make-save inst machine stack pc)
-  (let ((reg (get-register machine
-              (stack-inst-reg-name inst))))
-    (lambda ()
-      (push stack (get-contents reg))
-      (advance-pc pc))))
-
-(define (make-restore inst machine stack pc)
-  (let ((reg (get-register machine
-              (stack-inst-reg-name inst))))
-    (lambda ()
-      (set-contents! reg (pop stack))    
-      (advance-pc pc))))
-
-(define (stack-inst-reg-name stack-instruction)
-  (cadr stack-instruction))
-
-(define (make-perform inst machine labels operations pc)
-  (let ((action (perform-action inst)))
-    (if (operation-exp? action)
-        (let ((action-proc
-               (make-operation-exp
-                action machine labels operations)))
-          (lambda ()
-            (action-proc)
-            (advance-pc pc)))
-        (error "Bad PERFORM instruction - - ASSEMBLE" inst))))
-
-(define (perform-action inst) (cdr inst))
-
-(define (make-instruction text)
-  (cons text '()))
-
-(define (instruction-text inst)
-  (car inst))
-
-(define (instruction-execution-proc inst)
-  (cdr inst))
-
-(define (set-instruction-execution-proc! inst proc)
-  (set-cdr! inst proc))
-
-(define (start machine)
-  (machine 'start))
-
-(define (get-register-contents machine register-name)
-  (get-contents (get-register machine register-name)))
-
-(define (set-register-contents! machine register-name value)
-  (set-contents! (get-register machine register-name) value)
-  'done)
-
-; Run the successive queries in the order shown in the book.
-(define (run-example)
-  (begin
-  (let ((result (set-register-contents! gcd-machine 'a 206))) (if (not (eq? result #void)) (begin (write result) (newline))))
-  (let ((result (set-register-contents! gcd-machine 'b 40))) (if (not (eq? result #void)) (begin (write result) (newline))))
-  (let ((result (start gcd-machine))) (if (not (eq? result #void)) (begin (write result) (newline))))
-  (get-register-contents gcd-machine 'a)
-)
-)
-::::
+::: tp-scheme {mode="simple" id="example-111" title="Example 111" filename="example-111.scm" src="examples/example-111.scm" query="(run-example)"}
 :::
 
 <details>
@@ -553,13 +64,16 @@ done
 
 This computation will run much more slowly than a `gcd`procedure written in Scheme, because we will simulate low-level machine instructions, such as `assign`, by much more complex operations.
 
-**Exercise 5.7.** Use the simulator to test the machines you designed in exercise 5.4.
+::: tp-scheme-playground-question {id="sicp-exercise-5-7" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-7.md"}
+:::
 
-### 5.2.1 The Machine Model
+
+
+### The Machine Model {#5.2.1-the-machine-model}
 
 The machine model generated by make-machine is represented as a procedure with local state using the message-passing techniques developed in chapter 3. To build this model, make-machine begins by calling the proceduremake-new-machine to construct the parts of the machine model that are common to all register machines. This basic machine model constructed by make-new-machine is essentially a container for some registers and a stack, together with an execution mechanism that processes the controller instructions one by one.
 
-Make-machine then extends this basic model (by sending it messages) to include the registers, operations, and controller of the particular machine being defined. First it allocates a register in the new machine for each of the supplied register names and installs the designated operations in the machine. Then it uses an *assembler* (described below in section 5.2.2) to transform the controller list into instructions for the new machine and installs these as the machine's instruction sequence. Make-machine returns as its value the modified machine model.
+Make-machine then extends this basic model (by sending it messages) to include the registers, operations, and controller of the particular machine being defined. First it allocates a register in the new machine for each of the supplied register names and installs the designated operations in the machine. Then it uses an:tp-ref:{href="!sicp-index-0e73cb7a5f779b7a" silent id="index-occ-3071"} *assembler* (described below in section 5.2.2) to transform the controller list into instructions for the new machine and installs these as the machine's instruction sequence. Make-machine returns as its value the modified machine model.:tp-ref:{href="!sicp-index-d3371f33d9820a1d" silent id="index-occ-3072"}
 
 ```scheme
 (define (make-machine register-names ops controller-text)
@@ -573,9 +87,9 @@ Make-machine then extends this basic model (by sending it messages) to include t
     machine))
 ```
 
-#### Registers
+#### Registers:tp-ref:{href="!sicp-index-cff7c0ca6a1bec38" silent id="index-occ-3073"} {.unnumbered}
 
-We will represent a register as a procedure with local state, as in chapter 3. The proceduremake-register creates a register that holds a value that can be accessed or changed:
+We will represent a register as a procedure with local state, as in chapter 3. The proceduremake-register creates a register that holds a value that can be accessed or changed::tp-ref:{href="!sicp-index-e4a923234e14b40f" silent id="index-occ-3074"}
 
 ```scheme
 (define (make-register name)
@@ -589,7 +103,7 @@ We will represent a register as a procedure with local state, as in chapter 3. 
     dispatch))
 ```
 
-The following procedures are used to access registers:
+The following procedures are used to access registers::tp-ref:{href="!sicp-index-3a52c21a93887648" silent id="index-occ-3075"}:tp-ref:{href="!sicp-index-821f16aebb238f73" silent id="index-occ-3076"}
 
 ```scheme
 (define (get-contents register)
@@ -599,9 +113,9 @@ The following procedures are used to access registers:
   ((register 'set) value))
 ```
 
-#### The stack
+#### The stack:tp-ref:{href="!sicp-index-e1a121860e148186" silent id="index-occ-3077"} {.unnumbered}
 
-We can also represent a stack as a procedure with local state. The procedure`make-stack` creates a stack whose local state consists of a list of the items on the stack. A stack accepts requests to `push` an item onto the stack, to `pop` the top item off the stack and return it, and to `initialize` the stack to empty.
+We can also represent a stack as a procedure with local state. The procedure`make-stack` creates a stack whose local state consists of a list of the items on the stack. A stack accepts requests to `push` an item onto the stack, to `pop` the top item off the stack and return it, and to `initialize` the stack to empty.:tp-ref:{href="!sicp-index-c9b5021d28d9ee4d" silent id="index-occ-3078"}
 
 ```scheme
 (define (make-stack)
@@ -626,7 +140,7 @@ We can also represent a stack as a procedure with local state. The procedure`mak
     dispatch))
 ```
 
-The following procedures are used to access stacks:
+The following procedures are used to access stacks::tp-ref:{href="!sicp-index-15c9760cb975cd1b" silent id="index-occ-3079"}:tp-ref:{href="!sicp-index-39b47289727bc04c" silent id="index-occ-3080"}
 
 ```scheme
 (define (pop stack)
@@ -636,9 +150,9 @@ The following procedures are used to access stacks:
   ((stack 'push) value))
 ```
 
-#### The basic machine
+#### The basic machine {.unnumbered}
 
-The `make-new-machine`procedure, shown in figure ??, constructs an object whose local state consists of a stack, an initially empty instruction sequence, a list of operations that initially contains an operation to initialize the stack, and a *register table* that initially contains two registers, named `flag` and `pc` (for "program counter"). The internal procedure`allocate-register` adds new entries to the register table, and the internal procedure`lookup-register` looks up registers in the table.
+The `make-new-machine`procedure, shown in figure ??, constructs an object whose local state consists of a stack, an initially empty instruction sequence, a list of operations that initially contains an operation to:tp-ref:{href="!sicp-index-fd5b0b38a990f22e" silent id="index-occ-3081"} initialize the stack, and a:tp-ref:{href="!sicp-index-e56b5fbf695ce53f" silent id="index-occ-3082"} *register table* that initially contains two registers, named:tp-ref:{href="!sicp-index-4df8bc691ce7b365" silent id="index-occ-3083"} `flag` and:tp-ref:{href="!sicp-index-b493de97d56614fd" silent id="index-occ-3084"} `pc`:tp-ref:{href="!sicp-index-28209afc30b7e83e" silent id="index-occ-3085"} (for "program counter"). The internal procedure`allocate-register` adds new entries to the register table, and the internal procedure`lookup-register` looks up registers in the table.
 
 ```scheme
 (define (make-new-machine)
@@ -688,13 +202,13 @@ The `make-new-machine`procedure, shown in figure ??, constructs an object whose
 
 The `flag` register is used to control branching in the simulated machine. `Test` instructions set the contents of `flag` to the result of the test (true or false). `Branch` instructions decide whether or not to branch by examining the contents of `flag`.
 
-The `pc` register determines the sequencing of instructions as the machine runs. This sequencing is implemented by the internal procedure`execute`. In the simulation model, each machine instruction is a data structure that includes a procedure of no arguments, called the *instruction execution procedure*, such that calling this procedure simulates executing the instruction. As the simulation runs, `pc` points to the place in the instruction sequence beginning with the next instruction to be executed. `Execute` gets that instruction, executes it by calling the instruction execution procedure, and repeats this cycle until there are no more instructions to execute (i.e., until `pc` points to the end of the instruction sequence).
+The `pc` register determines the sequencing of instructions as the machine runs. This sequencing is implemented by the internal procedure`execute`. In the simulation model, each machine instruction is a data structure that includes a procedure of no arguments, called the:tp-ref:{href="!sicp-index-338122111b04b62c" silent id="index-occ-3086"}:tp-ref:{href="!sicp-index-6b116cd6df5bda68" silent id="index-occ-3087"} *instruction execution procedure*, such that calling this procedure simulates executing the instruction. As the simulation runs, `pc` points to the place in the instruction sequence beginning with the next instruction to be executed.:tp-ref:{href="!sicp-index-50dd61e0206d72fa" silent id="index-occ-3088"} `Execute` gets that instruction, executes it by calling the instruction execution procedure, and repeats this cycle until there are no more instructions to execute (i.e., until `pc` points to the end of the instruction sequence).
 
 As part of its operation, each instruction execution procedure modifies `pc` to indicate the next instruction to be executed. `Branch` and `goto` instructions change `pc` to point to the new destination. All other instructions simply advance `pc`, making it point to the next instruction in the sequence. Observe that each call to `execute` calls `execute` again, but this does not produce an infinite loop because running the instruction execution procedure changes the contents of `pc`.
 
 `Make-new-machine` returns a `dispatch` procedure that implements message-passing access to the internal state. Notice that starting the machine is accomplished by setting `pc` to the beginning of the instruction sequence and calling `execute`.
 
-For convenience, we provide an alternate procedural interface to a machine's `start` operation, as well as procedures to set and examine register contents, as specified at the beginning of section 5.2:
+For convenience, we provide an alternate procedural interface to a machine's `start` operation, as well as procedures to set and examine register contents, as specified at the beginning of section 5.2::tp-ref:{href="!sicp-index-aac99aac65d77f14" silent id="index-occ-3089"}:tp-ref:{href="!sicp-index-48cad96cfa3ca482" silent id="index-occ-3090"}:tp-ref:{href="!sicp-index-f6118392b0b03fba" silent id="index-occ-3091"}
 
 ```scheme
 (define (start machine)
@@ -708,22 +222,22 @@ For convenience, we provide an alternate procedural interface to a machine's `st
   'done)
 ```
 
-These procedures (and many procedures in sections 5.2.2 and 5.2.3) use the following to look up the register with a given name in a given machine:
+These procedures (and many procedures in sections 5.2.2 and 5.2.3) use the following to look up the register with a given name in a given machine::tp-ref:{href="!sicp-index-1ed7e0a68113a9e3" silent id="index-occ-3092"}
 
 ```scheme
 (define (get-register machine reg-name)
   ((machine 'get-register) reg-name))
 ```
 
-### 5.2.2 The Assembler
+### The Assembler:tp-ref:{href="!sicp-index-0e73cb7a5f779b7a" silent id="index-occ-3093" data-index-range="start"} {#5.2.2-the-assembler}
 
 The assembler transforms the sequence of controller expressions for a machine into a corresponding list of machine instructions, each with its execution procedure. Overall, the assembler is much like the evaluators we studied in chapter 4—there is an input language (in this case, the register-machine language) and we must perform an appropriate action for each type of component in the language.
 
-The technique of producing an execution procedure for each instruction is just what we used in section 4.1.7 to speed up the evaluator by separating analysis from runtime execution. As we saw in chapter 4, much useful analysis of Scheme expressions could be performed without knowing the actual values of variables. Here, analogously, much useful analysis of register-machine-language expressions can be performed without knowing the actual contents of machine registers. For example, we can replace references to registers by pointers to the register objects, and we can replace references to labels by pointers to the place in the instruction sequence that the label designates.
+The technique of producing an execution procedure for each instruction is just what we used in section 4.1.7 to speed up the evaluator by separating analysis from runtime execution. As we saw in chapter 4, much useful:tp-ref:{href="!sicp-index-684e79bab978753d" silent id="index-occ-3094"} analysis of Scheme expressions could be performed without knowing the actual values of variables. Here, analogously, much useful analysis of register-machine-language expressions can be performed without knowing the actual contents of machine registers. For example, we can replace references to registers by pointers to the register objects, and we can replace references to labels by pointers to the place in the instruction sequence that the label designates.
 
 Before it can generate the instruction execution procedures, the assembler must know what all the labels refer to, so it begins by scanning the controller text to separate the labels from the instructions. As it scans the text, it constructs both a list of instructions and a table that associates each label with a pointer into that list. Then the assembler augments the instruction list by inserting the execution procedure for each instruction.
 
-The `assemble`procedure is the main entry to the assembler. It takes the controller text and the machine model as arguments and returns the instruction sequence to be stored in the model. `Assemble` calls `extract-labels` to build the initial instruction list and label table from the supplied controller text. The second argument to `extract-labels` is a procedure to be called to process these results: This procedure uses `update-insts!` to generate the instruction execution procedures and insert them into the instruction list, and returns the modified list.
+The `assemble`procedure is the main entry to the assembler. It takes the controller text and the machine model as arguments and returns the instruction sequence to be stored in the model. `Assemble` calls `extract-labels` to build the initial instruction list and label table from the supplied controller text. The second argument to `extract-labels` is a procedure to be called to process these results: This procedure uses `update-insts!` to generate the instruction execution procedures and insert them into the instruction list, and returns the modified list.:tp-ref:{href="!sicp-index-93858d05a3af2435" silent id="index-occ-3095"}
 
 ```scheme
 (define (assemble controller-text machine)
@@ -733,7 +247,7 @@ The `assemble`procedure is the main entry to the assembler. It takes the control
                     insts)))
 ```
 
-`Extract-labels` takes as arguments a list `text` (the sequence of controller instruction expressions) and a `receive` procedure. `Receive` will be called with two values: (1) a list `insts` of instruction data structures, each containing an instruction from `text`; and (2) a table called `labels`, which associates each label from `text` with the position in the list `insts` that the label designates.
+`Extract-labels` takes as arguments a list `text` (the sequence of controller instruction expressions) and a `receive` procedure. `Receive` will be called with two values: (1) a list `insts` of instruction data structures, each containing an instruction from `text`; and (2) a table called `labels`, which associates each label from `text` with the position in the list `insts` that the label designates.:tp-ref:{href="!sicp-index-31bbf04b75b32db5" silent id="index-occ-3096"}
 
 ```scheme
 (define (extract-labels text receive)
@@ -752,9 +266,9 @@ The `assemble`procedure is the main entry to the assembler. It takes the control
                          labels)))))))
 ```
 
-`Extract-labels` works by sequentially scanning the elements of the `text` and accumulating the `insts` and the `labels`. If an element is a symbol (and thus a label) an appropriate entry is added to the `labels` table. Otherwise the element is accumulated onto the `insts` list.<sup><a href="#note-5-4">4</a></sup>
+`Extract-labels` works by sequentially scanning the elements of the `text` and accumulating the `insts` and the `labels`. If an element is a symbol (and thus a label) an appropriate entry is added to the `labels` table. Otherwise the element is accumulated onto the `insts` list.:tp-ref:{href="^5-4"}
 
-`Update-insts!` modifies the instruction list, which initially contains only the text of the instructions, to include the corresponding execution procedures:
+`Update-insts!` modifies the instruction list, which initially contains only the text of the instructions, to include the corresponding execution procedures::tp-ref:{href="!sicp-index-65a93d4eda951a30" silent id="index-occ-3103"}
 
 ```scheme
 (define (update-insts! insts labels machine)
@@ -772,7 +286,7 @@ The `assemble`procedure is the main entry to the assembler. It takes the control
      insts)))
 ```
 
-The machine instruction data structure simply pairs the instruction text with the corresponding execution procedure. The execution procedure is not yet available when `extract-labels` constructs the instruction, and is inserted later by `update-insts!`.
+The machine instruction data structure simply pairs the instruction text with the corresponding execution procedure. The execution procedure is not yet available when `extract-labels` constructs the instruction, and is inserted later by `update-insts!`.:tp-ref:{href="!sicp-index-8df104b933d9d02b" silent id="index-occ-3104"}:tp-ref:{href="!sicp-index-ad348e173303119f" silent id="index-occ-3105"}:tp-ref:{href="!sicp-index-3332bdcf8926cfe1" silent id="index-occ-3106"}:tp-ref:{href="!sicp-index-7894fd88e248e232" silent id="index-occ-3107"}
 
 ```scheme
 (define (make-instruction text)
@@ -790,14 +304,14 @@ The machine instruction data structure simply pairs the instruction text with th
 
 The instruction text is not used by our simulator, but is handy to keep around for debugging (see exercise 5.16).
 
-Elements of the label table are pairs:
+Elements of the label table are pairs::tp-ref:{href="!sicp-index-5e35c9b0a93d9e3b" silent id="index-occ-3108"}
 
 ```scheme
 (define (make-label-entry label-name insts)
   (cons label-name insts))
 ```
 
-Entries will be looked up in the table with
+Entries will be looked up in the table with:tp-ref:{href="!sicp-index-256a873482ea51f9" silent id="index-occ-3109"}
 
 ```scheme
 (define (lookup-label labels label-name)
@@ -807,24 +321,13 @@ Entries will be looked up in the table with
         (error "Undefined label - - ASSEMBLE" label-name))))
 ```
 
-**Exercise 5.8.** The following register-machine code is ambiguous, because the label `here` is defined more than once:
+::: tp-scheme-playground-question {id="sicp-exercise-5-8" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-8.md"}
+:::
 
-```scheme
-start
-  (goto (label here))
-here
-  (assign a (const 3))
-  (goto (label there))
-here
-  (assign a (const 4))
-  (goto (label there))
-there
-```
+:tp-ref:{href="!sicp-index-0e73cb7a5f779b7a" silent id="index-occ-3110" data-index-range="end"}
 
-With the simulator as written, what will the contents of register `a` be when control reaches `there`? Modify the `extract-labels`procedure so that the assembler will signal an error if the same label name is used to indicate two different locations.
-
-::::: aside {id="note-5-4"}
-**4.** Using the `receive`procedure here is a way to get `extract-labels` to effectively return two values—`labels` and `insts`—without explicitly making a compound data structure to hold them. An alternative implementation, which returns an explicit pair of values, is 
+::::: tp-note {ref="5-4" number="4" id="note-5-4"}
+Using the:tp-ref:{href="!sicp-index-45dfedd8f20f0c93" silent id="index-occ-3097"} `receive`procedure here is a way to get `extract-labels` to effectively return two values—`labels` and `insts`—without explicitly making a compound data structure to hold them. An alternative implementation, which returns an explicit pair of values, is:tp-ref:{href="!sicp-index-31bbf04b75b32db5" silent id="index-occ-3098"} 
 
 ```scheme
 (define (extract-labels text)
@@ -840,7 +343,7 @@ With the simulator as written, what will the contents of register `a` be when co
                       labels)))))))
 ```
 
- which would be called by `assemble` as follows: 
+ which would be called by `assemble` as follows::tp-ref:{href="!sicp-index-93858d05a3af2435" silent id="index-occ-3099"} 
 
 ```scheme
 (define (assemble controller-text machine)
@@ -850,12 +353,12 @@ With the simulator as written, what will the contents of register `a` be when co
       insts)))
 ```
 
- You can consider our use of `receive` as demonstrating an elegant way to  return multiple values, or simply an excuse to show off a programming trick. An argument like `receive` that is the next procedure to be invoked is called a "continuation." Recall that we also used continuations to implement the backtracking control structure in the `amb` evaluator in section 4.3.3.
+ You can consider our use of `receive` as demonstrating an elegant way to:tp-ref:{href="!sicp-index-06904704eeb32539" silent id="index-occ-3100"}:tp-ref:{href="!sicp-index-f9a9e99f9abe8cd8" silent id="index-occ-3101"}  return multiple values, or simply an excuse to show off a programming trick. An argument like `receive` that is the next procedure to be invoked is called a:tp-ref:{href="!sicp-index-c485b560acdffae7" silent id="index-occ-3102"} "continuation." Recall that we also used continuations to implement the backtracking control structure in the `amb` evaluator in section 4.3.3.
 :::::
 
-### 5.2.3 Generating Execution Procedures for Instructions
+### Generating Execution Procedures for Instructions:tp-ref:{href="!sicp-index-6b116cd6df5bda68" silent id="index-occ-3111" data-index-range="start"}:tp-ref:{href="!sicp-index-bb6fe55d4d1c8ad1" silent id="index-occ-3112" data-index-range="start"} {#5.2.3-generating-execution-procedures-for-instructions}
 
-The assembler calls `make-execution-procedure` to generate the execution procedure for an instruction. Like the `analyze`procedure in the evaluator of section 4.1.7, this dispatches on the type of instruction to generate the appropriate execution procedure.
+The assembler calls `make-execution-procedure` to generate the execution procedure for an instruction. Like the `analyze`procedure in the evaluator of section 4.1.7, this dispatches on the type of instruction to generate the appropriate execution procedure.:tp-ref:{href="!sicp-index-04139040c2adb73b" silent id="index-occ-3113"}
 
 ```scheme
 (define (make-execution-procedure inst labels machine
@@ -880,9 +383,9 @@ The assembler calls `make-execution-procedure` to generate the execution procedu
 
 For each type of instruction in the register-machine language, there is a generator that builds an appropriate execution procedure. The details of these procedures determine the meaning of the individual instructions in the register-machine language. We use data abstraction to isolate the detailed syntax of register-machine expressions from the general execution mechanism, as we did for evaluators in section 4.1.2, by using syntax procedures to extract and classify the parts of an instruction.
 
-#### `Assign` instructions
+#### `Assign` instructions:tp-ref:{href="!sicp-index-9b776db5d8f1f870" silent id="index-occ-3114"} {.unnumbered}
 
-The make-assign procedure handles assign instructions:
+The make-assign procedure handles assign instructions::tp-ref:{href="!sicp-index-8bafeed18ea6854c" silent id="index-occ-3115"}
 
 ```scheme
 (define (make-assign inst machine labels operations pc)
@@ -900,7 +403,7 @@ The make-assign procedure handles assign instructions:
         (advance-pc pc)))))
 ```
 
-`Make-assign` extracts the target register name (the second element of the instruction) and the value expression (the rest of the list that forms the instruction) from the `assign` instruction using the selectors
+`Make-assign` extracts the target register name (the second element of the instruction) and the value expression (the rest of the list that forms the instruction) from the `assign` instruction using the selectors:tp-ref:{href="!sicp-index-a4a0038c747ef2df" silent id="index-occ-3116"}:tp-ref:{href="!sicp-index-69ceeb0a97f4cb12" silent id="index-occ-3117"}:tp-ref:{href="!sicp-index-8eb0335648849d3c" silent id="index-occ-3118"}:tp-ref:{href="!sicp-index-fb4ac2b0f334d2f9" silent id="index-occ-3119"}:tp-ref:{href="!sicp-index-89393cbdd63f3da2" silent id="index-occ-3120"}:tp-ref:{href="!sicp-index-043b892ac58ad440" silent id="index-occ-3121"}
 
 ```scheme
 (define (assign-reg-name assign-instruction)
@@ -910,9 +413,9 @@ The make-assign procedure handles assign instructions:
   (cddr assign-instruction))
 ```
 
-The register name is looked up with `get-register` to produce the target register object. The value expression is passed to `make-operation-exp` if the value is the result of an operation, and to `make-primitive-exp` otherwise. These procedures (shown below) parse the value expression and produce an execution procedure for the value. This is a procedure of no arguments, called `value-proc`, which will be evaluated during the simulation to produce the actual value to be assigned to the register. Notice that the work of looking up the register name and parsing the value expression is performed just once, at assembly time, not every time the instruction is simulated. This saving of work is the reason we use execution procedures, and corresponds directly to the saving in work we obtained by separating program analysis from execution in the evaluator of section 4.1.7.
+The register name is looked up with `get-register` to produce the target register object. The value expression is passed to `make-operation-exp` if the value is the result of an operation, and to `make-primitive-exp` otherwise. These procedures (shown below) parse the value expression and produce an execution procedure for the value. This is a procedure of no arguments, called:tp-ref:{href="!sicp-index-c6c3952567f6da27" silent id="index-occ-3122"} `value-proc`, which will be evaluated during the simulation to produce the actual value to be assigned to the register. Notice that the work of looking up the register name and parsing the value expression is performed just once, at assembly time, not every time the instruction is simulated. This saving of work is the reason we use execution:tp-ref:{href="!sicp-index-684e79bab978753d" silent id="index-occ-3123"} procedures, and corresponds directly to the saving in work we obtained by separating program analysis from execution in the evaluator of section 4.1.7.
 
-The result returned by `make-assign` is the execution procedure for the `assign` instruction. When this procedure is called (by the machine model's `execute`procedure), it sets the contents of the target register to the result obtained by executing `value-proc`. Then it advances the `pc` to the next instruction by running the procedure
+The result returned by `make-assign` is the execution procedure for the `assign` instruction. When this procedure is called (by the machine model's `execute`procedure), it sets the contents of the target register to the result obtained by executing `value-proc`. Then it advances the `pc` to the next instruction by running the procedure:tp-ref:{href="!sicp-index-dd3e6dad2266de6f" silent id="index-occ-3124"}
 
 ```scheme
 (define (advance-pc pc)
@@ -921,9 +424,9 @@ The result returned by `make-assign` is the execution procedure for the `assign`
 
 `Advance-pc` is the normal termination for all instructions except `branch` and `goto`.
 
-#### `Test`, `branch`, and `goto` instructions
+#### `Test`, `branch`, and `goto` instructions:tp-ref:{href="!sicp-index-26b912ec799f7093" silent id="index-occ-3125"} {.unnumbered}
 
-`Make-test` handles `test` instructions in a similar way. It extracts the expression that specifies the condition to be tested and generates an execution procedure for it. At simulation time, the procedure for the condition is called, the result is assigned to the `flag` register, and the `pc` is advanced:
+`Make-test` handles `test` instructions in a similar way. It extracts the expression that specifies the condition to be tested and generates an execution procedure for it. At simulation time, the procedure for the condition is called, the result is assigned to the `flag` register, and the `pc` is advanced::tp-ref:{href="!sicp-index-8281825bdf50b13b" silent id="index-occ-3126"}
 
 ```scheme
 (define (make-test inst machine labels operations flag pc)
@@ -941,7 +444,7 @@ The result returned by `make-assign` is the execution procedure for the `assign`
   (cdr test-instruction))
 ```
 
-The execution procedure for a `branch` instruction checks the contents of the `flag` register and either sets the contents of the `pc` to the branch destination (if the branch is taken) or else just advances the `pc` (if the branch is not taken). Notice that the indicated destination in a `branch` instruction must be a label, and the `make-branch`procedure enforces this. Notice also that the label is looked up at assembly time, not each time the `branch` instruction is simulated.
+The execution procedure for a `branch` instruction checks the contents of the `flag` register and either sets the contents of the `pc` to the branch destination (if the branch is taken) or else just advances the `pc` (if the branch is not taken). Notice that the indicated destination in a:tp-ref:{href="!sicp-index-d31dd6f94ea8ada0" silent id="index-occ-3127"} `branch` instruction must be a label, and the `make-branch`procedure enforces this. Notice also that the label is looked up at assembly time, not each time the `branch` instruction is simulated.:tp-ref:{href="!sicp-index-c4db408cd1de7110" silent id="index-occ-3128"}
 
 ```scheme
 (define (make-branch inst machine labels flag pc)
@@ -959,7 +462,7 @@ The execution procedure for a `branch` instruction checks the contents of the `f
   (cadr branch-instruction))
 ```
 
-A `goto` instruction is similar to a branch, except that the destination may be specified either as a label or as a register, and there is no condition to check—the `pc` is always set to the new destination.
+A:tp-ref:{href="!sicp-index-54b76170741c09c4" silent id="index-occ-3129"} `goto` instruction is similar to a branch, except that the destination may be specified either as a label or as a register, and there is no condition to check—the `pc` is always set to the new destination.:tp-ref:{href="!sicp-index-a6484067dd23dd6a" silent id="index-occ-3130"}
 
 ```scheme
 (define (make-goto inst machine labels pc)
@@ -982,9 +485,9 @@ A `goto` instruction is similar to a branch, except that the destination may be 
   (cadr goto-instruction))
 ```
 
-#### Other instructions
+#### Other instructions {.unnumbered}
 
-The stack instructions `save` and `restore` simply use the stack with the designated register and advance the `pc`:
+The stack instructions `save` and `restore` simply use the stack with the designated register and advance the `pc`::tp-ref:{href="!sicp-index-121559079f7ab59b" silent id="index-occ-3131"}:tp-ref:{href="!sicp-index-336cd9cca7991fa2" silent id="index-occ-3132"}:tp-ref:{href="!sicp-index-9e4021bac8cbf347" silent id="index-occ-3133"}:tp-ref:{href="!sicp-index-0545143917a5f9ee" silent id="index-occ-3134"}
 
 ```scheme
 (define (make-save inst machine stack pc)
@@ -1005,7 +508,7 @@ The stack instructions `save` and `restore` simply use the stack with the design
   (cadr stack-instruction))
 ```
 
-The final instruction type, handled by `make-perform`, generates an execution procedure for the action to be performed. At simulation time, the action procedure is executed and the `pc` advanced.
+The final instruction type, handled by:tp-ref:{href="!sicp-index-0c9d6e6f619459d7" silent id="index-occ-3135"} `make-perform`, generates an execution procedure for the action to be performed. At simulation time, the action procedure is executed and the `pc` advanced.:tp-ref:{href="!sicp-index-fd1fd3145f4a5105" silent id="index-occ-3136"}
 
 ```scheme
 (define (make-perform inst machine labels operations pc)
@@ -1022,9 +525,9 @@ The final instruction type, handled by `make-perform`, generates an execution pr
 (define (perform-action inst) (cdr inst))
 ```
 
-#### Execution procedures for subexpressions
+#### Execution procedures for subexpressions {.unnumbered}
 
-The value of a `reg`, `label`, or `const` expression may be needed for assignment to a register (`make-assign`) or for input to an operation (`make-operation-exp`, below). The following procedure generates execution procedures to produce values for these expressions during the simulation:
+The value of a:tp-ref:{href="!sicp-index-b958e45300e14029" silent id="index-occ-3137"} `reg`,:tp-ref:{href="!sicp-index-d60fc68b846633e7" silent id="index-occ-3138"} `label`, or:tp-ref:{href="!sicp-index-3326200480bab5b8" silent id="index-occ-3139"} `const` expression may be needed for assignment to a register (`make-assign`) or for input to an operation (`make-operation-exp`, below). The following procedure generates execution procedures to produce values for these expressions during the simulation::tp-ref:{href="!sicp-index-cccaf578858aef1c" silent id="index-occ-3140"}
 
 ```scheme
 (define (make-primitive-exp exp machine labels)
@@ -1044,7 +547,7 @@ The value of a `reg`, `label`, or `const` expression may be needed for assignmen
          (error "Unknown expression type - - ASSEMBLE" exp))))
 ```
 
-The syntax of `reg`, `label`, and `const` expressions is determined by
+The syntax of `reg`, `label`, and `const` expressions is determined by:tp-ref:{href="!sicp-index-346611037645d75e" silent id="index-occ-3141"}:tp-ref:{href="!sicp-index-7f0fb61a2ed742e6" silent id="index-occ-3142"}:tp-ref:{href="!sicp-index-210898e4f5d40a8b" silent id="index-occ-3143"}:tp-ref:{href="!sicp-index-fe9d79051cada4c7" silent id="index-occ-3144"}:tp-ref:{href="!sicp-index-0d4c12d2e767f71a" silent id="index-occ-3145"}:tp-ref:{href="!sicp-index-44798b45482582d3" silent id="index-occ-3146"}
 
 ```scheme
 (define (register-exp? exp) (tagged-list? exp 'reg))
@@ -1060,7 +563,7 @@ The syntax of `reg`, `label`, and `const` expressions is determined by
 (define (label-exp-label exp) (cadr exp))
 ```
 
-`Assign`, `perform`, and `test` instructions may include the application of a machine operation (specified by an `op` expression) to some operands (specified by `reg` and `const` expressions). The following procedure produces an execution procedure for an "operation expression"—a list containing the operation and operand expressions from the instruction:
+`Assign`, `perform`, and `test` instructions may include the application of a machine operation (specified by an:tp-ref:{href="!sicp-index-2f34573e41867e02" silent id="index-occ-3147"} `op` expression) to some operands (specified by `reg` and `const` expressions). The following procedure produces an execution procedure for an "operation expression"—a list containing the operation and operand expressions from the instruction::tp-ref:{href="!sicp-index-64582857f07f9eca" silent id="index-occ-3148"}
 
 ```scheme
 (define (make-operation-exp exp machine labels operations)
@@ -1073,7 +576,7 @@ The syntax of `reg`, `label`, and `const` expressions is determined by
       (apply op (map (lambda (p) (p)) aprocs)))))
 ```
 
-The syntax of operation expressions is determined by
+The syntax of operation expressions is determined by:tp-ref:{href="!sicp-index-dacda22f417b26fb" silent id="index-occ-3149"}:tp-ref:{href="!sicp-index-d6fc7a610fc4b944" silent id="index-occ-3150"}:tp-ref:{href="!sicp-index-7773fff6bcef8378" silent id="index-occ-3151"}
 
 ```scheme
 (define (operation-exp? exp)
@@ -1088,7 +591,7 @@ The syntax of operation expressions is determined by
 
 Observe that the treatment of operation expressions is very much like the treatment of procedure applications by the `analyze-application`procedure in the evaluator of section 4.1.7 in that we generate an execution procedure for each operand. At simulation time, we call the operand procedures and apply the Scheme procedure that simulates the operation to the resulting values.
 
-The simulation procedure is found by looking up the operation name in the operation table for the machine:
+The simulation procedure is found by looking up the operation name in the operation table for the machine::tp-ref:{href="!sicp-index-abe8b149eea5497b" silent id="index-occ-3152"}
 
 ```scheme
 (define (lookup-prim symbol operations)
@@ -1098,35 +601,34 @@ The simulation procedure is found by looking up the operation name in the operat
         (error "Unknown operation - - ASSEMBLE" symbol))))
 ```
 
-**Exercise 5.9.** The treatment of machine operations above permits them to operate on labels as well as on constants and the contents of registers. Modify the expression-processing procedures to enforce the condition that operations can be used only with registers and constants.
+::: tp-scheme-playground-question {id="sicp-exercise-5-9" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-9.md"}
+:::
 
-**Exercise 5.10.** Design a new syntax for register-machine instructions and modify the simulator to use your new syntax. Can you implement your new syntax without changing any part of the simulator except the syntax procedures in this section?
 
-**Exercise 5.11.** When we introduced `save` and restore in section 5.1.4, we didn't specify what would happen if you tried to restore a register that was not the last one saved, as in the sequence
 
-```scheme
-(save y)
-(save x)
-(restore y)
-```
+::: tp-scheme-playground-question {id="sicp-exercise-5-10" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-10.md"}
+:::
 
-There are several reasonable possibilities for the meaning of `restore`:
-a. `(restore y)` puts into `y` the last value saved on the stack, regardless of what register that value came from. This is the way our simulator behaves. Show how to take advantage of this behavior to eliminate one instruction from the Fibonacci machine of section 5.1.4 (figure 5.13).
-b. `(restore y)` puts into `y` the last value saved on the stack, but only if that value was saved from `y`; otherwise, it signals an error. Modify the simulator to behave this way. You will have to change `save` to put the register name on the stack along with the value.
-c. `(restore y)` puts into `y` the last value saved from `y` regardless of what other registers were saved after `y` and not restored. Modify the simulator to behave this way. You will have to associate a separate stack with each register. You should make the `initialize-stack` operation initialize all the register stacks.
 
-**Exercise 5.12.** The simulator can be used to help determine the data paths required for implementing a machine with a given controller. Extend the assembler to store the following information in the machine model:
-- a list of all instructions, with duplicates removed, sorted by instruction type (`assign`, `goto`, and so on);
-- a list (without duplicates) of the registers used to hold entry points (these are the registers referenced by `goto` instructions);
-- a list (without duplicates) of the registers that are `save`d or `restore`d;
-- for each register, a list (without duplicates) of the sources from which it is assigned (for example, the sources for register `val` in the factorial machine of figure 5.11 are `(const 1)` and `((op *) (reg n) (reg val))`).
-Extend the message-passing interface to the machine to provide access to this new information. To test your analyzer, define the Fibonacci machine from figure 5.13 and examine the lists you constructed.
 
-**Exercise 5.13.** Modify the simulator so that it uses the controller sequence to determine what registers the machine has rather than requiring a list of registers as an argument to `make-machine`. Instead of preallocating the registers in `make-machine`, you can allocate them one at a time when they are first seen during assembly of the instructions.
+::: tp-scheme-playground-question {id="sicp-exercise-5-11" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-11.md"}
+:::
 
-### 5.2.4 Monitoring Machine Performance
 
-Simulation is useful not only for verifying the correctness of a proposed machine design but also for measuring the machine's performance. For example, we can install in our simulation program a "meter" that measures the number of stack operations used in a computation. To do this, we modify our simulated stack to keep track of the number of times registers are saved on the stack and the maximum depth reached by the stack, and add a message to the stack's interface that prints the statistics, as shown below. We also add an operation to the basic machine model to print the stack statistics, by initializing `the-ops` in `make-new-machine` to
+
+::: tp-scheme-playground-question {id="sicp-exercise-5-12" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-12.md"}
+:::
+
+
+
+::: tp-scheme-playground-question {id="sicp-exercise-5-13" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-13.md"}
+:::
+
+:tp-ref:{href="!sicp-index-bb6fe55d4d1c8ad1" silent id="index-occ-3155" data-index-range="end"}:tp-ref:{href="!sicp-index-6b116cd6df5bda68" silent id="index-occ-3156" data-index-range="end"}
+
+### Monitoring Machine Performance:tp-ref:{href="!sicp-index-9bd48b26c042b231" silent id="index-occ-3157" data-index-range="start"} {#5.2.4-monitoring-machine-performance}
+
+Simulation is useful not only for verifying the correctness of a proposed machine design but also for measuring the machine's:tp-ref:{href="!sicp-index-cf3ee0efd43f400b" silent id="index-occ-3158"} performance. For example, we can install in our simulation program a "meter" that measures the number of stack operations used in a computation. To do this, we modify our simulated stack to keep track of the number of times registers are saved on the stack and the maximum depth reached by the stack, and add a message to the stack's interface that prints the statistics, as shown below. We also add an operation to the basic machine model to print the stack statistics, by initializing `the-ops` in `make-new-machine` to:tp-ref:{href="!sicp-index-fd5b0b38a990f22e" silent id="index-occ-3159"}:tp-ref:{href="!sicp-index-da960a9d4ee5dbd7" silent id="index-occ-3160"}
 
 ```scheme
 (list (list 'initialize-stack
@@ -1135,7 +637,7 @@ Simulation is useful not only for verifying the correctness of a proposed machin
             (lambda () (stack 'print-statistics))))
 ```
 
-Here is the new version of`make-stack`:
+Here is the new version of`make-stack`::tp-ref:{href="!sicp-index-dfd18a6a04226b1d" silent id="index-occ-3161"}
 
 ```scheme
 (define (make-stack)
@@ -1178,34 +680,396 @@ Here is the new version of`make-stack`:
 
 Exercises 5.15 through 5.19 describe other useful monitoring and debugging features that can be added to the register-machine simulator.
 
-**Exercise 5.14.** Measure the number of pushes and the maximum stack depth required to compute :latexmath:`n!` for various small values of :latexmath:`n` using the factorial machine shown in figure 5.11. From your data determine formulas in terms of :latexmath:`n` for the total number of push operations and the maximum stack depth used in computing :latexmath:`n!` for any :latexmath:`n > 1`. Note that each of these is a linear function of :latexmath:`n` and is thus determined by two constants. In order to get the statistics printed, you will have to augment the factorial machine with instructions to initialize the stack and print the statistics. You may want to also modify the machine so that it repeatedly reads a value for :latexmath:`n`, computes the factorial, and prints the result (as we did for the GCD machine in figure ??), so that you will not have to repeatedly invoke `get-register-contents`,`set-register-contents!`, and `start`.
+::: tp-scheme-playground-question {id="sicp-exercise-5-14" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-14.md"}
+:::
 
-**Exercise 5.15.** Add *instruction counting* to the register machine simulation. That is, have the machine model keep track of the number of instructions executed. Extend the machine model's interface to accept a new message that prints the value of the instruction count and resets the count to zero.
 
-**Exercise 5.16.** Augment the simulator to provide for *instruction tracing*. That is, before each instruction is executed, the simulator should print the text of the instruction. Make the machine model accept `trace-on` and `trace-off` messages to turn tracing on and off.
 
-**Exercise 5.17.** Extend the instruction tracing of exercise 5.16 so that before printing an instruction, the simulator prints any labels that immediately precede that instruction in the controller sequence. Be careful to do this in a way that does not interfere with instruction counting (exercise 5.15). You will have to make the simulator retain the necessary label information.
+::: tp-scheme-playground-question {id="sicp-exercise-5-15" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-15.md"}
+:::
 
-**Exercise 5.18.** Modify the `make-register`procedure of section 5.2.1 so that registers can be traced. Registers should accept messages that turn tracing on and off. When a register is traced, assigning a value to the register should print the name of the register, the old contents of the register, and the new contents being assigned. Extend the interface to the machine model to permit you to turn tracing on and off for designated machine registers.
 
-**Exercise 5.19.** Alyssa P. Hacker wants a *breakpoint* feature in the simulator to help her debug her machine designs. You have been hired to install this feature for her. She wants to be able to specify a place in the controller sequence where the simulator will stop and allow her to examine the state of the machine. You are to implement a procedure
 
-(set-breakpoint :latexmath:`machine` :latexmath:`label` :latexmath:`n`)
+::: tp-scheme-playground-question {id="sicp-exercise-5-16" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-16.md"}
+:::
 
-that sets a breakpoint just before the :latexmath:`n`th instruction after the given label. For example,
 
-```scheme
-(set-breakpoint gcd-machine 'test-b 4)
-```
 
-installs a breakpoint in `gcd-machine` just before the assignment to register `a`. When the simulator reaches the breakpoint it should print the label and the offset of the breakpoint and stop executing instructions. Alyssa can then use `get-register-contents` and `set-register-contents!` to manipulate the state of the simulated machine. She should then be able to continue execution by saying
+::: tp-scheme-playground-question {id="sicp-exercise-5-17" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-17.md"}
+:::
 
-(proceed-machine :latexmath:`machine`)
 
-She should also be able to remove a specific breakpoint by means of
 
-(cancel-breakpoint :latexmath:`machine` :latexmath:`label` :latexmath:`n`)
+::: tp-scheme-playground-question {id="sicp-exercise-5-18" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-18.md"}
+:::
 
-or to remove all breakpoints by means of
 
-(cancel-all-breakpoints :latexmath:`machine`)
+
+::: tp-scheme-playground-question {id="sicp-exercise-5-19" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-5-19.md"}
+:::
+
+:tp-ref:{href="!sicp-index-0999bc0b573aaff9" silent id="index-occ-3169" data-index-range="end"}:tp-ref:{href="!sicp-index-e24ff14c53c17bba" silent id="index-occ-3170" data-index-range="end"}:tp-ref:{href="!sicp-index-266ac78b61418895" silent id="index-occ-3171" data-index-range="end"}:tp-ref:{href="!sicp-index-9bd48b26c042b231" silent id="index-occ-3172" data-index-range="end"}
+
+
+
+::: tp-index {ref="sicp-index-0999bc0b573aaff9" title="simulator" sort-key="simulator" parent="sicp-index-73afcf57e535a553"}
+:::
+
+::: tp-index {ref="sicp-index-73afcf57e535a553" title="register machine" sort-key="register machine"}
+:::
+
+::: tp-index {ref="sicp-index-e24ff14c53c17bba" title="register-machine simulator" sort-key="register machine simulator"}
+:::
+
+::: tp-index {ref="sicp-index-266ac78b61418895" title="of register machine" sort-key="register" parent="sicp-index-f1f604fc141a8b4c"}
+:::
+
+::: tp-index {ref="sicp-index-f1f604fc141a8b4c" title="simulation" sort-key="simulation"}
+:::
+
+::: tp-index {ref="sicp-index-d3371f33d9820a1d" title="make_machine" sort-key="make machine"}
+:::
+
+::: tp-index {ref="sicp-index-f6118392b0b03fba" title="set_register_contents" sort-key="set register contents"}
+:::
+
+::: tp-index {ref="sicp-index-48cad96cfa3ca482" title="get_register_contents" sort-key="get register contents"}
+:::
+
+::: tp-index {ref="sicp-index-aac99aac65d77f14" title="start register machine" sort-key="start"}
+:::
+
+::: tp-index {ref="sicp-index-c3f8965db377b7df" title="register machine for" sort-key="register machine for" parent="sicp-index-169956c6fa1b4f13"}
+:::
+
+::: tp-index {ref="sicp-index-169956c6fa1b4f13" title="gcd" sort-key="gcd"}
+:::
+
+::: tp-index {ref="sicp-index-954d4c86ab9f48a3" title="gcd_machine" sort-key="gcd machine"}
+:::
+
+::: tp-index {ref="sicp-index-0e73cb7a5f779b7a" title="assembler" sort-key="assembler"}
+:::
+
+::: tp-index {ref="sicp-index-cff7c0ca6a1bec38" title="representing" sort-key="representing" parent="sicp-index-df4ddb2a3d8eb15b"}
+:::
+
+::: tp-index {ref="sicp-index-df4ddb2a3d8eb15b" title="register(s)" sort-key="register(s)"}
+:::
+
+::: tp-index {ref="sicp-index-e4a923234e14b40f" title="make_register" sort-key="make register"}
+:::
+
+::: tp-index {ref="sicp-index-3a52c21a93887648" title="get_contents" sort-key="get contents"}
+:::
+
+::: tp-index {ref="sicp-index-821f16aebb238f73" title="set_contents" sort-key="set contents"}
+:::
+
+::: tp-index {ref="sicp-index-e1a121860e148186" title="representing" sort-key="representing" parent="sicp-index-330740803fbcad84"}
+:::
+
+::: tp-index {ref="sicp-index-330740803fbcad84" title="stack" sort-key="stack"}
+:::
+
+::: tp-index {ref="sicp-index-c9b5021d28d9ee4d" title="make_stack" sort-key="make stack"}
+:::
+
+::: tp-index {ref="sicp-index-15c9760cb975cd1b" title="pop" sort-key="pop"}
+:::
+
+::: tp-index {ref="sicp-index-39b47289727bc04c" title="push" sort-key="push"}
+:::
+
+::: tp-index {ref="sicp-index-fd5b0b38a990f22e" title="initialize_stack operation in register machine" sort-key="initialize stack"}
+:::
+
+::: tp-index {ref="sicp-index-e56b5fbf695ce53f" title="register table, in simulator" sort-key="register table, in simulator"}
+:::
+
+::: tp-index {ref="sicp-index-4df8bc691ce7b365" title="flag register" sort-key="flag"}
+:::
+
+::: tp-index {ref="sicp-index-b493de97d56614fd" title="pc register" sort-key="pc"}
+:::
+
+::: tp-index {ref="sicp-index-28209afc30b7e83e" title="program counter" sort-key="program counter"}
+:::
+
+::: tp-index {ref="sicp-index-338122111b04b62c" title="instruction execution procedure" sort-key="instruction execution procedure"}
+:::
+
+::: tp-index {ref="sicp-index-6b116cd6df5bda68" title="in register-machine simulator" sort-key="in register machine simulator" parent="sicp-index-27f81ddf8a35d48d"}
+:::
+
+::: tp-index {ref="sicp-index-27f81ddf8a35d48d" title="execution procedure" sort-key="execution procedure"}
+:::
+
+::: tp-index {ref="sicp-index-50dd61e0206d72fa" title="execute" sort-key="execute"}
+:::
+
+::: tp-index {ref="sicp-index-1ed7e0a68113a9e3" title="get_register" sort-key="get register"}
+:::
+
+::: tp-index {ref="sicp-index-684e79bab978753d" title="in register-machine simulator" sort-key="in register machine simulator" parent="sicp-index-b6ebba08406eec87"}
+:::
+
+::: tp-index {ref="sicp-index-b6ebba08406eec87" title="syntactic analysis, separated from execution" sort-key="syntactic analysis, separated from execution"}
+:::
+
+::: tp-index {ref="sicp-index-93858d05a3af2435" title="assemble" sort-key="assemble"}
+:::
+
+::: tp-index {ref="sicp-index-31bbf04b75b32db5" title="extract_labels" sort-key="extract labels"}
+:::
+
+::: tp-index {ref="sicp-index-45dfedd8f20f0c93" title="receive procedure" sort-key="receive"}
+:::
+
+::: tp-index {ref="sicp-index-06904704eeb32539" title="returning multiple values" sort-key="returning multiple values"}
+:::
+
+::: tp-index {ref="sicp-index-f9a9e99f9abe8cd8" title="returning multiple values" sort-key="returning multiple values" parent="sicp-index-42cfa850acddcc82"}
+:::
+
+::: tp-index {ref="sicp-index-42cfa850acddcc82" title="function (Scheme)" sort-key="function (Scheme)"}
+:::
+
+::: tp-index {ref="sicp-index-c485b560acdffae7" title="in register-machine simulator" sort-key="in register machine simulator" parent="sicp-index-d2ec9bdfb4836501"}
+:::
+
+::: tp-index {ref="sicp-index-d2ec9bdfb4836501" title="continuation" sort-key="continuation"}
+:::
+
+::: tp-index {ref="sicp-index-65a93d4eda951a30" title="update_insts" sort-key="update insts"}
+:::
+
+::: tp-index {ref="sicp-index-8df104b933d9d02b" title="make_inst" sort-key="make inst"}
+:::
+
+::: tp-index {ref="sicp-index-ad348e173303119f" title="inst_controller_instruction" sort-key="inst controller instruction"}
+:::
+
+::: tp-index {ref="sicp-index-3332bdcf8926cfe1" title="inst_execution_fun" sort-key="inst execution fun"}
+:::
+
+::: tp-index {ref="sicp-index-7894fd88e248e232" title="set_inst_execution_fun" sort-key="set inst execution fun"}
+:::
+
+::: tp-index {ref="sicp-index-5e35c9b0a93d9e3b" title="make_label_entry" sort-key="make label entry"}
+:::
+
+::: tp-index {ref="sicp-index-256a873482ea51f9" title="lookup_label" sort-key="lookup label"}
+:::
+
+::: tp-index {ref="sicp-index-bb6fe55d4d1c8ad1" title="instructions" sort-key="instructions" parent="sicp-index-2b88d310cc50d6e9"}
+:::
+
+::: tp-index {ref="sicp-index-2b88d310cc50d6e9" title="register-machine language" sort-key="register machine language"}
+:::
+
+::: tp-index {ref="sicp-index-04139040c2adb73b" title="make_execution_function" sort-key="make execution function"}
+:::
+
+::: tp-index {ref="sicp-index-9b776db5d8f1f870" title="simulating" sort-key="simulating" parent="sicp-index-24f6910dc29df02a"}
+:::
+
+::: tp-index {ref="sicp-index-24f6910dc29df02a" title="assign (in register machine)" sort-key="assign"}
+:::
+
+::: tp-index {ref="sicp-index-8bafeed18ea6854c" title="make_assign_ef" sort-key="make assign ef"}
+:::
+
+::: tp-index {ref="sicp-index-a4a0038c747ef2df" title="assign-reg-name" sort-key="assign-reg-name"}
+:::
+
+::: tp-index {ref="sicp-index-69ceeb0a97f4cb12" title="assign-value-exp" sort-key="assign-value-exp"}
+:::
+
+::: tp-index {ref="sicp-index-8eb0335648849d3c" title="instruction constructor" sort-key="instruction constructor" parent="sicp-index-24f6910dc29df02a"}
+:::
+
+::: tp-index {ref="sicp-index-fb4ac2b0f334d2f9" title="assign" sort-key="assign" parent="sicp-index-2b88d310cc50d6e9"}
+:::
+
+::: tp-index {ref="sicp-index-89393cbdd63f3da2" title="assign_reg_name" sort-key="assign reg name"}
+:::
+
+::: tp-index {ref="sicp-index-043b892ac58ad440" title="assign_value_exp" sort-key="assign value exp"}
+:::
+
+::: tp-index {ref="sicp-index-c6c3952567f6da27" title="value_fun" sort-key="value fun"}
+:::
+
+::: tp-index {ref="sicp-index-dd3e6dad2266de6f" title="advance_pc" sort-key="advance pc"}
+:::
+
+::: tp-index {ref="sicp-index-26b912ec799f7093" title="simulating" sort-key="simulating" parent="sicp-index-80c3b80d152da222"}
+:::
+
+::: tp-index {ref="sicp-index-80c3b80d152da222" title="test (in register machine)" sort-key="test"}
+:::
+
+::: tp-index {ref="sicp-index-8281825bdf50b13b" title="make_test_ef" sort-key="make test ef"}
+:::
+
+::: tp-index {ref="sicp-index-d31dd6f94ea8ada0" title="simulating" sort-key="simulating" parent="sicp-index-3ff4f5f2e2003ca0"}
+:::
+
+::: tp-index {ref="sicp-index-3ff4f5f2e2003ca0" title="branch (in register machine)" sort-key="branch"}
+:::
+
+::: tp-index {ref="sicp-index-c4db408cd1de7110" title="make_branch_ef" sort-key="make branch ef"}
+:::
+
+::: tp-index {ref="sicp-index-54b76170741c09c4" title="simulating" sort-key="simulating" parent="sicp-index-a1ada23c62e0526d"}
+:::
+
+::: tp-index {ref="sicp-index-a1ada23c62e0526d" title="go_to (in register machine)" sort-key="go to"}
+:::
+
+::: tp-index {ref="sicp-index-a6484067dd23dd6a" title="make_go_to_ef" sort-key="make go to ef"}
+:::
+
+::: tp-index {ref="sicp-index-121559079f7ab59b" title="make_save_ef" sort-key="make save ef"}
+:::
+
+::: tp-index {ref="sicp-index-336cd9cca7991fa2" title="make_restore_ef" sort-key="make restore ef"}
+:::
+
+::: tp-index {ref="sicp-index-9e4021bac8cbf347" title="simulating" sort-key="simulating" parent="sicp-index-2ee9e47387bc750a"}
+:::
+
+::: tp-index {ref="sicp-index-2ee9e47387bc750a" title="save (in register machine)" sort-key="save"}
+:::
+
+::: tp-index {ref="sicp-index-0545143917a5f9ee" title="simulating" sort-key="simulating" parent="sicp-index-1f20c013a1cdb7ee"}
+:::
+
+::: tp-index {ref="sicp-index-1f20c013a1cdb7ee" title="restore (in register machine)" sort-key="restore"}
+:::
+
+::: tp-index {ref="sicp-index-0c9d6e6f619459d7" title="simulating" sort-key="simulating" parent="sicp-index-67ef93d42986f8bd"}
+:::
+
+::: tp-index {ref="sicp-index-67ef93d42986f8bd" title="perform (in register machine)" sort-key="perform"}
+:::
+
+::: tp-index {ref="sicp-index-fd1fd3145f4a5105" title="make_perform_ef" sort-key="make perform ef"}
+:::
+
+::: tp-index {ref="sicp-index-b958e45300e14029" title="simulating" sort-key="simulating" parent="sicp-index-a6174fba6e4b7474"}
+:::
+
+::: tp-index {ref="sicp-index-a6174fba6e4b7474" title="reg (in register machine)" sort-key="reg"}
+:::
+
+::: tp-index {ref="sicp-index-d60fc68b846633e7" title="simulating" sort-key="simulating" parent="sicp-index-16cf1eea8e158202"}
+:::
+
+::: tp-index {ref="sicp-index-16cf1eea8e158202" title="label (in register machine)" sort-key="label"}
+:::
+
+::: tp-index {ref="sicp-index-3326200480bab5b8" title="simulating" sort-key="simulating" parent="sicp-index-daa673063804b320"}
+:::
+
+::: tp-index {ref="sicp-index-daa673063804b320" title="constant (in register machine)" sort-key="constant"}
+:::
+
+::: tp-index {ref="sicp-index-cccaf578858aef1c" title="make_primitive_exp_ef" sort-key="make primitive exp ef"}
+:::
+
+::: tp-index {ref="sicp-index-346611037645d75e" title="register-exp" sort-key="register-exp"}
+:::
+
+::: tp-index {ref="sicp-index-7f0fb61a2ed742e6" title="register-exp-reg" sort-key="register-exp-reg"}
+:::
+
+::: tp-index {ref="sicp-index-210898e4f5d40a8b" title="constant-exp" sort-key="constant-exp"}
+:::
+
+::: tp-index {ref="sicp-index-fe9d79051cada4c7" title="constant-exp-value" sort-key="constant-exp-value"}
+:::
+
+::: tp-index {ref="sicp-index-0d4c12d2e767f71a" title="label-exp" sort-key="label-exp"}
+:::
+
+::: tp-index {ref="sicp-index-44798b45482582d3" title="label-exp-label" sort-key="label-exp-label"}
+:::
+
+::: tp-index {ref="sicp-index-2f34573e41867e02" title="simulating" sort-key="simulating" parent="sicp-index-b08467976672ddfe"}
+:::
+
+::: tp-index {ref="sicp-index-b08467976672ddfe" title="op (in register machine)" sort-key="op"}
+:::
+
+::: tp-index {ref="sicp-index-64582857f07f9eca" title="make_operation_exp_ef" sort-key="make operation exp ef"}
+:::
+
+::: tp-index {ref="sicp-index-dacda22f417b26fb" title="operation-exp" sort-key="operation-exp"}
+:::
+
+::: tp-index {ref="sicp-index-d6fc7a610fc4b944" title="operation-exp-op" sort-key="operation-exp-op"}
+:::
+
+::: tp-index {ref="sicp-index-7773fff6bcef8378" title="operation-exp-operands" sort-key="operation-exp-operands"}
+:::
+
+::: tp-index {ref="sicp-index-abe8b149eea5497b" title="lookup_prim" sort-key="lookup prim"}
+:::
+
+::: tp-index {ref="sicp-index-9bd48b26c042b231" title="monitoring performance" sort-key="monitoring performance" parent="sicp-index-73afcf57e535a553"}
+:::
+
+::: tp-index {ref="sicp-index-cf3ee0efd43f400b" title="for monitoring performance of register machine" sort-key="monitor" parent="sicp-index-f1f604fc141a8b4c"}
+:::
+
+::: tp-index {ref="sicp-index-da960a9d4ee5dbd7" title="print_stack_statistics operation in register machine" sort-key="print stack statistics"}
+:::
+
+::: tp-index {ref="sicp-index-dfd18a6a04226b1d" title="with monitored stack" sort-key="with monitored stack" parent="sicp-index-c9b5021d28d9ee4d"}
+:::
+
+::: tp-index {ref="sicp-index-be7fac7c1c90cfba" title="stack usage, register machine" sort-key="stack usage, register machine" parent="sicp-index-57b3d915dafe4c1d"}
+:::
+
+::: tp-index {ref="sicp-index-57b3d915dafe4c1d" title="factorial" sort-key="factorial" see-also='[{"ref":"sicp-index-57b3d915dafe4c1d","label":"factorial"}]'}
+:::
+
+::: tp-index {ref="sicp-index-c99d659840530c56" title="instruction counting" sort-key="instruction counting"}
+:::
+
+::: tp-index {ref="sicp-index-38f912acbc2fb555" title="instruction tracing" sort-key="instruction tracing"}
+:::
+
+::: tp-index {ref="sicp-index-222363c402c13e9f" title="instruction execution" sort-key="instruction execution" parent="sicp-index-79be294bf560dd17"}
+:::
+
+::: tp-index {ref="sicp-index-79be294bf560dd17" title="tracing" sort-key="tracing"}
+:::
+
+::: tp-index {ref="sicp-index-50970c931022564d" title="tracing" sort-key="tracing" parent="sicp-index-df4ddb2a3d8eb15b"}
+:::
+
+::: tp-index {ref="sicp-index-f8dbfcbdee3c8adc" title="register assignment" sort-key="register assignment" parent="sicp-index-79be294bf560dd17"}
+:::
+
+::: tp-index {ref="sicp-index-23e6c98400ebcd27" title="breakpoint" sort-key="breakpoint"}
+:::
+
+## Notes on this page {.unnumbered}
+
+::: tp-listof {selector="tp-note"}
+:::
+
+<!-- tp-local-lists:start -->
+
+## Examples on this page {.unnumbered}
+
+<tp-listof selector='tp-scheme[id^="example-"]'></tp-listof>
+
+## Exercises on this page {.unnumbered}
+
+<tp-listof selector='[data-sicp-exercise]'></tp-listof>
+
+<!-- tp-local-lists:end -->

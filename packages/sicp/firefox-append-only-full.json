@@ -1,0 +1,135 @@
+{
+  "purpose": "Diagnostic only: compiler append adaptation without verifier correction; not retained",
+  "run": {
+    "startedAt": "2026-11-23T15:54:05.519Z",
+    "finishedAt": "2026-11-23T16:05:49.335Z",
+    "milliseconds": 703803,
+    "base": "http://127.0.0.1:4346/",
+    "browser": "firefox",
+    "version": "153.0",
+    "environment": {
+      "wakeLock": {
+        "method": "caffeinate -i",
+        "active": true
+      },
+      "timingReliable": true,
+      "interruptions": []
+    },
+    "requested": 119,
+    "completed": 119,
+    "statuses": {
+      "passed": 107,
+      "equivalent": 7,
+      "exercise-result": 3,
+      "expected-error": 1,
+      "error": 1
+    }
+  },
+  "results": [
+    {
+      "id": "example-113",
+      "checkedAt": "2026-11-23T16:01:44.351Z",
+      "runId": "2026-11-23T15:54:05.519Z",
+      "expected": "(1 2)\n(2 0)\nnot-found",
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "status": "passed",
+      "executionMilliseconds": 545,
+      "actual": "(1 2)\n(2 0)\nnot-found",
+      "transcript": "> (run-example)\n(1 2)\n(2 0)\nnot-found\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 3529
+    },
+    {
+      "id": "example-114",
+      "checkedAt": "2026-11-23T16:01:55.190Z",
+      "runId": "2026-11-23T15:54:05.519Z",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "24c200468482f0b3e92d2e2577a19a57803b6eaa3328c0d355cb125806ba694e",
+      "status": "passed",
+      "executionMilliseconds": 10523,
+      "actual": ";;; EC-Eval value:\nok",
+      "transcript": "> (machine-value '(define (factorial n) (if (= n 1) 1 (* (factorial (- n 1)) n))) #t #f #t)\n;;; EC-Eval value:\nok\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 10814
+    },
+    {
+      "id": "example-115",
+      "checkedAt": "2026-11-23T16:02:07.766Z",
+      "runId": "2026-11-23T15:54:05.519Z",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "d91863bb642a4a9fe9162c78f2bf29faeb00ccc94a91dbb75cc22b5a30af5282",
+      "status": "passed",
+      "executionMilliseconds": 12191,
+      "actual": ";;; EC-Eval value:\n120",
+      "transcript": "> (machine-value '(factorial 5) #f #f #t)\n;;; EC-Eval value:\n120\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 12377
+    },
+    {
+      "id": "example-116",
+      "checkedAt": "2026-11-23T16:02:20.756Z",
+      "runId": "2026-11-23T15:54:05.519Z",
+      "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "signature": "4f4871cfcb3e7df4f66b3494de86f5238699af9f3ae42a1d7d266bb5ac8d5da9",
+      "status": "passed",
+      "executionMilliseconds": 12677,
+      "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "transcript": "> (machine-value '(define (factorial n) (if (= n 1) 1 (* (factorial (- n 1)) n))) #t #t #t)\n\n(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 12921
+    },
+    {
+      "id": "example-117",
+      "checkedAt": "2026-11-23T16:05:21.294Z",
+      "runId": "2026-11-23T15:54:05.519Z",
+      "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "signature": "2c46f1a4f5c9eefd85e5a1348838c9f2ad98ae56a6056cd544ed6622b5f586de",
+      "status": "error",
+      "reason": "Browser execution exceeded 180000 ms",
+      "actual": "",
+      "error": "Browser execution exceeded 180000 ms",
+      "sourceMatches": false,
+      "queryMatches": false,
+      "shadow": false,
+      "milliseconds": 180491
+    },
+    {
+      "id": "example-118",
+      "checkedAt": "2026-11-23T16:05:39.215Z",
+      "runId": "2026-11-23T15:54:05.519Z",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "24c200468482f0b3e92d2e2577a19a57803b6eaa3328c0d355cb125806ba694e",
+      "status": "passed",
+      "executionMilliseconds": 8903,
+      "actual": ";;; EC-Eval value:\nok",
+      "transcript": "> (machine-value '(define (factorial n) (if (= n 1) 1 (* (factorial (- n 1)) n))) #t #f #t)\n;;; EC-Eval value:\nok\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 11674
+    },
+    {
+      "id": "example-119",
+      "checkedAt": "2026-11-23T16:05:49.334Z",
+      "runId": "2026-11-23T15:54:05.519Z",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "d91863bb642a4a9fe9162c78f2bf29faeb00ccc94a91dbb75cc22b5a30af5282",
+      "status": "passed",
+      "executionMilliseconds": 9815,
+      "actual": ";;; EC-Eval value:\n120",
+      "transcript": "> (machine-value '(factorial 5) #f #f #t)\n;;; EC-Eval value:\n120\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 10100
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-11-26T18:27:10.276Z",
+  "browser": "firefox",
+  "version": "153.0",
+  "results": [
+    {
+      "entries": 465,
+      "firstSectionItems": 13,
+      "failures": [],
+      "passed": true
+    }
+  ]
+}

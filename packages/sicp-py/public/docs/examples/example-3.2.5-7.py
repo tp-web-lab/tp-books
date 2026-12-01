@@ -1,0 +1,13 @@
+def make_withdraw(balance):
+    def withdraw(amount):
+        nonlocal balance
+        if balance >= amount:
+            balance = balance - amount
+            return balance
+        else:
+            return 'Insufficient funds'
+    return withdraw
+
+W1 = make_withdraw(100)
+W1(50)
+W2 = make_withdraw(100)

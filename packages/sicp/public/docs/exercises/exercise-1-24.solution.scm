@@ -1,0 +1,10 @@
+(define (expmod b e m)
+ (cond ((= e 0) 1) ((even? e) (let ((h (expmod b (/ e 2) m))) (remainder (* h h) m)))
+ (else (remainder (* b (expmod b (- e 1) m)) m))))
+(define (fermat-prime? n trials)
+ (and (> n 1) (let loop ((k trials))
+  (or (= k 0) (let ((a (+ 1 (inexact->exact (floor (* (Math.random) (- n 1))))))) (and (= (expmod a n n) a) (loop (- k 1))))))))
+(define (timed-fermat n) (let ((start (Date.now))) (let ((answer (fermat-prime? n 20))) (list n answer (- (Date.now) start)))))
+
+(define (run-exercise)
+  (list (fermat-prime? 1009 20) (fermat-prime? 1013 20)))

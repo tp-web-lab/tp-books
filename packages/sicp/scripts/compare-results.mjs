@@ -38,6 +38,7 @@ function sameNumber(expected, actual) {
 	return Math.abs(a - b) <= tolerance;
 }
 export function compareResult(item, result) {
+ if(typeof result.queryOutput==='string')result={...result,actual:result.queryOutput};
 	if (item.expectedError)
 		return result.error?.includes(item.expectedError.message) &&
 			(item.expectedError.details ?? []).every((value) =>

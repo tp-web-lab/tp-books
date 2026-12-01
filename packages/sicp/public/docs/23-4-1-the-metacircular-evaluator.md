@@ -1,49 +1,71 @@
 ---
+exerciseNumbering:
+  enabled: true
+  start: 1
+  prefix: "4."
+sectionNumbering:
+  enabled: true
+  maxLevel: 3
+  start: [4, 1]
+figureNumbering:
+  enabled: true
+  start: 1
+  prefix: "4."
 math: latexmath
 ---
 
-## 4.1 The Metacircular Evaluator
+## The Metacircular Evaluator:tp-ref:{href="!sicp-index-4d18309d032debec" silent id="index-occ-2284" data-index-range="start"} {#4.1-the-metacircular-evaluator}
+
+<tp-toc position="end" expand-all></tp-toc>
 
 [Original PDF · page 351](original/sicp.pdf#page=351)
 
-Our evaluator for Lisp will be implemented as a Lisp program. It may seem circular to think about evaluating Lisp programs using an evaluator that is itself implemented in Lisp. However, evaluation is a process, so it is appropriate to describe the evaluation process using Lisp, which, after all, is our tool for describing processes.<sup><a href="#note-4-3">3</a></sup> An evaluator that is written in the same language that it evaluates is said to be *metacircular*.
+Our evaluator for Lisp will be implemented as a Lisp program. It may seem circular to think about evaluating Lisp programs using an evaluator that is itself implemented in Lisp. However, evaluation is a process, so it is appropriate to describe the evaluation process using Lisp, which, after all, is our tool for describing processes.:tp-ref:{href="^4-3"} An evaluator that is written in the same language that it evaluates is said to be:tp-ref:{href="!sicp-index-73f9e01b1595c1e7" silent id="index-occ-2285"}:tp-ref:{href="!sicp-index-88767ba6756ef682" silent id="index-occ-2286"} *metacircular*.
 
-The metacircular evaluator is essentially a Scheme formulation of the environment model of evaluation described in section 3.2. Recall that the model has two basic parts:
+The metacircular evaluator is essentially a Scheme formulation of the:tp-ref:{href="!sicp-index-281623d28e66ef37" silent id="index-occ-2287"}:tp-ref:{href="!sicp-index-a48585aa5b8d83e0" silent id="index-occ-2288"} environment model of evaluation described in section 3.2. Recall that the model has two basic parts:
 
 1. To evaluate a combination (a compound expression other than a special form), evaluate the subexpressions and then apply the value of the operator subexpression to the values of the operand subexpressions.
 2. To apply a compound procedure to a set of arguments, evaluate the body of the procedure in a new environment. To construct this environment, extend the environment part of the procedure object by a frame in which the formal parameters of the procedure are bound to the arguments to which the procedure is applied.
 
-These two rules describe the essence of the evaluation process, a basic cycle in which expressions to be evaluated in environments are reduced to procedures to be applied to arguments, which in turn are reduced to new expressions to be evaluated in new environments, and so on, until we get down to symbols, whose values are looked up in the environment, and to primitive procedures, which are applied directly (see figure ??).<sup><a href="#note-4-4">4</a></sup> This evaluation cycle will be embodied by the interplay between the two critical procedures in the evaluator, `eval` and `apply`, which are described in section 4.1.1 (see figure ??).
+These two rules describe the essence of the evaluation process, a basic:tp-ref:{href="!sicp-index-982ca3d94ffe9b17" silent id="index-occ-2289"} cycle in which expressions to be evaluated in environments are reduced to procedures to be applied to arguments, which in turn are reduced to new expressions to be evaluated in new environments, and so on, until we get down to symbols, whose values are looked up in the environment, and to primitive procedures, which are applied directly (see figure ??).:tp-ref:{href="^4-4"} This evaluation cycle will be embodied by the interplay between the two critical procedures in the evaluator, `eval` and `apply`, which are described in section 4.1.1 (see figure ??).
 
-The implementation of the evaluator will depend upon procedures that define the *syntax* of the expressions to be evaluated. We will use data abstraction to make the evaluator independent of the representation of the language. For example, rather than committing to a choice that an assignment is to be represented by a list beginning with the symbol `set!` we use an abstract predicate `assignment?` to test for an assignment, and we use abstract selectors `assignment-variable` and `assignment-value` to access the parts of an assignment. Implementation of expressions will be described in detail in section 4.1.2. There are also operations, described in section 4.1.3, that specify the representation of procedures and environments. For example, `make-procedure` constructs compound procedures,`lookup-variable-value` accesses the values of variables, and `apply-primitive-procedure` applies a primitive procedure to a given list of arguments.
+The implementation of the evaluator will depend upon procedures that define the *syntax* of the expressions to be evaluated. We will use:tp-ref:{href="!sicp-index-575cfc9cf0cc25b9" silent id="index-occ-2291"} data abstraction to make the evaluator independent of the representation of the language. For example, rather than committing to a choice that an assignment is to be represented by a list beginning with the symbol `set!` we use an abstract predicate `assignment?` to test for an assignment, and we use abstract selectors `assignment-variable` and `assignment-value` to access the parts of an assignment. Implementation of expressions will be described in detail in section 4.1.2. There are also operations, described in section 4.1.3, that specify the representation of procedures and environments. For example, `make-procedure` constructs compound procedures,`lookup-variable-value` accesses the values of variables, and `apply-primitive-procedure` applies a primitive procedure to a given list of arguments.
 
-::::: aside {id="note-4-3"}
-**3.** Even so, there will remain important aspects of the evaluation process that are not elucidated by our evaluator. The most important of these are the detailed mechanisms by which procedures call other procedures and return values to their callers. We will address these issues in chapter 5, where we take a closer look at the evaluation process by implementing the evaluator as a simple register machine.
+::::: tp-note {ref="4-3" number="3" id="note-4-3"}
+Even so, there will remain important aspects of the evaluation process that are not elucidated by our evaluator. The most important of these are the detailed mechanisms by which procedures call other procedures and return values to their callers. We will address these issues in chapter 5, where we take a closer look at the evaluation process by implementing the evaluator as a simple register machine.
 :::::
 
-::::: aside {id="note-4-4"}
-**4.** If we grant ourselves the ability to apply primitives, then what remains for us to implement in the evaluator? The  job of the evaluator is not to specify the primitives of the language, but rather to provide the connective tissue—the means of combination and the means of abstraction—that binds a collection of primitives to form a language. Specifically: 
+::::: tp-note {ref="4-4" number="4" id="note-4-4"}
+If we grant ourselves the ability to apply primitives, then what remains for us to implement in the evaluator? The:tp-ref:{href="!sicp-index-94e7e7e5bba38728" silent id="index-occ-2290"}  job of the evaluator is not to specify the primitives of the language, but rather to provide the connective tissue—the means of combination and the means of abstraction—that binds a collection of primitives to form a language. Specifically: 
 -  The evaluator enables us to deal with nested expressions. For example, although simply applying primitives would suffice for evaluating the expression `(+ 1 6)`, it is not adequate for handling `(+ 1 (* 2 3))`. As far as the  primitive procedure `+` is concerned, its arguments must be numbers, and it would choke if we passed it the expression `(* 2 3)` as an argument. One important role of the evaluator is to choreograph procedure composition so that `(* 2 3)` is reduced to 6 before being passed as an  argument to `+`. 
 -  The evaluator allows us to use variables. For example, the primitive procedure for addition has no way to deal with expressions such as `(+ x 1)`. We need an evaluator to keep track of variables and obtain their values before invoking the primitive procedures.
 -  The evaluator allows us to define compound procedures. This involves keeping track of procedure definitions, knowing how to use these definitions in evaluating expressions, and providing a mechanism that enables procedures to accept arguments. 
 - The evaluator provides the special forms, which must be evaluated differently from procedure calls.
 :::::
 
-### 4.1.1 The Core of the Evaluator
+### The Core of the Evaluator:tp-ref:{href="!sicp-index-61c43a7dcc01f6bf" silent id="index-occ-2292" data-index-range="start"} {#4.1.1-the-core-of-the-evaluator}
 
+
+
+:::::::: figure {id="sicp-figure-4-1" data-sicp-figure data-numbering="figure"}
 ![](docs/img_original/ch4-Z-G-1.svg)
 
-**Figure 4.1.** The `eval`–`apply` cycle exposes the essence of a computer language.
+::::::: figcaption
+The `eval`–`apply` cycle exposes the essence of a computer language.
+:::::::
+::::::::
 
-The evaluation process can be described as the interplay between two procedures:`eval` and `apply`.
 
-#### Eval
 
-`Eval` takes as arguments and an environment. It classifies the expression and directs its evaluation. `Eval` is structured as a case analysis of the syntactic type of the expression to be evaluated. In order to keep the procedure general, we express the determination of the type of an expression abstractly, making no commitment to any particular representation for the various types of expressions. Each type of expression has a predicate that tests for it and an abstract means for selecting its parts. This *abstract syntax* makes it easy to see how we can change the syntax of the language by using the same evaluator, but with a different collection of syntax procedures.
+The evaluation:tp-ref:{href="!sicp-index-1324b71c0d60f46f" silent id="index-occ-2293" data-index-range="start"} process can be described as the interplay between two procedures:`eval` and `apply`.
+
+#### Eval {.unnumbered}
+
+`Eval` takes as arguments and an environment. It classifies the expression and directs its evaluation. `Eval` is structured as a case analysis of the syntactic type of the expression to be evaluated. In order to keep the procedure general, we express the determination of the type of an expression abstractly, making no commitment to any particular:tp-ref:{href="!sicp-index-4574413282b28695" silent id="index-occ-2294"} representation for the various types of expressions. Each type of expression has a predicate that tests for it and an abstract means for selecting its parts. This:tp-ref:{href="!sicp-index-d4d2bd55b6292449" silent id="index-occ-2295"}:tp-ref:{href="!sicp-index-70716689fc6acd5e" silent id="index-occ-2296"} *abstract syntax* makes it easy to see how we can change the syntax of the language by using the same evaluator, but with a different collection of syntax procedures.
 
 **Primitive expressions**
 
-- For self-evaluating expressions, such as numbers, `eval` returns the expression itself.
+- For:tp-ref:{href="!sicp-index-e8508c12cf0d1a40" silent id="index-occ-2297"}:tp-ref:{href="!sicp-index-2d966ce391b605b8" silent id="index-occ-2298"} self-evaluating expressions, such as numbers, `eval` returns the expression itself.
 - `Eval` must look up variables in the environment to find their values.
 
 **Special forms**
@@ -58,7 +80,7 @@ The evaluation process can be described as the interplay between two procedures:
 **Combinations**
 
 - For a procedure application, `eval` must recursively evaluate the operator part and the operands of the combination. The resulting procedure and arguments are passed to `apply`, which handles the actual procedure application.
-Here is the definition of `eval`:
+Here is the definition of `eval`::tp-ref:{href="!sicp-index-8e84fe54b46f34e3" silent id="index-occ-2299"}
 
 ```scheme
 (define (eval exp env)
@@ -82,13 +104,13 @@ Here is the definition of `eval`:
          (error "Unknown expression type - - EVAL" exp))))
 ```
 
-For clarity, `eval` has been implemented as a case analysis using `cond`. The disadvantage of this is that our procedure handles only a few distinguishable types of expressions, and no new ones can be defined without editing the definition of `eval`. In most Lisp implementations, dispatching on the type of an expression is done in a data-directed style. This allows a user to add new types of expressions that `eval` can distinguish, without modifying the definition of `eval` itself. (See exercise ??.)
+For clarity, `eval` has been implemented as a:tp-ref:{href="!sicp-index-23ff10d32de705fd" silent id="index-occ-2300"}:tp-ref:{href="!sicp-index-a40cb053ad27433a" silent id="index-occ-2301"} case analysis using `cond`. The disadvantage of this is that our procedure handles only a few distinguishable types of expressions, and no new ones can be defined without editing the definition of `eval`. In most Lisp implementations, dispatching on the type of an expression is done in a data-directed style. This allows a user to add new types of expressions that `eval` can distinguish, without modifying the definition of `eval` itself. (See exercise ??.)
 
-The representation of names is handled by the syntax abstractions. Internally, the evaluator uses strings to represent names, and we refer to such strings as *symbols*. The function `symbol_of_name` used in `evaluate` extracts from a name the symbol by which it is represented.
+The representation of names is handled by the syntax abstractions. Internally, the evaluator uses strings to represent names, and we refer to such strings as:tp-ref:{href="!sicp-index-759c5a6052281dce" silent id="index-occ-2302"} *symbols*. The function `symbol_of_name` used in `evaluate` extracts from a name the symbol by which it is represented.
 
-#### Apply
+#### Apply {.unnumbered}
 
-`Apply` takes two arguments, a procedure and a list of arguments to which the procedure should be applied. `Apply` classifies procedures into two kinds: It calls `apply-primitive-procedure` to apply primitives; it applies compound procedures by sequentially evaluating the expressions that make up the body of the procedure. The environment for the evaluation of the body of a compound procedure is constructed by extending the base environment carried by the procedure to include a frame that binds the parameters of the procedure to the arguments to which the procedure is to be applied. Here is the definition of `apply`:
+`Apply` takes two arguments, a procedure and a list of arguments to which the procedure should be applied. `Apply` classifies procedures into two kinds: It calls:tp-ref:{href="!sicp-index-ab5bc62c1181be1a" silent id="index-occ-2303"} `apply-primitive-procedure` to apply primitives; it applies compound procedures by sequentially evaluating the expressions that make up the body of the procedure. The environment for the evaluation of the body of a compound procedure is constructed by extending the base environment carried by the procedure to include a frame that binds the parameters of the procedure to the arguments to which the procedure is to be applied. Here is the definition of `apply`::tp-ref:{href="!sicp-index-c87e8416e0fe2735" silent id="index-occ-2304"}
 
 ```scheme
 (define (apply procedure arguments)
@@ -106,9 +128,9 @@ The representation of names is handled by the syntax abstractions. Internally, t
           "Unknown procedure type - - APPLY" procedure))))
 ```
 
-#### Procedure arguments
+#### Procedure arguments {.unnumbered}
 
-When `eval` processes a procedure application, it uses `list-of-values` to produce the list of arguments to which the procedure is to be applied. `List-of-values` takes as an argument the operands of the combination. It evaluates each operand and returns a list of the corresponding values:<sup><a href="#note-4-5">5</a></sup>
+When `eval` processes a procedure application, it uses `list-of-values` to produce the list of arguments to which the procedure is to be applied. `List-of-values` takes as an argument the operands of the combination. It evaluates each operand and returns a list of the corresponding values::tp-ref:{href="^4-5"}:tp-ref:{href="!sicp-index-622bd3c112c7df7e" silent id="index-occ-2307"}
 
 ```scheme
 (define (list-of-values exps env)
@@ -118,9 +140,9 @@ When `eval` processes a procedure application, it uses `list-of-values` to produ
             (list-of-values (rest-operands exps) env))))
 ```
 
-#### Conditionals
+#### Conditionals {.unnumbered}
 
-`Eval-if` evaluates the predicate part of an `if` expression in the given environment. If the result is true, `eval-if` evaluates the consequent, otherwise it evaluates the alternative:
+`Eval-if` evaluates the predicate part of an `if` expression in the given environment. If the result is true, `eval-if` evaluates the consequent, otherwise it evaluates the alternative::tp-ref:{href="!sicp-index-9887cba43cdf0b26" silent id="index-occ-2308"}
 
 ```scheme
 (define (eval-if exp env)
@@ -129,9 +151,9 @@ When `eval` processes a procedure application, it uses `list-of-values` to produ
       (eval (if-alternative exp) env)))
 ```
 
-The use of `true?` in `eval-if` highlights the issue of the connection between an implemented language and an implementation language. The `if-predicate` is evaluated in the language being implemented and thus yields a value in that language. The interpreter predicate `true?` translates that value into a value that can be tested by the `if` in the implementation language: The metacircular representation of truth might not be the same as that of the underlying Scheme.<sup><a href="#note-4-6">6</a></sup>
+The use of:tp-ref:{href="!sicp-index-14031c2b746e2d48" silent id="index-occ-2309"}:tp-ref:{href="!sicp-index-6634e3ed49885c97" silent id="index-occ-2310"} `true?` in `eval-if`:tp-ref:{href="!sicp-index-8f00709ef7163378" silent id="index-occ-2311"} highlights the issue of the connection between an implemented language and an implementation language. The `if-predicate` is evaluated in the language being implemented and thus yields a value in that language. The interpreter predicate `true?` translates that value into a value that can be tested by the `if` in the implementation language: The metacircular representation of truth might not be the same as that of the underlying Scheme.:tp-ref:{href="^4-6"}
 
-#### Sequences
+#### Sequences {.unnumbered}
 
 `Eval-sequence` is used by `apply` to evaluate the sequence of expressions in a procedure body and by `eval` to evaluate the sequence of expressions in a `begin` expression. It takes as arguments a sequence of expressions and an environment, and evaluates the expressions in the order in which they occur. The value returned is the value of the final expression.
 
@@ -142,9 +164,9 @@ The use of `true?` in `eval-if` highlights the issue of the connection between a
               (eval-sequence (rest-exps exps) env))))
 ```
 
-#### Assignments and definitions
+#### Assignments and definitions {.unnumbered}
 
-The following procedure handles assignments to variables. It calls `eval` to find the value to be assigned and transmits the variable and the resulting value to `set-variable-value!` to be installed in the designated environment.
+The following procedure handles assignments to variables. It calls `eval` to find the value to be assigned and transmits the variable and the resulting value to `set-variable-value!` to be installed in the designated environment.:tp-ref:{href="!sicp-index-c8e040fecc7a84ce" silent id="index-occ-2313"}
 
 ```scheme
 (define (eval-assignment exp env)
@@ -154,7 +176,7 @@ The following procedure handles assignments to variables. It calls `eval` to fin
   'ok)
 ```
 
-Definitions of variables are handled in a similar manner.<sup><a href="#note-4-7">7</a></sup>
+Definitions of variables are handled in a similar manner.:tp-ref:{href="^4-7"}
 
 ```scheme
 (define (eval-definition exp env)
@@ -164,31 +186,32 @@ Definitions of variables are handled in a similar manner.<sup><a href="#note-4-7
   'ok)
 ```
 
-We have chosen here to return the symbol `ok` as the value of an assignment or a definition.<sup><a href="#note-4-8">8</a></sup>
+We have chosen here to return the symbol `ok` as the value of an assignment or a definition.:tp-ref:{href="^4-8"}:tp-ref:{href="!sicp-index-61c43a7dcc01f6bf" silent id="index-occ-2314" data-index-range="end"}
 
-**Exercise 4.1.** Notice that we cannot tell whether the metacircular evaluator evaluates operands from left to right or from right to left. Its evaluation order is inherited from the underlying Lisp: If the arguments to `cons` in `list-of-values` are evaluated from left to right, then `list-of-values` will evaluate operands from left to right; and if the arguments to `cons` are evaluated from right to left, then `list-of-values` will evaluate operands from right to left.
+::: tp-scheme-playground-question {id="sicp-exercise-4-1" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-1.md"}
+:::
 
-Write a version of `list-of-values` that evaluates operands from left to right regardless of the order of evaluation in the underlying Lisp. Also write a version of `list-of-values` that evaluates operands from right to left.
 
-::::: aside {id="note-4-5"}
-**5.** We could have simplified the `application?` clause in `eval` by using `map` (and stipulating that `operands` returns a list) rather than writing an explicit `list-of-values` procedure. We chose not to use `map` here to emphasize the fact that the  evaluator can be implemented without any use of higher-order procedures (and thus could be written in a language that doesn't have higher-order procedures), even though the language that it supports will include higher-order procedures.
+
+::::: tp-note {ref="4-5" number="5" id="note-4-5"}
+We could have simplified the `application?` clause in `eval` by using `map` (and stipulating that `operands` returns a list) rather than writing an explicit `list-of-values` procedure. We chose not to use `map` here to emphasize the fact that the:tp-ref:{href="!sicp-index-355639008ab54ccd" silent id="index-occ-2305"}:tp-ref:{href="!sicp-index-e8fedcec26ad4c10" silent id="index-occ-2306"}  evaluator can be implemented without any use of higher-order procedures (and thus could be written in a language that doesn't have higher-order procedures), even though the language that it supports will include higher-order procedures.
 :::::
 
-::::: aside {id="note-4-6"}
-**6.** In this case, the language being implemented and the implementation language are the same. Contemplation of the meaning of `true?` here yields  expansion of consciousness without the abuse of substance.
+::::: tp-note {ref="4-6" number="6" id="note-4-6"}
+In this case, the language being implemented and the implementation language are the same. Contemplation of the meaning of `true?` here yields:tp-ref:{href="!sicp-index-d0e881e74b673e23" silent id="index-occ-2312"}  expansion of consciousness without the abuse of substance.
 :::::
 
-::::: aside {id="note-4-7"}
-**7.** This implementation of `define` ignores a subtle issue in the handling of internal definitions, although it works correctly in most cases. We will see what the problem is and how to solve it in section 4.1.6.
+::::: tp-note {ref="4-7" number="7" id="note-4-7"}
+This implementation of `define` ignores a subtle issue in the handling of internal definitions, although it works correctly in most cases. We will see what the problem is and how to solve it in section 4.1.6.
 :::::
 
-::::: aside {id="note-4-8"}
-**8.** As we said when we introduced `define` and `set!`, these values are implementation-dependent in Scheme—that is, the implementor can choose what value to return.
+::::: tp-note {ref="4-8" number="8" id="note-4-8"}
+As we said when we introduced `define` and `set!`, these values are implementation-dependent in Scheme—that is, the implementor can choose what value to return.
 :::::
 
-### 4.1.2 Representing Expressions
+### Representing Expressions:tp-ref:{href="!sicp-index-4574413282b28695" silent id="index-occ-2317" data-index-range="start"}:tp-ref:{href="!sicp-index-54b303b099239643" silent id="index-occ-2318" data-index-range="start"}:tp-ref:{href="!sicp-index-cab9f4271302386c" silent id="index-occ-2319" data-index-range="start"} {#4.1.2-representing-expressions}
 
-The evaluator is reminiscent of the symbolic differentiation program discussed in section 2.3.2. Both programs operate on symbolic expressions. In both programs, the result of operating on a compound expression is determined by operating recursively on the pieces of the expression and combining the results in a way that depends on the type of the expression. In both programs we used data abstraction to decouple the general rules of operation from the details of how expressions are represented. In the differentiation program this meant that the same differentiation procedure could deal with algebraic expressions in prefix form, in infix form, or in some other form. For the evaluator, this means that the syntax of the language being evaluated is determined solely by the procedures that classify and extract pieces of expressions.
+The evaluator is reminiscent of the:tp-ref:{href="!sicp-index-361e62d4bf53daf1" silent id="index-occ-2320"} symbolic differentiation program discussed in section 2.3.2. Both programs operate on symbolic expressions. In both programs, the result of operating on a compound expression is determined by operating recursively on the pieces of the expression and combining the results in a way that depends on the type of the expression. In both programs we used:tp-ref:{href="!sicp-index-4a40eeae7f71e681" silent id="index-occ-2321"} data abstraction to decouple the general rules of operation from the details of how expressions are represented. In the differentiation program this meant that the same differentiation procedure could deal with algebraic expressions in prefix form, in infix form, or in some other form. For the evaluator, this means that the syntax of the language being evaluated is determined solely by the procedures that classify and extract pieces of expressions.
 
 Here is the specification of the syntax of our language:
 - The only self-evaluating items are numbers and strings:
@@ -207,7 +230,7 @@ Here is the specification of the syntax of our language:
 (define (variable? exp) (symbol? exp))
 ```
 
-- Quotations have the form `(quote `*text-of-quotation*`) `:<sup><a href="#note-4-9">9</a></sup>
+- Quotations have the form `(quote `*text-of-quotation*`) `::tp-ref:{href="^4-9"}
 
 ```scheme
 (define (quoted? exp)
@@ -249,7 +272,7 @@ or the form
   body)
 ```
 
-The latter form (standard procedure definition) is syntactic sugar for
+The latter form (standard procedure definition) is:tp-ref:{href="!sicp-index-82cd9b0b0bbae46e" silent id="index-occ-2322"}:tp-ref:{href="!sicp-index-b2f31311547c6022" silent id="index-occ-2323"} syntactic sugar for
 
 ```scheme
 (define var
@@ -287,14 +310,14 @@ The corresponding syntax procedures are the following:
   (cons 'lambda (cons parameters body)))
 ```
 
-We also provide a constructor for `lambda` expressions, which is used by `definition-value`, above:
+We also provide a constructor for `lambda` expressions, which is used by `definition-value`, above::tp-ref:{href="!sicp-index-22b266dc82063f40" silent id="index-occ-2324"}
 
 ```scheme
 (define (make-lambda parameters body)
   (cons 'lambda (cons parameters body)))
 ```
 
-- Conditionals begin with `if` and have a predicate, a consequent, and an (optional) alternative. If the expression has no alternative part, we provide `false` as the alternative.<sup><a href="#note-4-10">10</a></sup>
+- Conditionals begin with `if` and have a predicate, a consequent, and an (optional) alternative. If the expression has no alternative part, we provide `false` as the alternative.:tp-ref:{href="^4-10"}
 
 ```scheme
 (define (if? exp) (tagged-list? exp 'if))
@@ -312,14 +335,14 @@ We also provide a constructor for `lambda` expressions, which is used by `defini
   (list 'if predicate consequent alternative))
 ```
 
-We also provide a constructor for `if` expressions, to be used by `cond->if` to transform `cond` expressions into `if` expressions:
+We also provide a constructor for `if` expressions, to be used by `cond->if` to transform `cond` expressions into `if` expressions::tp-ref:{href="!sicp-index-91972c68dfcf538d" silent id="index-occ-2325"}
 
 ```scheme
 (define (make-if predicate consequent alternative)
   (list 'if predicate consequent alternative))
 ```
 
-- `Begin` packages a sequence of expressions into a single expression. We include syntax operations on `begin` expressions to extract the actual sequence from the `begin` expression, as well as selectors that return the first expression and the rest of the expressions in the sequence.<sup><a href="#note-4-11">11</a></sup>
+- `Begin` packages a sequence of expressions into a single expression. We include syntax operations on `begin` expressions to extract the actual sequence from the `begin` expression, as well as selectors that return the first expression and the rest of the expressions in the sequence.:tp-ref:{href="^4-11"}
 
 ```scheme
 (define (begin? exp) (tagged-list? exp 'begin))
@@ -354,9 +377,9 @@ We also include a constructor `sequence->exp` (for use by `cond->if`) that trans
 (define (rest-operands ops) (cdr ops))
 ```
 
-#### Derived expressions
+#### Derived expressions {.unnumbered}
 
-Some special forms in our language can be defined in terms of expressions involving other special forms, rather than being implemented directly. One example is `cond`, which can be implemented as a nest of `if` expressions. For example, we can reduce the problem of evaluating the expression
+Some special forms in our language can be defined in terms of expressions involving:tp-ref:{href="!sicp-index-d5a510878a752b91" silent id="index-occ-2326" data-index-range="start"}:tp-ref:{href="!sicp-index-f1d46f4d7c198b87" silent id="index-occ-2327" data-index-range="start"}:tp-ref:{href="!sicp-index-9a6366f886192850" silent id="index-occ-2328" data-index-range="start"}:tp-ref:{href="!sicp-index-7a1d4f635c165972" silent id="index-occ-2329"} other special forms, rather than being implemented directly. One example is `cond`, which can be implemented as a nest of `if` expressions. For example, we can reduce the problem of evaluating the expression
 
 ```scheme
 (cond ((> x 0) x)
@@ -377,7 +400,7 @@ to the problem of evaluating the following expression involving `if` and `begin`
 
 Implementing the evaluation of `cond` in this way simplifies the evaluator because it reduces the number of special forms for which the evaluation process must be explicitly specified.
 
-We include syntax procedures that extract the parts of a `cond`expression, and a procedure `cond->if` that transforms `cond` expressions into `if` expressions. A case analysis begins with `cond` and has a list of predicate-action clauses. A clause is an `else` clause if its predicate is the symbol `else`.<sup><a href="#note-4-12">12</a></sup>
+We include syntax procedures that extract the parts of a `cond`expression, and a procedure `cond->if` that transforms `cond` expressions into `if` expressions. A case analysis begins with `cond` and has a list of predicate-action clauses. A clause is an `else` clause if its predicate is the symbol `else`.:tp-ref:{href="^4-12"}
 
 ```scheme
 (define (cond? exp) (tagged-list? exp 'cond))
@@ -409,115 +432,80 @@ We include syntax procedures that extract the parts of a `cond`expression, and a
                      (expand-clauses rest))))))
 ```
 
-Expressions (such as `cond`) that we choose to implement as syntactic transformations are called *derived expressions*. `Let` expressions are also derived expressions (see exercise 4.6).<sup><a href="#note-4-13">13</a></sup>
+Expressions (such as `cond`) that we choose to implement as syntactic transformations are called *derived expressions*. `Let` expressions are also derived expressions (see exercise 4.6).:tp-ref:{href="^4-13"}:tp-ref:{href="!sicp-index-479f56ee42e9bf76" silent id="index-occ-2335" data-index-range="end"}:tp-ref:{href="!sicp-index-43aa93be5e933bf6" silent id="index-occ-2336" data-index-range="end"}:tp-ref:{href="!sicp-index-d5a510878a752b91" silent id="index-occ-2337" data-index-range="end"}:tp-ref:{href="!sicp-index-f1d46f4d7c198b87" silent id="index-occ-2338" data-index-range="end"}:tp-ref:{href="!sicp-index-9a6366f886192850" silent id="index-occ-2339" data-index-range="end"}
 
-**Exercise 4.2.** Louis Reasoner plans to reorder the `cond` clauses in `eval` so that the clause for procedure applications appears before the clause for assignments. He argues that this will make the interpreter more efficient: Since programs usually contain more applications than assignments, definitions, and so on, his modified `eval` will usually check fewer clauses than the original `eval` before identifying the type of an expression.
-a. What is wrong with Louis's plan? (Hint: What will Louis's evaluator do with the expression `(define x 3)`?)
-b. Louis is upset that his plan didn't work. He is willing to go to any lengths to make his evaluator recognize procedure applications before it checks for most other kinds of expressions. Help him by changing the syntax of the evaluated language so that procedure applications start with `call`. For example, instead of `(factorial 3)` we will now have to write `(call factorial 3)` and instead of `(+ 1 2)` we will have to write `(call + 1 2)`.
+::: tp-scheme-playground-question {id="sicp-exercise-4-2" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-2.md"}
+:::
 
-**Exercise 4.3.** Rewrite `eval` so that the dispatch is done in data-directed style. Compare this with the data-directed differentiation procedure of exercise 2.73. (You may use the `car` of a compound expression as the type of the expression, as is appropriate for the syntax implemented in this section.)
 
-**Exercise 4.4.** Recall special forms `and` and `or` from section 1.1.6:
-- `and`: The expressions are evaluated from left to right. If any expression evaluates to false, false is returned; any remaining expressions are not evaluated. If all the expressions evaluate to true values, the value of the last expression is returned. If there are no expressions then true is returned.
-- `or`: The expressions are evaluated from left to right. If any expression evaluates to a true value, that value is returned; any remaining expressions are not evaluated. If all expressions evaluate to false, or if there are no expressions, then false is returned.
-Install `and` and `or` as new special forms for the evaluator by defining appropriate syntax procedures and evaluation procedures `eval-and` and `eval-or`. Alternatively, show how to implement `and` and `or` as derived expressions.
 
-**Exercise 4.5.** Scheme allows an additional syntax for `cond` clauses, `(`*test*`=>`*recipient*`)` If *test* evaluates to a true value, then *recipient* is evaluated. Its value must be a procedure of one argument; this procedure is then invoked on the value of the *test*, and the result is returned as the value of the `cond` expression. For example
+::: tp-scheme-playground-question {id="sicp-exercise-4-3" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-3.md"}
+:::
 
-```scheme
-(cond ((assoc 'b '((a 1) (b 2))) => cadr)
-      (else false))
-```
 
-returns 2. Modify the handling of `cond` so that it supports this extended syntax.
 
-**Exercise 4.6.** `Let` expressions are derived expressions, because
+::: tp-scheme-playground-question {id="sicp-exercise-4-4" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-4.md"}
+:::
 
-```scheme
-(let ((var$_{1}$ exp$_{1}$) $\ldots$ (var$_{n}$ exp$_{n}$))
-  body)
-```
 
-is equivalent to
 
-```scheme
-((lambda (var$_{1}$ $\ldots$ var$_{n}$)
-   body)
- exp$_{1}$
- $\vdots$
- exp$_{n}$)
-```
+::: tp-scheme-playground-question {id="sicp-exercise-4-5" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-5.md"}
+:::
 
-Implement a syntactic transformation `let->combination` that reduces evaluating `let` expressions to evaluating combinations of the type shown above, and add the appropriate clause to `eval` to handle `let` expressions.
 
-**Exercise 4.7.** `Let*` is similar to `let`, except that the bindings of the `let*` variables are performed sequentially from left to right, and each binding is made in an environment in which all of the preceding bindings are visible. For example
 
-```scheme
-(let* ((x 3)
-       (y (+ x 2))
-       (z (+ x y 5)))
-  (* x z))
-```
+::: tp-scheme-playground-question {id="sicp-exercise-4-6" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-6.md"}
+:::
 
-returns 39. Explain how a `let*` expression can be rewritten as a set of nested `let` expressions, and write a procedure `let*->nested-lets` that performs this transformation. If we have already implemented `let` (exercise 4.6) and we want to extend the evaluator to handle `let*`, is it sufficient to add a clause to `eval` whose action is
 
-```scheme
-(eval (let*->nested-lets exp) env)
-```
 
-or must we explicitly expand `let*` in terms of non-derived expressions?
+::: tp-scheme-playground-question {id="sicp-exercise-4-7" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-7.md"}
+:::
 
-**Exercise 4.8.** "Named `let`" is a variant of `let` that has the form
 
-```scheme
-(let var bindings body)
-```
 
-The *bindings* and *body* are just as in ordinary `let`, except that *var* is bound within *body* to a procedure whose body is *body* and whose parameters are the variables in the *bindings*. Thus, one can repeatedly execute the *body* by invoking the procedure named *var*. For example, the iterative Fibonacci procedure (section 1.2.2) can be rewritten using named `let` as follows:
+::: tp-scheme-playground-question {id="sicp-exercise-4-8" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-8.md"}
+:::
 
-```scheme
-(define (fib n)
-  (let fib-iter ((a 1)
-                 (b 0)
-                 (count n))
-    (if (= count 0)
-        b
-        (fib-iter (+ a b) a (- count 1)))))
-```
 
-Modify `let->combination` of exercise 4.6 to also support named `let`.
 
-**Exercise 4.9.** Many languages support a variety of iteration constructs, such as `do`, `for`, `while`, and `until`. In Scheme, iterative processes can be expressed in terms of ordinary procedure calls, so special iteration constructs provide no essential gain in computational power. On the other hand, such constructs are often convenient. Design some iteration constructs, give examples of their use, and show how to implement them as derived expressions.
+::: tp-scheme-playground-question {id="sicp-exercise-4-9" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-9.md"}
+:::
 
-**Exercise 4.10.** By using data abstraction, we were able to write an `eval` procedure that is independent of the particular syntax of the language to be evaluated. To illustrate this, design and implement a new syntax for Scheme by modifying the procedures in this section, without changing `eval` or `apply`.
 
-::::: aside {id="note-4-9"}
-**9.** As mentioned in section 2.3.1, the evaluator sees a quoted expression as a list beginning with `quote`, even if the expression is typed with the quotation mark. For example, the expression `'a` would be seen by the evaluator as `(quote a)`. See exercise 2.55.
+
+::: tp-scheme-playground-question {id="sicp-exercise-4-10" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-10.md"}
+:::
+
+
+
+::::: tp-note {ref="4-9" number="9" id="note-4-9"}
+As mentioned in section 2.3.1, the evaluator sees a quoted expression as a list beginning with `quote`, even if the expression is typed with the quotation mark. For example, the expression `'a` would be seen by the evaluator as `(quote a)`. See exercise 2.55.
 :::::
 
-::::: aside {id="note-4-10"}
-**10.** The value of an `if` expression when the predicate is false and there is no alternative is unspecified in Scheme; we have chosen here to make it false. We will support the use of the variables `true` and `false` in expressions to be evaluated by binding them in the global environment. See section 4.1.4.
+::::: tp-note {ref="4-10" number="10" id="note-4-10"}
+The value of an `if` expression when the predicate is false and there is no alternative is unspecified in Scheme; we have chosen here to make it false. We will support the use of the variables `true` and `false` in expressions to be evaluated by binding them in the global environment. See section 4.1.4.
 :::::
 
-::::: aside {id="note-4-11"}
-**11.** These selectors for a list of expressions—and the corresponding ones for a list of operands—are not intended as a data abstraction. They are introduced as mnemonic names for the basic list operations in order to make it easier to understand the explicit-control evaluator in section 5.4.
+::::: tp-note {ref="4-11" number="11" id="note-4-11"}
+These selectors for a list of expressions—and the corresponding ones for a list of operands—are not intended as a data abstraction. They are introduced as mnemonic names for the basic list operations in order to make it easier to understand the explicit-control evaluator in section 5.4.
 :::::
 
-::::: aside {id="note-4-12"}
-**12.** The value of a `cond` expression when all the predicates are false and there is no `else` clause is unspecified in Scheme; we have chosen here to make it false.
+::::: tp-note {ref="4-12" number="12" id="note-4-12"}
+The value of a `cond` expression when all the predicates are false and there is no `else` clause is unspecified in Scheme; we have chosen here to make it false.
 :::::
 
-::::: aside {id="note-4-13"}
-**13.** Practical Lisp systems provide a mechanism that allows a user to add new derived expressions and specify their implementation as syntactic transformations without modifying the evaluator. Such a user-defined transformation is called a *macro*. Although it is easy to add an elementary mechanism for defining macros, the resulting language has subtle name-conflict problems. There has been much research on mechanisms for macro definition that do not cause these difficulties. See,  for example, :tp-ref:{href="@KOH86" label="Kohlbecker 1986"}, :tp-ref:{href="@CLI91" label="Clinger and Rees 1991"}, and :tp-ref:{href="@HAN91" label="Hanson 1991"}.
+::::: tp-note {ref="4-13" number="13" id="note-4-13"}
+Practical Lisp systems provide a mechanism that allows a user to add new derived expressions and specify their implementation as syntactic transformations without modifying the evaluator. Such a user-defined transformation is called a:tp-ref:{href="!sicp-index-91c4089f425aac9a" silent id="index-occ-2330"} *macro*. Although it is easy to add an elementary mechanism for defining macros, the resulting language has subtle name-conflict problems. There has been much research on mechanisms for macro definition that do not cause these difficulties. See,:tp-ref:{href="!sicp-index-12351b11eb4da25b" silent id="index-occ-2331"}  for example, :tp-ref:{href="@KOH86" label="Kohlbecker 1986"},:tp-ref:{href="!sicp-index-773ffda27e228e46" silent id="index-occ-2332"}:tp-ref:{href="!sicp-index-69aa4d1fd1d618b8" silent id="index-occ-2333"} :tp-ref:{href="@CLI91" label="Clinger and Rees 1991"}, and:tp-ref:{href="!sicp-index-01a78a63864d8220" silent id="index-occ-2334"} :tp-ref:{href="@HAN91" label="Hanson 1991"}.
 :::::
 
-### 4.1.3 Evaluator Data Structures
+### Evaluator Data Structures {#4.1.3-evaluator-data-structures}
 
 In addition to defining the external syntax of expressions, the evaluator implementation must also define the data structures that the evaluator manipulates internally, as part of the execution of a program, such as the representation of procedures and environments and the representation of true and false.
 
-#### Testing of predicates
+#### Testing of predicates:tp-ref:{href="!sicp-index-9b100e5886434ec4" silent id="index-occ-2364"} {.unnumbered}
 
-For conditionals, we accept anything to be true that is not the explicit `false` object.
+For conditionals, we accept anything to be true that is not the explicit `false` object.:tp-ref:{href="!sicp-index-14031c2b746e2d48" silent id="index-occ-2365"}:tp-ref:{href="!sicp-index-19ab6bae85bea7ca" silent id="index-occ-2366"}
 
 ```scheme
 (define (true? x)
@@ -527,16 +515,16 @@ For conditionals, we accept anything to be true that is not the explicit `false`
   (eq? x false))
 ```
 
-#### Representing procedures
+#### Representing procedures {.unnumbered}
 
-To handle primitives, we assume that we have available the following procedures:
-- `(apply-primitive-procedure`*proc args*`)`
+To handle primitives, we assume that we have available the following:tp-ref:{href="!sicp-index-ab91d0c7f4dfcbbc" silent id="index-occ-2367"} procedures:
+- `(apply-primitive-procedure`*proc args*`)`:tp-ref:{href="!sicp-index-ab5bc62c1181be1a" silent id="index-occ-2368"}
 applies the given primitive procedure to the argument values in the list *args* and returns the result of the application.
-- `(primitive-procedure?`*proc*`)`
+- `(primitive-procedure?`*proc*`)`:tp-ref:{href="!sicp-index-c6bebcdba49679d4" silent id="index-occ-2369"}
 tests whether *proc* is a primitive procedure.
 These mechanisms for handling primitives are further described in section 4.1.4.
 
-Compound procedures are constructed from parameters, procedure bodies, and environments using the constructor `make-procedure`:
+Compound procedures are constructed from parameters, procedure bodies, and environments using the constructor `make-procedure`::tp-ref:{href="!sicp-index-dcd6d27461caf52f" silent id="index-occ-2370"}:tp-ref:{href="!sicp-index-cf4d701ae5935438" silent id="index-occ-2371"}:tp-ref:{href="!sicp-index-fb93de441fb04c88" silent id="index-occ-2372"}:tp-ref:{href="!sicp-index-f8a2596f366af8dc" silent id="index-occ-2373"}:tp-ref:{href="!sicp-index-cbe359a4c1fd3128" silent id="index-occ-2374"}
 
 ```scheme
 (define (make-procedure parameters body env)
@@ -550,26 +538,26 @@ Compound procedures are constructed from parameters, procedure bodies, and envir
 (define (procedure-environment p) (cadddr p))
 ```
 
-#### Operations on Environments
+#### Operations on Environments {.unnumbered}
 
-The evaluator needs operations for manipulating environments. As explained in section 3.2, an environment is a sequence of frames, where each frame is a table of bindings that associate variables with their corresponding values. We use the following operations for manipulating environments:
-- `(lookup-variable-value `*var env*`)`
+The evaluator needs operations for:tp-ref:{href="!sicp-index-b627f00b585a1e14" silent id="index-occ-2375"}:tp-ref:{href="!sicp-index-14591d691b7be58e" silent id="index-occ-2376"} manipulating environments. As explained in section 3.2, an environment is a sequence of frames, where each frame is a table of bindings that associate variables with their corresponding values. We use the following operations for manipulating environments:
+- `(lookup-variable-value `*var env*`)`:tp-ref:{href="!sicp-index-e39e958a1685ccc1" silent id="index-occ-2377"}
 
 returns the value that is bound to the symbol *var* in the environment *env*, or signals an error if the variable is unbound.
 
-- `(extend-environment `*variables values base-env*`)`
+- `(extend-environment `*variables values base-env*`)`:tp-ref:{href="!sicp-index-495ddc8f95431a3f" silent id="index-occ-2378"}
 
 returns a new environment, consisting of a new frame in which the symbols in the list *variables* are bound to the corresponding elements in the list *values*, where the enclosing environment is the environment *base-env*.
 
-- `(define-variable! `*var value env*`)`
+- `(define-variable! `*var value env*`)`:tp-ref:{href="!sicp-index-c6f7679ae709e548" silent id="index-occ-2379"}
 
 adds to the first frame in the environment *env* a new binding that associates the variable *var* with the value *value*.
 
-- `(set-variable-value! `*var value env*`)`
+- `(set-variable-value! `*var value env*`)`:tp-ref:{href="!sicp-index-890d0b7a38beb3bb" silent id="index-occ-2380"}
 
 changes the binding of the variable *var* in the environment *env* so that the variable is now bound to the value *value*, or signals an error if the variable is unbound.
 
-To implement these operations we represent an environment as a list of frames. The enclosing environment of an environment is the `cdr` of the list. The empty environment is simply the empty list.
+To implement these operations we:tp-ref:{href="!sicp-index-49a16c03f7b522b2" silent id="index-occ-2381" data-index-range="start"} represent an environment as a list of frames. The enclosing environment of an environment is the `cdr` of the list. The empty environment is simply the empty list.:tp-ref:{href="!sicp-index-3318c101a7650fa5" silent id="index-occ-2382"}:tp-ref:{href="!sicp-index-711481cd727efe9a" silent id="index-occ-2383"}:tp-ref:{href="!sicp-index-4382384882ff4075" silent id="index-occ-2384"}
 
 ```scheme
 (define (enclosing-environment env) (cdr env))
@@ -579,7 +567,7 @@ To implement these operations we represent an environment as a list of frames. T
 (define the-empty-environment '())
 ```
 
-Each frame of an environment is represented as a pair of lists: a list of the variables bound in that frame and a list of the associated values.<sup><a href="#note-4-14">14</a></sup>
+Each frame of an environment is represented as a pair of lists: a list of the variables bound in that frame and a list of the associated values.:tp-ref:{href="^4-14"}:tp-ref:{href="!sicp-index-02cd27c76761a82a" silent id="index-occ-2385"}:tp-ref:{href="!sicp-index-e37ecc4be711b406" silent id="index-occ-2386"}:tp-ref:{href="!sicp-index-e931b2032eaca6f8" silent id="index-occ-2387"}
 
 ```scheme
 (define (make-frame variables values)
@@ -593,7 +581,7 @@ Each frame of an environment is represented as a pair of lists: a list of the va
   (set-cdr! frame (cons val (cdr frame))))
 ```
 
-To extend an environment by a new frame that associates variables with values, we make a frame consisting of the list of variables and the list of values, and we adjoin this to the environment. We signal an error if the number of variables does not match the number of values.
+To extend an environment by a new frame that associates variables with values, we make a frame consisting of the list of variables and the list of values, and we adjoin this to the environment. We signal an error if the number of variables does not match the number of values.:tp-ref:{href="!sicp-index-2eae3cafbf22154b" silent id="index-occ-2388"}
 
 ```scheme
 (define (extend-environment vars vals base-env)
@@ -604,7 +592,7 @@ To extend an environment by a new frame that associates variables with values, w
           (error "Too few arguments supplied" vars vals))))
 ```
 
-To look up a variable in an environment, we scan the list of variables in the first frame. If we find the desired variable, we return the corresponding element in the list of values. If we do not find the variable in the current frame, we search the enclosing environment, and so on. If we reach the empty environment, we signal an "unbound variable" error.
+To look up a variable in an environment, we scan the list of variables in the first frame. If we find the desired variable, we return the corresponding element in the list of values. If we do not find the variable in the current frame, we search the enclosing environment, and so on. If we reach the empty environment, we signal an "unbound variable" error.:tp-ref:{href="!sicp-index-6baaa5f59b686444" silent id="index-occ-2389"}
 
 ```scheme
 (define (lookup-variable-value var env)
@@ -623,7 +611,7 @@ To look up a variable in an environment, we scan the list of variables in the fi
   (env-loop env))
 ```
 
-To set a variable to a new value in a specified environment, we scan for the variable, just as in `lookup-variable-value`, and change the corresponding value when we find it.
+To set a variable to a new value in a specified environment, we scan for the variable, just as in `lookup-variable-value`, and change the corresponding value when we find it.:tp-ref:{href="!sicp-index-9b99fbefb5f106a8" silent id="index-occ-2390"}
 
 ```scheme
 (define (set-variable-value! var val env)
@@ -657,33 +645,48 @@ To define a variable, we search the first frame for a binding for the variable, 
           (frame-values frame))))
 ```
 
-The method described here is only one of many plausible ways to represent environments. Since we used data abstraction to isolate the rest of the evaluator from the detailed choice of representation, we could change the environment representation if we wanted to. (See exercise 4.11.) In a production-quality Lisp system, the speed of the evaluator's environment operations—especially that of variable lookup—has a major impact on the performance of the system. The representation described here, although conceptually simple, is not efficient and would not ordinarily be used in a production system.<sup><a href="#note-4-15">15</a></sup>
+The method described here is only one of many plausible ways to represent environments. Since we used:tp-ref:{href="!sicp-index-d4d2bd55b6292449" silent id="index-occ-2391"} data abstraction to isolate the rest of the evaluator from the detailed choice of representation, we could change the environment representation if we wanted to. (See exercise 4.11.) In a production-quality Lisp system, the speed of the evaluator's environment operations—especially that of variable lookup—has a major impact on the performance of the system. The representation described here, although conceptually simple, is not efficient and would not ordinarily be used in a production system.:tp-ref:{href="^4-15"}:tp-ref:{href="!sicp-index-49a16c03f7b522b2" silent id="index-occ-2394" data-index-range="end"}
 
-**Exercise 4.11.** Instead of representing a frame as a pair of lists, we can represent a frame as a list of bindings, where each binding is a symbol-value pair. Rewrite the environment operations to use this alternative representation.
+::: tp-scheme-playground-question {id="sicp-exercise-4-11" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-11.md"}
+:::
 
-**Exercise 4.12.** The procedures`set-variable-value!`, `define-variable!`, and `lookup-variable-value` can be expressed in terms of more abstract procedures for traversing the environment structure. Define abstractions that capture the common patterns and redefine the three procedures in terms of these abstractions.
 
-**Exercise 4.13.** Scheme allows us to create new bindings for variables by means of `define`, but provides no way to get rid of bindings. Implement for the evaluator a special form `make-unbound!` that removes the binding of a given symbol from the environment in which the `make-unbound!` expression is evaluated. This problem is not completely specified. For example, should we remove only the binding in the first frame of the environment? Complete the specification and justify any choices you make.
 
-**Exercise 4.14.**
-a. JavaScript's specification requires an implementation to signal a runtime error upon an attempt to access the value of a name before its declaration is evaluated (see the end of section 3.2.4). To achieve this behavior in the evaluator, change `lookup_symbol_value` to signal an error if the value it finds is `"*unassigned*"`.
+::: tp-scheme-playground-question {id="sicp-exercise-4-12" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-12.md"}
+:::
+
+
+
+::: tp-scheme-playground-question {id="sicp-exercise-4-13" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-13.md"}
+:::
+
+
+
+
+:strong:` `{id="sicp-exercise-4-14" data-sicp-exercise data-numbering="exercise"}
+a. JavaScript's specification requires an implementation to signal a runtime error upon an attempt to access the value of a name before its declaration is evaluated (see the end of section 3.2.4). To achieve this behavior in the evaluator,:tp-ref:{href="!sicp-index-6fcff2818820fcc3" silent id="index-occ-2395"} change `lookup_symbol_value` to signal an error if the value it finds is `"*unassigned*"`.
 b. Similarly, we must not assign a new value to a variable if we have not evaluated its `let` declaration yet. Change the evaluation of assignment such that assignment to a variable declared with `let` signals an error in this case.
 
-::::: aside {id="note-4-14"}
-**14.** Frames are not really a data  abstraction in the following code: `set-variable-value!` and `define-variable!` use `set-car!` to directly modify the values in a frame.  The purpose of the frame procedures is to make the environment-manipulation procedures easy to read.
+
+::::: tp-note {ref="4-14" number="14" id="note-4-14"}
+Frames are not really a data  abstraction in the following code: `set-variable-value!` and `define-variable!` use `set-car!` to directly modify the values in a frame.  The purpose of the frame procedures is to make the environment-manipulation procedures easy to read.
 :::::
 
-::::: aside {id="note-4-15"}
-**15.** The drawback of this representation (as well as the variant in exercise 4.11) is that the evaluator may have to search through many frames in order to find the binding for a given variable. (Such an approach is referred to as *deep binding*.) One way to avoid this inefficiency is to make use of a strategy called *lexical addressing*, which will be discussed in section 5.5.6.
+::::: tp-note {ref="4-15" number="15" id="note-4-15"}
+The drawback of this representation (as well as the variant in exercise 4.11) is that the evaluator may have to search through many frames in order to find the binding for a given variable. (Such an approach is referred to as:tp-ref:{href="!sicp-index-5435dad18f1daa44" silent id="index-occ-2392"}:tp-ref:{href="!sicp-index-ac6ec5f5aecfe848" silent id="index-occ-2393"} *deep binding*.) One way to avoid this inefficiency is to make use of a strategy called *lexical addressing*, which will be discussed in section 5.5.6.
 :::::
 
-### 4.1.4 Running the Evaluator as a Program
+### Running the Evaluator as a Program:tp-ref:{href="!sicp-index-4d8dece9f342abfa" silent id="index-occ-2396" data-index-range="start"} {#4.1.4-running-the-evaluator-as-a-program}
 
 Given the evaluator, we have in our hands a description (expressed in Lisp) of the process by which Lisp expressions are evaluated. One advantage of expressing the evaluator as a program is that we can run the program. This gives us, running within Lisp, a working model of how Lisp itself evaluates expressions. This can serve as a framework for experimenting with evaluation rules, as we shall do later in this chapter.
 
-Our evaluator program reduces expressions ultimately to the application of primitive procedures. Therefore, all that we need to run the evaluator is to create a mechanism that calls on the underlying Lisp system to model the application of primitive procedures.
+Our evaluator program reduces expressions ultimately to the application of:tp-ref:{href="!sicp-index-b1aaaa7519ff54c4" silent id="index-occ-2397" data-index-range="start"} primitive procedures. Therefore, all that we need to run the evaluator is to create a mechanism that calls on the underlying Lisp system to model the application of primitive procedures.
 
-There must be a binding for each primitive procedure name and operator, so that when `eval` evaluates the operator of an application of a primitive, it will find an object to pass to `apply`. We thus set up a global environment that associates unique objects with the names of the primitive procedures that can appear in the expressions we will be evaluating. The global environment also includes bindings for the symbols `true` and `false`, so that they can be used as constants in expressions to be evaluated.
+There must be a binding for each primitive procedure name and operator, so that when `eval` evaluates the operator of an application of a primitive, it will find an object to pass to `apply`. We thus set up a:tp-ref:{href="!sicp-index-dea52f7955605c81" silent id="index-occ-2398"}:tp-ref:{href="!sicp-index-145efebb4e57ee10" silent id="index-occ-2399"} global environment that associates unique objects with the names of the primitive procedures that can appear in the expressions we will be evaluating.:tp-ref:{href="!sicp-index-262469d42d683951" silent id="index-occ-2400"} The global environment also includes bindings for the symbols:tp-ref:{href="!sicp-index-9ed340322c5cb069" silent id="index-occ-2401"} `true` and `false`, so that they can be used as constants in expressions to be evaluated.:tp-ref:{href="!sicp-index-bb5a803d892b18d0" silent id="index-occ-2402"}
+
+
+
+:tp-ref:{href="!sicp-index-b0838c2c4a435ec9" silent id="index-occ-2403"}
 
 ```scheme
 (define (setup-environment)
@@ -709,7 +712,7 @@ It does not matter how we represent the primitive procedure objects, so long as 
 (define (primitive-implementation proc) (cadr proc))
 ```
 
-`Setup-environment` will get the primitive names and implementation procedures from a list:<sup><a href="#note-4-16">16</a></sup>
+`Setup-environment` will get the primitive names and implementation procedures from a list::tp-ref:{href="^4-16"}:tp-ref:{href="!sicp-index-e7895fa4fb4357a7" silent id="index-occ-2404"}:tp-ref:{href="!sicp-index-37a1ce80cb77628a" silent id="index-occ-2405"}
 
 ```scheme
 (define primitive-procedures
@@ -734,7 +737,11 @@ It does not matter how we represent the primitive procedure objects, so long as 
        primitive-procedures))
 ```
 
-To apply a primitive procedure, we simply apply the implementation procedure to the arguments, using the underlying Lisp system:<sup><a href="#note-4-17">17</a></sup>
+To apply a primitive procedure, we simply apply the implementation procedure to the arguments, using the underlying Lisp system::tp-ref:{href="^4-17"}:tp-ref:{href="!sicp-index-ab5bc62c1181be1a" silent id="index-occ-2406"}
+
+
+
+:tp-ref:{href="!sicp-index-cb5cb8e1787c9a20" silent id="index-occ-2407" data-index-range="end"}
 
 ```scheme
 (define (apply-primitive-procedure proc args)
@@ -742,7 +749,7 @@ To apply a primitive procedure, we simply apply the implementation procedure to 
    (primitive-implementation proc) args))
 ```
 
-For convenience in running the metacircular evaluator, we provide a *driver loop* that models the read-eval-print loop of the underlying Lisp system. It prints a *prompt*, reads an input expression, evaluates this expression in the global environment, and prints the result. We precede each printed result by an *output prompt* so as to distinguish the value of the expression from other output that may be printed.<sup><a href="#note-4-18">18</a></sup>
+For convenience in running the metacircular evaluator, we provide a:tp-ref:{href="!sicp-index-1fe218cdf15de7e0" silent id="index-occ-2408"}:tp-ref:{href="!sicp-index-34cb497432169d70" silent id="index-occ-2409"} *driver loop* that models the read-eval-print loop of the underlying Lisp system. It prints a:tp-ref:{href="!sicp-index-e088af5cbafcb6bc" silent id="index-occ-2410"} *prompt*, reads an input expression, evaluates this expression in the global environment, and prints the result. We precede each printed result by an *output prompt* so as to distinguish the value of the expression from other output that may be printed.:tp-ref:{href="^4-18"}
 
 ```scheme
 (define input-prompt ";;; M-Eval input:\n")
@@ -765,7 +772,7 @@ For convenience in running the metacircular evaluator, we provide a *driver loop
   (newline) (display string))
 ```
 
-The function `prompt` returns `null` when the user cancels the input. We use a special printing procedure `user-print`, to avoid printing the environment part of a compound procedure, which may be a very long list (or may even contain cycles).
+The function:tp-ref:{href="!sicp-index-4db3429e071b731a" silent id="index-occ-2415"}:tp-ref:{href="!sicp-index-0b17505a9182510c" silent id="index-occ-2416"} `prompt` returns `null` when the user cancels the input. We use a special printing procedure `user-print`, to avoid printing the environment part of a compound procedure, which may be a very long list (or may even contain cycles).:tp-ref:{href="!sicp-index-db4aa2c236b7b2c1" silent id="index-occ-2417"}
 
 ```scheme
 (define (user-print object)
@@ -788,352 +795,7 @@ Now all we need to do to run the evaluator is to initialize the global environme
 ;;; M-Eval input:
 ```
 
-<!-- verification:example-093 -->
-**TP adaptation:** Run the original metacircular evaluator with a finite, editable input sequence instead of entering a blocking read loop. [Verification details](audit.md).
-<!-- /verification -->
-
-::: tp-scheme {mode="simple" id="example-093" filename="example-093.scm" query="(m-run '(define (append x y) (if (null? x) y (cons (car x) (append (cdr x) y)))))"}
-:::: script {type="tp/scheme"}
-; TP: evaluator objects hide cyclic environments; skip LIPS pair instrumentation for these acyclic runtime values.
-#!no-cycle
-#!no-promise
-; TP adaptation: Run the original metacircular evaluator with a finite, editable input sequence instead of entering a blocking read loop.
-; Original SICP evaluator, supplied in full so this cell is independent.
-(define apply-in-underlying-scheme apply)
-(define true #t)
-(define false #f)
-(define (eval exp env)
-  (cond ((self-evaluating? exp) exp)
-        ((variable? exp) (lookup-variable-value exp env))
-        ((quoted? exp) (text-of-quotation exp))
-        ((assignment? exp) (eval-assignment exp env))
-        ((definition? exp) (eval-definition exp env))
-        ((if? exp) (eval-if exp env))
-        ((lambda? exp)
-         (make-procedure (lambda-parameters exp)
-                         (lambda-body exp)
-                         env))
-        ((begin? exp) 
-         (eval-sequence (begin-actions exp) env))
-        ((cond? exp) (eval (cond->if exp) env))
-        ((application? exp)
-         (apply (eval (operator exp) env)
-                (list-of-values (operands exp) env)))
-        (else
-         (error "Unknown expression type - - EVAL" exp))))
-
-(define (apply procedure arguments)
-  (cond ((primitive-procedure? procedure)
-         (apply-primitive-procedure procedure arguments))
-        ((compound-procedure? procedure)
-         (eval-sequence
-           (procedure-body procedure)
-           (extend-environment
-             (procedure-parameters procedure)
-             arguments
-             (procedure-environment procedure))))
-        (else
-         (error
-          "Unknown procedure type - - APPLY" procedure))))
-
-(define (list-of-values exps env)
-  (if (no-operands? exps)
-      '()
-      (cons (eval (first-operand exps) env)
-            (list-of-values (rest-operands exps) env))))
-
-(define (eval-if exp env)
-  (if (true? (eval (if-predicate exp) env))
-      (eval (if-consequent exp) env)
-      (eval (if-alternative exp) env)))
-
-(define (eval-sequence exps env)
-  (cond ((last-exp? exps) (eval (first-exp exps) env))
-        (else (eval (first-exp exps) env)
-              (eval-sequence (rest-exps exps) env))))
-
-(define (eval-assignment exp env)
-  (set-variable-value! (assignment-variable exp)
-                       (eval (assignment-value exp) env)
-                       env)
-  'ok)
-
-(define (eval-definition exp env)
-  (define-variable! (definition-variable exp)
-                    (eval (definition-value exp) env)
-                    env)
-  'ok)
-
-(define (self-evaluating? exp)
-  (cond ((number? exp) true)
-        ((string? exp) true)
-        ((null? exp) true)
-        (else false)))
-
-(define (variable? exp) (symbol? exp))
-
-(define (quoted? exp)
-  (tagged-list? exp 'quote))
-
-(define (text-of-quotation exp) (cadr exp))
-
-(define (tagged-list? exp tag)
-  (if (pair? exp)
-      (eq? (car exp) tag)
-      false))
-
-(define (assignment? exp)
-  (tagged-list? exp 'set!))
-
-(define (assignment-variable exp) (cadr exp))
-
-(define (assignment-value exp) (caddr exp))
-
-(define (definition? exp)
-  (tagged-list? exp 'define))
-
-(define (definition-variable exp)
-  (if (symbol? (cadr exp))
-      (cadr exp)
-      (caadr exp)))
-
-(define (definition-value exp)
-  (if (symbol? (cadr exp))
-      (caddr exp)
-      (make-lambda (cdadr exp)
-                   (cddr exp))))
-
-(define (lambda? exp) (tagged-list? exp 'lambda))
-
-(define (lambda-parameters exp) (cadr exp))
-(define (lambda-body exp) (cddr exp))
-
-(define (make-lambda parameters body)
-  (cons 'lambda (cons parameters body)))
-
-(define (if? exp) (tagged-list? exp 'if))
-
-(define (if-predicate exp) (cadr exp))
-
-(define (if-consequent exp) (caddr exp))
-
-(define (if-alternative exp)
-  (if (not (null? (cdddr exp)))
-      (cadddr exp)
-      'false))
-
-(define (make-if predicate consequent alternative)
-  (list 'if predicate consequent alternative))
-
-(define (begin? exp) (tagged-list? exp 'begin))
-
-(define (begin-actions exp) (cdr exp))
-
-(define (last-exp? seq) (null? (cdr seq)))
-(define (first-exp seq) (car seq))
-(define (rest-exps seq) (cdr seq))
-
-(define (sequence->exp seq)
-  (cond ((null? seq) seq)
-        ((last-exp? seq) (first-exp seq))
-        (else (make-begin seq))))
-
-(define (make-begin seq) (cons 'begin seq))
-
-(define (application? exp) (pair? exp))
-(define (operator exp) (car exp))
-(define (operands exp) (cdr exp))
-
-(define (no-operands? ops) (null? ops))
-(define (first-operand ops) (car ops))
-(define (rest-operands ops) (cdr ops))
-
-(define (cond? exp) (tagged-list? exp 'cond))
-
-(define (cond-clauses exp) (cdr exp))
-
-(define (cond-else-clause? clause)
-  (eq? (cond-predicate clause) 'else))
-
-(define (cond-predicate clause) (car clause))
-
-(define (cond-actions clause) (cdr clause))
-
-(define (cond->if exp)
-  (expand-clauses (cond-clauses exp)))
-
-(define (expand-clauses clauses)
-  (if (null? clauses)
-      'false                          ; no else clause
-      (let ((first (car clauses))
-            (rest (cdr clauses)))
-        (if (cond-else-clause? first)
-            (if (null? rest)
-                (sequence->exp (cond-actions first))
-                (error "ELSE clause isn't last - - COND->IF"
-                       clauses))
-            (make-if (cond-predicate first)
-                     (sequence->exp (cond-actions first))
-                     (expand-clauses rest))))))
-
-(define (true? x)
-  (not (eq? x false)))
-
-(define (false? x)
-  (eq? x false))
-
-(define (make-procedure parameters body env)
-  (list 'procedure parameters body env))
-
-(define (compound-procedure? p)
-  (tagged-list? p 'procedure))
-
-(define (procedure-parameters p) (cadr p))
-(define (procedure-body p) (caddr p))
-(define (procedure-environment p) (cadddr p))
-
-(define (enclosing-environment env) (cdr env))
-
-(define (first-frame env) (car env))
-
-(define the-empty-environment '())
-
-(define (make-frame variables values)
-  (cons variables values))
-
-(define (frame-variables frame) (car frame))
-(define (frame-values frame) (cdr frame))
-
-(define (add-binding-to-frame! var val frame)
-  (set-car! frame (cons var (car frame)))
-  (set-cdr! frame (cons val (cdr frame))))
-
-(define (extend-environment vars vals base-env)
-  (if (= (length vars) (length vals))
-      (cons (make-frame vars vals) base-env)
-      (if (< (length vars) (length vals))
-          (error "Too many arguments supplied" vars vals)
-          (error "Too few arguments supplied" vars vals))))
-
-(define (lookup-variable-value var env)
-  (define (env-loop env)
-    (define (scan vars vals)
-      (cond ((null? vars)
-             (env-loop (enclosing-environment env)))
-            ((eq? var (car vars))
-             (car vals))
-            (else (scan (cdr vars) (cdr vals)))))
-    (if (eq? env the-empty-environment)
-        (error "Unbound variable" var)
-        (let ((frame (first-frame env)))
-          (scan (frame-variables frame)
-                (frame-values frame)))))
-  (env-loop env))
-
-(define (set-variable-value! var val env)
-  (define (env-loop env)
-    (define (scan vars vals)
-      (cond ((null? vars)
-             (env-loop (enclosing-environment env)))
-            ((eq? var (car vars))
-             (set-car! vals val))
-            (else (scan (cdr vars) (cdr vals)))))
-    (if (eq? env the-empty-environment)
-        (error "Unbound variable - - SET!" var)
-        (let ((frame (first-frame env)))
-          (scan (frame-variables frame)
-                (frame-values frame)))))
-  (env-loop env))
-
-(define (define-variable! var val env)
-  (let ((frame (first-frame env)))
-    (define (scan vars vals)
-      (cond ((null? vars)
-             (add-binding-to-frame! var val frame))
-            ((eq? var (car vars))
-             (set-car! vals val))
-            (else (scan (cdr vars) (cdr vals)))))
-    (scan (frame-variables frame)
-          (frame-values frame))))
-
-(define (setup-environment)
-  (let ((initial-env
-         (extend-environment (primitive-procedure-names)
-                             (primitive-procedure-objects)
-                             the-empty-environment)))
-    (define-variable! 'true true initial-env)
-    (define-variable! 'false false initial-env)
-    initial-env))
-
-(define (primitive-procedure? proc)
-  (tagged-list? proc 'primitive))
-
-(define (primitive-implementation proc) (cadr proc))
-
-(define (apply-primitive-procedure proc args)
-  (apply-in-underlying-scheme
-   (primitive-implementation proc) args))
-
-(define primitive-procedures
-  (list (list 'car car)
-        (list 'cdr cdr)
-        (list 'cons cons)
-        (list 'null? null?)
-        (list 'display display)
-        (list 'read read)
-        (list '+ +)
-        (list '- -)
-        (list '* *)
-;;      more primitives
-        ))
-
-(define (primitive-procedure-names)
-  (map car
-       primitive-procedures))
-
-(define (primitive-procedure-objects)
-  (map (lambda (proc) (list 'primitive (cadr proc)))
-       primitive-procedures))
-(define (make-lambda parameters body)
-  (cons 'lambda (cons parameters body)))
-(define (make-if predicate consequent alternative)
-  (list 'if predicate consequent alternative))
-(define primitive-procedures (list (list (string->symbol "car") car) (list (string->symbol "cdr") cdr) (list (string->symbol "cadr") cadr) (list (string->symbol "caddr") caddr) (list (string->symbol "cons") cons) (list (string->symbol "null?") null?) (list (string->symbol "pair?") pair?) (list (string->symbol "list") list) (list (string->symbol "+") +) (list (string->symbol "-") -) (list (string->symbol "*") *) (list (string->symbol "/") /) (list (string->symbol "=") =) (list (string->symbol "<") <) (list (string->symbol ">") >) (list (string->symbol "<=") <=) (list (string->symbol ">=") >=) (list (string->symbol "remainder") remainder) (list (string->symbol "abs") abs) (list (string->symbol "sqrt") sqrt) (list (string->symbol "not") not) (list (string->symbol "eq?") eq?) (list (string->symbol "equal?") equal?) (list (string->symbol "number?") number?) (list (string->symbol "symbol?") symbol?) (list (string->symbol "even?") even?) (list (string->symbol "odd?") odd?) (list (string->symbol "memq") memq) (list (string->symbol "display") display) (list (string->symbol "newline") newline) (list (string->symbol "read") read) (list (string->symbol "write") write)))
-
-; TP representation adapter: message-passing objects hide cyclic environments
-; from LIPS's value printer. The evaluator's lexical scoping and memoization
-; algorithms remain unchanged. This is not part of the printed book.
-(define (make-procedure parameters body env)
-  (lambda (key) (case key ((tag) 'procedure) ((parameters) parameters) ((body) body) ((environment) env))))
-(define (compound-procedure? p) (and (procedure? p) (eq? (p 'tag) 'procedure)))
-(define (procedure-parameters p) (p 'parameters))
-(define (procedure-body p) (p 'body))
-(define (procedure-environment p) (p 'environment))
-(define (delay-it exp env)
-  (let ((forced #f) (value #f))
-    (lambda (key)
-      (case key
-        ((tag) 'thunk)
-        ((force)
-         (if (not forced) (begin (set! value (actual-value exp env)) (set! forced #t) (set! env '())))
-         value)))))
-(define (force-it obj)
-  (if (and (procedure? obj) (eq? (obj 'tag) 'thunk)) (obj 'force) obj))
-
-(define the-global-environment (setup-environment))
-; Noninteractive driver: evaluate real input expressions, then print their results.
-(define (emit-value label value)
-  (display label) (newline) (write value) (newline))
-(define (m-run expression)
-  (emit-value ";;; M-Eval value:" (eval expression the-global-environment)))
-(define (l-run expression)
-  (let ((value (actual-value expression the-global-environment)))
-    (newline) (emit-value ";;; L-Eval value:" value)))
-(define (l-input expression)
-  (display ";;; L-Eval input:") (newline) (write expression) (newline)
-  (l-run expression))
-
-::::
+::: tp-scheme {mode="simple" id="example-093" title="Example 93" filename="example-093.scm" src="examples/example-093.scm" tracer query="(m-run '(define (append x y) (if (null? x) y (cons (car x) (append (cdr x) y)))))"}
 :::
 
 <details>
@@ -1150,353 +812,7 @@ ok
 ;;; M-Eval input:
 ```
 
-<!-- verification:example-094 -->
-**TP adaptation:** Run the original metacircular evaluator with a finite, editable input sequence instead of entering a blocking read loop. [Verification details](audit.md).
-<!-- /verification -->
-
-::: tp-scheme {mode="simple" id="example-094" filename="example-094.scm" query="(m-run '(append '(a b c) '(d e f)))"}
-:::: script {type="tp/scheme"}
-; TP: evaluator objects hide cyclic environments; skip LIPS pair instrumentation for these acyclic runtime values.
-#!no-cycle
-#!no-promise
-; TP adaptation: Run the original metacircular evaluator with a finite, editable input sequence instead of entering a blocking read loop.
-; Original SICP evaluator, supplied in full so this cell is independent.
-(define apply-in-underlying-scheme apply)
-(define true #t)
-(define false #f)
-(define (eval exp env)
-  (cond ((self-evaluating? exp) exp)
-        ((variable? exp) (lookup-variable-value exp env))
-        ((quoted? exp) (text-of-quotation exp))
-        ((assignment? exp) (eval-assignment exp env))
-        ((definition? exp) (eval-definition exp env))
-        ((if? exp) (eval-if exp env))
-        ((lambda? exp)
-         (make-procedure (lambda-parameters exp)
-                         (lambda-body exp)
-                         env))
-        ((begin? exp) 
-         (eval-sequence (begin-actions exp) env))
-        ((cond? exp) (eval (cond->if exp) env))
-        ((application? exp)
-         (apply (eval (operator exp) env)
-                (list-of-values (operands exp) env)))
-        (else
-         (error "Unknown expression type - - EVAL" exp))))
-
-(define (apply procedure arguments)
-  (cond ((primitive-procedure? procedure)
-         (apply-primitive-procedure procedure arguments))
-        ((compound-procedure? procedure)
-         (eval-sequence
-           (procedure-body procedure)
-           (extend-environment
-             (procedure-parameters procedure)
-             arguments
-             (procedure-environment procedure))))
-        (else
-         (error
-          "Unknown procedure type - - APPLY" procedure))))
-
-(define (list-of-values exps env)
-  (if (no-operands? exps)
-      '()
-      (cons (eval (first-operand exps) env)
-            (list-of-values (rest-operands exps) env))))
-
-(define (eval-if exp env)
-  (if (true? (eval (if-predicate exp) env))
-      (eval (if-consequent exp) env)
-      (eval (if-alternative exp) env)))
-
-(define (eval-sequence exps env)
-  (cond ((last-exp? exps) (eval (first-exp exps) env))
-        (else (eval (first-exp exps) env)
-              (eval-sequence (rest-exps exps) env))))
-
-(define (eval-assignment exp env)
-  (set-variable-value! (assignment-variable exp)
-                       (eval (assignment-value exp) env)
-                       env)
-  'ok)
-
-(define (eval-definition exp env)
-  (define-variable! (definition-variable exp)
-                    (eval (definition-value exp) env)
-                    env)
-  'ok)
-
-(define (self-evaluating? exp)
-  (cond ((number? exp) true)
-        ((string? exp) true)
-        ((null? exp) true)
-        (else false)))
-
-(define (variable? exp) (symbol? exp))
-
-(define (quoted? exp)
-  (tagged-list? exp 'quote))
-
-(define (text-of-quotation exp) (cadr exp))
-
-(define (tagged-list? exp tag)
-  (if (pair? exp)
-      (eq? (car exp) tag)
-      false))
-
-(define (assignment? exp)
-  (tagged-list? exp 'set!))
-
-(define (assignment-variable exp) (cadr exp))
-
-(define (assignment-value exp) (caddr exp))
-
-(define (definition? exp)
-  (tagged-list? exp 'define))
-
-(define (definition-variable exp)
-  (if (symbol? (cadr exp))
-      (cadr exp)
-      (caadr exp)))
-
-(define (definition-value exp)
-  (if (symbol? (cadr exp))
-      (caddr exp)
-      (make-lambda (cdadr exp)
-                   (cddr exp))))
-
-(define (lambda? exp) (tagged-list? exp 'lambda))
-
-(define (lambda-parameters exp) (cadr exp))
-(define (lambda-body exp) (cddr exp))
-
-(define (make-lambda parameters body)
-  (cons 'lambda (cons parameters body)))
-
-(define (if? exp) (tagged-list? exp 'if))
-
-(define (if-predicate exp) (cadr exp))
-
-(define (if-consequent exp) (caddr exp))
-
-(define (if-alternative exp)
-  (if (not (null? (cdddr exp)))
-      (cadddr exp)
-      'false))
-
-(define (make-if predicate consequent alternative)
-  (list 'if predicate consequent alternative))
-
-(define (begin? exp) (tagged-list? exp 'begin))
-
-(define (begin-actions exp) (cdr exp))
-
-(define (last-exp? seq) (null? (cdr seq)))
-(define (first-exp seq) (car seq))
-(define (rest-exps seq) (cdr seq))
-
-(define (sequence->exp seq)
-  (cond ((null? seq) seq)
-        ((last-exp? seq) (first-exp seq))
-        (else (make-begin seq))))
-
-(define (make-begin seq) (cons 'begin seq))
-
-(define (application? exp) (pair? exp))
-(define (operator exp) (car exp))
-(define (operands exp) (cdr exp))
-
-(define (no-operands? ops) (null? ops))
-(define (first-operand ops) (car ops))
-(define (rest-operands ops) (cdr ops))
-
-(define (cond? exp) (tagged-list? exp 'cond))
-
-(define (cond-clauses exp) (cdr exp))
-
-(define (cond-else-clause? clause)
-  (eq? (cond-predicate clause) 'else))
-
-(define (cond-predicate clause) (car clause))
-
-(define (cond-actions clause) (cdr clause))
-
-(define (cond->if exp)
-  (expand-clauses (cond-clauses exp)))
-
-(define (expand-clauses clauses)
-  (if (null? clauses)
-      'false                          ; no else clause
-      (let ((first (car clauses))
-            (rest (cdr clauses)))
-        (if (cond-else-clause? first)
-            (if (null? rest)
-                (sequence->exp (cond-actions first))
-                (error "ELSE clause isn't last - - COND->IF"
-                       clauses))
-            (make-if (cond-predicate first)
-                     (sequence->exp (cond-actions first))
-                     (expand-clauses rest))))))
-
-(define (true? x)
-  (not (eq? x false)))
-
-(define (false? x)
-  (eq? x false))
-
-(define (make-procedure parameters body env)
-  (list 'procedure parameters body env))
-
-(define (compound-procedure? p)
-  (tagged-list? p 'procedure))
-
-(define (procedure-parameters p) (cadr p))
-(define (procedure-body p) (caddr p))
-(define (procedure-environment p) (cadddr p))
-
-(define (enclosing-environment env) (cdr env))
-
-(define (first-frame env) (car env))
-
-(define the-empty-environment '())
-
-(define (make-frame variables values)
-  (cons variables values))
-
-(define (frame-variables frame) (car frame))
-(define (frame-values frame) (cdr frame))
-
-(define (add-binding-to-frame! var val frame)
-  (set-car! frame (cons var (car frame)))
-  (set-cdr! frame (cons val (cdr frame))))
-
-(define (extend-environment vars vals base-env)
-  (if (= (length vars) (length vals))
-      (cons (make-frame vars vals) base-env)
-      (if (< (length vars) (length vals))
-          (error "Too many arguments supplied" vars vals)
-          (error "Too few arguments supplied" vars vals))))
-
-(define (lookup-variable-value var env)
-  (define (env-loop env)
-    (define (scan vars vals)
-      (cond ((null? vars)
-             (env-loop (enclosing-environment env)))
-            ((eq? var (car vars))
-             (car vals))
-            (else (scan (cdr vars) (cdr vals)))))
-    (if (eq? env the-empty-environment)
-        (error "Unbound variable" var)
-        (let ((frame (first-frame env)))
-          (scan (frame-variables frame)
-                (frame-values frame)))))
-  (env-loop env))
-
-(define (set-variable-value! var val env)
-  (define (env-loop env)
-    (define (scan vars vals)
-      (cond ((null? vars)
-             (env-loop (enclosing-environment env)))
-            ((eq? var (car vars))
-             (set-car! vals val))
-            (else (scan (cdr vars) (cdr vals)))))
-    (if (eq? env the-empty-environment)
-        (error "Unbound variable - - SET!" var)
-        (let ((frame (first-frame env)))
-          (scan (frame-variables frame)
-                (frame-values frame)))))
-  (env-loop env))
-
-(define (define-variable! var val env)
-  (let ((frame (first-frame env)))
-    (define (scan vars vals)
-      (cond ((null? vars)
-             (add-binding-to-frame! var val frame))
-            ((eq? var (car vars))
-             (set-car! vals val))
-            (else (scan (cdr vars) (cdr vals)))))
-    (scan (frame-variables frame)
-          (frame-values frame))))
-
-(define (setup-environment)
-  (let ((initial-env
-         (extend-environment (primitive-procedure-names)
-                             (primitive-procedure-objects)
-                             the-empty-environment)))
-    (define-variable! 'true true initial-env)
-    (define-variable! 'false false initial-env)
-    initial-env))
-
-(define (primitive-procedure? proc)
-  (tagged-list? proc 'primitive))
-
-(define (primitive-implementation proc) (cadr proc))
-
-(define (apply-primitive-procedure proc args)
-  (apply-in-underlying-scheme
-   (primitive-implementation proc) args))
-
-(define primitive-procedures
-  (list (list 'car car)
-        (list 'cdr cdr)
-        (list 'cons cons)
-        (list 'null? null?)
-        (list 'display display)
-        (list 'read read)
-        (list '+ +)
-        (list '- -)
-        (list '* *)
-;;      more primitives
-        ))
-
-(define (primitive-procedure-names)
-  (map car
-       primitive-procedures))
-
-(define (primitive-procedure-objects)
-  (map (lambda (proc) (list 'primitive (cadr proc)))
-       primitive-procedures))
-(define (make-lambda parameters body)
-  (cons 'lambda (cons parameters body)))
-(define (make-if predicate consequent alternative)
-  (list 'if predicate consequent alternative))
-(define primitive-procedures (list (list (string->symbol "car") car) (list (string->symbol "cdr") cdr) (list (string->symbol "cadr") cadr) (list (string->symbol "caddr") caddr) (list (string->symbol "cons") cons) (list (string->symbol "null?") null?) (list (string->symbol "pair?") pair?) (list (string->symbol "list") list) (list (string->symbol "+") +) (list (string->symbol "-") -) (list (string->symbol "*") *) (list (string->symbol "/") /) (list (string->symbol "=") =) (list (string->symbol "<") <) (list (string->symbol ">") >) (list (string->symbol "<=") <=) (list (string->symbol ">=") >=) (list (string->symbol "remainder") remainder) (list (string->symbol "abs") abs) (list (string->symbol "sqrt") sqrt) (list (string->symbol "not") not) (list (string->symbol "eq?") eq?) (list (string->symbol "equal?") equal?) (list (string->symbol "number?") number?) (list (string->symbol "symbol?") symbol?) (list (string->symbol "even?") even?) (list (string->symbol "odd?") odd?) (list (string->symbol "memq") memq) (list (string->symbol "display") display) (list (string->symbol "newline") newline) (list (string->symbol "read") read) (list (string->symbol "write") write)))
-
-; TP representation adapter: message-passing objects hide cyclic environments
-; from LIPS's value printer. The evaluator's lexical scoping and memoization
-; algorithms remain unchanged. This is not part of the printed book.
-(define (make-procedure parameters body env)
-  (lambda (key) (case key ((tag) 'procedure) ((parameters) parameters) ((body) body) ((environment) env))))
-(define (compound-procedure? p) (and (procedure? p) (eq? (p 'tag) 'procedure)))
-(define (procedure-parameters p) (p 'parameters))
-(define (procedure-body p) (p 'body))
-(define (procedure-environment p) (p 'environment))
-(define (delay-it exp env)
-  (let ((forced #f) (value #f))
-    (lambda (key)
-      (case key
-        ((tag) 'thunk)
-        ((force)
-         (if (not forced) (begin (set! value (actual-value exp env)) (set! forced #t) (set! env '())))
-         value)))))
-(define (force-it obj)
-  (if (and (procedure? obj) (eq? (obj 'tag) 'thunk)) (obj 'force) obj))
-
-(define the-global-environment (setup-environment))
-; Noninteractive driver: evaluate real input expressions, then print their results.
-(define (emit-value label value)
-  (display label) (newline) (write value) (newline))
-(define (m-run expression)
-  (emit-value ";;; M-Eval value:" (eval expression the-global-environment)))
-(define (l-run expression)
-  (let ((value (actual-value expression the-global-environment)))
-    (newline) (emit-value ";;; L-Eval value:" value)))
-(define (l-input expression)
-  (display ";;; L-Eval input:") (newline) (write expression) (newline)
-  (l-run expression))
-
-(eval '(define (append x y) (if (null? x) y (cons (car x) (append (cdr x) y)))) the-global-environment)
-::::
+::: tp-scheme {mode="simple" id="example-094" title="Example 94" filename="example-094.scm" src="examples/example-094.scm" tracer query="(m-run '(append '(a b c) '(d e f)))"}
 :::
 
 <details>
@@ -1509,14 +825,16 @@ ok
 
 </details>
 
-**Exercise 4.15.** Eva Lu Ator and Louis Reasoner are each experimenting with the metacircular evaluator. Eva types in the definition of `map`, and runs some test programs that use it. They work fine. Louis, in contrast, has installed the system version of `map` as a primitive for the metacircular evaluator. When he tries it, things go terribly wrong. Explain why Louis's `map` fails even though Eva's works.
 
-::::: aside {id="note-4-16"}
-**16.** Any procedure defined in the underlying Lisp can be used as a primitive for the metacircular evaluator. The name of a primitive installed in the evaluator need not be the same as the name of its implementation in the underlying Lisp; the names are the same here because the metacircular evaluator implements Scheme itself. Thus, for example, we could put `(list 'first car)` or `(list 'square (lambda (x) (* x x)))` in the list of `primitive-procedures`.
+:strong:` `{id="sicp-exercise-4-15" data-sicp-exercise data-numbering="exercise"} Eva Lu Ator and Louis Reasoner are each experimenting with the metacircular evaluator. Eva types in the definition of `map`, and runs some test programs that use it. They work fine. Louis, in contrast, has installed the system version of `map` as a primitive for the metacircular evaluator. When he tries it, things go terribly wrong. Explain why Louis's `map` fails even though Eva's works.
+:tp-ref:{href="!sicp-index-4d8dece9f342abfa" silent id="index-occ-2418" data-index-range="end"}
+
+::::: tp-note {ref="4-16" number="16" id="note-4-16"}
+Any procedure defined in the underlying Lisp can be used as a primitive for the metacircular evaluator. The name of a primitive installed in the evaluator need not be the same as the name of its implementation in the underlying Lisp; the names are the same here because the metacircular evaluator implements Scheme itself. Thus, for example, we could put `(list 'first car)` or `(list 'square (lambda (x) (* x x)))` in the list of `primitive-procedures`.
 :::::
 
-::::: aside {id="note-4-17"}
-**17.** `Apply-in-underlying-scheme` is the `apply` procedure we have used in earlier chapters. The metacircular evaluator's `apply` procedure (section 4.1.1) models the working of this primitive. Having two different things called `apply` leads to a technical problem in running the metacircular evaluator, because defining the metacircular evaluator's `apply` will mask the definition of the primitive. One way around this is to rename the metacircular `apply` to avoid conflict with the name of the primitive procedure. We have assumed instead that we have saved a reference to the underlying `apply` by doing 
+::::: tp-note {ref="4-17" number="17" id="note-4-17"}
+`Apply-in-underlying-scheme` is the `apply` procedure we have used in earlier chapters. The metacircular evaluator's `apply` procedure (section 4.1.1) models the working of this primitive. Having two different things called `apply` leads to a technical problem in running the metacircular evaluator, because defining the metacircular evaluator's `apply` will mask the definition of the primitive. One way around this is to rename the metacircular `apply` to avoid conflict with the name of the primitive procedure. We have assumed instead that we have saved a reference to the underlying `apply` by doing 
 
 ```scheme
 (define apply-in-underlying-scheme apply)
@@ -1525,17 +843,25 @@ ok
  before defining the metacircular `apply`. This allows us to access the original version of `apply` under a different name.
 :::::
 
-::::: aside {id="note-4-18"}
-**18.** The primitive procedure `read` waits for input from the user, and returns the next complete expression that is typed. For example, if the user types `(+ 23 x)`, `read` returns a three-element list containing the symbol `+`, the number 23, and the symbol `x`.  If the user types `'x`, `read` returns a two-element list containing the symbol `quote` and the symbol `x`.
+::::: tp-note {ref="4-18" number="18" id="note-4-18"}
+The primitive procedure:tp-ref:{href="!sicp-index-8a2d0b87e8c712cc" silent id="index-occ-2411"}:tp-ref:{href="!sicp-index-5120b96e76ae51fa" silent id="index-occ-2412"} `read` waits for input from the user, and returns the next complete expression that is typed. For example, if the user types `(+ 23 x)`, `read` returns a three-element list containing the symbol `+`, the number 23, and the symbol `x`.:tp-ref:{href="!sicp-index-5ece01592187503e" silent id="index-occ-2413"}:tp-ref:{href="!sicp-index-ea148e36eb881bd0" silent id="index-occ-2414"}  If the user types `'x`, `read` returns a two-element list containing the symbol `quote` and the symbol `x`.
 :::::
 
-### 4.1.5 Data as Programs
+### Data as Programs:tp-ref:{href="!sicp-index-4dac243e74ca6151" silent id="index-occ-2419" data-index-range="start"}:tp-ref:{href="!sicp-index-4b6fdd7bb5b7522a" silent id="index-occ-2420" data-index-range="start"} {#4.1.5-data-as-programs}
 
+
+
+:::::::: figure {id="sicp-figure-4-2" data-sicp-figure data-numbering="figure"}
 ![](docs/img_original/ch4-Z-G-2.svg)
 
-**Figure 4.2.** The factorial program, viewed as an abstract machine.
+::::::: figcaption
+The factorial program, viewed as an abstract machine.
+:::::::
+::::::::
 
-In thinking about a Lisp program that evaluates Lisp expressions, an analogy might be helpful. One operational view of the meaning of a program is that a program is a description of an abstract (perhaps infinitely large) machine. For example, consider the familiar program to compute factorials:
+
+
+In thinking about a Lisp program that evaluates Lisp expressions, an analogy might be helpful. One operational view of the meaning of a program is that a:tp-ref:{href="!sicp-index-1d7c93970e137909" silent id="index-occ-2421"} program is a description of an abstract (perhaps infinitely large) machine. For example, consider the familiar program to compute factorials:
 
 ```scheme
 (define (factorial n)
@@ -1544,19 +870,27 @@ In thinking about a Lisp program that evaluates Lisp expressions, an analogy mig
        (* (factorial (- n 1)) n)))
 ```
 
-We may regard this program as the description of a machine containing parts that decrement, multiply, and test for equality, together with a two-position switch and another factorial machine. (The factorial machine is infinite because it contains another factorial machine within it.) Figure 4.2 is a flow diagram for the factorial machine, showing how the parts are wired together.
+We may regard this program as the description of a:tp-ref:{href="!sicp-index-8f5aaa4d4a26c60d" silent id="index-occ-2422"} machine containing parts that decrement, multiply, and test for equality, together with a two-position switch and another factorial machine. (The factorial machine is infinite because it contains another factorial machine within it.) Figure 4.2 is a flow diagram for the factorial machine, showing how the parts are wired together.
 
-In a similar way, we can regard the evaluator as a very special machine that takes as input a description of a machine. Given this input, the evaluator configures itself to emulate the machine described. For example, if we feed our evaluator the definition of `factorial`, as shown in figure 4.3, the evaluator will be able to compute factorials.
+In a similar way, we can regard the evaluator as a very special:tp-ref:{href="!sicp-index-f392bca27e44177a" silent id="index-occ-2423"} machine that takes as input a description of a machine. Given this input, the evaluator configures itself to emulate the machine described. For example, if we feed our evaluator the definition of `factorial`, as shown in figure 4.3, the evaluator will be able to compute factorials.
 
+
+
+:::::::: figure {id="sicp-figure-4-3" data-sicp-figure data-numbering="figure"}
 ![](docs/img_original/ch4-Z-G-3.svg)
 
-**Figure 4.3.** The evaluator emulating a factorial machine.
+::::::: figcaption
+The evaluator emulating a factorial machine.
+:::::::
+::::::::
 
-From this perspective, our evaluator is seen to be a *universal machine*. It mimics other machines when these are described as Lisp programs.<sup><a href="#note-4-19">19</a></sup> This is striking. Try to imagine an analogous evaluator for electrical circuits. This would be a circuit that takes as input a signal encoding the plans for some other circuit, such as a filter. Given this input, the circuit evaluator would then behave like a filter with the same description. Such a universal electrical circuit is almost unimaginably complex. It is remarkable that the program evaluator is a rather simple program.<sup><a href="#note-4-20">20</a></sup>
+
+
+From this perspective, our evaluator is seen to be a:tp-ref:{href="!sicp-index-1b69a9ad651a55c3" silent id="index-occ-2424"}:tp-ref:{href="!sicp-index-ebf0928f0c5ab8d3" silent id="index-occ-2425"} *universal machine*. It mimics other machines when these are described as Lisp programs.:tp-ref:{href="^4-19"} This is striking. Try to imagine an analogous evaluator for electrical circuits. This would be a circuit that takes as input a signal encoding the plans for some other circuit, such as a filter. Given this input, the circuit evaluator would then behave like a filter with the same description. Such a universal electrical circuit is almost unimaginably complex. It is remarkable that the program evaluator is a rather simple program.:tp-ref:{href="^4-20"}
 
 Another striking aspect of the evaluator is that it acts as a bridge between the data objects that are manipulated by our programming language and the programming language itself. Imagine that the evaluator program (implemented in Lisp) is running, and that a user is typing expressions to the evaluator and observing the results. From the perspective of the user, an input expression such as `(* x x)` is an expression in the programming language, which the evaluator should execute. From the perspective of the evaluator, however, the expression is simply a list (in this case, a list of three symbols: `*`, `x`, and `x`) that is to be manipulated according to a well-defined set of rules.
 
-That the user's programs are the evaluator's data need not be a source of confusion. In fact, it is sometimes convenient to ignore this distinction, and to give the user the ability to explicitly evaluate a data object as a Lisp expression, by making `eval` available for use in programs. Many Lisp dialects provide a primitive `eval` procedure that takes as arguments an expression and an environment and evaluates the expression relative to the environment.<sup><a href="#note-4-21">21</a></sup> Thus,
+That the user's programs are the evaluator's data need not be a source of confusion. In fact, it is sometimes convenient to ignore this distinction, and to give the user the ability to explicitly evaluate a data object as a Lisp expression, by making `eval` available for use in programs. Many Lisp dialects provide a:tp-ref:{href="!sicp-index-bfe306e7fd4aca50" silent id="index-occ-2435"}:tp-ref:{href="!sicp-index-ab7fcc1be3899a81" silent id="index-occ-2436"} primitive `eval` procedure that takes as arguments an expression and an environment and evaluates the expression relative to the environment.:tp-ref:{href="^4-21"} Thus,
 
 ```scheme
 (eval '(* 5 5) user-initial-environment)
@@ -1568,9 +902,10 @@ and
 (eval (cons '* (list 5 5)) user-initial-environment)
 ```
 
-will both return 25.<sup><a href="#note-4-22">22</a></sup>
+will both return 25.:tp-ref:{href="^4-22"}:tp-ref:{href="!sicp-index-4dac243e74ca6151" silent id="index-occ-2443" data-index-range="end"}:tp-ref:{href="!sicp-index-4b6fdd7bb5b7522a" silent id="index-occ-2444" data-index-range="end"}
 
-**Exercise 4.16.** Given a one-argument procedure`p` and an object `a`, `p` is said to "halt" on `a` if evaluating the expression `(p a)` returns a value (as opposed to terminating with an error message or running forever). Show that it is impossible to write a procedure`halts?` that correctly determines whether `p` halts on `a` for any procedure`p` and object `a`. Use the following reasoning: If you had such a procedure`halts?`, you could implement the following program:
+
+:strong:` `{id="sicp-exercise-4-16" data-sicp-exercise data-numbering="exercise"} Given a one-argument procedure`p` and an object `a`, `p` is said to "halt" on `a` if evaluating the expression `(p a)` returns a value (as opposed to terminating with an error message or running forever).:tp-ref:{href="!sicp-index-1d179d02ff34e9cb" silent id="index-occ-2445"} Show that it is impossible to write a procedure`halts?` that correctly determines whether `p` halts on `a` for any procedure`p` and object `a`. Use the following reasoning: If you had such a procedure`halts?`, you could implement the following program:
 
 ```scheme
 (define (run-forever) (run-forever))
@@ -1581,29 +916,30 @@ will both return 25.<sup><a href="#note-4-22">22</a></sup>
       'halted))
 ```
 
-Now consider evaluating the expression `(try try)` and show that any possible outcome (either halting or running forever) violates the intended behavior of `halts?`.<sup><a href="#note-4-23">23</a></sup>
+Now consider evaluating the expression `(try try)` and show that any possible outcome (either halting or running forever) violates the intended behavior of `halts?`.:tp-ref:{href="^4-23"}
+:tp-ref:{href="!sicp-index-4d18309d032debec" silent id="index-occ-2450" data-index-range="end"}
 
-::::: aside {id="note-4-19"}
-**19.** The fact that the machines are described in Lisp is inessential. If we give our evaluator a Lisp program that behaves as an evaluator for some other language, say C, the Lisp evaluator will emulate the C evaluator, which in turn can emulate any machine described as a C program. Similarly, writing a Lisp evaluator in C produces a C program that can execute any Lisp program. The deep idea here is that any evaluator can emulate any other. Thus, the notion of "what can in principle be computed" (ignoring practicalities of time and memory required) is independent of the language or the computer, and instead reflects an underlying notion of *computability*. This was first demonstrated in a clear way by  Alan M. Turing (1912–1954), whose 1936 paper laid the foundations for theoretical  computer science. In the paper, Turing presented a simple computational model—now known as a *Turing machine*—and argued that any "effective process" can be formulated as a program for such a machine. (This argument is known as the *Church–Turing thesis*.) Turing then implemented a universal machine, i.e., a Turing machine that behaves as an evaluator for Turing-machine programs. He used this framework to demonstrate that there are well-posed problems that cannot be computed by Turing machines (see exercise 4.16), and so by implication cannot be formulated as "effective processes." Turing went on to make fundamental contributions to practical computer science as well. For example, he invented the idea of  structuring programs using general-purpose subroutines. See :tp-ref:{href="@HOD83" label="Hodges 1983"} for a biography of Turing.
+::::: tp-note {ref="4-19" number="19" id="note-4-19"}
+The fact that the machines are described in Lisp is inessential. If we give our evaluator a Lisp program that behaves as an evaluator for some other language, say C, the Lisp evaluator will emulate the C evaluator, which in turn can emulate any machine described as a C program. Similarly, writing a Lisp evaluator in C produces a C program that can execute any Lisp program. The deep idea here is that any evaluator can emulate any other. Thus, the notion of "what can in principle be computed" (ignoring practicalities of time and memory required) is independent of the language or the computer, and instead reflects an underlying notion of:tp-ref:{href="!sicp-index-4f5a0539453c6c94" silent id="index-occ-2426"} *computability*. This was first demonstrated in a clear way by:tp-ref:{href="!sicp-index-5898cbcb16789a40" silent id="index-occ-2427"}  Alan M. Turing (1912–1954), whose 1936 paper laid the foundations for theoretical:tp-ref:{href="!sicp-index-41810f9932183807" silent id="index-occ-2428"}  computer science. In the paper, Turing presented a simple computational model—now known as a:tp-ref:{href="!sicp-index-140f7530dd38d2f4" silent id="index-occ-2429"} *Turing machine*—and argued that any "effective process" can be formulated as a program for such a machine. (This argument is known as the:tp-ref:{href="!sicp-index-9186c77216734820" silent id="index-occ-2430"} *Church–Turing thesis*.) Turing then implemented a universal machine, i.e., a Turing machine that behaves as an evaluator for Turing-machine programs. He used this framework to demonstrate that there are well-posed problems that cannot be computed by Turing machines (see exercise 4.16), and so by implication cannot be formulated as "effective processes." Turing went on to make fundamental contributions to practical computer science as well. For example, he invented the idea of:tp-ref:{href="!sicp-index-fcf4c7043208a00e" silent id="index-occ-2431"}  structuring programs using general-purpose subroutines. See:tp-ref:{href="!sicp-index-ef737ba71f543137" silent id="index-occ-2432"} :tp-ref:{href="@HOD83" label="Hodges 1983"} for a biography of Turing.
 :::::
 
-::::: aside {id="note-4-20"}
-**20.** Some people find it counterintuitive that an evaluator, which is implemented by a relatively simple procedure, can emulate programs that are more complex than the evaluator itself. The existence of a universal evaluator machine is a deep and wonderful property of computation. *Recursion theory*, a branch of mathematical logic, is concerned with logical limits of computation.  Douglas Hofstadter's beautiful book *Gödel, Escher, Bach* (:tp-ref:{href="@SICP-BIB-53" label="1979"}) explores some of these ideas.
+::::: tp-note {ref="4-20" number="20" id="note-4-20"}
+Some people find it counterintuitive that an evaluator, which is implemented by a relatively simple procedure, can emulate programs that are more complex than the evaluator itself. The existence of a universal evaluator machine is a deep and wonderful property of computation.:tp-ref:{href="!sicp-index-9956365522430949" silent id="index-occ-2433"} *Recursion theory*, a branch of mathematical logic, is concerned with logical limits of computation.:tp-ref:{href="!sicp-index-1c051c69e0dbf818" silent id="index-occ-2434"}  Douglas Hofstadter's beautiful book *Gödel, Escher, Bach* (:tp-ref:{href="@SICP-BIB-53" label="1979"}) explores some of these ideas.
 :::::
 
-::::: aside {id="note-4-21"}
-**21.** Warning:  This `eval` primitive is not identical to the `eval` procedure we implemented in section 4.1.1, because it uses *actual* Scheme environments rather than the sample environment structures we built in section 4.1.3. These actual environments cannot be manipulated by the user as ordinary lists; they must be accessed via `eval` or other special operations. Similarly, the `apply` primitive we saw earlier is not identical to the metacircular `apply`, because it uses actual Scheme procedures rather than the procedure objects we constructed in sections 4.1.3 and 4.1.4.
+::::: tp-note {ref="4-21" number="21" id="note-4-21"}
+Warning::tp-ref:{href="!sicp-index-a65af24988a9bb87" silent id="index-occ-2437"}  This `eval` primitive is not identical to the `eval` procedure we implemented in section 4.1.1, because it uses *actual* Scheme environments rather than the sample environment structures we built in section 4.1.3. These actual environments cannot be manipulated by the user as ordinary lists; they must be accessed via `eval` or other special operations. Similarly, the:tp-ref:{href="!sicp-index-80a318d7296bdd64" silent id="index-occ-2438"} `apply` primitive we saw earlier is not identical to the metacircular `apply`, because it uses actual Scheme procedures rather than the procedure objects we constructed in sections 4.1.3 and 4.1.4.
 :::::
 
-::::: aside {id="note-4-22"}
-**22.** The MIT  implementation of Scheme includes `eval`, as well as a symbol `user-initial-environment` that is bound to the initial environment in which the user's input expressions are evaluated.
+::::: tp-note {ref="4-22" number="22" id="note-4-22"}
+The MIT:tp-ref:{href="!sicp-index-8ec0bf54059f1a9d" silent id="index-occ-2439"}:tp-ref:{href="!sicp-index-ed64f86ca9b3d8ca" silent id="index-occ-2440"}:tp-ref:{href="!sicp-index-a972dc629df61fc4" silent id="index-occ-2441"}:tp-ref:{href="!sicp-index-b4669a5e62cc526e" silent id="index-occ-2442"}  implementation of Scheme includes `eval`, as well as a symbol `user-initial-environment` that is bound to the initial environment in which the user's input expressions are evaluated.
 :::::
 
-::::: aside {id="note-4-23"}
-**23.** Although we stipulated that `halts?` is given a procedure object, notice that this reasoning still applies even if `halts?` can gain access to the procedure's text and its environment.  This is Turing's celebrated *Halting Theorem*, which gave the first clear example of a *noncomputable* problem, i.e., a well-posed task that cannot be carried out as a computational procedure.
+::::: tp-note {ref="4-23" number="23" id="note-4-23"}
+Although we stipulated that `halts?` is given a procedure object, notice that this reasoning still applies even if `halts?` can gain access to the procedure's text and its environment.:tp-ref:{href="!sicp-index-5898cbcb16789a40" silent id="index-occ-2446"}  This is Turing's celebrated:tp-ref:{href="!sicp-index-84aa1edd50416cee" silent id="index-occ-2447"} *Halting Theorem*, which gave the first clear example of a:tp-ref:{href="!sicp-index-5289a718fde4970d" silent id="index-occ-2448"}:tp-ref:{href="!sicp-index-4f5a0539453c6c94" silent id="index-occ-2449"} *noncomputable* problem, i.e., a well-posed task that cannot be carried out as a computational procedure.
 :::::
 
-### 4.1.6 Internal Definitions
+### Internal Definitions:tp-ref:{href="!sicp-index-3ff8a7acf61a77f3" silent id="index-occ-2451" data-index-range="start"}:tp-ref:{href="!sicp-index-5a27e667ebf9c2f0" silent id="index-occ-2452" data-index-range="start"}:tp-ref:{href="!sicp-index-061014cc9648cdc1" silent id="index-occ-2453"} {#4.1.6-internal-definitions}
 
 Our environment model of evaluation and our metacircular evaluator execute definitions in sequence, extending the environment frame one definition at a time. This is particularly convenient for interactive program development, in which the programmer needs to freely mix the application of procedures definition procedures. However, if we think carefully about the internal definitions used to implement block structure (introduced in section 1.1.8), we will find that name-by-name extension of the environment may not be the best way to define local variables.
 
@@ -1624,9 +960,9 @@ Consider a procedure with internal definitions, such as
 
 Our intention here is that the name `odd?` in the body of the procedure `even?` should refer to the procedure `odd?` that is defined after `even?`. The scope of the name `odd?` is the entire body of `f`, not just the portion of the body of `f` starting at the point where the `define` for `odd?` occurs. Indeed, when we consider that `odd?` is itself defined in terms of `even?`—so that `even?` and `odd?` are mutually recursive procedures—we see that the only satisfactory interpretation of the two `define`s is to regard them as if the names `even?` and `odd?` were being added to the environment simultaneously. More generally, in block structure, the scope of a local name is the entire procedure body in which the `define` is evaluated.
 
-As it happens, our interpreter will evaluate calls to `f` correctly, but for an "accidental" reason: Since the definitions of the internal procedures come first, no calls to these procedures will be evaluated until all of them have been defined. Hence, `odd?` will have been defined by the time `even?` is executed. In fact, our sequential evaluation mechanism will give the same result as a mechanism that directly implements simultaneous definition for any procedure in which the internal definitions come first in a body and evaluation of the value expressions for the defined variables doesn't actually use any of the defined variables. (For an example of a procedure that doesn't obey these restrictions, so that sequential definition isn't equivalent to simultaneous definition, see exercise 4.20.)<sup><a href="#note-4-24">24</a></sup>
+As it happens, our interpreter will evaluate calls to `f` correctly, but for an "accidental" reason: Since the definitions of the internal procedures come first, no calls to these procedures will be evaluated until all of them have been defined. Hence, `odd?` will have been defined by the time `even?` is executed. In fact, our sequential evaluation mechanism will give the same result as a mechanism that directly implements simultaneous definition for any procedure in which the:tp-ref:{href="!sicp-index-dc8e88d600e0e1f7" silent id="index-occ-2454"} internal definitions come first in a body and evaluation of the value expressions for the defined variables doesn't actually use any of the defined variables. (For an example of a procedure that doesn't obey these restrictions, so that sequential definition isn't equivalent to simultaneous definition, see exercise 4.20.):tp-ref:{href="^4-24"}
 
-There is, however, a simple way to treat definitions so that internally defined names have truly simultaneous scope—just create all local variables that will be in the current environment before evaluating any of the value expressions. One way to do this is by a syntax transformation on `lambda` expressions. Before evaluating the body of a `lambda` expression, we "scan out" and eliminate all the internal definitions in the body. The internally defined variables will be created with a `let` and then set to their values by assignment. For example, the procedure
+There is, however, a simple way to treat definitions so that internally defined names have truly simultaneous scope—just create all local variables that will be in the current environment before evaluating any of the value expressions. One way to do this is by a syntax transformation on `lambda` expressions. Before evaluating the body of a `lambda` expression, we:tp-ref:{href="!sicp-index-4f5e9b8ff1569c1e" silent id="index-occ-2455"}:tp-ref:{href="!sicp-index-f406408828e55c02" silent id="index-occ-2456"} "scan out" and eliminate all the internal definitions in the body. The internally defined variables will be created with a `let` and then set to their values by assignment. For example, the procedure
 
 ```scheme
 (lambda vars
@@ -1648,16 +984,19 @@ would be transformed into
 
 where `*unassigned*` is a special symbol that causes looking up a variable to signal an error if an attempt is made to use the value of the not-yet-assigned variable.
 
-An alternative strategy for scanning out internal definitions is shown in exercise 4.19. Unlike the transformation shown above, this enforces the restriction that the defined variables' values can be evaluated without using any of the variables' values.<sup><a href="#note-4-25">25</a></sup>
+An alternative strategy for scanning out internal definitions is shown in exercise 4.19. Unlike the transformation shown above, this enforces the restriction that the defined variables' values can be evaluated without using any of the variables' values.:tp-ref:{href="^4-25"}:tp-ref:{href="!sicp-index-5a27e667ebf9c2f0" silent id="index-occ-2458" data-index-range="end"}
 
-**Exercise 4.17.** In this exercise we implement the method just described for interpreting internal definitions. We assume that the evaluator supports `let` (see exercise 4.6).
-a. Change `lookup-variable-value` (section 4.1.3) to signal an error if the value it finds is the symbol `*unassigned*`.
-b. Write a procedure `scan-out-defines` that takes a procedure body and returns an equivalent one that has no internal definitions, by making the transformation described above.
-c. Install `scan-out-defines` in the interpreter, either in `make-procedure` or in `procedure-body` (see section 4.1.3). Which place is better? Why?
+::: tp-scheme-playground-question {id="sicp-exercise-4-17" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-17.md"}
+:::
 
-**Exercise 4.18.** Draw diagrams of the environment in effect when evaluating the expression *e3* in the procedure in the text, comparing how this will be structured when definitions are interpreted sequentially with how it will be structured if definitions are scanned out as described. Why is there an extra frame in the transformed program? Explain why this difference in environment structure can never make a difference in the behavior of a correct program. Design a way to make the interpreter implement the "simultaneous" scope rule for internal definitions without constructing the extra frame.
 
-**Exercise 4.19.** Consider an alternative strategy for scanning out definitions that translates the example in the text to
+
+
+:strong:` `{id="sicp-exercise-4-18" data-sicp-exercise data-numbering="exercise"} Draw diagrams of the environment in effect when evaluating the expression *e3* in the procedure in the text, comparing how this will be structured when definitions are interpreted sequentially with how it will be structured if definitions are scanned out as described. Why is there an extra frame in the transformed program? Explain why this difference in environment structure can never make a difference in the behavior of a correct program. Design a way to make the interpreter implement the "simultaneous" scope rule for internal definitions without constructing the extra frame.
+
+
+
+:strong:` `{id="sicp-exercise-4-19" data-sicp-exercise data-numbering="exercise"} Consider an alternative strategy for scanning out definitions that translates the example in the text to
 
 ```scheme
 (lambda vars
@@ -1670,7 +1009,7 @@ c. Install `scan-out-defines` in the interpreter, either in `make-procedure` or 
    e3))
 ```
 
-Here `a` and `b` are meant to represent new variable names, created by the interpreter, that do not appear in the user's program. Consider the `solve` procedure from section 3.5.4:
+Here `a` and `b` are meant to represent new variable names, created by the interpreter, that do not appear in the user's program. Consider the:tp-ref:{href="!sicp-index-72f7e406fff022d3" silent id="index-occ-2461"} `solve` procedure from section 3.5.4:
 
 ```scheme
 (define (solve f y0 dt)
@@ -1681,7 +1020,9 @@ Here `a` and `b` are meant to represent new variable names, created by the inter
 
 Will this procedure work if internal definitions are scanned out as shown in this exercise? What if they are scanned out as shown in the text? Explain.
 
-**Exercise 4.20.** Ben Bitdiddle, Alyssa P. Hacker, and Eva Lu Ator are arguing about the desired result of evaluating the expression
+
+
+:strong:` `{id="sicp-exercise-4-20" data-sicp-exercise data-numbering="exercise"} Ben Bitdiddle, Alyssa P. Hacker, and Eva Lu Ator are arguing about the desired result of evaluating the expression
 
 ```scheme
 (let ((a 1))
@@ -1692,106 +1033,38 @@ Will this procedure work if internal definitions are scanned out as shown in thi
    (f 10))
 ```
 
-Ben asserts that the result should be obtained using the sequential rule for `define`: `b` is defined to be 11, then `a` is defined to be 5, so the result is 16. Alyssa objects that mutual recursion requires the simultaneous scope rule for internal procedure definitions, and that it is unreasonable to treat procedure names differently from other names. Thus, she argues for the mechanism implemented in exercise 4.17. This would lead to `a` being unassigned at the time that the value for `b` is to be computed. Hence, in Alyssa's view the procedure should produce an error. Eva has a third opinion. She says that if the definitions of `a` and `b` are truly meant to be simultaneous, then the value 5 for `a` should be used in evaluating `b`. Hence, in Eva's view `a` should be 5, `b` should be 15, and the result should be 20. Which (if any) of these viewpoints do you support? Can you devise a way to implement internal definitions so that they behave as Eva prefers?<sup><a href="#note-4-26">26</a></sup>
+Ben asserts that the result should be obtained using the sequential rule for `define`: `b` is defined to be 11, then `a` is defined to be 5, so the result is 16. Alyssa objects that mutual recursion requires the simultaneous scope rule for internal procedure definitions, and that it is unreasonable to treat procedure names differently from other names. Thus, she argues for the mechanism implemented in exercise 4.17. This would lead to `a` being unassigned at the time that the value for `b` is to be computed. Hence, in Alyssa's view the procedure should produce an error. Eva has a third opinion. She says that if the definitions of `a` and `b` are truly meant to be simultaneous, then the value 5 for `a` should be used in evaluating `b`. Hence, in Eva's view `a` should be 5, `b` should be 15, and the result should be 20. Which (if any) of these viewpoints do you support? Can you devise a way to implement internal definitions so that they behave as Eva prefers?:tp-ref:{href="^4-26"}
 
-**Exercise 4.21.** Because internal definitions look sequential but are actually simultaneous, some people prefer to avoid them entirely, and use the special form `letrec` instead. `Letrec` looks like `let`, so it is not surprising that the variables it binds are bound simultaneously and have the same scope as each other. The sample procedure `f` above can be written without internal definitions, but with exactly the same meaning, as
 
-```scheme
-(define (f x)
-   (letrec ((even?
-               (lambda (n)
-                  (if (= n 0)
-                      true
-                      (odd? (- n 1)))))
-            (odd?
-               (lambda (n)
-                  (if (= n 0)
-                      false
-                      (even? (- n 1))))))
-      $\langle$rest of body of$\rangle$ f))
-```
+::: tp-scheme-playground-question {id="sicp-exercise-4-21" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-21.md"}
+:::
 
-`Letrec` expressions, which have the form
 
-```scheme
-(letrec ((var$_{1}$ exp$_{1}$) $\ldots$ (var$_{n}$ exp$_{n}$))
-    body)
-```
 
-are a variation on `let` in which the expressions *exp:latexmath:`_{k}`* that provide the initial values for the variables *var:latexmath:`_{k}`* are evaluated in an environment that includes all the `letrec` bindings. This permits recursion in the bindings, such as the mutual recursion of `even?` and `odd?` in the example above, or the evaluation of 10 factorial with
+::: tp-scheme-playground-question {id="sicp-exercise-4-22" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-22.md"}
+:::
 
-```scheme
-(letrec ((fact
-            (lambda (n)
-               (if (= n 1)
-                   1
-                   (* n (fact (- n 1)))))))
-        (fact 10))
-```
+:tp-ref:{href="!sicp-index-3ff8a7acf61a77f3" silent id="index-occ-2470" data-index-range="end"}:tp-ref:{href="!sicp-index-1acba62d142b6231" silent id="index-occ-2471" data-index-range="end"}:tp-ref:{href="!sicp-index-4cbac78e8d7fb94c" silent id="index-occ-2472" data-index-range="end"}
 
-a. Implement `letrec` as a derived expression, by transforming a `letrec` expression into a `let` expression as shown in the text above or in exercise 4.19. That is, the `letrec` variables should be created with a `let` and then be assigned their values with `set!`.
-b. Louis Reasoner is confused by all this fuss about internal definitions. The way he sees it, if you don't like to use `define` inside a procedure, you can just use `let`. Illustrate what is loose about his reasoning by drawing an environment diagram that shows the environment in which the :latexmath:`\langle`rest of body of:latexmath:`\rangle``f` is evaluated during evaluation of the expression `(f 5)`, with `f` defined as in this exercise. Draw an environment diagram for the same evaluation, but with `let` in place of `letrec` in the definition of `f`.
-
-**Exercise 4.22.** Amazingly, Louis's intuition in exercise 4.21 is correct. It is indeed possible to specify recursive procedures without using `letrec` (or even `define`), although the method for accomplishing this is much more subtle than Louis imagined. The following expression computes 10 factorial by applying a recursive factorial procedure:<sup><a href="#note-4-27">27</a></sup>
-
-```scheme
-((lambda (n)
-    ((lambda (fact)
-        (fact fact n))
-     (lambda (ft k)
-        (if (= k 1)
-            1
-            (* k (ft ft (- k 1)))))))
- 10)
-```
-
-a. Check (by evaluating the expression) that this really does compute factorials. Devise an analogous expression for computing Fibonacci numbers.
-b. Consider the following procedure, which includes mutually recursive internal definitions:
-
-```scheme
-(define (f x)
-   (define (even? n)
-      (if (= n 0)
-          true
-      (odd? (- n 1))))
-   (define (odd? n)
-      (if (= n 0)
-          false
-          (even? (- n 1))))
-   (even? x))
-```
-
-Fill in the missing expressions to complete an alternative definition of `f`, which uses neither internal definitions nor `letrec`:
-
-```scheme
-(define (f x)
-   ((lambda (even? odd?)
-  (even? even? odd? x))
-    (lambda (ev? od? n)
-  (if (= n 0) true (od? ?? ?? ??)))
-    (lambda (ev? od? n)
-  (if (= n 0) false (ev? ?? ?? ??)))))
-```
-
-::::: aside {id="note-4-24"}
-**24.** Wanting programs to not depend on this evaluation mechanism is the reason for the "management is not responsible" remark in footnote 29 of chapter 1. By insisting that internal definitions come first and do not use each other while the definitions are being evaluated, the IEEE standard for Scheme leaves implementors some choice in the mechanism used to evaluate these definitions. The choice of one evaluation rule rather than another here may seem like a small issue, affecting only the interpretation of "badly formed" programs. However, we will see in section 5.5.6 that moving to a model of simultaneous scoping for internal definitions avoids some nasty difficulties that would otherwise arise in implementing a compiler.
+::::: tp-note {ref="4-24" number="24" id="note-4-24"}
+Wanting programs to not depend on this evaluation mechanism is the reason for the "management is not responsible" remark in footnote 29 of chapter 1. By insisting that internal definitions come first and do not use each other while the definitions are being evaluated, the IEEE standard for Scheme leaves implementors some choice in the mechanism used to evaluate these definitions. The choice of one evaluation rule rather than another here may seem like a small issue, affecting only the interpretation of "badly formed" programs. However, we will see in section 5.5.6 that moving to a model of simultaneous scoping for internal definitions avoids some nasty difficulties that would otherwise arise in implementing a compiler.
 :::::
 
-::::: aside {id="note-4-25"}
-**25.** The IEEE standard for Scheme allows for different implementation strategies by specifying that it is up to the programmer to obey this restriction, not up to the implementation to enforce it. Some Scheme implementations, including  MIT Scheme, use the transformation shown above. Thus, some programs that don't obey this restriction will in fact run in such implementations.
+::::: tp-note {ref="4-25" number="25" id="note-4-25"}
+The IEEE standard for Scheme allows for different implementation strategies by specifying that it is up to the programmer to obey this restriction, not up to the implementation to enforce it. Some Scheme implementations, including:tp-ref:{href="!sicp-index-7bf6dbed4b9987ad" silent id="index-occ-2457"}  MIT Scheme, use the transformation shown above. Thus, some programs that don't obey this restriction will in fact run in such implementations.
 :::::
 
-::::: aside {id="note-4-26"}
-**26.** The MIT implementors of Scheme support Alyssa on the following grounds: Eva is in principle correct—the definitions should be regarded as simultaneous. But it seems difficult to implement a general, efficient mechanism that does what Eva requires. In the absence of such a mechanism, it is better to generate an error in the difficult cases of simultaneous definitions (Alyssa's notion) than to produce an incorrect answer (as Ben would have it).
+::::: tp-note {ref="4-26" number="26" id="note-4-26"}
+The MIT implementors of Scheme support Alyssa on the following grounds: Eva is in principle correct—the definitions should be regarded as simultaneous. But it seems difficult to implement a general, efficient mechanism that does what Eva requires. In the absence of such a mechanism, it is better to generate an error in the difficult cases of simultaneous definitions (Alyssa's notion) than to produce an incorrect answer (as Ben would have it).
 :::::
 
-::::: aside {id="note-4-27"}
-**27.** This example illustrates a programming trick for formulating recursive procedures without using `define`. The most general trick of this sort is the :latexmath:`Y`*operator*, which can be used to give a "pure :latexmath:`\lambda`-calculus" implementation of recursion. (See :tp-ref:{href="@STO77" label="Stoy 1977"} for details on the lambda calculus, and :tp-ref:{href="@GAB88" label="Gabriel 1988"} for an exposition of the :latexmath:`Y` operator in Scheme.)
+::::: tp-note {ref="4-27" number="27" id="note-4-27"}
+This example illustrates a programming trick for formulating recursive procedures without using `define`. The most general trick of this sort is the:tp-ref:{href="!sicp-index-360a35fc7b3a9096" silent id="index-occ-2467"} :latexmath:`Y`*operator*, which can be used to give a "pure :latexmath:`\lambda`-calculus" implementation of recursion. (See:tp-ref:{href="!sicp-index-37c937bec4900c67" silent id="index-occ-2468"}:tp-ref:{href="!sicp-index-14ce0b1ad9289a3b" silent id="index-occ-2469"} :tp-ref:{href="@STO77" label="Stoy 1977"} for details on the lambda calculus, and :tp-ref:{href="@GAB88" label="Gabriel 1988"} for an exposition of the :latexmath:`Y` operator in Scheme.)
 :::::
 
-### 4.1.7 Separating Syntactic Analysis from Execution
+### Separating Syntactic Analysis from Execution:tp-ref:{href="!sicp-index-1eedd22fe88e7e51" silent id="index-occ-2473" data-index-range="start"}:tp-ref:{href="!sicp-index-de0ae734b15b18c1" silent id="index-occ-2474" data-index-range="start"}:tp-ref:{href="!sicp-index-53b730ec918c78c7" silent id="index-occ-2475" data-index-range="start"} {#4.1.7-separating-syntactic-analysis-from-execution}
 
-The evaluator implemented above is simple, but it is very inefficient, because the syntactic analysis of expressions is interleaved with their execution. Thus if a program is executed many times, its syntax is analyzed many times. Consider, for example, evaluating `(factorial 4)` using the following definition of `factorial`:
+The evaluator implemented above is simple, but it is very:tp-ref:{href="!sicp-index-accbde534c5b19f5" silent id="index-occ-2476"}:tp-ref:{href="!sicp-index-b210d513d52f1a46" silent id="index-occ-2477"} inefficient, because the syntactic analysis of expressions is interleaved with their execution. Thus if a program is executed many times, its syntax is analyzed many times. Consider, for example, evaluating `(factorial 4)` using the following definition of `factorial`:
 
 ```scheme
 (define (factorial n)
@@ -1802,16 +1075,20 @@ The evaluator implemented above is simple, but it is very inefficient, because t
 
 Each time `factorial` is called, the evaluator must determine that the body is an `if` expression and extract the predicate. Only then can it evaluate the predicate and dispatch on its value. Each time it evaluates the expression `(* (factorial (- n 1)) n)`, or the subexpressions `(factorial (- n 1))` and `(- n 1)`, the evaluator must perform the case analysis in `eval` to determine that the expression is an application, and must extract its operator and operands. This analysis is expensive. Performing it repeatedly is wasteful.
 
-We can transform the evaluator to be significantly more efficient by arranging things so that syntactic analysis is performed only once.<sup><a href="#note-4-28">28</a></sup> We split `eval`, which takes an expression and an environment, into two parts. The procedure`analyze` takes only the expression. It performs the syntactic analysis and returns a new procedure, the *execution procedure*, that encapsulates the work to be done in executing the analyzed expression. The execution procedure takes an environment as its argument and completes the evaluation. This saves work because `analyze` will be called only once on an expression, while the execution procedure may be called many times.
+We can transform the evaluator to be significantly more efficient by arranging things so that syntactic analysis is performed only once.:tp-ref:{href="^4-28"} We split `eval`, which takes an expression and an environment, into two parts. The procedure`analyze` takes only the expression. It performs the syntactic analysis and returns a new procedure, the:tp-ref:{href="!sicp-index-b46e4c758970858d" silent id="index-occ-2482"} *execution procedure*, that encapsulates the work to be done in executing the analyzed expression. The execution procedure takes an environment as its argument and completes the evaluation. This saves work because `analyze` will be called only once on an expression, while the execution procedure may be called many times.
 
-With the separation into analysis and execution, `eval` now becomes
+With the separation into analysis and execution, `eval` now becomes:tp-ref:{href="!sicp-index-d9a416c0a19913b1" silent id="index-occ-2483"}
 
 ```scheme
 (define (eval exp env)
   ((analyze exp) env))
 ```
 
-The result of calling `analyze` is the execution procedure to be applied to the environment. The `analyze`procedure is the same case analysis as performed by the original `eval` of section 4.1.1, except that the procedures to which we dispatch perform only analysis, not full evaluation:
+The result of calling `analyze` is the execution procedure to be applied to the environment. The `analyze`procedure is the same case analysis as performed by the original `eval` of section 4.1.1, except that the procedures to which we dispatch perform only analysis, not full evaluation::tp-ref:{href="!sicp-index-3b330e9978995fbb" silent id="index-occ-2484"}
+
+
+
+:tp-ref:{href="!sicp-index-30cfa6dd5da45c99" silent id="index-occ-2485" data-index-range="start"}
 
 ```scheme
 (define (analyze exp)
@@ -1845,7 +1122,7 @@ For a quoted expression, we can gain a little efficiency by extracting the text 
     (lambda (env) qval)))
 ```
 
-Looking up a variable value must still be done in the execution phase, since this depends upon knowing the environment.<sup><a href="#note-4-29">29</a></sup>
+Looking up a variable value must still be done in the execution phase, since this depends upon knowing the environment.:tp-ref:{href="^4-29"}
 
 ```scheme
 (define (analyze-variable exp)
@@ -1892,7 +1169,7 @@ Analyzing a `lambda` expression also achieves a major gain in efficiency: We ana
   (lambda (env) (make-procedure vars bproc env))))
 ```
 
-Analysis of a sequence of expressions (as in a `begin` or the body of a `lambda` expression) is more involved.<sup><a href="#note-4-30">30</a></sup> Each expression in the sequence is analyzed, yielding an execution procedure. These execution procedures are combined to produce an execution procedure that takes an environment as argument and sequentially calls each individual execution procedure with the environment as argument.
+Analysis of a sequence of expressions (as in a `begin` or the body of a `lambda` expression) is more involved.:tp-ref:{href="^4-30"} Each expression in the sequence is analyzed, yielding an execution procedure. These execution procedures are combined to produce an execution procedure that takes an environment as argument and sequentially calls each individual execution procedure with the environment as argument.
 
 ```scheme
 (define (analyze-sequence exps)
@@ -1909,7 +1186,7 @@ Analysis of a sequence of expressions (as in a `begin` or the body of a `lambda`
         (loop (car procs) (cdr procs))))
 ```
 
-To analyze an application, we analyze the operator and operands and construct an execution procedure that calls the operator execution function (to obtain the actual procedure to be applied) and the operand execution procedures (to obtain the actual arguments). We then pass these to `execute-application`, which is the analog of `apply` in section 4.1.1. `Execute-application` differs from `apply` in that the procedure body for a compound procedure has already been analyzed, so there is no need to do further analysis. Instead, we just call the execution procedure for the body on the extended environment.
+To analyze an application, we analyze the operator and operands and construct an execution procedure that calls the operator execution function (to obtain the actual procedure to be applied) and the operand execution procedures (to obtain the actual arguments). We then pass these to `execute-application`, which is the analog of `apply` in section 4.1.1. `Execute-application` differs from `apply` in that the procedure body for a compound procedure has already been analyzed, so there is no need to do further analysis. Instead, we just call the execution procedure for the body on the extended environment.:tp-ref:{href="!sicp-index-85f41c371c9e29e3" silent id="index-occ-2486"}
 
 ```scheme
 (define (analyze-application exp)
@@ -1934,11 +1211,15 @@ To analyze an application, we analyze the operator and operands and construct an
           proc))))
 ```
 
-Our new evaluator uses the same data structures, syntax procedures, and run-time support procedures as in sections 4.1.2,  4.1.3, and 4.1.4.
+Our new evaluator uses the same data structures, syntax procedures, and run-time support procedures as in sections 4.1.2,  4.1.3, and 4.1.4.:tp-ref:{href="!sicp-index-30cfa6dd5da45c99" silent id="index-occ-2487" data-index-range="end"}
 
-**Exercise 4.23.** Extend the evaluator in this section to support the special form `let`. (See exercise 4.6.)
+::: tp-scheme-playground-question {id="sicp-exercise-4-23" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-23.md"}
+:::
 
-**Exercise 4.24.** Alyssa P. Hacker doesn't understand why `analyze-sequence` needs to be so complicated. All the other analysis procedures are straightforward transformations of the corresponding evaluation procedures (or `eval` clauses) in section 4.1.1. She expected `analyze-sequence` to look like this:
+
+
+
+:strong:` `{id="sicp-exercise-4-24" data-sicp-exercise data-numbering="exercise"} Alyssa P. Hacker doesn't understand why:tp-ref:{href="!sicp-index-30cfa6dd5da45c99" silent id="index-occ-2489"} `analyze-sequence` needs to be so complicated. All the other analysis procedures are straightforward transformations of the corresponding evaluation procedures (or `eval` clauses) in section 4.1.1. She expected `analyze-sequence` to look like this:
 
 ```scheme
 (define (analyze-sequence exps)
@@ -1956,23 +1237,699 @@ Eva Lu Ator explains to Alyssa that the version in the text does more of the wor
 
 Compare the two versions of `analyze-sequence`. For example, consider the common case (typical of procedure bodies) where the sequence has just one expression. What work will the execution procedure produced by Alyssa's program do? What about the execution procedure produced by the program in the text above? How do the two versions compare for a sequence with two expressions?
 
-**Exercise 4.25.** Design and carry out some experiments to compare the speed of the original metacircular evaluator with the version in this section. Use your results to estimate the fraction of time that is spent in analysis versus execution for various procedures.
 
-::::: aside {id="note-4-28"}
-**28.** This technique is an integral part of the compilation process, which we shall discuss in chapter 5. Jonathan Rees wrote a Scheme interpreter like this in about 1982 for the T project  (:tp-ref:{href="@REE82" label="Rees and Adams 1982"}).  Marc :tp-ref:{href="@FEE86" label="Feeley 1986"} (see also :tp-ref:{href="@FEE87" label="Feeley and Lapalme 1987"}) independently invented this technique in his master's thesis.
+::: tp-scheme-playground-question {id="sicp-exercise-4-25" data-sicp-exercise data-numbering="exercise" src="exercises/exercise-4-25.md"}
+:::
+
+:tp-ref:{href="!sicp-index-1eedd22fe88e7e51" silent id="index-occ-2490" data-index-range="end"}:tp-ref:{href="!sicp-index-de0ae734b15b18c1" silent id="index-occ-2491" data-index-range="end"}:tp-ref:{href="!sicp-index-53b730ec918c78c7" silent id="index-occ-2492" data-index-range="end"}
+
+::::: tp-note {ref="4-28" number="28" id="note-4-28"}
+This technique is an integral part of the compilation process, which we shall discuss in chapter 5. Jonathan Rees wrote a Scheme interpreter like this in about 1982 for the T project:tp-ref:{href="!sicp-index-69aa4d1fd1d618b8" silent id="index-occ-2478"}:tp-ref:{href="!sicp-index-25a258e2259b4273" silent id="index-occ-2479"}  (:tp-ref:{href="@REE82" label="Rees and Adams 1982"}).:tp-ref:{href="!sicp-index-38449f50ad45706a" silent id="index-occ-2480"}  Marc :tp-ref:{href="@FEE86" label="Feeley 1986"} (see also:tp-ref:{href="!sicp-index-d76009dec94f5e9f" silent id="index-occ-2481"} :tp-ref:{href="@FEE87" label="Feeley and Lapalme 1987"}) independently invented this technique in his master's thesis.
 :::::
 
-::::: aside {id="note-4-29"}
-**29.** There is, however, an important part of the  variable search  that *can* be done as part of the syntactic analysis. As we will show in section 5.5.6, one can determine the position in the environment structure where the value of the variable will be found, thus obviating the need to scan the environment for the entry that matches the variable.
+::::: tp-note {ref="4-29" number="29" id="note-4-29"}
+There is, however, an important part of the  variable search  that *can* be done as part of the syntactic analysis. As we will show in section 5.5.6, one can determine the position in the environment structure where the value of the variable will be found, thus obviating the need to scan the environment for the entry that matches the variable.
 :::::
 
-::::: aside {id="note-4-30"}
-**30.** See exercise 4.24 for some insight into the processing of sequences.
+::::: tp-note {ref="4-30" number="30" id="note-4-30"}
+See exercise 4.24 for some insight into the processing of sequences.
 :::::
 
 
 
-## References on this page
+::: tp-index {ref="sicp-index-4d18309d032debec" title="metacircular evaluator for JavaScript" sort-key="metacircular evaluator for JavaScript"}
+:::
+
+::: tp-index {ref="sicp-index-73f9e01b1595c1e7" title="metacircular evaluator" sort-key="metacircular evaluator"}
+:::
+
+::: tp-index {ref="sicp-index-88767ba6756ef682" title="metacircular" sort-key="metacircular" parent="sicp-index-2b2f7345c598c4b9"}
+:::
+
+::: tp-index {ref="sicp-index-2b2f7345c598c4b9" title="evaluator" sort-key="evaluator" see-also='[{"ref":"sicp-index-9111d820b0d345b5","label":"interpreter"}]'}
+:::
+
+::: tp-index {ref="sicp-index-281623d28e66ef37" title="metacircular evaluator and" sort-key="metacircular evaluator and" parent="sicp-index-c247a98a15b673fc"}
+:::
+
+::: tp-index {ref="sicp-index-c247a98a15b673fc" title="environment model of evaluation" sort-key="environment model of evaluation"}
+:::
+
+::: tp-index {ref="sicp-index-a48585aa5b8d83e0" title="environment model of evaluation in" sort-key="environment model of evaluation in" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-982ca3d94ffe9b17" title="eval–apply cycle" sort-key="eval" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-4f632ec11ccfb91c" title="metacircular evaluator for Scheme" sort-key="metacircular evaluator for Scheme"}
+:::
+
+::: tp-index {ref="sicp-index-94e7e7e5bba38728" title="job of" sort-key="job of" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-575cfc9cf0cc25b9" title="data abstraction in" sort-key="data abstraction in" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-61c43a7dcc01f6bf" title="eval and apply" sort-key="eval" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-1324b71c0d60f46f" title="evaluate and apply" sort-key="evaluate" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-4574413282b28695" title="component representation" sort-key="component representation" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-d4d2bd55b6292449" title="data abstraction in" sort-key="data abstraction in" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-70716689fc6acd5e" title="in metacircular evaluator" sort-key="in metacircular evaluator" parent="sicp-index-8d0ffe13077dd2d8"}
+:::
+
+::: tp-index {ref="sicp-index-8d0ffe13077dd2d8" title="abstract syntax" sort-key="abstract syntax"}
+:::
+
+::: tp-index {ref="sicp-index-e8508c12cf0d1a40" title="self-evaluating" sort-key="self evaluating" parent="sicp-index-557a1a72e73767f6"}
+:::
+
+::: tp-index {ref="sicp-index-557a1a72e73767f6" title="expression" sort-key="expression" see-also='[{"ref":"sicp-index-887c5f6149441de8","label":"compound expression"},{"ref":"sicp-index-06ff093518314c5f","label":"primitive expression"}]'}
+:::
+
+::: tp-index {ref="sicp-index-2d966ce391b605b8" title="self-evaluating expression" sort-key="self evaluating expression"}
+:::
+
+::: tp-index {ref="sicp-index-8e84fe54b46f34e3" title="evaluate (metacircular)" sort-key="evaluate"}
+:::
+
+::: tp-index {ref="sicp-index-23ff10d32de705fd" title="case analysis vs." sort-key="case analysis vs." parent="sicp-index-9f456fff09104e1e"}
+:::
+
+::: tp-index {ref="sicp-index-9f456fff09104e1e" title="data-directed programming" sort-key="data directed programming"}
+:::
+
+::: tp-index {ref="sicp-index-a40cb053ad27433a" title="data-directed programming vs." sort-key="data directed programming vs." parent="sicp-index-95f91740759dc728"}
+:::
+
+::: tp-index {ref="sicp-index-95f91740759dc728" title="case analysis" sort-key="case analysis" see-also='[{"ref":"sicp-index-2eec40d75f15dab3","label":"conditional expression"}]'}
+:::
+
+::: tp-index {ref="sicp-index-759c5a6052281dce" title="representing names in metacircular evaluator" sort-key="in representing" parent="sicp-index-c46a7ab6da73fc5b"}
+:::
+
+::: tp-index {ref="sicp-index-c46a7ab6da73fc5b" title="symbol(s)" sort-key="symbol(s)"}
+:::
+
+::: tp-index {ref="sicp-index-ab5bc62c1181be1a" title="apply_primitive_function" sort-key="apply primitive function"}
+:::
+
+::: tp-index {ref="sicp-index-c87e8416e0fe2735" title="apply (metacircular)" sort-key="apply"}
+:::
+
+::: tp-index {ref="sicp-index-355639008ab54ccd" title="higher-order procedures in" sort-key="higher order procedures in" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-e8fedcec26ad4c10" title="in metacircular evaluator" sort-key="in metacircular evaluator" parent="sicp-index-fd19fdd469d78def"}
+:::
+
+::: tp-index {ref="sicp-index-fd19fdd469d78def" title="higher-order procedures" sort-key="higher order procedures"}
+:::
+
+::: tp-index {ref="sicp-index-622bd3c112c7df7e" title="list_of_values" sort-key="list of values"}
+:::
+
+::: tp-index {ref="sicp-index-9887cba43cdf0b26" title="eval_conditional (metacircular)" sort-key="eval conditional"}
+:::
+
+::: tp-index {ref="sicp-index-14031c2b746e2d48" title="is_truthy" sort-key="is truthy"}
+:::
+
+::: tp-index {ref="sicp-index-6634e3ed49885c97" title="truthiness" sort-key="truthiness"}
+:::
+
+::: tp-index {ref="sicp-index-8f00709ef7163378" title="implemented language vs. implementation language" sort-key="implemented language vs. implementation language" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-d0e881e74b673e23" title="consciousness, expansion of" sort-key="consciousness, expansion of"}
+:::
+
+::: tp-index {ref="sicp-index-c8e040fecc7a84ce" title="eval_assignment" sort-key="eval assignment"}
+:::
+
+::: tp-index {ref="sicp-index-ef2051db7ca5fc87" title="in metacircular evaluator" sort-key="metacircular" parent="sicp-index-0259c3451d6b408c"}
+:::
+
+::: tp-index {ref="sicp-index-0259c3451d6b408c" title="order of evaluation" sort-key="order of evaluation"}
+:::
+
+::: tp-index {ref="sicp-index-2a2c10d53e44c907" title="order of operand evaluation" sort-key="order of operand evaluation" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-54b303b099239643" title="syntax of evaluated language" sort-key="syntax of evaluated language" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-cab9f4271302386c" title="parsing JavaScript" sort-key="parsing JavaScript"}
+:::
+
+::: tp-index {ref="sicp-index-361e62d4bf53daf1" title="symbolic differentiation and" sort-key="symbolic differentiation and" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-4a40eeae7f71e681" title="data abstraction" sort-key="data abstraction" see-also='[{"ref":"sicp-index-73f9e01b1595c1e7","label":"metacircular evaluator"}]'}
+:::
+
+::: tp-index {ref="sicp-index-82cd9b0b0bbae46e" title="define" sort-key="define" parent="sicp-index-5f7a6a5865e59bdd"}
+:::
+
+::: tp-index {ref="sicp-index-5f7a6a5865e59bdd" title="syntactic sugar" sort-key="syntactic sugar"}
+:::
+
+::: tp-index {ref="sicp-index-b2f31311547c6022" title="syntactic sugar" sort-key="syntactic sugar" parent="sicp-index-0e5940838735f865"}
+:::
+
+::: tp-index {ref="sicp-index-0e5940838735f865" title="define" sort-key="define"}
+:::
+
+::: tp-index {ref="sicp-index-22b266dc82063f40" title="make-lambda" sort-key="make-lambda"}
+:::
+
+::: tp-index {ref="sicp-index-91972c68dfcf538d" title="make-if" sort-key="make-if"}
+:::
+
+::: tp-index {ref="sicp-index-d5a510878a752b91" title="derived expressions" sort-key="derived expressions" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-f1d46f4d7c198b87" title="special forms as derived expressions" sort-key="special forms as derived expressions" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-9a6366f886192850" title="derived expressions in evaluator" sort-key="derived expressions in evaluator"}
+:::
+
+::: tp-index {ref="sicp-index-7a1d4f635c165972" title="as derived expression in evaluator" sort-key="derived" parent="sicp-index-12cea9739e8e67c1"}
+:::
+
+::: tp-index {ref="sicp-index-12cea9739e8e67c1" title="special form" sort-key="special form"}
+:::
+
+::: tp-index {ref="sicp-index-91c4089f425aac9a" title="macro" sort-key="macro"}
+:::
+
+::: tp-index {ref="sicp-index-12351b11eb4da25b" title="Kohlbecker, Eugene Edmund, Jr." sort-key="Kohlbecker, Eugene Edmund, Jr."}
+:::
+
+::: tp-index {ref="sicp-index-773ffda27e228e46" title="Clinger, William" sort-key="Clinger, William"}
+:::
+
+::: tp-index {ref="sicp-index-69aa4d1fd1d618b8" title="Rees, Jonathan A." sort-key="Rees, Jonathan A."}
+:::
+
+::: tp-index {ref="sicp-index-01a78a63864d8220" title="Hanson, Christopher P." sort-key="Hanson, Christopher P."}
+:::
+
+::: tp-index {ref="sicp-index-479f56ee42e9bf76" title="expression representation" sort-key="expression representation" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-43aa93be5e933bf6" title="syntax of evaluated language" sort-key="syntax of evaluated language" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-aa915efb4da4f6db" title="combinations (procedure applications)" sort-key="combinations (procedure applications)" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-40adf04156c27018" title="in metacircular evaluator" sort-key="in metacircular evaluator" parent="sicp-index-9f456fff09104e1e"}
+:::
+
+::: tp-index {ref="sicp-index-7b6f84084fab3a62" title="data-directed eval" sort-key="data directed eval" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-c73d463e39462dd9" title="data-directed" sort-key="data directed" parent="sicp-index-ec7032760316b0d0"}
+:::
+
+::: tp-index {ref="sicp-index-ec7032760316b0d0" title="eval (metacircular)" sort-key="eval"}
+:::
+
+::: tp-index {ref="sicp-index-c9496dd9d0ff1f44" title="special forms (additional)" sort-key="special forms (additional)" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-3a39299511429e1a" title="with no subexpressions" sort-key="with no subexpressions" parent="sicp-index-4dac3a0298c9ecaf"}
+:::
+
+::: tp-index {ref="sicp-index-4dac3a0298c9ecaf" title="and" sort-key="and"}
+:::
+
+::: tp-index {ref="sicp-index-6ed313f2f9608b80" title="with no subexpressions" sort-key="with no subexpressions" parent="sicp-index-3b3c995787e91a59"}
+:::
+
+::: tp-index {ref="sicp-index-3b3c995787e91a59" title="or" sort-key="or"}
+:::
+
+::: tp-index {ref="sicp-index-84298d479db46250" title="additional clause syntax" sort-key="additional clause syntax" parent="sicp-index-dacf877f24ae8282"}
+:::
+
+::: tp-index {ref="sicp-index-dacf877f24ae8282" title="cond" sort-key="cond"}
+:::
+
+::: tp-index {ref="sicp-index-14dc90c013a3bfa8" title="additional syntax" sort-key="additional syntax" parent="sicp-index-75af683629e68495"}
+:::
+
+::: tp-index {ref="sicp-index-75af683629e68495" title="clause, of acond" sort-key="clause, of acond"}
+:::
+
+::: tp-index {ref="sicp-index-d027a3a0652d7af1" title="let*" sort-key="let*"}
+:::
+
+::: tp-index {ref="sicp-index-037ce91532d35f46" title="let*" sort-key="let*" parent="sicp-index-47051f00fd7aa158"}
+:::
+
+::: tp-index {ref="sicp-index-47051f00fd7aa158" title="special forms (those marked ns are not in the IEEE Scheme standard)" sort-key="special forms (those marked ns are not in the IEEE Scheme standard)"}
+:::
+
+::: tp-index {ref="sicp-index-cc7a0cddd5090511" title="named" sort-key="named" parent="sicp-index-c7090a5213767b71"}
+:::
+
+::: tp-index {ref="sicp-index-c7090a5213767b71" title="let" sort-key="let"}
+:::
+
+::: tp-index {ref="sicp-index-2e0120d7aac69ec1" title="named let (special form)" sort-key="named let (special form)"}
+:::
+
+::: tp-index {ref="sicp-index-2154807718101941" title="named let" sort-key="named let" parent="sicp-index-47051f00fd7aa158"}
+:::
+
+::: tp-index {ref="sicp-index-f9b0a3c9a190464b" title="with named let" sort-key="with named let" parent="sicp-index-d1a9adb7f322dd07"}
+:::
+
+::: tp-index {ref="sicp-index-d1a9adb7f322dd07" title="fib" sort-key="fib"}
+:::
+
+::: tp-index {ref="sicp-index-51801ed1c74188fe" title="implementing in metacircular evaluator" sort-key="implementing in metacircular evaluator" parent="sicp-index-48b8a3dd61c58e39"}
+:::
+
+::: tp-index {ref="sicp-index-48b8a3dd61c58e39" title="looping constructs" sort-key="looping constructs" see-also='[{"ref":"while loop","label":"while loop"}]'}
+:::
+
+::: tp-index {ref="sicp-index-9b100e5886434ec4" title="representation of true and false" sort-key="representation of true and false" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-19ab6bae85bea7ca" title="is_falsy" sort-key="is falsy"}
+:::
+
+::: tp-index {ref="sicp-index-ab91d0c7f4dfcbbc" title="representation of procedures" sort-key="representation of procedures" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-c6bebcdba49679d4" title="is_primitive_function" sort-key="is primitive function"}
+:::
+
+::: tp-index {ref="sicp-index-dcd6d27461caf52f" title="make_function" sort-key="make function"}
+:::
+
+::: tp-index {ref="sicp-index-cf4d701ae5935438" title="is_compound_function" sort-key="is compound function"}
+:::
+
+::: tp-index {ref="sicp-index-fb93de441fb04c88" title="function_parameters" sort-key="function parameters"}
+:::
+
+::: tp-index {ref="sicp-index-f8a2596f366af8dc" title="function_body" sort-key="function body"}
+:::
+
+::: tp-index {ref="sicp-index-cbe359a4c1fd3128" title="function_environment" sort-key="function environment"}
+:::
+
+::: tp-index {ref="sicp-index-b627f00b585a1e14" title="environment operations" sort-key="environment operations" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-14591d691b7be58e" title="in environment operations" sort-key="in environment operations" parent="sicp-index-c46a7ab6da73fc5b"}
+:::
+
+::: tp-index {ref="sicp-index-e39e958a1685ccc1" title="lookup-variable-value" sort-key="lookup-variable-value"}
+:::
+
+::: tp-index {ref="sicp-index-495ddc8f95431a3f" title="extend-environment" sort-key="extend-environment"}
+:::
+
+::: tp-index {ref="sicp-index-c6f7679ae709e548" title="define-variable!" sort-key="define-variable!"}
+:::
+
+::: tp-index {ref="sicp-index-890d0b7a38beb3bb" title="set-variable-value!" sort-key="set-variable-value!"}
+:::
+
+::: tp-index {ref="sicp-index-49a16c03f7b522b2" title="representation of environments" sort-key="representation of environments" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-3318c101a7650fa5" title="enclosing_environment" sort-key="enclosing environment"}
+:::
+
+::: tp-index {ref="sicp-index-711481cd727efe9a" title="first_frame" sort-key="first frame"}
+:::
+
+::: tp-index {ref="sicp-index-4382384882ff4075" title="the_empty_environment" sort-key="the empty environment"}
+:::
+
+::: tp-index {ref="sicp-index-02cd27c76761a82a" title="make_frame" sort-key="make frame"}
+:::
+
+::: tp-index {ref="sicp-index-e37ecc4be711b406" title="frame_symbols" sort-key="frame symbols"}
+:::
+
+::: tp-index {ref="sicp-index-e931b2032eaca6f8" title="frame_values" sort-key="frame values"}
+:::
+
+::: tp-index {ref="sicp-index-2eae3cafbf22154b" title="extend_environment" sort-key="extend environment"}
+:::
+
+::: tp-index {ref="sicp-index-6baaa5f59b686444" title="lookup_symbol_value" sort-key="lookup symbol value"}
+:::
+
+::: tp-index {ref="sicp-index-9b99fbefb5f106a8" title="assign_symbol_value" sort-key="assign symbol value"}
+:::
+
+::: tp-index {ref="sicp-index-5435dad18f1daa44" title="deep binding" sort-key="deep binding"}
+:::
+
+::: tp-index {ref="sicp-index-ac6ec5f5aecfe848" title="deep" sort-key="deep" parent="sicp-index-6a91276ac650c224"}
+:::
+
+::: tp-index {ref="sicp-index-6a91276ac650c224" title="binding" sort-key="binding"}
+:::
+
+::: tp-index {ref="sicp-index-6fcff2818820fcc3" title="for scanned-out declarations" sort-key="for scanned out declarations" parent="sicp-index-6baaa5f59b686444"}
+:::
+
+::: tp-index {ref="sicp-index-4d8dece9f342abfa" title="running" sort-key="running" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-b1aaaa7519ff54c4" title="primitive procedures" sort-key="primitive procedures" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-dea52f7955605c81" title="global environment" sort-key="global environment" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-145efebb4e57ee10" title="in metacircular evaluator" sort-key="metacircular" parent="sicp-index-6db88f3ee39be624"}
+:::
+
+::: tp-index {ref="sicp-index-6db88f3ee39be624" title="global environment" sort-key="global environment"}
+:::
+
+::: tp-index {ref="sicp-index-262469d42d683951" title="in global environment" sort-key="in global environment" parent="sicp-index-c46a7ab6da73fc5b"}
+:::
+
+::: tp-index {ref="sicp-index-9ed340322c5cb069" title="true and false" sort-key="true and false" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-bb5a803d892b18d0" title="setup_environment" sort-key="setup environment"}
+:::
+
+::: tp-index {ref="sicp-index-b0838c2c4a435ec9" title="the_global_environment" sort-key="the global environment"}
+:::
+
+::: tp-index {ref="sicp-index-e7895fa4fb4357a7" title="primitive_function_symbols" sort-key="primitive function symbols"}
+:::
+
+::: tp-index {ref="sicp-index-37a1ce80cb77628a" title="primitive_function_objects" sort-key="primitive function objects"}
+:::
+
+::: tp-index {ref="sicp-index-cb5cb8e1787c9a20" title="primitive procedures" sort-key="primitive procedures" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-1fe218cdf15de7e0" title="driver loop" sort-key="driver loop" parent="sicp-index-4f632ec11ccfb91c"}
+:::
+
+::: tp-index {ref="sicp-index-34cb497432169d70" title="in metacircular evaluator" sort-key="metacircular" parent="sicp-index-c290f7d49c1903d6"}
+:::
+
+::: tp-index {ref="sicp-index-c290f7d49c1903d6" title="driver loop" sort-key="driver loop"}
+:::
+
+::: tp-index {ref="sicp-index-e088af5cbafcb6bc" title="prompts" sort-key="prompts"}
+:::
+
+::: tp-index {ref="sicp-index-8a2d0b87e8c712cc" title="read" sort-key="read"}
+:::
+
+::: tp-index {ref="sicp-index-5120b96e76ae51fa" title="read" sort-key="read" parent="sicp-index-e889631f03229221"}
+:::
+
+::: tp-index {ref="sicp-index-e889631f03229221" title="primitive procedures (those marked ns are not in the IEEE Scheme standard)" sort-key="primitive procedures (those marked ns are not in the IEEE Scheme standard)"}
+:::
+
+::: tp-index {ref="sicp-index-5ece01592187503e" title="read and" sort-key="read" parent="sicp-index-40780c83d021ff5d"}
+:::
+
+::: tp-index {ref="sicp-index-40780c83d021ff5d" title="' (single quote)" sort-key="'"}
+:::
+
+::: tp-index {ref="sicp-index-ea148e36eb881bd0" title="read and" sort-key="read" parent="sicp-index-5c34694efb134bae"}
+:::
+
+::: tp-index {ref="sicp-index-5c34694efb134bae" title="quote" sort-key="quote"}
+:::
+
+::: tp-index {ref="sicp-index-4db3429e071b731a" title="prompt (primitive function)" sort-key="prompt"}
+:::
+
+::: tp-index {ref="sicp-index-0b17505a9182510c" title="prompt (ns)" sort-key="prompt" parent="sicp-index-16fcf0f1002abec6"}
+:::
+
+::: tp-index {ref="sicp-index-16fcf0f1002abec6" title="primitive functions (ECMAScript equivalent in parentheses; those marked ns are not in the ECMAScript standard)" sort-key="primitive functions (ECMAScript equivalent in parentheses; those marked ns are not in the ECMAScript standard)"}
+:::
+
+::: tp-index {ref="sicp-index-db4aa2c236b7b2c1" title="user_print" sort-key="user print"}
+:::
+
+::: tp-index {ref="sicp-index-4dac243e74ca6151" title="as data" sort-key="data" parent="sicp-index-b0750ac040fba850"}
+:::
+
+::: tp-index {ref="sicp-index-b0750ac040fba850" title="program" sort-key="program"}
+:::
+
+::: tp-index {ref="sicp-index-4b6fdd7bb5b7522a" title="as program" sort-key="program" parent="sicp-index-0bb0bfa71b01a039"}
+:::
+
+::: tp-index {ref="sicp-index-0bb0bfa71b01a039" title="data" sort-key="data"}
+:::
+
+::: tp-index {ref="sicp-index-1d7c93970e137909" title="as abstract machine" sort-key="abstract" parent="sicp-index-b0750ac040fba850"}
+:::
+
+::: tp-index {ref="sicp-index-8f5aaa4d4a26c60d" title="as an abstract machine" sort-key="as an abstract machine" parent="sicp-index-57b3d915dafe4c1d"}
+:::
+
+::: tp-index {ref="sicp-index-57b3d915dafe4c1d" title="factorial" sort-key="factorial" see-also='[{"ref":"sicp-index-57b3d915dafe4c1d","label":"factorial"}]'}
+:::
+
+::: tp-index {ref="sicp-index-f392bca27e44177a" title="as abstract machine" sort-key="abstract" parent="sicp-index-2b2f7345c598c4b9"}
+:::
+
+::: tp-index {ref="sicp-index-1b69a9ad651a55c3" title="as universal machine" sort-key="universal" parent="sicp-index-2b2f7345c598c4b9"}
+:::
+
+::: tp-index {ref="sicp-index-ebf0928f0c5ab8d3" title="universal machine" sort-key="universal machine"}
+:::
+
+::: tp-index {ref="sicp-index-4f5a0539453c6c94" title="computability" sort-key="computability"}
+:::
+
+::: tp-index {ref="sicp-index-5898cbcb16789a40" title="Turing, Alan M." sort-key="Turing, Alan M."}
+:::
+
+::: tp-index {ref="sicp-index-41810f9932183807" title="computer science" sort-key="computer science"}
+:::
+
+::: tp-index {ref="sicp-index-140f7530dd38d2f4" title="Turing machine" sort-key="Turing machine"}
+:::
+
+::: tp-index {ref="sicp-index-9186c77216734820" title="Church–Turing thesis" sort-key="Church–Turing thesis"}
+:::
+
+::: tp-index {ref="sicp-index-fcf4c7043208a00e" title="structured with subroutines" sort-key="structured with subroutines" parent="sicp-index-b0750ac040fba850"}
+:::
+
+::: tp-index {ref="sicp-index-ef737ba71f543137" title="Hodges, Andrew" sort-key="Hodges, Andrew"}
+:::
+
+::: tp-index {ref="sicp-index-9956365522430949" title="recursion theory" sort-key="recursion theory"}
+:::
+
+::: tp-index {ref="sicp-index-1c051c69e0dbf818" title="Hofstadter, Douglas R." sort-key="Hofstadter, Douglas R."}
+:::
+
+::: tp-index {ref="sicp-index-bfe306e7fd4aca50" title="eval" sort-key="eval"}
+:::
+
+::: tp-index {ref="sicp-index-ab7fcc1be3899a81" title="eval (ns)" sort-key="eval" parent="sicp-index-e889631f03229221"}
+:::
+
+::: tp-index {ref="sicp-index-a65af24988a9bb87" title="primitive eval vs." sort-key="primitive eval vs." parent="sicp-index-ec7032760316b0d0"}
+:::
+
+::: tp-index {ref="sicp-index-80a318d7296bdd64" title="primitive apply vs." sort-key="primitive apply vs." parent="sicp-index-c87e8416e0fe2735"}
+:::
+
+::: tp-index {ref="sicp-index-8ec0bf54059f1a9d" title="eval" sort-key="eval" parent="sicp-index-22307e4abf1b8ad1"}
+:::
+
+::: tp-index {ref="sicp-index-22307e4abf1b8ad1" title="MIT Scheme" sort-key="MIT Scheme"}
+:::
+
+::: tp-index {ref="sicp-index-ed64f86ca9b3d8ca" title="user-initial-environment" sort-key="user-initial-environment" parent="sicp-index-22307e4abf1b8ad1"}
+:::
+
+::: tp-index {ref="sicp-index-a972dc629df61fc4" title="MIT Scheme" sort-key="MIT Scheme" parent="sicp-index-bfe306e7fd4aca50"}
+:::
+
+::: tp-index {ref="sicp-index-b4669a5e62cc526e" title="user-initial-environment (MIT Scheme)" sort-key="user-initial-environment"}
+:::
+
+::: tp-index {ref="sicp-index-1d179d02ff34e9cb" title="halting problem" sort-key="halting problem"}
+:::
+
+::: tp-index {ref="sicp-index-84aa1edd50416cee" title="Halting Theorem" sort-key="Halting Theorem"}
+:::
+
+::: tp-index {ref="sicp-index-5289a718fde4970d" title="noncomputable" sort-key="noncomputable"}
+:::
+
+::: tp-index {ref="sicp-index-3ff8a7acf61a77f3" title="block structure" sort-key="block structure"}
+:::
+
+::: tp-index {ref="sicp-index-5a27e667ebf9c2f0" title="scope of name" sort-key="scope of name" parent="sicp-index-5127cc331aba67f7"}
+:::
+
+::: tp-index {ref="sicp-index-5127cc331aba67f7" title="internal definition" sort-key="internal definition"}
+:::
+
+::: tp-index {ref="sicp-index-061014cc9648cdc1" title="internal define" sort-key="internal define" parent="sicp-index-31740f0adac86a5f"}
+:::
+
+::: tp-index {ref="sicp-index-31740f0adac86a5f" title="scope of a variable" sort-key="scope of a variable"}
+:::
+
+::: tp-index {ref="sicp-index-dc8e88d600e0e1f7" title="restrictions on" sort-key="restrictions on" parent="sicp-index-5127cc331aba67f7"}
+:::
+
+::: tp-index {ref="sicp-index-4f5e9b8ff1569c1e" title="scanning out internal definitions" sort-key="scanning out internal definitions"}
+:::
+
+::: tp-index {ref="sicp-index-f406408828e55c02" title="scanning out" sort-key="scanning out" parent="sicp-index-5127cc331aba67f7"}
+:::
+
+::: tp-index {ref="sicp-index-7bf6dbed4b9987ad" title="internal definitions" sort-key="internal definitions" parent="sicp-index-22307e4abf1b8ad1"}
+:::
+
+::: tp-index {ref="sicp-index-1e559e7ad3c3cc99" title="for scanned-out definitions" sort-key="for scanned out definitions" parent="sicp-index-e39e958a1685ccc1"}
+:::
+
+::: tp-index {ref="sicp-index-916c85788607ea1c" title="scan-out-defines" sort-key="scan-out-defines"}
+:::
+
+::: tp-index {ref="sicp-index-72f7e406fff022d3" title="with scanned-out definitions" sort-key="scan" parent="sicp-index-6b83d63000a250df"}
+:::
+
+::: tp-index {ref="sicp-index-6b83d63000a250df" title="solve differential equation" sort-key="solve"}
+:::
+
+::: tp-index {ref="sicp-index-1bb814dfa48021cd" title="letrec" sort-key="letrec"}
+:::
+
+::: tp-index {ref="sicp-index-609a6f2ba5633550" title="letrec" sort-key="letrec" parent="sicp-index-47051f00fd7aa158"}
+:::
+
+::: tp-index {ref="sicp-index-635b994ec2cc8d80" title="with letrec" sort-key="letrec" parent="sicp-index-57b3d915dafe4c1d"}
+:::
+
+::: tp-index {ref="sicp-index-23f73bcc7d2ffb50" title="specifying without define" sort-key="specifying without define" parent="sicp-index-42fcc3fc45423ff4"}
+:::
+
+::: tp-index {ref="sicp-index-42fcc3fc45423ff4" title="recursive procedure" sort-key="recursive procedure"}
+:::
+
+::: tp-index {ref="sicp-index-617281abbedf35a6" title="without letrec or define" sort-key="letrec" parent="sicp-index-57b3d915dafe4c1d"}
+:::
+
+::: tp-index {ref="sicp-index-360a35fc7b3a9096" title="Y operator" sort-key="Y"}
+:::
+
+::: tp-index {ref="sicp-index-37c937bec4900c67" title="Stoy, Joseph E." sort-key="Stoy, Joseph E."}
+:::
+
+::: tp-index {ref="sicp-index-14ce0b1ad9289a3b" title="Gabriel, Richard P." sort-key="Gabriel, Richard P."}
+:::
+
+::: tp-index {ref="sicp-index-1acba62d142b6231" title="scope of name" sort-key="scope of name" parent="sicp-index-31feb913010c8f59"}
+:::
+
+::: tp-index {ref="sicp-index-31feb913010c8f59" title="internal declaration" sort-key="internal declaration"}
+:::
+
+::: tp-index {ref="sicp-index-4cbac78e8d7fb94c" title="internal declaration" sort-key="internal declaration" parent="sicp-index-fa17e8987e51210c"}
+:::
+
+::: tp-index {ref="sicp-index-fa17e8987e51210c" title="scope of a name" sort-key="scope of a name" see-also='[{"ref":"sicp-index-0c32dde05b5b9540","label":"lexical scoping"}]'}
+:::
+
+::: tp-index {ref="sicp-index-1eedd22fe88e7e51" title="in metacircular evaluator" sort-key="in metacircular evaluator" parent="sicp-index-b6ebba08406eec87"}
+:::
+
+::: tp-index {ref="sicp-index-b6ebba08406eec87" title="syntactic analysis, separated from execution" sort-key="syntactic analysis, separated from execution"}
+:::
+
+::: tp-index {ref="sicp-index-de0ae734b15b18c1" title="analyzing evaluator" sort-key="analyzing evaluator"}
+:::
+
+::: tp-index {ref="sicp-index-53b730ec918c78c7" title="analyzing version" sort-key="analyzing version" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-accbde534c5b19f5" title="efficiency of" sort-key="efficiency of" parent="sicp-index-4d18309d032debec"}
+:::
+
+::: tp-index {ref="sicp-index-b210d513d52f1a46" title="of evaluation" sort-key="evaluation" parent="sicp-index-2815eedcf11e2237"}
+:::
+
+::: tp-index {ref="sicp-index-2815eedcf11e2237" title="efficiency" sort-key="efficiency" see-also='[{"ref":"sicp-index-5cd78eed86fb1159","label":"order of growth"}]'}
+:::
+
+::: tp-index {ref="sicp-index-25a258e2259b4273" title="Adams, Norman I., IV" sort-key="Adams, Norman I., IV"}
+:::
+
+::: tp-index {ref="sicp-index-38449f50ad45706a" title="Feeley, Marc" sort-key="Feeley, Marc"}
+:::
+
+::: tp-index {ref="sicp-index-d76009dec94f5e9f" title="Lapalme, Guy" sort-key="Lapalme, Guy"}
+:::
+
+::: tp-index {ref="sicp-index-b46e4c758970858d" title="in analyzing evaluator" sort-key="in analyzing evaluator" parent="sicp-index-27f81ddf8a35d48d"}
+:::
+
+::: tp-index {ref="sicp-index-27f81ddf8a35d48d" title="execution procedure" sort-key="execution procedure"}
+:::
+
+::: tp-index {ref="sicp-index-d9a416c0a19913b1" title="analyzing version" sort-key="analyzing version" parent="sicp-index-8e84fe54b46f34e3"}
+:::
+
+::: tp-index {ref="sicp-index-3b330e9978995fbb" title="metacircular" sort-key="metacircular" parent="sicp-index-4d6ff9a770d7bded"}
+:::
+
+::: tp-index {ref="sicp-index-4d6ff9a770d7bded" title="analyze" sort-key="analyze"}
+:::
+
+::: tp-index {ref="sicp-index-30cfa6dd5da45c99" title="metacircular" sort-key="metacircular" parent="sicp-index-0dbaf2cd712d9873"}
+:::
+
+::: tp-index {ref="sicp-index-0dbaf2cd712d9873" title="analyze_..." sort-key="analyze ..."}
+:::
+
+::: tp-index {ref="sicp-index-85f41c371c9e29e3" title="metacircular" sort-key="metacircular" parent="sicp-index-5d9d8064fba37207"}
+:::
+
+::: tp-index {ref="sicp-index-5d9d8064fba37207" title="execute-application" sort-key="execute-application"}
+:::
+
+::: tp-index {ref="sicp-index-09b8f456fa9e22dd" title="let" sort-key="let" parent="sicp-index-de0ae734b15b18c1"}
+:::
+
+## Notes on this page {.unnumbered}
+
+::: tp-listof {selector="tp-note"}
+:::
+
+
+## References on this page {.unnumbered}
 
 ::: tp-biblio {ref="KOH86" label="Kohlbecker 1986" id="bib-koh86"}
 Kohlbecker, Eugene Edmund, Jr. 1986. Syntactic extensions in the programming language Lisp. Ph.D. thesis, Indiana University.
@@ -2016,3 +1973,19 @@ Feeley, Marc and Guy Lapalme. 1987. Using closures for code generation. *Journal
 
 ::: tp-listof {selector="tp-biblio"}
 :::
+
+<!-- tp-local-lists:start -->
+
+## Figures on this page {.unnumbered}
+
+<tp-listof selector='figure[data-sicp-figure]'></tp-listof>
+
+## Examples on this page {.unnumbered}
+
+<tp-listof selector='tp-scheme[id^="example-"]'></tp-listof>
+
+## Exercises on this page {.unnumbered}
+
+<tp-listof selector='[data-sicp-exercise]'></tp-listof>
+
+<!-- tp-local-lists:end -->

@@ -4,6 +4,8 @@ math: latexmath
 
 # Acknowledgments
 
+<tp-toc position="end" expand-all></tp-toc>
+
 [Original PDF · page 25](original/sicp.pdf#page=25)
 
 We would like to thank the many people who have helped us develop this book and this curriculum.

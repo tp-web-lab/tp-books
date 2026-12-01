@@ -1,0 +1,10 @@
+(define (make-random seed)
+ (let ((state seed)) (lambda(command . args)
+  (case command ((reset) (set! state (car args)))
+   ((generate) (set! state (modulo (+ (* 48271 state) 1) 2147483647)) state)
+   (else (error "Unknown random command" command))))))
+(define random-source (make-random 12345))
+(define (random-unit) (/ (exact->inexact (random-source 'generate)) 2147483647.0))
+
+(define (run-exercise)
+  (let ((r (make-random 1))) (let ((first (r 'generate))) (r 'generate) (r 'reset 1) (= first (r 'generate)))))

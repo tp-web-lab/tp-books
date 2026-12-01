@@ -1,0 +1,12 @@
+(define (accumulate op initial xs) (if (null? xs) initial (op (car xs) (accumulate op initial (cdr xs)))))
+(define (fold-left op initial xs) (if (null? xs) initial (fold-left op (op initial (car xs)) (cdr xs))))
+(define (accumulate-n op initial seqs)
+ (if (or (null? seqs) (null? (car seqs))) '()
+  (cons (accumulate op initial (map car seqs)) (accumulate-n op initial (map cdr seqs)))))
+(define (dot-product a b) (accumulate + 0 (map * a b)))
+(define (matrix-*-vector m v) (map (lambda(row)(dot-product row v)) m))
+(define (transpose m) (accumulate-n cons '() m))
+(define (matrix-*-matrix a b) (let ((columns (transpose b))) (map (lambda(row)(map (lambda(column)(dot-product row column)) columns)) a)))
+
+(define (run-exercise)
+  (accumulate-n + 0 '((1 2 3) (4 5 6) (7 8 9) (10 11 12))))

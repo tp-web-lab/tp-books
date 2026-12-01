@@ -1,0 +1,63 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {chromium} from '@playwright/test';
+const root=new URL('../',import.meta.url);
+const examples=JSON.parse(readFileSync(new URL('examples.json',root)));
+const pages=JSON.parse(readFileSync(new URL('pages.json',root)));
+const sections=pages.filter(p=>examples.some(e=>e.page===p.file));
+const base=process.env.BOOK_URL??'http://127.0.0.1:4340/';
+const browser=await chromium.launch(),page=await browser.newPage();
+await page.routeWebSocket('**',()=>{});
+try{
+ await page.goto(base+'#/examples.md');
+ await page.waitForFunction(count=>document.querySelectorAll('tp-accordion dt[aria-expanded]').length===count,sections.length);
+ const summaries=await page.locator('tp-accordion > dl > dt').evaluateAll(items=>items.map(e=>({text:e.textContent.trim(),open:e.getAttribute('aria-expanded')})));
+ assert.deepEqual(summaries,sections.map(p=>({text:p.title,open:'false'})));
+ assert.deepEqual(await page.locator('tp-accordion li code').allTextContents(),examples.map(e=>e.query));
+ const links=await page.locator('tp-accordion a').evaluateAll(items=>items.map(e=>({text:e.textContent,href:e.getAttribute('href'),url:e.href,target:e.target})));
+ assert.equal(links.length,examples.length*2);
+ for(const [i,item] of examples.entries()){
+  const [book,source]=links.slice(2*i,2*i+2);
+  assert.ok(decodeURIComponent(book.href).endsWith(item.page+'#'+item.id),book.href);
+  assert.ok(source.url.endsWith('/docs/examples/'+item.id+'.scm'),source.url);
+  assert.equal(source.target,'_blank');
+  const response=await page.request.get(source.url);assert.equal(response.status(),200);
+  assert.equal(await response.text(),item.program+'\n');
+ }
+ await page.locator('tp-accordion > dl > dt').first().click();
+ const sourceLink=page.locator('a[data-sicp-source-preview]').first();
+ await sourceLink.hover();
+ await page.locator('tp-tooltip.sicp-source-preview[open] pre code.language-scheme.hljs .hljs-built_in').first().waitFor({state:'visible'});
+ assert.equal(await page.locator('tp-tooltip.sicp-source-preview[open] pre code').textContent(),examples[0].program+'\n');
+ await page.mouse.move(1,1);
+ await page.locator('tp-tooltip.sicp-source-preview[open]').waitFor({state:'hidden'});
+ await page.locator('a[data-sicp-source-preview]').nth(1).focus();
+ await page.waitForFunction(code=>[...document.querySelectorAll('tp-tooltip.sicp-source-preview[open] pre code')].some(e=>e.textContent===code),examples[1].program+'\n');
+ assert.equal(await page.locator('tp-tooltip.sicp-source-preview').count(),2);
+
+ await page.locator('a[data-sicp-source-preview]').nth(1).evaluate(e=>e.blur());
+ const longIndex=examples.reduce((best,item,i)=>item.program.length>examples[best].program.length?i:best,0);
+ const longLink=page.locator('a[data-sicp-source-preview]').nth(longIndex);
+ await longLink.evaluate(e=>{const dt=e.closest('tp-accordion').querySelector(':scope > dl > dt');if(dt.getAttribute('aria-expanded')==='false')dt.click();});
+ await longLink.hover();
+ const longTip=page.locator('tp-tooltip.sicp-source-preview').filter({has:page.locator(`tp-include[src$="${examples[longIndex].id}.scm"]`)});
+ const pre=longTip.locator('pre');
+ await pre.waitFor({state:'visible'});
+ await page.waitForFunction(id=>{const e=document.querySelector(`tp-include[src$="${id}.scm"] pre`);return e&&e.scrollHeight>e.clientHeight},examples[longIndex].id);
+ await pre.hover();
+ await page.waitForTimeout(400);
+ assert.equal(await longTip.getAttribute('open'),'');
+ await page.mouse.wheel(0,400);
+ await page.waitForFunction(id=>document.querySelector(`tp-include[src$="${id}.scm"] pre`).scrollTop>0,examples[longIndex].id);
+ await longTip.evaluate(t=>{const a=document.createElement('a');a.href='#preview-link';a.textContent='Test link';a.onclick=e=>{e.preventDefault();t.dataset.linkClicked='true';};t.prepend(a);});
+ await longTip.getByRole('link',{name:'Test link'}).click();
+ assert.equal(await longTip.getAttribute('data-link-clicked'),'true');
+ await page.keyboard.press('Escape');
+ assert.equal(await longTip.getAttribute('open'),null);
+ await page.locator('tp-accordion a').first().click();
+ await page.locator('tp-scheme#'+examples[0].id).waitFor({state:'visible'});
+ await page.waitForFunction(id=>{const e=document.getElementById(id);const r=e?.getBoundingClientRect();return r&&r.top>=0&&r.top<innerHeight},examples[0].id,{timeout:30000});
+ await page.goBack();await page.waitForFunction(()=>location.hash.startsWith('#/examples.md'));
+ writeFileSync(new URL('examples-list-verification.json',root),JSON.stringify({sections:sections.length,examples:examples.length,sourceFiles:examples.length,queries:examples.length,hoverPreview:true,schemeHighlighting:true,hoverPersistence:true,scrollablePreview:true,clickableContent:true,keyboardPreview:true,closedAccordions:true,originLink:true,backHistory:true},null,2)+'\n');
+ console.log(`${examples.length} examples, ${sections.length} sections, all source files and links verified.`);
+}finally{await browser.close();}

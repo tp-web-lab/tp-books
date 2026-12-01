@@ -5,10 +5,13 @@
   "type": "module",
   "packageManager": "pnpm@9.15.5",
   "scripts": {
-    "dev": "pnpm --filter @tp/book-sicp dev",
+    "dev": "pnpm --filter @tp/book-home dev",
     "dev:sicp": "pnpm --filter @tp/book-sicp dev",
     "adapt": "pnpm -r adapt",
-    "build": "pnpm -r build",
-    "test": "pnpm -r test"
+    "build": "pnpm -r --workspace-concurrency=1 build",
+    "test": "pnpm -r test",
+    "dev:home": "pnpm --filter @tp/book-home dev",
+    "dev:sicp-py": "pnpm --filter @tp/book-sicp-py dev",
+    "dev:sicp-js": "pnpm --filter @tp/book-sicp-js dev"
   }
 }

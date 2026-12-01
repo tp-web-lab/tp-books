@@ -1,0 +1,1282 @@
+[
+  {
+    "number": "1.2",
+    "value": "-0.24666666666666667",
+    "stdout": "",
+    "sourceHash": "604812104245bd02677b5f58a81a262a90609a859e2cd6da5e9bc5bdbd36f702",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.3",
+    "value": "65",
+    "stdout": "",
+    "sourceHash": "550976590a587f6bd9444469af9fde87ecb0a744f8647c23945d4792da188f55",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.7",
+    "value": "2000000.0000000107",
+    "stdout": "0.010000714038711746\n",
+    "sourceHash": "c3b7a4479d541ec182993309a7f7380db403e31ebdafd297ba69c6733874f7d1",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.8",
+    "value": "3",
+    "stdout": "",
+    "sourceHash": "3cdfc4784cfa2378e90dc1b87a3eb3d0741d4eb7b67d0952c9be51c6a538a986",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.11",
+    "value": "25",
+    "stdout": "",
+    "sourceHash": "2fea4096d737f7d221a6767663b3a5b15613cf7f09ca109d6b1e15a3bf7f81f5",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.12",
+    "value": "4",
+    "stdout": "",
+    "sourceHash": "22685d59d47eab8c642ef98e931514903c7203054e15cdd31326d45f3ab1ad8d",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.16",
+    "value": "8",
+    "stdout": "",
+    "sourceHash": "76303155e5f06cbb951fed0e668c95ed33bd204c29ee05011698f5308b66a34e",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.17",
+    "value": "12",
+    "stdout": "",
+    "sourceHash": "5933b51329c553cfb2e1a98c70eda90bb32628f8706f0e6aacb654460123652b",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.18",
+    "value": "12",
+    "stdout": "",
+    "sourceHash": "5bee34db5abefa33055a24cd73f061b2b4d3b13c54c51f4b65fcf5eb0a790a5b",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.19",
+    "value": "5",
+    "stdout": "",
+    "sourceHash": "d079aef0a3d6b1754ac037e216a04bd58fa47022af826fe0a7817a961bf9dc98",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.22",
+    "value": "True",
+    "stdout": "10001\n10003\n10005\n10007\n *** \n0.04820895195007324\n10009\n *** \n0.03170895576477051\n10011\n10013\n10015\n10017\n10019\n10021\n10023\n10025\n10027\n10029\n10031\n10033\n10035\n10037\n *** \n0.030499935150146484\n",
+    "sourceHash": "e58ebc1942c2886e97b782c7304244ae5160d0801c20093f41094d8ae4ee3332",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.23",
+    "value": "None",
+    "stdout": "43\n *** \n0.004625082015991211\n",
+    "sourceHash": "2fcae9f5409ba66410189285e9a3f102ba724176a3205075777cf270784a1913",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.24",
+    "value": "None",
+    "stdout": "10007\n *** \n0.03008294105529785\n",
+    "sourceHash": "b3edaedc24e6b89d12613a48020a5fdb1ec7d06eeb5b5bd2ac6fa188f8e67664",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.27",
+    "value": "True",
+    "stdout": "",
+    "sourceHash": "1fb5eaa61964d933a7faae93214e747f21d23d6d783d85bc0ea8897084c47ab8",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.28",
+    "value": "True",
+    "stdout": "",
+    "sourceHash": "902d11a7d2d51721a8531d26de04083ec3c3278ef327976ad78958ac538d14e6",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.29",
+    "value": "0.24999999999999992",
+    "stdout": "",
+    "sourceHash": "d5ef4236632bf62681d77d63d67fe7d9a33f8da3279b24944d8fce7d35e97fac",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.30",
+    "value": "3025",
+    "stdout": "",
+    "sourceHash": "2f9406d2a69309e3f4796ef9390a7dff39d0dca1eebb3c035111ea725d946453",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.31",
+    "value": "120",
+    "stdout": "",
+    "sourceHash": "5b4e85458756308568b44e316a71f698ec0e3544eb9a9c07e925df5e04fe7d22",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.32",
+    "value": "120",
+    "stdout": "",
+    "sourceHash": "a072e923044d8a2ca50973827e44e13f1d38172e6dd5ad74aff3caa4192dd3ce",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.33",
+    "value": "74",
+    "stdout": "",
+    "sourceHash": "b3f2793344c9c94bddd31850626585aa69023d130bfef33eb356a4f066057a66",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.35",
+    "value": "1.6180327868852458",
+    "stdout": "",
+    "sourceHash": "d32c10801e978425ba6b793f709efd2f21a946a33a36cd464403e96169aa22e3",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.36",
+    "value": "4.555532270803653",
+    "stdout": "2.0\n9.965784284662087\n3.004472209841214\n6.279195757507157\n3.759850702401539\n5.215843784925895\n4.182207192401397\n4.8277650983445906\n4.387593384662677\n4.671250085763899\n4.481403616895052\n4.6053657460929\n4.5230849678718865\n4.577114682047341\n4.541382480151454\n4.564903245230833\n4.549372679303342\n4.559606491913287\n4.552853875788271\n4.557305529748263\n4.554369064436181\n4.556305311532999\n4.555028263573554\n4.555870396702851\n4.555315001192079\n4.5556812635433275\n4.555439715736846\n4.555599009998291\n4.555493957531389\n4.555563237292884\n4.555517548417651\n4.555547679306398\n4.555527808516254\n4.555540912917957\n",
+    "sourceHash": "175ea8888eb8b35fe3614b619bd94dcd5ea1a49ca09274ff63226e97fb6e182d",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.37",
+    "value": "0.6180339850173578",
+    "stdout": "",
+    "sourceHash": "7c84f94ccf870002e7cd4406e31cd78071f81bcab591d91ed177ad4d0f5e0bf4",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.38",
+    "value": "2.718281828459045",
+    "stdout": "",
+    "sourceHash": "7785127be804e11ddc069ed78b20cfa102a1f5cf67c9ed41ab7c6b11fee96e1f",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.39",
+    "value": "-2.8271597168564594e-16",
+    "stdout": "",
+    "sourceHash": "c186345e2f60f454fdc11b23f0809b9ce1efa3a4a7ab8a80d2091c09c4758603",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.40",
+    "value": "1.5615528128102987",
+    "stdout": "",
+    "sourceHash": "4501c289e950853f57adb6e0b1be0d7dcc78e0f24407828586ab08da76fc4443",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.41",
+    "value": "21",
+    "stdout": "",
+    "sourceHash": "41310b864a4b8721df9dce4e64ee85455db67c7fe266d0b285a94609c3a08907",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.42",
+    "value": "49",
+    "stdout": "",
+    "sourceHash": "02eb1a9eb90679e95665e5aee6c21885cb9171f9d064cc25ed6100c6d7a4efd3",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.43",
+    "value": "625",
+    "stdout": "",
+    "sourceHash": "ace6ff8b5861ad7261bdc847d3542367daf49df408e3076a346def174bef0eaf",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.44",
+    "value": "64.00000000399997",
+    "stdout": "",
+    "sourceHash": "a7619ec8d584f8588a86f8f581cc7fefb0e63556c64493434865a27d67afcb46",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.45",
+    "value": "2.000001512995761",
+    "stdout": "",
+    "sourceHash": "cf0afff7bd386edef8acfd8fca41a7c712ca0aee9ec2a439f9b39d682de77ca8",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "1.46",
+    "value": "7.000000141269659",
+    "stdout": "",
+    "sourceHash": "d467e79b8c6d62aff0be5ff261f6563657d3ad5e600ef690f67bcf76168bceda",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.1",
+    "value": "[-3, 4]",
+    "stdout": "",
+    "sourceHash": "b0d0cd3419a0b08da6024436fff64da7a043082d84f97fc6adb502f8dd2481be",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.2",
+    "value": "None",
+    "stdout": "(0.5, 0.5)\n",
+    "sourceHash": "98f27c69b192bdd8be82281b097bb60d9f1028bbddc503f9b9b6043ee3bde0ea",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.3",
+    "value": "8",
+    "stdout": "",
+    "sourceHash": "590b34f07fdd85f5545a66d44d39adb6ead3028883769d1c328406ad8da44b7e",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.4",
+    "value": "2",
+    "stdout": "",
+    "sourceHash": "09985010603cebecc52d33034c147252bed0d914d143069b24d2a916a8ff5850",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.5",
+    "value": "4",
+    "stdout": "",
+    "sourceHash": "df9d8896618ab686ac75ea0139cde6002aafa35bd2f7ee30ece472953b232642",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.6",
+    "value": "3",
+    "stdout": "",
+    "sourceHash": "67a154b884dc5ba7327c4f19c63443150d0f6c37e17fdd0d3f6f8ce2b40482be",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.7",
+    "value": "[(-3, 4), (0, 0), (2, 5)]",
+    "stdout": "",
+    "sourceHash": "1b4e2dbeaa169454b1c4208994b9881f321aa6ae42395fa0d429316b99a7d9cc",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.8",
+    "value": "'[ -1.5 , 0.4 ]'",
+    "stdout": "",
+    "sourceHash": "ea443923e02ffd01031674f1688f21f9ada3324ea9ed2363a1691dbab45ae80e",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.10",
+    "value": "'[ 0.2 , 0.6666666666666666 ]'",
+    "stdout": "",
+    "sourceHash": "1f1fa09d579e0e016c666f761c6385e2e71c4d8ae1b4a1b8f48a977fb5e178c8",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.11",
+    "value": "'[ 3 , 10 ]'",
+    "stdout": "",
+    "sourceHash": "80812a07ec99785c178a2e0fcc03fb2854a73d96969a8993f47fdb8ac4b53a09",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.12",
+    "value": "9.999999999999993",
+    "stdout": "",
+    "sourceHash": "f6b1781cb2a6a1ea77a8a179602e56457032b573d6c1f3d1f07e3494ac71a406",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.14",
+    "value": "[(1.0002000200020003, 1.9998000199980075), (0.5001000100010001, 1.9998000199980075)]",
+    "stdout": "",
+    "sourceHash": "482d8ee505dbe6313d376f613b36d179c6aeab5acacf4f87158b6240da6b9cc2",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.17",
+    "value": "None",
+    "stdout": "llist(34)\n",
+    "sourceHash": "917b88a65b068ee3bc28480460b2ce6f414fc5076ad9c644c8b50532ed3fd194",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.18",
+    "value": "[25, [16, [9, [5, [4, [1, None]]]]]]",
+    "stdout": "",
+    "sourceHash": "f1393735c940373cde0479dcdd68dd0b20ba4e60e0b45be1acf93b841f8971df",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.19",
+    "value": "292",
+    "stdout": "",
+    "sourceHash": "2279f8c0ef1b4262da19986d85abc5f6c3b4557f4fa447a9621bae566a99fc18",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.20",
+    "value": "7",
+    "stdout": "",
+    "sourceHash": "172de2783123d234daf71dd66849615f60770166b12d36ea9e0f1f4af5c34a4d",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.21",
+    "value": "[1, [4, [9, [16, None]]]]",
+    "stdout": "",
+    "sourceHash": "b77869413df535f1e1ee67ee218a26d6f6046f6e1e7c3c7cf26e55a2afefce79",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.23",
+    "value": "None",
+    "stdout": "57\n321\n88\n",
+    "sourceHash": "5a17a370ab39e684c1fdbcbe02b2924d2ad5bdaf8993b989a557fea1a81da0ce",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.25",
+    "value": "[7, 7, 7]",
+    "stdout": "",
+    "sourceHash": "24151de5acd8994c0826dc5285088f69f163cd5438e87aef4bba7c07a5734168",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.27",
+    "value": "None",
+    "stdout": "llist(llist(4, 3), llist(2, 1))\n",
+    "sourceHash": "23124ee7edd9842848ca95ec8ec566a0545319a997208804173d49e863fe0d78",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.28",
+    "value": "None",
+    "stdout": "llist(1, 2, 3, 4, 1, 2, 3, 4)\n",
+    "sourceHash": "5c466272ea3bf73b695d8938c26d750d5ebf20bed1f861e2fbce291914883990",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.29",
+    "value": "30",
+    "stdout": "",
+    "sourceHash": "76e95da595aa12cc745f03751fa36190f8d121a9cae29ba1198e965eafbe36d7",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.30",
+    "value": "None",
+    "stdout": "llist(1, llist(4, llist(9, 16), 25), llist(36, 49))\n",
+    "sourceHash": "689a5e104bea2f185d5e98d430ab59f99972a79168c095eac9727c39b625793a",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.31",
+    "value": "None",
+    "stdout": "llist(1, llist(4, llist(9, 16), 25), llist(36, 49))\n",
+    "sourceHash": "fabf670be13ae9f3df2b4878b8b9b56552f40132622573ebca11906d9d448373",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.32",
+    "value": "[None, [[3, None], [[2, None], [[2, [3, None]], [[1, None], [[1, [3, None]], [[1, [2, None]], [[1, [2, [3, None]]], None]]]]]]]]",
+    "stdout": "",
+    "sourceHash": "6bef020e14c5a32fcd4b9fa0564a305112bc30f6640ca92152d82d4de4ccc324",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.33",
+    "value": "[1.0, [1.4142135623730951, [1.7320508075688772, [2.0, None]]]]",
+    "stdout": "",
+    "sourceHash": "c2ca471b7cce7cfbcb11f15d2a81c8b8a8c5146b17fda129903bc0cbb5b4bed7",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.34",
+    "value": "79",
+    "stdout": "",
+    "sourceHash": "217018267e145d91d73ee1e07fe4c50d5b83c82f99e9250d598c2a38b7ef8903",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.35",
+    "value": "4",
+    "stdout": "",
+    "sourceHash": "ae807aff2e7cf32b0ea3f2a97845bff2a5aa527d6d54520fa5a78b675a06fb19",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.36",
+    "value": "[22, [26, [30, None]]]",
+    "stdout": "",
+    "sourceHash": "ba4faa5fafe12a86e22117a7c4da19fc787f5585a941d78f381dd228a6fe1e3a",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.37",
+    "value": "[140, [160, [60, None]]]",
+    "stdout": "",
+    "sourceHash": "4c8aa53959c9ccca91ef399a5b34d656f2eb5fc0dca816947886cfb8cd43271e",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.39",
+    "value": "[25, [16, [9, [5, [4, [1, None]]]]]]",
+    "stdout": "",
+    "sourceHash": "b252719d4b5d0e171cf4ba81cb267fca02a059cd38f191f041f4b43e32850a30",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.40",
+    "value": "[[2, [1, [3, None]]], [[3, [2, [5, None]]], [[4, [1, [5, None]]], [[4, [3, [7, None]]], [[5, [2, [7, None]]], [[6, [1, [7, None]]], [[6, [5, [11, None]]], None]]]]]]]",
+    "stdout": "",
+    "sourceHash": "7c207cb07e8a5e63311bff5506d69777ff8b50503d2d063f1519addfafa7fd79",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.41",
+    "value": "[[5, [3, [2, None]]], [[5, [4, [1, None]]], [[6, [3, [1, None]]], None]]]",
+    "stdout": "",
+    "sourceHash": "b1c0864f4e9bc4545e0ce11a0207086088347d39a24bf1c553e0c6ebcaac795c",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.42",
+    "value": "92",
+    "stdout": "",
+    "sourceHash": "1b8ec78834410c2b39356fd72fc0e14d154f3b50fbb45660a2494645361e3a08",
+    "origin": "CPython reference solution; eight-queens count also checked independently",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.44",
+    "value": "[2, 6, 14, 30, [((0.0, 0.0), (1.0, 0.5)), ((0.0, 0.5), (1.0, 0.0)), ((0.0, 0.5), (0.5, 1.0)), ((0.0, 1.0), (0.5, 0.5)), ((0.5, 0.5), (1.0, 1.0)), ((0.5, 1.0), (1.0, 0.5))]]",
+    "stdout": "",
+    "sourceHash": "3b9ead9910734732989fad9660457083d5966eb7286b6ae9e3d719d8e1991172",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.45",
+    "value": "[[((0.0, 0.0), (0.5, 1.0)), ((0.0, 1.0), (0.5, 0.0)), ((0.5, 0.0), (1.0, 0.5)), ((0.5, 0.5), (1.0, 0.0)), ((0.5, 0.5), (1.0, 1.0)), ((0.5, 1.0), (1.0, 0.5))], [((0.0, 0.0), (1.0, 0.5)), ((0.0, 0.5), (1.0, 0.0)), ((0.0, 0.5), (0.5, 1.0)), ((0.0, 1.0), (0.5, 0.5)), ((0.5, 0.5), (1.0, 1.0)), ((0.5, 1.0), (1.0, 0.5))], 30]",
+    "stdout": "",
+    "sourceHash": "2f96822614ab5a5be6406ef72b3e693ef0360c7e70bef87679874e59799a01dd",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.46",
+    "value": "[4, 6]",
+    "stdout": "",
+    "sourceHash": "f258c3a0cd46ba1366f4205798b2b5207ee31a567513d04471f411c4c86b4020",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.47",
+    "value": "[5, 6]",
+    "stdout": "",
+    "sourceHash": "a410427b12b0246088a4175d2b9e62400609098c4ef394e482712ea18af79ae2",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.48",
+    "value": "[[0, 1], [1, 1]]",
+    "stdout": "",
+    "sourceHash": "de0b47800e38e0f345cf9cb4e7b9e78ed6a353d8cd1a687db28bcc80c8e7c649",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.49",
+    "value": "[[((0, 0), (1, 0)), ((1, 0), (1, 1)), ((1, 1), (0, 1)), ((0, 1), (0, 0))], [((0, 0), (1, 1)), ((0, 1), (1, 0))], [((0.5, 0.0), (1.0, 0.5)), ((1.0, 0.5), (0.5, 1.0)), ((0.5, 1.0), (0.0, 0.5)), ((0.0, 0.5), (0.5, 0.0))], [((0.0, 0.65), (0.15, 0.4)), ((0.15, 0.4), (0.3, 0.6)), ((0.3, 0.6), (0.4, 0.6)), ((0.4, 0.6), (0.35, 0.85)), ((0.35, 0.85), (0.4, 1.0)), ((0.6, 1.0), (0.65, 0.85)), ((0.65, 0.85), (0.6, 0.6)), ((0.6, 0.6), (0.75, 0.6)), ((0.75, 0.6), (1.0, 0.35)), ((1.0, 0.15), (0.6, 0.4)), ((0.6, 0.4), (0.75, 0.0)), ((0.6, 0.0), (0.5, 0.3)), ((0.5, 0.3), (0.4, 0.0)), ((0.25, 0.0), (0.4, 0.45)), ((0.4, 0.45), (0.3, 0.5)), ((0.3, 0.5), (0.15, 0.25)), ((0.15, 0.25), (0.0, 0.45))]]",
+    "stdout": "",
+    "sourceHash": "311ea3c86dd2c16056f93719fd9f50df6baaf72da6e211145de37ea40f497349",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.50",
+    "value": "[[((1, 0), (0.75, 0.75))], [((1, 1), (0.75, 0.25))], [((0, 1), (0.75, 0.75))]]",
+    "stdout": "",
+    "sourceHash": "472284d00473a024cea2bc138bc99afd24c8a0bff1168d542e9a7827f559d75f",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.51",
+    "value": "[((0.0, 0.5), (1.0, 0.0)), ((1.0, -0.5), (0.0, 1.0)), ((0.0, 0.0), (1.0, -0.5)), ((1.0, -1.0), (0.0, 0.5))]",
+    "stdout": "",
+    "sourceHash": "6aa26980251747000b5747d45ad58eddba270dd77b12018fd65608999b1eef26",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.52",
+    "value": "[17, 19, 209, 836]",
+    "stdout": "",
+    "sourceHash": "97c03c5bd139d554dec59a38946e89d1508ad671720fb732bdbe9067a41ede32",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.54",
+    "value": "True",
+    "stdout": "",
+    "sourceHash": "869a725508813a52d91275325073acf8f0b801a303aed10049e9b4ca79a4f543",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.56",
+    "value": "['*', [['*', [4, [['**', ['x', [3, None]]], None]]], [1, None]]]",
+    "stdout": "",
+    "sourceHash": "d1ba8a9ef882a0d073f00975858a89f8625cabaefea1fc6754f70d8e9981ce78",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.57",
+    "value": "['+', [['*', ['x', ['y', None]]], [['*', ['y', [['+', ['x', [3, None]]], None]]], None]]]",
+    "stdout": "",
+    "sourceHash": "b2b333579679097ac16ad9dc101da93202e588a187b2753d93c5ced709f02639",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.58",
+    "value": "4",
+    "stdout": "",
+    "sourceHash": "df9d512989454bcfe74185690de37516a79ee79bebbb548914bbf598aaa6ccfb",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.59",
+    "value": "[30, [10, [15, [20, None]]]]",
+    "stdout": "",
+    "sourceHash": "3700d7f7f25a34a1afa25c51df42da9050bc65314c1d6b6a3a08286257b2cf5e",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.60",
+    "value": "[10, [20, [30, [10, [15, [20, None]]]]]]",
+    "stdout": "",
+    "sourceHash": "4c00ed0636f3e92d7f2a101197d6e6cee6a153d31a1a0c18210617260a546b48",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.61",
+    "value": "[10, [15, [20, None]]]",
+    "stdout": "",
+    "sourceHash": "65b343b33783e2a2a01bcf2e4ad9e8c91bdc04caa002e4715fba8fd33656cf3e",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.62",
+    "value": "[10, [15, [20, [30, None]]]]",
+    "stdout": "",
+    "sourceHash": "9c4d590c16ff06e82c70aa97b6c34a6ea30f493f300cf3b3dc5cdf6d1772e107",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.65",
+    "value": "[1, [2, [3, [4, [5, [6, [7, [8, None]]]]]]]]",
+    "stdout": "",
+    "sourceHash": "d81a747488ee6c2dbdb155a4a85084002155b530c509749fe56a15125e5c8f89",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.66",
+    "value": "[3, 'Earth']",
+    "stdout": "",
+    "sourceHash": "d2dbf023d7f8b58c7725b51a9e086ee5136d4b82c15b868e7664abbfabe4f5d5",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.68",
+    "value": "True",
+    "stdout": "",
+    "sourceHash": "b881a812141eab2f5596af66354eb68dacb7ecf8dd6fd9b4e9836f796f255283",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.69",
+    "value": "True",
+    "stdout": "",
+    "sourceHash": "c8fe48a0efc18216880795de94270ceccb199096f272cc8fac6094ddc8f46f34",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.73",
+    "value": "['+', [['*', [['*', ['x', ['y', None]]], [['+', [1, [0, None]]], None]]], [['*', [['+', [['*', ['x', [0, None]]], [['*', [1, ['y', None]]], None]]], [['+', ['x', [3, None]]], None]]], None]]]",
+    "stdout": "done\n",
+    "sourceHash": "034f50d906265e873c31456f5194f9e454d1448c606f8ea9ed62c9ed4f2e460a",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.74",
+    "value": "[100, 120, None]",
+    "stdout": "",
+    "sourceHash": "a3b562267e920638dc37f114e88e9d69b9e36a32d66944a44c861c953964d88f",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.75",
+    "value": "4.589053123706931",
+    "stdout": "done\n",
+    "sourceHash": "806353fcf0e4a924c02a51682b583903cf510718f1aee2a88841f555846cc26f",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.78",
+    "value": "[5, 'python_number', 5, 'rational', (2, 3)]",
+    "stdout": "",
+    "sourceHash": "f619625f3b61048b95f71fd43e1dd45166cb756dcd9673058224dd27dac392eb",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.79",
+    "value": "[True, True, True, False]",
+    "stdout": "",
+    "sourceHash": "fa1fb17e5b3e3c3c794f4271514881404e717c6635028bc9b43d5c5e8011e037",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.80",
+    "value": "[True, False, True, False, True, False]",
+    "stdout": "",
+    "sourceHash": "e371387f90e6dc6e2a1ab66694383a8df754d55c78aad8387f0854932de84fbe",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.81",
+    "value": "['python_number', 16.0]",
+    "stdout": "",
+    "sourceHash": "6e69b47214eaa91f2fcdce03b9be9026c602c9e0dd2661f88b727ffb31a31126",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.82",
+    "value": "['complex', ['complex', ['rectangular', [15, 6]]]]",
+    "stdout": "",
+    "sourceHash": "60f89194a599901b08bc422d5b6fb6810cbda2bbe81720603a3f44529c13c131",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.83",
+    "value": "['rational', [2, 1]]",
+    "stdout": "",
+    "sourceHash": "f5d136cb1cb21690051ec8ba91a91e3ae66402c80b45cd27f071d8be4b6fddfd",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.84",
+    "value": "[('rational', (5, 2)), ('complex', (2.5, 3.0))]",
+    "stdout": "",
+    "sourceHash": "1d5d963df2d60ac83cb755f6cd236476166cf54d85745382ec2b2846e3785359",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.85",
+    "value": "[('rational', (3, 2)), ('integer', 1), ('complex', (2.0, 3.0)), ('rational', (7, 3))]",
+    "stdout": "",
+    "sourceHash": "3284ddbd71b21de6715985aef5d1525cbfe1398163d2f09b4cb595b87290908b",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.86",
+    "value": "[[(1, 1), (0, 1)], [(13, 36), (0, 1)], 0.6009252125773316, [2.0, 0.0]]",
+    "stdout": "",
+    "sourceHash": "776304e5164736cfa8e2ae55d2a5cf1faca2cfe58f6ea4ceb63be6a1daa33657",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.87",
+    "value": "[True, False, True]",
+    "stdout": "",
+    "sourceHash": "ed5043e479004d7fd6655b2323255d7a5c3cbf056ea68b74f8e36c21478bf1d7",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.88",
+    "value": "[('x', [(1, 2), (0, -3)]), ('x', [(1, -2), (0, 3)]), ('x', [])]",
+    "stdout": "",
+    "sourceHash": "f6eb9b74fb2b78696aa7cbc02018720bb09718f741aea388098ad2320826d489",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.89",
+    "value": "[(2, 3), [1], [2, 0, 3, 0, 1]]",
+    "stdout": "",
+    "sourceHash": "bc3f400d52099fcaf3a750daeab93c6aca92438cf6e27e562edb1fc8a8e8e11d",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.90",
+    "value": "[('dense', [1, 1, 0]), ('dense', [1, -1, 1, -1]), ('sparse', {3: 1, 1: 1, 2: -1, 0: -1})]",
+    "stdout": "",
+    "sourceHash": "37b88429b1eb0cd814928fc3f98ee7f781a104fbdf5accaf8a2e672b3c2aeb4b",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.91",
+    "value": "[('x', [(3, 1), (1, 1)]), ('x', [(1, 1), (0, -1)])]",
+    "stdout": "",
+    "sourceHash": "7cdc96a0ad2f6446a86a739dadb671ebda669b1c5c3885318ffbcbf88d3b7a61",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.92",
+    "value": "[('x', [(1, 1), (0, ('y', [(1, 1)]))]), ('x', [(2, 1), (0, ('y', [(2, -1)]))]), ('x', [])]",
+    "stdout": "",
+    "sourceHash": "693577e22dad298863b5d2b611cff5e43c7b2f649d42c65da3613a15b88533ec",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.93",
+    "value": "[('x', [(5, 2), (3, 2), (2, 2), (0, 2)]), ('x', [(4, 1), (2, 2), (0, 1)])]",
+    "stdout": "",
+    "sourceHash": "7f6b3994d371cd448b04cbf8a9db36d3f82430708c603ad766e051f3d9df5819",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.94",
+    "value": "[('x', [(2, 1), (1, -1)]), 6]",
+    "stdout": "",
+    "sourceHash": "a72181b620430c5bc178113361d6627925245b65ad6cd4995ac9d408b5eeedbf",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.95",
+    "value": "('x', [(2, 1), (1, -2), (0, 1)])",
+    "stdout": "",
+    "sourceHash": "9c39a89db77426d3f49f3c7c2a76e355890a2a9474aefc18f42fd64dce787bc6",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.96",
+    "value": "[('x', [(2, 1), (1, -2), (0, 1)]), ('x', [(2, 1458), (1, -2916), (0, 1458)])]",
+    "stdout": "",
+    "sourceHash": "5522d985ac55328ec845169d62758fe999eca49e6952cd7c2d2b20deb701f91a",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "2.97",
+    "value": "[[('x', [(3, 1), (2, 2), (1, 3), (0, 1)]), ('x', [(4, 1), (3, 1), (1, -1), (0, -1)])], (-2, 3)]",
+    "stdout": "",
+    "sourceHash": "67a513649cb1d2abf6b6644e89651cbb17a0de7d95f7dc1cb3007729a83054f3",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.1",
+    "value": "25",
+    "stdout": "",
+    "sourceHash": "ebe613a6c5da53e448cc5c68e96b4aeb35128c3529943b4990e271d14aa22278",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.2",
+    "value": "2",
+    "stdout": "1\n",
+    "sourceHash": "81a99f6fb14f4d43662fb7e1d98d865b89f2f36f554617cefb4808b246f80cea",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.3",
+    "value": "'Incorrect password'",
+    "stdout": "",
+    "sourceHash": "72d36146078b48bfb25dbc7ebe4177eb94a60d3a02b75107ac54830a723350d9",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.4",
+    "value": "'calling the cops because you have exceeded the max no of failed attempts'",
+    "stdout": "",
+    "sourceHash": "837693080cc90f910075393f2700485b434c13fb587b0d821269e5e19c8b2472",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.5",
+    "value": "3.13984",
+    "stdout": "",
+    "sourceHash": "9223cf7a44f94f0e4ff9a43dc43e822124b01f4c804d87f57a52247ced46d3ac",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.6",
+    "value": "127",
+    "stdout": "919\n47\n127\n919\n47\n",
+    "sourceHash": "07719bad5c0b1b127ae7a33c4e493482a458f88b9c945fdaff7caa32a665717d",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.7",
+    "value": "40",
+    "stdout": "Incorrect password\n",
+    "sourceHash": "bee0264f346fb9a1a15cf7ab65e3992908089401c3f86ee91ece7dfa4c9f3e76",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.8",
+    "value": "3.0",
+    "stdout": "0.0\n",
+    "sourceHash": "d09adffab88eddd154a5a3896cf1bc707f24311e43772bba712413907f7bbc60",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.17",
+    "value": "3",
+    "stdout": "3\n3\n3\n",
+    "sourceHash": "dd9d9b3675bb99a3c8e1f61be5636999439b612139dd1301fa7f4c9ff791b411",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.18",
+    "value": "True",
+    "stdout": "False\n",
+    "sourceHash": "e96d8af74e07ba4b4430d14d28d5d12e161395305a0aba6f653c720c77958208",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.19",
+    "value": "True",
+    "stdout": "",
+    "sourceHash": "9f81e92f699521d4f2a824e3d88309482be8e28ae4cc42542ae8bd0c5ed0aa69",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.21",
+    "value": "None",
+    "stdout": "None\n['a', None]\n['a', ['b', None]]\n['b', None]\n",
+    "sourceHash": "4fafd4abc26a5e367de77cb7a018938f6945d517ff7a2b27650e130dfc52a2f8",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.22",
+    "value": "None",
+    "stdout": "None\n['a', None]\n['a', ['b', None]]\n['b', None]\n",
+    "sourceHash": "bd4196105a9ae216ad4c8cb4f527d9f58c30a65ac1d1b5b144b416817599d4bb",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.23",
+    "value": "[1, 3, 2, True, 'empty rejected']",
+    "stdout": "",
+    "sourceHash": "fc3d19cb3ab9f96de23872d3f4ea72d24249d358e3adb5112b68592388546e0c",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.24",
+    "value": "[2, 3, None]",
+    "stdout": "",
+    "sourceHash": "f68c105970fcd9c1b7de4ada63a33d73892ffc110ca2483f463a27e051cfd624",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.25",
+    "value": "1",
+    "stdout": "1\n2\n3\n['*table', [['b', 1], None]]\n['*table', [['d', 2], None]]\n",
+    "sourceHash": "6bd1f66a308c3a1329ff337eedfa86add991a6bf3b78cde332c1ce5b6e28838a",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.26",
+    "value": "'c'",
+    "stdout": "[[3, ['d', None]], [[[1, ['a', None]], [None, [[[2, ['c', None]], [None, [None, None]]], None]]], [[[4, ['e', None]], [None, [[[5, ['f', None]], [None, [None, None]]], None]]], None]]]\n",
+    "sourceHash": "050e05b1d4c9a09817d64581758a27926258e5c87b938c88100d8c3ff3b0c8c2",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.28",
+    "value": "[0, 1, 1, 1]",
+    "stdout": "",
+    "sourceHash": "8e2aaa94deaee8b093a9fa04a20e35a35cd208b68380427cc0e4bb9b97bf4502",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.29",
+    "value": "[0, 1, 1, 1]",
+    "stdout": "",
+    "sourceHash": "eaa7a79f066196387767ae8d148ece0c86445f144bd59752ac24cab81e2023ec",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.30",
+    "value": "[0, 2, 8, 16, 30, True]",
+    "stdout": "",
+    "sourceHash": "a217c59226889b2941d49c0a3143103c70d7e5fa2b1de5cb8f22d70d7af5f9a2",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.33",
+    "value": "'done'",
+    "stdout": "Probe: a = 25\nProbe: c = 125\nProbe: b = 225\nProbe: a = ?\nProbe: b = ?\nProbe: c = ?\nProbe: a = 7\nProbe: b = 13\nProbe: c = 10.0\n",
+    "sourceHash": "b1a0aa11135ec5084cee3be3a462e0e887f732289647bd05cd400f3d8c3fbca0",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.35",
+    "value": "'done'",
+    "stdout": "Probe: a = 3\nProbe: b = 9\n",
+    "sourceHash": "29aa6f256fa752b3d84cac6be634c83dcb7a56952d75722db983629700aac140",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.37",
+    "value": "[77.0, 100.0, 5]",
+    "stdout": "",
+    "sourceHash": "57aec3517ea151db7ad74a673ee823a8a8f1afd94f1c34c174f023b629cc017d",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.47",
+    "value": "['waiting', 'acquired after release', 'waiting', 'acquired after release']",
+    "stdout": "",
+    "sourceHash": "19edf56fa4777416b93ce76cb1076d0eb42d4d1efeeb35bd8ad75405458e2fbe",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.48",
+    "value": "[20, 10, [('acquire', 1), ('acquire', 2), ('release', 2), ('release', 1)]]",
+    "stdout": "",
+    "sourceHash": "3d8293b83e2aa8553916a15568d2f818e72745dce04d94608a0bcfe86b417cc8",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.50",
+    "value": "[1, [3, [5, [7, [9, None]]]]]",
+    "stdout": "[1, [3, [5, [7, [9, None]]]]]\n",
+    "sourceHash": "85112ae3c39374961fa065bcff26bb3ec232246829f038d82dcdaa135b6a3edf",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.54",
+    "value": "[1, 2, 6, 24, 120, 720, 5040, 40320]",
+    "stdout": "",
+    "sourceHash": "8dea4bb2752c80c6f134d5698892c1d63819236ee943dbbf00280c027be60103",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.55",
+    "value": "[[1, 3, 6, 10, 15, 21], [2, 0, 5]]",
+    "stdout": "",
+    "sourceHash": "313dec744af0597e93cd39eb50f9f770e300df02a5fcd2eb7f09ae5847b4d704",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.56",
+    "value": "[1, [2, [3, [4, [5, [6, [8, [9, [10, [12, [15, [16, [18, [20, [24, [25, [27, [30, [32, [36, [40, [45, [48, [50, [54, [60, [64, [72, [75, [80, [81, [90, [96, [100, [108, [120, [125, [128, [135, [144, [150, [160, [162, [180, [192, [200, [216, [225, [240, [243, None]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]",
+    "stdout": "",
+    "sourceHash": "3f335877eb4f4006031778f667257731e4f36a4a3e9969d50264116f5de3f293",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.59",
+    "value": "[[1, 0.0, -0.5, -0.0, 0.041666666666666664, 0.0], [0, 1.0, 0.0, -0.16666666666666666, -0.0, 0.008333333333333333]]",
+    "stdout": "",
+    "sourceHash": "37fc1756e476cae1e3ed2fcc7adb0179c31b12313bdc9bee47bdaa85b70369ba",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.60",
+    "value": "[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",
+    "stdout": "",
+    "sourceHash": "754f250548ffd88ffdb28b572fb582363dc2d12b29106f9242c637ddb694cc95",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.61",
+    "value": "[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",
+    "stdout": "",
+    "sourceHash": "e9d3161c1462abe11c65448af74d833ffedcc7c966a71217216f13ca99bd2155",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.62",
+    "value": "[[0.0, 1.0, 0.0, 0.3333333333333333, 0.0, 0.13333333333333333, 0.0, 0.05396825396825397], True]",
+    "stdout": "",
+    "sourceHash": "0f488ba466835046f92b760bcecb47f18de8e691d8b4b48a0b27ba308def5f23",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.64",
+    "value": "[1.0, 1.414213562373095, 3.0]",
+    "stdout": "",
+    "sourceHash": "d11ccf19743c99b683b8ded45b7e2e3ff2e0340624e84baeb4c2176d4a254b46",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.65",
+    "value": "[[1.0, 0.5, 0.8333333333333333, 0.5833333333333333, 0.7833333333333332, 0.6166666666666666], [0.7, 0.6904761904761905, 0.6944444444444444, 0.6924242424242424, 0.6935897435897436, 0.6928571428571428], [1.0, 0.7, 0.6932773109243697, 0.6931488693329254, 0.6931471960735491, 0.6931471806635636]]",
+    "stdout": "",
+    "sourceHash": "14295d3828669d328a6e8ed993e72e961c47776ac7355c83ca90e5dabd379fce",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.67",
+    "value": "[(1, 1), (1, 2), (2, 1), (1, 3), (2, 2), (1, 4), (3, 1), (1, 5), (2, 3), (1, 6), (4, 1), (1, 7), (3, 2), (1, 8), (5, 1), (1, 9)]",
+    "stdout": "",
+    "sourceHash": "4be109ded543f65c3340d8b1be05a6d96d09e7c58d536802ee8641977a3b034f",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.69",
+    "value": "[(3, 4, 5), (6, 8, 10), (5, 12, 13), (9, 12, 15), (8, 15, 17)]",
+    "stdout": "",
+    "sourceHash": "5a66ce2d071863bf80403a5e33b038618b946ceda9cee5bb72553ca04f9180d8",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.70",
+    "value": "[[(1, 1), (1, 2), (1, 3), (2, 2), (1, 4), (2, 3), (1, 5), (2, 4), (3, 3), (1, 6)], [(1, 1), (1, 7), (1, 11), (1, 13), (1, 17), (1, 19), (1, 23), (1, 29), (1, 31), (7, 7)]]",
+    "stdout": "",
+    "sourceHash": "3dc862f481b998f23751f4ac0be4dff7d2dcf00ccad6320b0e2a6489e2f9d468",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.71",
+    "value": "[(1729, [(1, 12), (9, 10)]), (4104, [(2, 16), (9, 15)]), (13832, [(2, 24), (18, 20)]), (20683, [(10, 27), (19, 24)]), (32832, [(4, 32), (18, 30)]), (39312, [(2, 34), (15, 33)])]",
+    "stdout": "",
+    "sourceHash": "e7710ea98cf6300b737f76708817f61e046794080442ff2a77e7654e326834ff",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.72",
+    "value": "[(325, [(1, 18), (6, 17), (10, 15)]), (425, [(5, 20), (8, 19), (13, 16)]), (650, [(5, 25), (11, 23), (17, 19)])]",
+    "stdout": "",
+    "sourceHash": "cc2e668f4c9f394d79a4bdc5e373bbb7c10a3bc5c0763987eb8f50419d5016ca",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.73",
+    "value": "[5, 5.5, 6.0, 6.5, 7.0, 7.5]",
+    "stdout": "",
+    "sourceHash": "97b2abfcd38935be0d2be51bbdcc4ea97b72f8d851cb8b8e4c1b2671226421ca",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.74",
+    "value": "[0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0]",
+    "stdout": "",
+    "sourceHash": "231522fca84b85f239c7ee366c4152a1c256c27dd89967ab5c543caa6418c4ed",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.75",
+    "value": "[0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0]",
+    "stdout": "",
+    "sourceHash": "19c2dab8138fdc470d86a3488e33c3f9e95729b52e83bb8102ccefa75fb7fb06",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.76",
+    "value": "[0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0]",
+    "stdout": "",
+    "sourceHash": "b070ef2b46230887024f0dcde587b5bb1707d192b0e1f06c7372f37e5f87b8af",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.77",
+    "value": "[2.716923932235896, [0, 0.5, 1.5]]",
+    "stdout": "",
+    "sourceHash": "d676f0932b40d19f4433e2188b04cd329a6c99cffd078c0eb8c9a7ab0c499ddb",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.78",
+    "value": "[1, 1.0, 0.99, 0.97, 0.9400999999999999, 0.9005, 0.851499, 0.793493]",
+    "stdout": "",
+    "sourceHash": "5cd2457ac5602c49802b157f33b7bc973d0db945487f8ccc82308989a398901b",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.79",
+    "value": "[[1, 1.0, 0.99, 0.97, 0.9400999999999999, 0.9005], [1, 1.0, 0.99, 0.97, 0.940199, 0.900989]]",
+    "stdout": "",
+    "sourceHash": "348113c87404ff400e5241136d206084b422b5eb5840f6083346eb3d7ea8b618",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.80",
+    "value": "[[10, 10.0, 9.5, 8.55, 7.220000000000001, 5.5955, 3.77245, 1.8519299999999999], [0, 1.0, 1.9, 2.66, 3.249, 3.6461, 3.84104, 3.834181]]",
+    "stdout": "",
+    "sourceHash": "3cce051f3d31d7415586f6d3ba8cd37525f22faf7cf72f585d67999554b87cd8",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.81",
+    "value": "[120145055232, 123456789, 120145055232, 180189767665]",
+    "stdout": "",
+    "sourceHash": "a3cf95fe3a85dedb6207e28f3d44b5052d0cbdc3ce26fba524f8ec39df0c785a",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  },
+  {
+    "number": "3.82",
+    "value": "[3.32, 3.232, 3.1496]",
+    "stdout": "",
+    "sourceHash": "5963e31250a759c4296dbb7698ac30c92bb5f7dc3e03356a51dd3efecf552abd",
+    "origin": "CPython reference solution",
+    "verification": "Existing unittest expectations passed after replacing runtime imports with explicit local definitions."
+  }
+]

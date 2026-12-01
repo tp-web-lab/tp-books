@@ -1,0 +1,52 @@
+[
+  {
+    "id": "example-092",
+    "checkedAt": "2026-11-23T16:26:43.997Z",
+    "runId": "2026-11-23T16:25:55.292Z",
+    "expected": "2.716924",
+    "signature": "aaba00bb4c05f736ef63afcf69dfd29fe52fc2e2dcd299789a5ffba72551909f",
+    "status": "equivalent",
+    "reason": "Same values and structure; Scheme printing, spacing or printed numeric rounding differs.",
+    "executionMilliseconds": 36319,
+    "actual": "2.716923932235896",
+    "transcript": "> (stream-ref (solve (lambda (y) y) 1 0.001) 1000)\n2.716923932235896\n",
+    "sourceMatches": true,
+    "queryMatches": true,
+    "shadow": false,
+    "input": "Run (scheduled click)",
+    "milliseconds": 45794
+  },
+  {
+    "id": "example-098",
+    "checkedAt": "2026-11-23T16:27:21.887Z",
+    "runId": "2026-11-23T16:25:55.292Z",
+    "expected": ";;; L-Eval value:\n18",
+    "signature": "a4f009c0fb57333c34baff0a714c461af637e8282f3365960d2d8053dc18fbac",
+    "status": "passed",
+    "executionMilliseconds": 35612,
+    "actual": ";;; L-Eval value:\n18",
+    "transcript": "> (l-run '(list-ref integers 17))\n\n;;; L-Eval value:\n18\n\n",
+    "sourceMatches": true,
+    "queryMatches": true,
+    "shadow": false,
+    "input": "Run (scheduled click)",
+    "milliseconds": 37540
+  },
+  {
+    "id": "example-099",
+    "checkedAt": "2026-11-23T16:27:56.389Z",
+    "runId": "2026-11-23T16:25:55.292Z",
+    "expected": ";;; L-Eval input:\n      (list-ref (solve (lambda (x) x) 1 0.001) 1000)\n      ;;; L-Eval value:\n      2.716924",
+    "signature": "6a046d707918eca7b97257772005ea6e5e57f17ea566dd7fe760929434df1d41",
+    "status": "equivalent",
+    "reason": "Same values and structure; Scheme printing, spacing or printed numeric rounding differs.",
+    "executionMilliseconds": 34346,
+    "actual": ";;; L-Eval input:\n(list-ref (solve (lambda (x) x) 1 0.001) 1000)\n;;; L-Eval value:\n2.716923932235896",
+    "transcript": "> (run-lazy-integral)\n;;; L-Eval input:\n(list-ref (solve (lambda (x) x) 1 0.001) 1000)\n;;; L-Eval value:\n2.716923932235896\n",
+    "sourceMatches": true,
+    "queryMatches": true,
+    "shadow": false,
+    "input": "Run (scheduled click)",
+    "milliseconds": 34426
+  }
+]

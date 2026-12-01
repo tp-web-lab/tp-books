@@ -1,0 +1,274 @@
+{
+  "checkedAt": "2026-11-23T22:17:45.002Z",
+  "browser": "firefox",
+  "version": "153.0",
+  "sources": {
+    "src/book-navigation.js": "a1f46af31c95775744c694ba584d9dfa8d498acaf2bdae4077165a4b67f60983",
+    "index.html": "b24444c85ce4575ffeeacda795ce9ada3bba09ffb4caeb084e028a91334bb9dc",
+    "public/docs/navbar.md": "ad8697ca4f72eca6f689046c895490b3fc674d16a47054cf2296e0fc2c5ffc5e",
+    "../home/index.html": "19cfa22bb6daefb7e9832bef21dd7a39ca1f5065cbfdefbec3e8d2528d17eed3",
+    "../../../tp-components/src/utilities/multi-pages-reading-history.ts": "6f89e50ba26953197aca4d48522601a43b1077c339e1099fcb734b7af38b00aa",
+    "../../../tp-components/src/utilities/document-history.ts": "7c765b528fbc88f171ea3d19178c36e9c21051544261e906fc27d415cb919f21",
+    "../../../tp-components/src/components/markdown-multi-pages/markdown-multi-pages.ts": "9ef66eeaaaeb2eb5f985d92bdbfe63d823df477a8f3064f6dfb66991ea0fa142",
+    "../../../tp-components/dist/components/markdown-multi-pages/markdown-multi-pages.js": "77005f6e9e6e324d759f446c2fc922cd918222665a2ff5408628ec071412f66d"
+  },
+  "requested": 4,
+  "results": [
+    {
+      "mode": "standalone",
+      "fragment": "",
+      "steps": [
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "expectedTop": 1400,
+          "actualTop": 1400,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4352/tp-books/",
+          "actualUrl": "http://127.0.0.1:4352/tp-books/",
+          "expectedTop": 120,
+          "actualTop": 120,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "expectedTop": 1700,
+          "actualTop": 1700,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4352/tp-books/",
+          "actualUrl": "http://127.0.0.1:4352/tp-books/",
+          "expectedTop": 220,
+          "actualTop": 220,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "expectedTop": 1100,
+          "actualTop": 1100,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4352/tp-books/",
+          "actualUrl": "http://127.0.0.1:4352/tp-books/",
+          "expectedTop": 160,
+          "actualTop": 160,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md",
+          "expectedTop": 1900,
+          "actualTop": 1900,
+          "passed": true
+        }
+      ],
+      "error": null,
+      "passed": true
+    },
+    {
+      "mode": "standalone",
+      "fragment": "#foreword",
+      "steps": [
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "expectedTop": 1400,
+          "actualTop": 1400,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4352/tp-books/",
+          "actualUrl": "http://127.0.0.1:4352/tp-books/",
+          "expectedTop": 120,
+          "actualTop": 120,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "expectedTop": 1700,
+          "actualTop": 1700,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4352/tp-books/",
+          "actualUrl": "http://127.0.0.1:4352/tp-books/",
+          "expectedTop": 220,
+          "actualTop": 220,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "expectedTop": 1100,
+          "actualTop": 1100,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4352/tp-books/",
+          "actualUrl": "http://127.0.0.1:4352/tp-books/",
+          "expectedTop": 160,
+          "actualTop": 160,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4352/#/01-foreword.md#foreword",
+          "expectedTop": 1900,
+          "actualTop": 1900,
+          "passed": true
+        }
+      ],
+      "error": null,
+      "passed": true
+    },
+    {
+      "mode": "integrated",
+      "fragment": "",
+      "steps": [
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "expectedTop": 1400,
+          "actualTop": 1400,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4347/",
+          "actualUrl": "http://127.0.0.1:4347/",
+          "expectedTop": 120,
+          "actualTop": 120,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "expectedTop": 1700,
+          "actualTop": 1700,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4347/",
+          "actualUrl": "http://127.0.0.1:4347/",
+          "expectedTop": 220,
+          "actualTop": 220,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "expectedTop": 1100,
+          "actualTop": 1100,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4347/",
+          "actualUrl": "http://127.0.0.1:4347/",
+          "expectedTop": 160,
+          "actualTop": 160,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md",
+          "expectedTop": 1900,
+          "actualTop": 1900,
+          "passed": true
+        }
+      ],
+      "error": null,
+      "passed": true
+    },
+    {
+      "mode": "integrated",
+      "fragment": "#foreword",
+      "steps": [
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "expectedTop": 1400,
+          "actualTop": 1400,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4347/",
+          "actualUrl": "http://127.0.0.1:4347/",
+          "expectedTop": 120,
+          "actualTop": 120,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "expectedTop": 1700,
+          "actualTop": 1700,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4347/",
+          "actualUrl": "http://127.0.0.1:4347/",
+          "expectedTop": 220,
+          "actualTop": 220,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "expectedTop": 1100,
+          "actualTop": 1100,
+          "passed": true
+        },
+        {
+          "action": "forward",
+          "expectedUrl": "http://127.0.0.1:4347/",
+          "actualUrl": "http://127.0.0.1:4347/",
+          "expectedTop": 160,
+          "actualTop": 160,
+          "passed": true
+        },
+        {
+          "action": "back",
+          "expectedUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "actualUrl": "http://127.0.0.1:4347/sicp/#/01-foreword.md#foreword",
+          "expectedTop": 1900,
+          "actualTop": 1900,
+          "passed": true
+        }
+      ],
+      "error": null,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,2951 @@
+{
+  "checkedAt": "2026-11-26T18:11:34.515Z",
+  "browser": "safari",
+  "version": "26.6.2",
+  "results": [
+    {
+      "id": "1",
+      "error": false,
+      "imageSources": [],
+      "characters": 7851,
+      "questionSources": [],
+      "title": "1 Building Abstractions with Functions",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1765
+    },
+    {
+      "id": "1.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 5129,
+      "questionSources": [],
+      "title": "1.1 The Elements of Programming",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1587
+    },
+    {
+      "id": "1.1.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 8908,
+      "questionSources": [],
+      "title": "1.1.1 Expressions",
+      "examples": 13,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1576
+    },
+    {
+      "id": "1.1.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 6698,
+      "questionSources": [],
+      "title": "1.1.2 Naming and the Environment",
+      "examples": 10,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1672
+    },
+    {
+      "id": "1.1.3",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-1.svg",
+          "base": null
+        }
+      ],
+      "characters": 4423,
+      "questionSources": [],
+      "title": "1.1.3 Evaluating Operator Combinations",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1586
+    },
+    {
+      "id": "1.1.4",
+      "error": false,
+      "imageSources": [],
+      "characters": 12382,
+      "questionSources": [],
+      "title": "1.1.4 Compound Functions",
+      "examples": 8,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1694
+    },
+    {
+      "id": "1.1.5",
+      "error": false,
+      "imageSources": [],
+      "characters": 9950,
+      "questionSources": [],
+      "title": "1.1.5 The Substitution Model for Function Application",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1653
+    },
+    {
+      "id": "1.1.6",
+      "error": false,
+      "imageSources": [],
+      "characters": 15175,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-2.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-2.md"
+        },
+        {
+          "src": "exercises/exercise-1-3.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-3.md"
+        }
+      ],
+      "title": "1.1.6 Conditional Expressions and Predicates",
+      "examples": 4,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 2,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1733
+    },
+    {
+      "id": "1.1.7",
+      "error": false,
+      "imageSources": [],
+      "characters": 19398,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-8.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-8.md"
+        }
+      ],
+      "title": "1.1.7 Example: Square Roots by Newton’s Method",
+      "examples": 9,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 1,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1726
+    },
+    {
+      "id": "1.1.8",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-6.svg",
+          "base": null
+        }
+      ],
+      "characters": 15917,
+      "questionSources": [],
+      "title": "1.1.8 Functions as Black-Box Abstractions",
+      "examples": 8,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1670
+    },
+    {
+      "id": "1.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 2689,
+      "questionSources": [],
+      "title": "1.2 Functions and the Processes They Generate",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1560
+    },
+    {
+      "id": "1.2.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-7.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-10.svg",
+          "base": null
+        }
+      ],
+      "characters": 17588,
+      "questionSources": [],
+      "title": "1.2.1 Linear Recursion and Iteration",
+      "examples": 2,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1772
+    },
+    {
+      "id": "1.2.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-13.svg",
+          "base": null
+        }
+      ],
+      "characters": 17096,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-11.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-11.md"
+        },
+        {
+          "src": "exercises/exercise-1-12.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-12.md"
+        }
+      ],
+      "title": "1.2.2 Tree Recursion",
+      "examples": 4,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 2,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1708
+    },
+    {
+      "id": "1.2.3",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ex1-14.png",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/cc_1.png",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/cc_2.png",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/cc_3.png",
+          "base": null
+        }
+      ],
+      "characters": 9791,
+      "questionSources": [],
+      "title": "1.2.3 Orders of Growth",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1583
+    },
+    {
+      "id": "1.2.4",
+      "error": false,
+      "imageSources": [],
+      "characters": 15789,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-16.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-16.md"
+        },
+        {
+          "src": "exercises/exercise-1-17.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-17.md"
+        },
+        {
+          "src": "exercises/exercise-1-18.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-18.md"
+        },
+        {
+          "src": "exercises/exercise-1-19.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-19.md"
+        }
+      ],
+      "title": "1.2.4 Exponentiation",
+      "examples": 4,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 4,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1713
+    },
+    {
+      "id": "1.2.5",
+      "error": false,
+      "imageSources": [],
+      "characters": 11124,
+      "questionSources": [],
+      "title": "1.2.5 Greatest Common Divisors",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1671
+    },
+    {
+      "id": "1.2.6",
+      "error": false,
+      "imageSources": [],
+      "characters": 37374,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-21.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-21.md"
+        },
+        {
+          "src": "exercises/exercise-1-22.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-22.md"
+        },
+        {
+          "src": "exercises/exercise-1-27.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-27.md"
+        },
+        {
+          "src": "exercises/exercise-1-28.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-28.md"
+        }
+      ],
+      "title": "1.2.6 Example: Testing for Primality",
+      "examples": 5,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 4,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1826
+    },
+    {
+      "id": "1.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 2391,
+      "questionSources": [],
+      "title": "1.3 Formulating Abstractions with Higher-Order Functions",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1580
+    },
+    {
+      "id": "1.3.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 15583,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-29.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-29.md"
+        },
+        {
+          "src": "exercises/exercise-1-30.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-1-31.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-1-32.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-1-33.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "1.3.1 Functions as Arguments",
+      "examples": 13,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 5,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1970
+    },
+    {
+      "id": "1.3.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 18938,
+      "questionSources": [],
+      "title": "1.3.2 Constructing Functions using Lambda Expressions",
+      "examples": 13,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2206
+    },
+    {
+      "id": "1.3.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 25978,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-35.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-35.md"
+        },
+        {
+          "src": "exercises/exercise-1-36.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-36.md"
+        },
+        {
+          "src": "exercises/exercise-1-37.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-37.md"
+        },
+        {
+          "src": "exercises/exercise-1-38.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-38.md"
+        },
+        {
+          "src": "exercises/exercise-1-39.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-1-39.md"
+        }
+      ],
+      "title": "1.3.3 Functions as General Methods",
+      "examples": 9,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 5,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2102
+    },
+    {
+      "id": "1.3.4",
+      "error": false,
+      "imageSources": [],
+      "characters": 22944,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-40.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-1-41.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-1-42.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-1-43.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-1-44.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-1-45.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-1-46.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "1.3.4 Functions as Returned Values",
+      "examples": 12,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 7,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2083
+    },
+    {
+      "id": "2",
+      "error": false,
+      "imageSources": [],
+      "characters": 11963,
+      "questionSources": [],
+      "title": "2 Building Abstractions with Data",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2254
+    },
+    {
+      "id": "2.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 1758,
+      "questionSources": [],
+      "title": "2.1 Introduction to Data Abstraction",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1557
+    },
+    {
+      "id": "2.1.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 25084,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-1.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "2.1.1 Example: Arithmetic Operations for Rational Numbers",
+      "examples": 14,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 1,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1961
+    },
+    {
+      "id": "2.1.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-6.svg",
+          "base": null
+        }
+      ],
+      "characters": 12529,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-2.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-2.md"
+        },
+        {
+          "src": "exercises/exercise-2-3.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-3.md"
+        }
+      ],
+      "title": "2.1.2 Abstraction Barriers",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 2,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 4643
+    },
+    {
+      "id": "2.1.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 15400,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-4.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-4.md"
+        },
+        {
+          "src": "exercises/exercise-2-5.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-5.md"
+        },
+        {
+          "src": "exercises/exercise-2-6.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-6.md"
+        }
+      ],
+      "title": "2.1.3 What Is Meant by Data?",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 3,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1662
+    },
+    {
+      "id": "2.1.4",
+      "error": false,
+      "imageSources": [],
+      "characters": 27345,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-8.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-8.md"
+        },
+        {
+          "src": "exercises/exercise-2-11.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-11.md"
+        },
+        {
+          "src": "exercises/exercise-2-12.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-12.md"
+        }
+      ],
+      "title": "2.1.4 Extended Exercise: Interval Arithmetic",
+      "examples": 5,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 3,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1668
+    },
+    {
+      "id": "2.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-11.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-12.svg",
+          "base": null
+        }
+      ],
+      "characters": 3967,
+      "questionSources": [],
+      "title": "2.2 Hierarchical Data and the Closure Property",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1630
+    },
+    {
+      "id": "2.2.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-13.svg",
+          "base": null
+        }
+      ],
+      "characters": 21875,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-17.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-18.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-19.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-20.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-21.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "2.2.1 Representing Sequences",
+      "examples": 21,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 5,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2151
+    },
+    {
+      "id": "2.2.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-15.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-16.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-ex-2-24.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-ex-2-24-tree.svg",
+          "base": null
+        }
+      ],
+      "characters": 34388,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-26.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-26.md"
+        },
+        {
+          "src": "exercises/exercise-2-27.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-27.md"
+        },
+        {
+          "src": "exercises/exercise-2-28.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-28.md"
+        },
+        {
+          "src": "exercises/exercise-2-29.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-29.md"
+        },
+        {
+          "src": "exercises/exercise-2-30.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-30.md"
+        },
+        {
+          "src": "exercises/exercise-2-31.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-31.md"
+        },
+        {
+          "src": "exercises/exercise-2-32.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-32.md"
+        }
+      ],
+      "title": "2.2.2 Hierarchical Structures",
+      "examples": 11,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 7,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 4713
+    },
+    {
+      "id": "2.2.3",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-17.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch2-Z-G-23.svg",
+          "base": null
+        }
+      ],
+      "characters": 34873,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-33.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-34.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-35.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-36.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-37.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-38.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-39.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-40.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-41.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-42.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "2.2.3 Sequences as Conventional Interfaces",
+      "examples": 26,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 10,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2321
+    },
+    {
+      "id": "2.2.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/2.9.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/2.10.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/2.11.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/2.12.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-37.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/2.14.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch2-Z-G-42.svg",
+          "base": null
+        }
+      ],
+      "characters": 49401,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-46.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-47.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-48.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-49.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-2-50.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "2.2.4 Example: A Picture Language",
+      "examples": 10,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 5,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 11968
+    },
+    {
+      "id": "2.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 353,
+      "questionSources": [],
+      "title": "2.3 Symbolic Data",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 4062
+    },
+    {
+      "id": "2.3.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 13720,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-53.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-53.md"
+        },
+        {
+          "src": "exercises/exercise-2-54.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-54.md"
+        }
+      ],
+      "title": "2.3.1 Strings",
+      "examples": 7,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 2,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1714
+    },
+    {
+      "id": "2.3.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 39563,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-56.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-56.md"
+        },
+        {
+          "src": "exercises/exercise-2-57.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-57.md"
+        },
+        {
+          "src": "exercises/exercise-2-58.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "2.3.2 Example: Symbolic Differentiation",
+      "examples": 10,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 3,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1877
+    },
+    {
+      "id": "2.3.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch2-Z-G-53.svg",
+          "base": null
+        }
+      ],
+      "characters": 48547,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-67.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-67.md"
+        },
+        {
+          "src": "exercises/exercise-2-68.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-68.md"
+        },
+        {
+          "src": "exercises/exercise-2-69.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-69.md"
+        },
+        {
+          "src": "exercises/exercise-2-70.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-70.md"
+        }
+      ],
+      "title": "2.3.4 Example: Huffman Encoding Trees",
+      "examples": 6,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 4,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1770
+    },
+    {
+      "id": "2.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-54.svg",
+          "base": null
+        }
+      ],
+      "characters": 5177,
+      "questionSources": [],
+      "title": "2.4 Multiple Representations for Abstract Data",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1557
+    },
+    {
+      "id": "2.4.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch2-Z-G-59.svg",
+          "base": null
+        }
+      ],
+      "characters": 12407,
+      "questionSources": [],
+      "title": "2.4.1 Representations for Complex Numbers",
+      "examples": 2,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1658
+    },
+    {
+      "id": "2.4.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-62.svg",
+          "base": null
+        }
+      ],
+      "characters": 13782,
+      "questionSources": [],
+      "title": "2.4.2 Tagged data",
+      "examples": 5,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1636
+    },
+    {
+      "id": "2.4.3",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-63.svg",
+          "base": null
+        }
+      ],
+      "characters": 45502,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-73.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-73.md"
+        },
+        {
+          "src": "exercises/exercise-2-75.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-75.md"
+        }
+      ],
+      "title": "2.4.3 Data-Directed Programming and Additivity",
+      "examples": 6,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 2,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1851
+    },
+    {
+      "id": "2.5",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-64.svg",
+          "base": null
+        }
+      ],
+      "characters": 2092,
+      "questionSources": [],
+      "title": "2.5 Systems with Generic Operations",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1557
+    },
+    {
+      "id": "2.5.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-65.svg",
+          "base": null
+        }
+      ],
+      "characters": 14756,
+      "questionSources": [],
+      "title": "2.5.1 Generic Arithmetic Operations",
+      "examples": 4,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1663
+    },
+    {
+      "id": "2.5.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch2-Z-G-66.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch2-Z-G-67.svg",
+          "base": null
+        }
+      ],
+      "characters": 74405,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-81.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-81.md"
+        },
+        {
+          "src": "exercises/exercise-2-82.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-82.md"
+        },
+        {
+          "src": "exercises/exercise-2-83.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-2-83.md"
+        }
+      ],
+      "title": "2.5.2 Combining Data of Different Types",
+      "examples": 2,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 3,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1738
+    },
+    {
+      "id": "2.5.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 40461,
+      "questionSources": [],
+      "title": "2.5.3 Example: Symbolic Algebra",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1906
+    },
+    {
+      "id": "3",
+      "error": false,
+      "imageSources": [],
+      "characters": 3246,
+      "questionSources": [],
+      "title": "3 Modularity, Objects, and State",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1559
+    },
+    {
+      "id": "3.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 2211,
+      "questionSources": [],
+      "title": "3.1 Assignment and Local State",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1558
+    },
+    {
+      "id": "3.1.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 22419,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-1.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-3-2.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-3-3.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-3-4.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "3.1.1 Local State Variables",
+      "examples": 19,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 4,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2070
+    },
+    {
+      "id": "3.1.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 16075,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-6.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-3-6.md"
+        }
+      ],
+      "title": "3.1.2 The Benefits of Introducing Assignment",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 1,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 3716
+    },
+    {
+      "id": "3.1.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 23869,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-7.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-3-8.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "3.1.3 The Costs of Introducing Assignment",
+      "examples": 20,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 2,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1946
+    },
+    {
+      "id": "3.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-2.svg",
+          "base": null
+        }
+      ],
+      "characters": 4029,
+      "questionSources": [],
+      "title": "3.2 The Environment Model of Evaluation",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 3192
+    },
+    {
+      "id": "3.2.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-3.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-4.svg",
+          "base": null
+        }
+      ],
+      "characters": 9874,
+      "questionSources": [],
+      "title": "3.2.1 The Rules for Evaluation",
+      "examples": 2,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1619
+    },
+    {
+      "id": "3.2.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-5.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-6.svg",
+          "base": null
+        }
+      ],
+      "characters": 5535,
+      "questionSources": [],
+      "title": "3.2.2 Applying Simple Functions",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1608
+    },
+    {
+      "id": "3.2.3",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-7.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-8.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-9.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-10.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-11.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ex3-10-solution.png",
+          "base": null
+        }
+      ],
+      "characters": 9262,
+      "questionSources": [],
+      "title": "3.2.3 Frames as the Repository of Local State",
+      "examples": 3,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1623
+    },
+    {
+      "id": "3.2.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-12.svg",
+          "base": null
+        }
+      ],
+      "characters": 9218,
+      "questionSources": [],
+      "title": "3.2.4 Internal Declarations",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1635
+    },
+    {
+      "id": "3.2.5",
+      "error": false,
+      "imageSources": [],
+      "characters": 1760,
+      "questionSources": [],
+      "title": "3.2.5 CSE Machine",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1592
+    },
+    {
+      "id": "3.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 1881,
+      "questionSources": [],
+      "title": "3.3 Modeling with Mutable Data",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1558
+    },
+    {
+      "id": "3.3.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-13.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-14.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-15.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-16.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ex-3-13-sol.png",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ex-3-14-sol-1.png",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ex-3-14-sol-2.png",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-17.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-18.svg",
+          "base": null
+        }
+      ],
+      "characters": 32722,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-17.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-3-17.md"
+        },
+        {
+          "src": "exercises/exercise-3-18.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-3-18.md"
+        },
+        {
+          "src": "exercises/exercise-3-19.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "3.3.1 Mutable List Structure",
+      "examples": 10,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 3,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1882
+    },
+    {
+      "id": "3.3.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-19.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-20.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-21.svg",
+          "base": null
+        }
+      ],
+      "characters": 24310,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-21.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-3-21.md"
+        }
+      ],
+      "title": "3.3.2 Representing Queues",
+      "examples": 6,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 1,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1702
+    },
+    {
+      "id": "3.3.3",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-22.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-23.svg",
+          "base": null
+        }
+      ],
+      "characters": 30617,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-25.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-3-25.md"
+        },
+        {
+          "src": "exercises/exercise-3-26.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-3-26.md"
+        }
+      ],
+      "title": "3.3.3 Representing Tables",
+      "examples": 3,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 2,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1719
+    },
+    {
+      "id": "3.3.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch3-Z-G-24.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-25.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-26.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-27.svg",
+          "base": null
+        }
+      ],
+      "characters": 35746,
+      "questionSources": [],
+      "title": "3.3.4 A Simulator for Digital Circuits",
+      "examples": 18,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2374
+    },
+    {
+      "id": "3.3.5",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch3-Z-G-30.svg",
+          "base": null
+        }
+      ],
+      "characters": 44605,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-33.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:54904/docs/exercises/exercise-3-33.md"
+        },
+        {
+          "src": "exercises/exercise-3-35.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "3.3.5 Propagation of Constraints",
+      "examples": 6,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 2,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 5813
+    },
+    {
+      "id": "3.4",
+      "error": false,
+      "imageSources": [],
+      "characters": 5798,
+      "questionSources": [],
+      "title": "3.4 Concurrency: Time Is of the Essence",
+      "examples": 2,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1775
+    },
+    {
+      "id": "3.4.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-31.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/Fig3.30.svg",
+          "base": null
+        }
+      ],
+      "characters": 14038,
+      "questionSources": [],
+      "title": "3.4.1 The Nature of Time in Concurrent Systems",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1634
+    },
+    {
+      "id": "3.4.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 40765,
+      "questionSources": [],
+      "title": "3.4.2 Mechanisms for Controlling Concurrency",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1711
+    },
+    {
+      "id": "3.5",
+      "error": false,
+      "imageSources": [],
+      "characters": 3737,
+      "questionSources": [],
+      "title": "3.5 Streams",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1563
+    },
+    {
+      "id": "3.5.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 35298,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-50.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "3.5.1 Streams Are Delayed Lists",
+      "examples": 15,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 1,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2020
+    },
+    {
+      "id": "3.5.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-35.svg",
+          "base": null
+        }
+      ],
+      "characters": 31073,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-56.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        },
+        {
+          "src": "exercises/exercise-3-59.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": null
+        }
+      ],
+      "title": "3.5.2 Infinite Streams",
+      "examples": 16,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 2,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 3179
+    },
+    {
+      "id": "3.5.3",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-49.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-51.svg",
+          "base": null
+        }
+      ],
+      "characters": 38078,
+      "questionSources": [],
+      "title": "3.5.3 Exploiting the Stream Paradigm",
+      "examples": 14,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 4330
+    },
+    {
+      "id": "3.5.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch3-Z-G-52.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-53.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-58.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-59.svg",
+          "base": null
+        }
+      ],
+      "characters": 23385,
+      "questionSources": [],
+      "title": "3.5.4 Streams and Delayed Evaluation",
+      "examples": 3,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 3744
+    },
+    {
+      "id": "3.5.5",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch3-Z-G-60.svg",
+          "base": null
+        }
+      ],
+      "characters": 26480,
+      "questionSources": [],
+      "title": "3.5.5 Modularity of Functional Programs and Modularity of Objects",
+      "examples": 5,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1684
+    },
+    {
+      "id": "4",
+      "error": false,
+      "imageSources": [],
+      "characters": 13009,
+      "questionSources": [],
+      "title": "4 Metalinguistic Abstraction",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1559
+    },
+    {
+      "id": "4.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 8489,
+      "questionSources": [],
+      "title": "4.1 The Metacircular Evaluator",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1558
+    },
+    {
+      "id": "4.1.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch4-parse-abstraction.svg",
+          "base": null
+        }
+      ],
+      "characters": 25089,
+      "questionSources": [],
+      "title": "4.1.2 Representing Components",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1854
+    },
+    {
+      "id": "4.1.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 23764,
+      "questionSources": [],
+      "title": "4.1.3 Evaluator Data Structures",
+      "examples": 6,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1698
+    },
+    {
+      "id": "4.1.4",
+      "error": false,
+      "imageSources": [],
+      "characters": 15361,
+      "questionSources": [],
+      "title": "4.1.4 Running the Evaluator as a Program",
+      "examples": 4,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1660
+    },
+    {
+      "id": "4.1.5",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch4-Z-G-2.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ch4-Z-G-3.svg",
+          "base": null
+        }
+      ],
+      "characters": 13138,
+      "questionSources": [],
+      "title": "4.1.5 Data as Programs",
+      "examples": 2,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1645
+    },
+    {
+      "id": "4.1.6",
+      "error": false,
+      "imageSources": [],
+      "characters": 14000,
+      "questionSources": [],
+      "title": "4.1.6 Internal Declarations",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1592
+    },
+    {
+      "id": "4.1.7",
+      "error": false,
+      "imageSources": [],
+      "characters": 15325,
+      "questionSources": [],
+      "title": "4.1.7 Separating Syntactic Analysis from Execution",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1638
+    },
+    {
+      "id": "4.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 3216,
+      "questionSources": [],
+      "title": "4.2 Lazy Evaluation",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1563
+    },
+    {
+      "id": "4.2.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 7000,
+      "questionSources": [],
+      "title": "4.2.1 Normal Order and Applicative Order",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1566
+    },
+    {
+      "id": "4.2.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 22191,
+      "questionSources": [],
+      "title": "4.2.2 An Interpreter with Lazy Evaluation",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1698
+    },
+    {
+      "id": "4.2.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 6956,
+      "questionSources": [],
+      "title": "4.2.3 Streams as Lazy Lists",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1577
+    },
+    {
+      "id": "4.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 6294,
+      "questionSources": [],
+      "title": "4.3 Nondeterministic Computing",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1558
+    },
+    {
+      "id": "4.3.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 21367,
+      "questionSources": [],
+      "title": "4.3.1 Search and amb",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1590
+    },
+    {
+      "id": "4.3.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 22580,
+      "questionSources": [],
+      "title": "4.3.2 Examples of Nondeterministic Programs",
+      "examples": 3,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1692
+    },
+    {
+      "id": "4.3.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 28263,
+      "questionSources": [],
+      "title": "4.3.3 Implementing the amb Evaluator",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1638
+    },
+    {
+      "id": "4.4",
+      "error": false,
+      "imageSources": [],
+      "characters": 19967,
+      "questionSources": [],
+      "title": "4.4 Logic Programming",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1594
+    },
+    {
+      "id": "5",
+      "error": false,
+      "imageSources": [],
+      "characters": 4583,
+      "questionSources": [],
+      "title": "5 Computing with Register Machines",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1557
+    },
+    {
+      "id": "5.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/Fig5.1a.std.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/Fig5.2.std.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ex5-1-solution-1.png",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/ex5-1-solution-2.png",
+          "base": null
+        }
+      ],
+      "characters": 7308,
+      "questionSources": [],
+      "title": "5.1 Designing Register Machines",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1623
+    },
+    {
+      "id": "5.1.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/Fig5.4c.std.svg",
+          "base": null
+        }
+      ],
+      "characters": 9327,
+      "questionSources": [],
+      "title": "5.1.1 A Language for Describing Register Machines",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1637
+    },
+    {
+      "id": "5.1.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/Fig5.5b.std.svg",
+          "base": null
+        }
+      ],
+      "characters": 3244,
+      "questionSources": [],
+      "title": "5.1.2 Abstraction in Machine Design",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1587
+    },
+    {
+      "id": "5.1.3",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/Fig5.7b.std.svg",
+          "base": null
+        }
+      ],
+      "characters": 5561,
+      "questionSources": [],
+      "title": "5.1.3 Subroutines",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1568
+    },
+    {
+      "id": "5.1.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/Fig5.11b.std.svg",
+          "base": null
+        }
+      ],
+      "characters": 12762,
+      "questionSources": [],
+      "title": "5.1.4 Using a Stack to Implement Recursion",
+      "examples": 3,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1652
+    },
+    {
+      "id": "5.1.5",
+      "error": false,
+      "imageSources": [],
+      "characters": 987,
+      "questionSources": [],
+      "title": "5.1.5 Instruction Summary",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1580
+    },
+    {
+      "id": "5.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 7571,
+      "questionSources": [],
+      "title": "5.2 A Register-Machine Simulator",
+      "examples": 5,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1624
+    },
+    {
+      "id": "5.2.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 11548,
+      "questionSources": [],
+      "title": "5.2.1 The Machine Model",
+      "examples": 6,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1656
+    },
+    {
+      "id": "5.2.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 14613,
+      "questionSources": [],
+      "title": "5.2.2 The Assembler",
+      "examples": 6,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1676
+    },
+    {
+      "id": "5.2.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 24775,
+      "questionSources": [],
+      "title": "5.2.3 Instructions and Their Execution Functions",
+      "examples": 19,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1999
+    },
+    {
+      "id": "5.2.4",
+      "error": false,
+      "imageSources": [],
+      "characters": 5948,
+      "questionSources": [],
+      "title": "5.2.4 Monitoring Machine Performance",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 2946
+    },
+    {
+      "id": "5.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 2223,
+      "questionSources": [],
+      "title": "5.3 Storage Allocation and Garbage Collection",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1562
+    },
+    {
+      "id": "5.3.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/Fig5.14b.std.svg",
+          "base": null
+        }
+      ],
+      "characters": 18920,
+      "questionSources": [],
+      "title": "5.3.1 Memory as Vectors",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1649
+    },
+    {
+      "id": "5.3.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/Fig5.15c.std.svg",
+          "base": null
+        }
+      ],
+      "characters": 23614,
+      "questionSources": [],
+      "title": "5.3.2 Maintaining the Illusion of Infinite Memory",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1681
+    },
+    {
+      "id": "5.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/chip.png",
+          "base": null
+        }
+      ],
+      "characters": 5063,
+      "questionSources": [],
+      "title": "5.4 The Explicit-Control Evaluator",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1565
+    },
+    {
+      "id": "5.4.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 10795,
+      "questionSources": [],
+      "title": "5.4.1 The Dispatcher and Basic Evaluation",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1563
+    },
+    {
+      "id": "5.4.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 29588,
+      "questionSources": [],
+      "title": "5.4.2 Evaluating Function Applications",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1631
+    },
+    {
+      "id": "5.4.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 4857,
+      "questionSources": [],
+      "title": "5.4.3 Blocks, Assignments, and Declarations",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1562
+    },
+    {
+      "id": "5.4.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/527table.svg",
+          "base": null
+        }
+      ],
+      "characters": 14938,
+      "questionSources": [],
+      "title": "5.4.4 Running the Evaluator",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1603
+    },
+    {
+      "id": "5.5",
+      "error": false,
+      "imageSources": [],
+      "characters": 12862,
+      "questionSources": [],
+      "title": "5.5 Compilation",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1566
+    },
+    {
+      "id": "5.5.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 12627,
+      "questionSources": [],
+      "title": "5.5.1 Structure of the Compiler",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1576
+    },
+    {
+      "id": "5.5.2",
+      "error": false,
+      "imageSources": [],
+      "characters": 25161,
+      "questionSources": [],
+      "title": "5.5.2 Compiling Components",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1628
+    },
+    {
+      "id": "5.5.4",
+      "error": false,
+      "imageSources": [],
+      "characters": 7166,
+      "questionSources": [],
+      "title": "5.5.4 Combining Instruction Sequences",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1558
+    },
+    {
+      "id": "5.5.5",
+      "error": false,
+      "imageSources": [],
+      "characters": 14207,
+      "questionSources": [],
+      "title": "5.5.5 An Example of Compiled Code",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1573
+    },
+    {
+      "id": "5.5.6",
+      "error": false,
+      "imageSources": [],
+      "characters": 9890,
+      "questionSources": [],
+      "title": "5.5.6 Lexical Addressing",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1618
+    },
+    {
+      "id": "5.5.7",
+      "error": false,
+      "imageSources": [],
+      "characters": 25126,
+      "questionSources": [],
+      "title": "5.5.7 Interfacing Compiled Code to the Evaluator",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1629
+    },
+    {
+      "id": "4.4.2",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/Fig4.4a.std.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/Fig4.5a.std.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_javascript/Fig4.6a.std.svg",
+          "base": null
+        }
+      ],
+      "characters": 24627,
+      "questionSources": [],
+      "title": "4.4.2 How the Query System Works",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1612
+    },
+    {
+      "id": "4.4.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 20915,
+      "questionSources": [],
+      "title": "4.4.3 Is Logic Programming Mathematical Logic?",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1600
+    },
+    {
+      "id": "4.4.4",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch4-syntax-abstraction-logic-programming.svg",
+          "base": null
+        }
+      ],
+      "characters": 56422,
+      "questionSources": [],
+      "title": "4.4.4 Implementing the Query System",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1676
+    },
+    {
+      "id": "4.1.1",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch4-Z-G-1.svg",
+          "base": null
+        }
+      ],
+      "characters": 23218,
+      "questionSources": [],
+      "title": "4.1.1 The Core of the Evaluator",
+      "examples": 1,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1752
+    },
+    {
+      "id": "2.3.3",
+      "error": false,
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch2-Z-G-51.svg",
+          "base": null
+        },
+        {
+          "src": "docs/images/img_original/ch2-Z-G-52.svg",
+          "base": null
+        }
+      ],
+      "characters": 51841,
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-59.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:55428/docs/exercises/exercise-2-59.md"
+        },
+        {
+          "src": "exercises/exercise-2-60.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:55428/docs/exercises/exercise-2-60.md"
+        },
+        {
+          "src": "exercises/exercise-2-61.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:55428/docs/exercises/exercise-2-61.md"
+        },
+        {
+          "src": "exercises/exercise-2-62.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:55428/docs/exercises/exercise-2-62.md"
+        },
+        {
+          "src": "exercises/exercise-2-65.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:55428/docs/exercises/exercise-2-65.md"
+        },
+        {
+          "src": "exercises/exercise-2-66.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"javascript-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;javascript-interpreter-question&quot; library=&quot;components&quo",
+          "source": "http://127.0.0.1:55428/docs/exercises/exercise-2-66.md"
+        }
+      ],
+      "title": "2.3.3 Example: Representing Sets",
+      "examples": 5,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 6,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1792
+    },
+    {
+      "id": "4.4.1",
+      "error": false,
+      "imageSources": [],
+      "characters": 25716,
+      "questionSources": [],
+      "title": "4.4.1 Deductive Information Retrieval",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 3752
+    },
+    {
+      "id": "5.5.3",
+      "error": false,
+      "imageSources": [],
+      "characters": 26540,
+      "questionSources": [],
+      "title": "5.5.3 Compiling Applications and Return Statements",
+      "examples": 0,
+      "duplicateErrors": [],
+      "notationErrors": [],
+      "mathErrors": [],
+      "questions": 0,
+      "brokenImages": [],
+      "passed": true,
+      "milliseconds": 1637
+    }
+  ]
+}

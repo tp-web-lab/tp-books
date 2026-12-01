@@ -1,0 +1,1753 @@
+{
+  "checkedAt": "2026-11-26T18:38:46.281633+00:00",
+  "counts": {
+    "markdownFiles": 241,
+    "pythonFiles": 747,
+    "codeBlocks": 860,
+    "inlineCodeSpans": 3860
+  },
+  "issues": [],
+  "rawIncludes": [
+    {
+      "file": "exercises/exercise-1-11.md",
+      "source": "exercises/exercise-1-11.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-12.md",
+      "source": "exercises/exercise-1-12.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-16.md",
+      "source": "exercises/exercise-1-16.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-17.md",
+      "source": "exercises/exercise-1-17.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-18.md",
+      "source": "exercises/exercise-1-18.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-19.md",
+      "source": "exercises/exercise-1-19.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-2.md",
+      "source": "exercises/exercise-1-2.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-22.md",
+      "source": "exercises/exercise-1-22.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-23.md",
+      "source": "exercises/exercise-1-23.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-24.md",
+      "source": "exercises/exercise-1-24.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-27.md",
+      "source": "exercises/exercise-1-27.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-28.md",
+      "source": "exercises/exercise-1-28.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-29.md",
+      "source": "exercises/exercise-1-29.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-3.md",
+      "source": "exercises/exercise-1-3.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-30.md",
+      "source": "exercises/exercise-1-30.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-31.md",
+      "source": "exercises/exercise-1-31.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-32.md",
+      "source": "exercises/exercise-1-32.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-33.md",
+      "source": "exercises/exercise-1-33.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-35.md",
+      "source": "exercises/exercise-1-35.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-36.md",
+      "source": "exercises/exercise-1-36.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-37.md",
+      "source": "exercises/exercise-1-37.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-38.md",
+      "source": "exercises/exercise-1-38.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-39.md",
+      "source": "exercises/exercise-1-39.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-40.md",
+      "source": "exercises/exercise-1-40.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-41.md",
+      "source": "exercises/exercise-1-41.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-42.md",
+      "source": "exercises/exercise-1-42.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-43.md",
+      "source": "exercises/exercise-1-43.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-44.md",
+      "source": "exercises/exercise-1-44.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-45.md",
+      "source": "exercises/exercise-1-45.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-46.md",
+      "source": "exercises/exercise-1-46.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-7.md",
+      "source": "exercises/exercise-1-7.solution.py"
+    },
+    {
+      "file": "exercises/exercise-1-8.md",
+      "source": "exercises/exercise-1-8.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-1.md",
+      "source": "exercises/exercise-2-1.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-10.md",
+      "source": "exercises/exercise-2-10.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-11.md",
+      "source": "exercises/exercise-2-11.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-12.md",
+      "source": "exercises/exercise-2-12.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-14.md",
+      "source": "exercises/exercise-2-14.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-17.md",
+      "source": "exercises/exercise-2-17.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-18.md",
+      "source": "exercises/exercise-2-18.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-19.md",
+      "source": "exercises/exercise-2-19.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-2.md",
+      "source": "exercises/exercise-2-2.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-20.md",
+      "source": "exercises/exercise-2-20.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-21.md",
+      "source": "exercises/exercise-2-21.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-23.md",
+      "source": "exercises/exercise-2-23.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-25.md",
+      "source": "exercises/exercise-2-25.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-27.md",
+      "source": "exercises/exercise-2-27.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-28.md",
+      "source": "exercises/exercise-2-28.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-29.md",
+      "source": "exercises/exercise-2-29.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-3.md",
+      "source": "exercises/exercise-2-3.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-30.md",
+      "source": "exercises/exercise-2-30.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-31.md",
+      "source": "exercises/exercise-2-31.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-32.md",
+      "source": "exercises/exercise-2-32.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-33.md",
+      "source": "exercises/exercise-2-33.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-34.md",
+      "source": "exercises/exercise-2-34.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-35.md",
+      "source": "exercises/exercise-2-35.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-36.md",
+      "source": "exercises/exercise-2-36.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-37.md",
+      "source": "exercises/exercise-2-37.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-39.md",
+      "source": "exercises/exercise-2-39.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-4.md",
+      "source": "exercises/exercise-2-4.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-40.md",
+      "source": "exercises/exercise-2-40.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-41.md",
+      "source": "exercises/exercise-2-41.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-42.md",
+      "source": "exercises/exercise-2-42.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-44.md",
+      "source": "exercises/exercise-2-44.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-45.md",
+      "source": "exercises/exercise-2-45.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-46.md",
+      "source": "exercises/exercise-2-46.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-47.md",
+      "source": "exercises/exercise-2-47.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-48.md",
+      "source": "exercises/exercise-2-48.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-49.md",
+      "source": "exercises/exercise-2-49.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-5.md",
+      "source": "exercises/exercise-2-5.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-50.md",
+      "source": "exercises/exercise-2-50.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-51.md",
+      "source": "exercises/exercise-2-51.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-52.md",
+      "source": "exercises/exercise-2-52.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-54.md",
+      "source": "exercises/exercise-2-54.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-56.md",
+      "source": "exercises/exercise-2-56.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-57.md",
+      "source": "exercises/exercise-2-57.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-58.md",
+      "source": "exercises/exercise-2-58.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-59.md",
+      "source": "exercises/exercise-2-59.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-6.md",
+      "source": "exercises/exercise-2-6.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-60.md",
+      "source": "exercises/exercise-2-60.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-61.md",
+      "source": "exercises/exercise-2-61.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-62.md",
+      "source": "exercises/exercise-2-62.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-65.md",
+      "source": "exercises/exercise-2-65.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-66.md",
+      "source": "exercises/exercise-2-66.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-68.md",
+      "source": "exercises/exercise-2-68.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-69.md",
+      "source": "exercises/exercise-2-69.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-7.md",
+      "source": "exercises/exercise-2-7.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-73.md",
+      "source": "exercises/exercise-2-73.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-74.md",
+      "source": "exercises/exercise-2-74.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-75.md",
+      "source": "exercises/exercise-2-75.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-78.md",
+      "source": "exercises/exercise-2-78.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-79.md",
+      "source": "exercises/exercise-2-79.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-8.md",
+      "source": "exercises/exercise-2-8.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-80.md",
+      "source": "exercises/exercise-2-80.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-81.md",
+      "source": "exercises/exercise-2-81.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-82.md",
+      "source": "exercises/exercise-2-82.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-83.md",
+      "source": "exercises/exercise-2-83.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-84.md",
+      "source": "exercises/exercise-2-84.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-85.md",
+      "source": "exercises/exercise-2-85.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-86.md",
+      "source": "exercises/exercise-2-86.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-87.md",
+      "source": "exercises/exercise-2-87.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-88.md",
+      "source": "exercises/exercise-2-88.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-89.md",
+      "source": "exercises/exercise-2-89.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-90.md",
+      "source": "exercises/exercise-2-90.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-91.md",
+      "source": "exercises/exercise-2-91.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-92.md",
+      "source": "exercises/exercise-2-92.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-93.md",
+      "source": "exercises/exercise-2-93.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-94.md",
+      "source": "exercises/exercise-2-94.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-95.md",
+      "source": "exercises/exercise-2-95.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-96.md",
+      "source": "exercises/exercise-2-96.solution.py"
+    },
+    {
+      "file": "exercises/exercise-2-97.md",
+      "source": "exercises/exercise-2-97.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-1.md",
+      "source": "exercises/exercise-3-1.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-17.md",
+      "source": "exercises/exercise-3-17.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-18.md",
+      "source": "exercises/exercise-3-18.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-19.md",
+      "source": "exercises/exercise-3-19.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-2.md",
+      "source": "exercises/exercise-3-2.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-21.md",
+      "source": "exercises/exercise-3-21.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-22.md",
+      "source": "exercises/exercise-3-22.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-23.md",
+      "source": "exercises/exercise-3-23.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-24.md",
+      "source": "exercises/exercise-3-24.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-25.md",
+      "source": "exercises/exercise-3-25.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-26.md",
+      "source": "exercises/exercise-3-26.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-28.md",
+      "source": "exercises/exercise-3-28.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-29.md",
+      "source": "exercises/exercise-3-29.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-3.md",
+      "source": "exercises/exercise-3-3.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-30.md",
+      "source": "exercises/exercise-3-30.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-33.md",
+      "source": "exercises/exercise-3-33.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-35.md",
+      "source": "exercises/exercise-3-35.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-37.md",
+      "source": "exercises/exercise-3-37.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-4.md",
+      "source": "exercises/exercise-3-4.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-47.md",
+      "source": "exercises/exercise-3-47.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-48.md",
+      "source": "exercises/exercise-3-48.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-5.md",
+      "source": "exercises/exercise-3-5.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-50.md",
+      "source": "exercises/exercise-3-50.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-54.md",
+      "source": "exercises/exercise-3-54.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-55.md",
+      "source": "exercises/exercise-3-55.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-56.md",
+      "source": "exercises/exercise-3-56.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-59.md",
+      "source": "exercises/exercise-3-59.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-6.md",
+      "source": "exercises/exercise-3-6.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-60.md",
+      "source": "exercises/exercise-3-60.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-61.md",
+      "source": "exercises/exercise-3-61.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-62.md",
+      "source": "exercises/exercise-3-62.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-64.md",
+      "source": "exercises/exercise-3-64.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-65.md",
+      "source": "exercises/exercise-3-65.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-67.md",
+      "source": "exercises/exercise-3-67.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-69.md",
+      "source": "exercises/exercise-3-69.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-7.md",
+      "source": "exercises/exercise-3-7.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-70.md",
+      "source": "exercises/exercise-3-70.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-71.md",
+      "source": "exercises/exercise-3-71.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-72.md",
+      "source": "exercises/exercise-3-72.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-73.md",
+      "source": "exercises/exercise-3-73.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-74.md",
+      "source": "exercises/exercise-3-74.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-75.md",
+      "source": "exercises/exercise-3-75.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-76.md",
+      "source": "exercises/exercise-3-76.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-77.md",
+      "source": "exercises/exercise-3-77.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-78.md",
+      "source": "exercises/exercise-3-78.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-79.md",
+      "source": "exercises/exercise-3-79.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-8.md",
+      "source": "exercises/exercise-3-8.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-80.md",
+      "source": "exercises/exercise-3-80.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-81.md",
+      "source": "exercises/exercise-3-81.solution.py"
+    },
+    {
+      "file": "exercises/exercise-3-82.md",
+      "source": "exercises/exercise-3-82.solution.py"
+    }
+  ],
+  "plainTextBlocks": [
+    {
+      "file": "1.1.1.md",
+      "line": 24,
+      "preview": "486"
+    },
+    {
+      "file": "1.1.1.md",
+      "line": 32,
+      "preview": "486"
+    },
+    {
+      "file": "1.1.1.md",
+      "line": 38,
+      "preview": "666"
+    },
+    {
+      "file": "1.1.1.md",
+      "line": 44,
+      "preview": "495"
+    },
+    {
+      "file": "1.1.1.md",
+      "line": 50,
+      "preview": "2.5"
+    },
+    {
+      "file": "1.1.1.md",
+      "line": 56,
+      "preview": "12.7"
+    },
+    {
+      "file": "1.1.1.md",
+      "line": 66,
+      "preview": "19"
+    },
+    {
+      "file": "1.1.2.md",
+      "line": 23,
+      "preview": "2"
+    },
+    {
+      "file": "1.1.2.md",
+      "line": 29,
+      "preview": "10"
+    },
+    {
+      "file": "1.1.2.md",
+      "line": 51,
+      "preview": "314.159"
+    },
+    {
+      "file": "1.1.2.md",
+      "line": 58,
+      "preview": "62.8318"
+    },
+    {
+      "file": "1.1.4.md",
+      "line": 59,
+      "preview": "49"
+    },
+    {
+      "file": "1.1.4.md",
+      "line": 67,
+      "preview": "81"
+    },
+    {
+      "file": "1.1.4.md",
+      "line": 87,
+      "preview": "25"
+    },
+    {
+      "file": "1.1.4.md",
+      "line": 96,
+      "preview": "136"
+    },
+    {
+      "file": "1.1.5.md",
+      "line": 85,
+      "preview": "6    *    6    +    10   *   10\n\n    36         +        100\n\n              136"
+    },
+    {
+      "file": "1.1.7.md",
+      "line": 20,
+      "preview": "def sqrt(x):\n    return the y with y >= 0 and square(y) == x"
+    },
+    {
+      "file": "1.1.7.md",
+      "line": 63,
+      "preview": "3.00009155413138"
+    },
+    {
+      "file": "1.1.7.md",
+      "line": 69,
+      "preview": "11.704699917758145"
+    },
+    {
+      "file": "1.1.7.md",
+      "line": 75,
+      "preview": "1.7739279023207892"
+    },
+    {
+      "file": "1.1.7.md",
+      "line": 81,
+      "preview": "1000.000369924366"
+    },
+    {
+      "file": "1.1.7.md",
+      "line": 106,
+      "preview": "5"
+    },
+    {
+      "file": "1.1.7.md",
+      "line": 114,
+      "preview": "0"
+    },
+    {
+      "file": "1.2.2.md",
+      "line": 81,
+      "preview": "292"
+    },
+    {
+      "file": "1.3.1.md",
+      "line": 56,
+      "preview": "3025"
+    },
+    {
+      "file": "1.3.1.md",
+      "line": 70,
+      "preview": "55"
+    },
+    {
+      "file": "1.3.1.md",
+      "line": 82,
+      "preview": "3.139592655589783"
+    },
+    {
+      "file": "1.3.1.md",
+      "line": 99,
+      "preview": "0.24998750000000042"
+    },
+    {
+      "file": "1.3.1.md",
+      "line": 105,
+      "preview": "0.249999875000001"
+    },
+    {
+      "file": "1.3.2.md",
+      "line": 55,
+      "preview": "12"
+    },
+    {
+      "file": "1.3.2.md",
+      "line": 131,
+      "preview": "4"
+    },
+    {
+      "file": "1.3.2.md",
+      "line": 139,
+      "preview": "6"
+    },
+    {
+      "file": "1.3.3.md",
+      "line": 37,
+      "preview": "3.14111328125"
+    },
+    {
+      "file": "1.3.3.md",
+      "line": 45,
+      "preview": "1.89306640625"
+    },
+    {
+      "file": "1.3.3.md",
+      "line": 63,
+      "preview": "0.7390822985224023"
+    },
+    {
+      "file": "1.3.3.md",
+      "line": 71,
+      "preview": "1.2587315962971173"
+    },
+    {
+      "file": "1.3.4.md",
+      "line": 29,
+      "preview": "55.0"
+    },
+    {
+      "file": "1.3.4.md",
+      "line": 65,
+      "preview": "75.00014999664018"
+    },
+    {
+      "file": "2.1.1.md",
+      "line": 62,
+      "preview": "1"
+    },
+    {
+      "file": "2.1.1.md",
+      "line": 68,
+      "preview": "2"
+    },
+    {
+      "file": "2.1.1.md",
+      "line": 77,
+      "preview": "1"
+    },
+    {
+      "file": "2.1.1.md",
+      "line": 83,
+      "preview": "3"
+    },
+    {
+      "file": "2.1.1.md",
+      "line": 103,
+      "preview": "1 / 2"
+    },
+    {
+      "file": "2.1.1.md",
+      "line": 113,
+      "preview": "5 / 6"
+    },
+    {
+      "file": "2.1.1.md",
+      "line": 119,
+      "preview": "1 / 6"
+    },
+    {
+      "file": "2.1.1.md",
+      "line": 125,
+      "preview": "6 / 9"
+    },
+    {
+      "file": "2.1.1.md",
+      "line": 137,
+      "preview": "2 / 3"
+    },
+    {
+      "file": "2.1.3.md",
+      "line": 60,
+      "preview": "Error: argument not 0 or 1 -- pair 42"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 40,
+      "preview": "pair(a_1, pair(a_2, pair(..., pair(a_n, None)...)))"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 49,
+      "preview": "[1, [2, [3, [4, None]]]]"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 57,
+      "preview": "1"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 63,
+      "preview": "[2, [3, [4, None]]]"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 69,
+      "preview": "2"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 75,
+      "preview": "[10, [1, [2, [3, [4, None]]]]]"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 81,
+      "preview": "[5, [1, [2, [3, [4, None]]]]]"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 89,
+      "preview": "[1, [[2, 3], [[4, [5, None]], [6, None]]]]"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 95,
+      "preview": "llist(1, [2, 3], llist(4, 5), 6)"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 110,
+      "preview": "16"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 119,
+      "preview": "4"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 139,
+      "preview": "llist(1, 4, 9, 16, 25, 1, 3, 5, 7)"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 145,
+      "preview": "llist(1, 3, 5, 7, 1, 4, 9, 16, 25)"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 188,
+      "preview": "[10, [20, [30, [40, [50, None]]]]]"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 197,
+      "preview": "[10, [2.5, [11.6, [17, None]]]]"
+    },
+    {
+      "file": "2.2.1.md",
+      "line": 203,
+      "preview": "[1, [4, [9, [16, None]]]]"
+    },
+    {
+      "file": "2.2.2.md",
+      "line": 51,
+      "preview": "3"
+    },
+    {
+      "file": "2.2.2.md",
+      "line": 57,
+      "preview": "4"
+    },
+    {
+      "file": "2.2.2.md",
+      "line": 63,
+      "preview": "llist(llist(llist(1, 2), 3, 4), llist(llist(1, 2), 3, 4))"
+    },
+    {
+      "file": "2.2.2.md",
+      "line": 69,
+      "preview": "2"
+    },
+    {
+      "file": "2.2.2.md",
+      "line": 75,
+      "preview": "8"
+    },
+    {
+      "file": "2.2.2.md",
+      "line": 213,
+      "preview": "llist(10, llist(20, llist(30, 40), 50), llist(60, 70))"
+    },
+    {
+      "file": "2.2.3.md",
+      "line": 53,
+      "preview": "llist(1, 4, 9, 16, 25)"
+    },
+    {
+      "file": "2.2.3.md",
+      "line": 65,
+      "preview": "llist(1, 3, 5)"
+    },
+    {
+      "file": "2.2.3.md",
+      "line": 80,
+      "preview": "15"
+    },
+    {
+      "file": "2.2.3.md",
+      "line": 86,
+      "preview": "120"
+    },
+    {
+      "file": "2.2.3.md",
+      "line": 92,
+      "preview": "llist(1, 2, 3, 4, 5)"
+    },
+    {
+      "file": "2.2.3.md",
+      "line": 101,
+      "preview": "llist(2, 3, 4, 5, 6, 7)"
+    },
+    {
+      "file": "2.2.3.md",
+      "line": 110,
+      "preview": "llist(1, 2, 3, 4, 5)"
+    },
+    {
+      "file": "2.2.3.md",
+      "line": 130,
+      "preview": "llist(0, 1, 1, 4, 9, 25, 64, 169, 441, 1156, 3025)"
+    },
+    {
+      "file": "2.2.3.md",
+      "line": 139,
+      "preview": "225"
+    },
+    {
+      "file": "2.3.1.md",
+      "line": 31,
+      "preview": "[1, [2, None]]"
+    },
+    {
+      "file": "2.3.1.md",
+      "line": 37,
+      "preview": "['a', ['b', None]]"
+    },
+    {
+      "file": "2.3.1.md",
+      "line": 43,
+      "preview": "['a', [2, None]]"
+    },
+    {
+      "file": "2.3.2.md",
+      "line": 118,
+      "preview": "llist('+', 1, 0)"
+    },
+    {
+      "file": "2.3.2.md",
+      "line": 124,
+      "preview": "llist('+', llist('*', 'x', 0), llist('*', 1, 'y'))"
+    },
+    {
+      "file": "2.3.2.md",
+      "line": 131,
+      "preview": "llist('+', llist('*', llist('*', 'x', 'y'), llist('+', 1, 0)),\n           llist('*', llist('+', llis"
+    },
+    {
+      "file": "2.3.2.md",
+      "line": 160,
+      "preview": "1"
+    },
+    {
+      "file": "2.3.2.md",
+      "line": 166,
+      "preview": "y"
+    },
+    {
+      "file": "2.3.2.md",
+      "line": 173,
+      "preview": "llist('+', llist('*', 'x', 'y'), llist('*', 'y', llist('+', 'x', 3)))"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 21,
+      "preview": "75"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 27,
+      "preview": "50"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 33,
+      "preview": "Insufficient funds"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 39,
+      "preview": "35"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 108,
+      "preview": "50"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 114,
+      "preview": "30"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 120,
+      "preview": "Insufficient funds"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 126,
+      "preview": "10"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 144,
+      "preview": "50"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 150,
+      "preview": "Insufficient funds"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 156,
+      "preview": "90"
+    },
+    {
+      "file": "3.1.1.md",
+      "line": 162,
+      "preview": "30"
+    },
+    {
+      "file": "3.1.3.md",
+      "line": 26,
+      "preview": "5"
+    },
+    {
+      "file": "3.1.3.md",
+      "line": 32,
+      "preview": "-5"
+    },
+    {
+      "file": "3.1.3.md",
+      "line": 49,
+      "preview": "5"
+    },
+    {
+      "file": "3.1.3.md",
+      "line": 55,
+      "preview": "15"
+    },
+    {
+      "file": "3.1.3.md",
+      "line": 116,
+      "preview": "5"
+    },
+    {
+      "file": "3.1.3.md",
+      "line": 122,
+      "preview": "-15"
+    },
+    {
+      "file": "3.1.3.md",
+      "line": 128,
+      "preview": "5"
+    },
+    {
+      "file": "3.2.5.md",
+      "line": 210,
+      "preview": "90"
+    },
+    {
+      "file": "3.2.5.md",
+      "line": 218,
+      "preview": "30"
+    },
+    {
+      "file": "3.3.1.md",
+      "line": 123,
+      "preview": "['a', ['b', ['c', ['d', None]]]]"
+    },
+    {
+      "file": "3.3.1.md",
+      "line": 131,
+      "preview": ""
+    },
+    {
+      "file": "3.3.1.md",
+      "line": 143,
+      "preview": "['a', ['b', ['c', ['d', None]]]]"
+    },
+    {
+      "file": "3.3.1.md",
+      "line": 151,
+      "preview": ""
+    },
+    {
+      "file": "3.3.1.md",
+      "line": 306,
+      "preview": "[['a', ['b', None]], ['a', ['b', None]]]"
+    },
+    {
+      "file": "3.3.1.md",
+      "line": 312,
+      "preview": "[['wow', ['b', None]], ['wow', ['b', None]]]"
+    },
+    {
+      "file": "3.3.1.md",
+      "line": 318,
+      "preview": "[['a', ['b', None]], ['a', ['b', None]]]"
+    },
+    {
+      "file": "3.3.1.md",
+      "line": 324,
+      "preview": "[['wow', ['b', None]], ['a', ['b', None]]]"
+    },
+    {
+      "file": "3.3.1.md",
+      "line": 401,
+      "preview": "17"
+    },
+    {
+      "file": "3.3.3.md",
+      "line": 61,
+      "preview": "'math':\n    '+':  43\n    '-':  45\n    '*':  42\n'letters':\n    'a':  97\n    'b':  98"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 47,
+      "preview": "ok"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 53,
+      "preview": "ok"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 59,
+      "preview": "ok"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 65,
+      "preview": "ok"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 212,
+      "preview": "sum 0, new value = 0"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 218,
+      "preview": "carry 0, new value = 0"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 226,
+      "preview": "ok"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 232,
+      "preview": "done"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 238,
+      "preview": "sum 8, new value = 1\ndone"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 247,
+      "preview": "done"
+    },
+    {
+      "file": "3.3.4.md",
+      "line": 253,
+      "preview": "carry 11, new value = 1\nsum 16, new value = 0\ndone"
+    },
+    {
+      "file": "3.3.5.md",
+      "line": 47,
+      "preview": "ok"
+    },
+    {
+      "file": "3.3.5.md",
+      "line": 65,
+      "preview": "Probe: Celsius temp = 25\nProbe: Fahrenheit temp = 77.0\ndone"
+    },
+    {
+      "file": "3.3.5.md",
+      "line": 77,
+      "preview": "Error: contradiction [77.0, [212, None]]"
+    },
+    {
+      "file": "3.3.5.md",
+      "line": 85,
+      "preview": "Probe: Celsius temp = ?\nProbe: Fahrenheit temp = ?\ndone"
+    },
+    {
+      "file": "3.3.5.md",
+      "line": 97,
+      "preview": "Probe: Fahrenheit temp = 212\nProbe: Celsius temp = 100.0\ndone"
+    },
+    {
+      "file": "3.4.md",
+      "line": 21,
+      "preview": "75"
+    },
+    {
+      "file": "3.4.md",
+      "line": 27,
+      "preview": "50"
+    },
+    {
+      "file": "3.5.2.md",
+      "line": 33,
+      "preview": "117"
+    },
+    {
+      "file": "3.5.2.md",
+      "line": 51,
+      "preview": "233"
+    },
+    {
+      "file": "3.5.3.md",
+      "line": 29,
+      "preview": "1\n1.5\n1.4166666666666665\n1.4142156862745097\n1.4142135623746899\n..."
+    },
+    {
+      "file": "3.5.3.md",
+      "line": 49,
+      "preview": "4.0\n2.666666666666667\n3.466666666666667\n2.8952380952380956\n3.3396825396825403\n2.9760461760461765\n3.2"
+    },
+    {
+      "file": "3.5.3.md",
+      "line": 86,
+      "preview": "3.166666666666667\n3.1333333333333337\n3.1452380952380956\n3.13968253968254\n3.1427128427128435\n3.140881"
+    },
+    {
+      "file": "3.5.3.md",
+      "line": 120,
+      "preview": "4.0\n3.166666666666667\n3.142105263157895\n3.141599357319005\n3.1415927140337785\n3.1415926539752927\n3.14"
+    },
+    {
+      "file": "3.5.4.md",
+      "line": 62,
+      "preview": "2.716923932235896"
+    },
+    {
+      "file": "exercises/exercise-1-42.md",
+      "line": 18,
+      "preview": "49"
+    },
+    {
+      "file": "exercises/exercise-1-43.md",
+      "line": 18,
+      "preview": "625"
+    },
+    {
+      "file": "exercises/exercise-2-17.md",
+      "line": 18,
+      "preview": "llist(34)"
+    },
+    {
+      "file": "exercises/exercise-2-18.md",
+      "line": 18,
+      "preview": "llist(25, 16, 9, 4, 1)"
+    },
+    {
+      "file": "exercises/exercise-2-19.md",
+      "line": 27,
+      "preview": "292"
+    },
+    {
+      "file": "exercises/exercise-2-20.md",
+      "line": 25,
+      "preview": "7"
+    },
+    {
+      "file": "exercises/exercise-2-20.md",
+      "line": 37,
+      "preview": "7"
+    },
+    {
+      "file": "exercises/exercise-2-21.md",
+      "line": 18,
+      "preview": "[1, [4, [9, [16, None]]]]"
+    },
+    {
+      "file": "exercises/exercise-2-23.md",
+      "line": 18,
+      "preview": "57\n321\n88"
+    },
+    {
+      "file": "exercises/exercise-2-27.md",
+      "line": 24,
+      "preview": "llist(llist(1, 2), llist(3, 4))"
+    },
+    {
+      "file": "exercises/exercise-2-27.md",
+      "line": 36,
+      "preview": "llist(llist(3, 4), llist(1, 2))"
+    },
+    {
+      "file": "exercises/exercise-2-27.md",
+      "line": 48,
+      "preview": "llist(llist(4, 3), llist(2, 1))"
+    },
+    {
+      "file": "exercises/exercise-2-28.md",
+      "line": 24,
+      "preview": "llist(1, 2, 3, 4)"
+    },
+    {
+      "file": "exercises/exercise-2-28.md",
+      "line": 36,
+      "preview": "llist(1, 2, 3, 4, 1, 2, 3, 4)"
+    },
+    {
+      "file": "exercises/exercise-2-30.md",
+      "line": 20,
+      "preview": "llist(1, llist(4, llist(9, 16), 25), llist(36, 49)))"
+    },
+    {
+      "file": "exercises/exercise-2-73.md",
+      "line": 38,
+      "preview": "llist('+', llist('*', llist('*', 'x', 'y'), llist('+', 1, 0)),\n           llist('*', llist('+', llis"
+    },
+    {
+      "file": "exercises/exercise-3-1.md",
+      "line": 24,
+      "preview": "15"
+    },
+    {
+      "file": "exercises/exercise-3-1.md",
+      "line": 36,
+      "preview": "25"
+    },
+    {
+      "file": "exercises/exercise-3-2.md",
+      "line": 24,
+      "preview": "10.0"
+    },
+    {
+      "file": "exercises/exercise-3-2.md",
+      "line": 36,
+      "preview": "1"
+    },
+    {
+      "file": "exercises/exercise-3-21.md",
+      "line": 24,
+      "preview": "[['a', None], ['a', None]]"
+    },
+    {
+      "file": "exercises/exercise-3-21.md",
+      "line": 36,
+      "preview": "[['a', ['b', None]], ['b', None]]"
+    },
+    {
+      "file": "exercises/exercise-3-21.md",
+      "line": 48,
+      "preview": "[['b', None], ['b', None]]"
+    },
+    {
+      "file": "exercises/exercise-3-21.md",
+      "line": 60,
+      "preview": "[None, ['b', None]]"
+    },
+    {
+      "file": "exercises/exercise-3-3.md",
+      "line": 24,
+      "preview": "60"
+    },
+    {
+      "file": "exercises/exercise-3-3.md",
+      "line": 36,
+      "preview": "Incorrect password"
+    },
+    {
+      "file": "exercises/exercise-3-74.md",
+      "line": 12,
+      "preview": "... 1  2  1.5  1  0.5  -0.1  -2  -3  -2  -0.5  0.2  3  4 ...\n...  0  0    0  0    0     -1  0   0   "
+    }
+  ],
+  "markdownFiles": [
+    "1.1.1.md",
+    "1.1.2.md",
+    "1.1.3.md",
+    "1.1.4.md",
+    "1.1.5.md",
+    "1.1.6.md",
+    "1.1.7.md",
+    "1.1.8.md",
+    "1.1.md",
+    "1.2.1.md",
+    "1.2.2.md",
+    "1.2.3.md",
+    "1.2.4.md",
+    "1.2.5.md",
+    "1.2.6.md",
+    "1.2.md",
+    "1.3.1.md",
+    "1.3.2.md",
+    "1.3.3.md",
+    "1.3.4.md",
+    "1.3.md",
+    "1.md",
+    "2.1.1.md",
+    "2.1.2.md",
+    "2.1.3.md",
+    "2.1.4.md",
+    "2.1.md",
+    "2.2.1.md",
+    "2.2.2.md",
+    "2.2.3.md",
+    "2.2.4.md",
+    "2.2.md",
+    "2.3.1.md",
+    "2.3.2.md",
+    "2.3.3.md",
+    "2.3.4.md",
+    "2.3.md",
+    "2.4.1.md",
+    "2.4.2.md",
+    "2.4.3.md",
+    "2.4.md",
+    "2.5.1.md",
+    "2.5.2.md",
+    "2.5.3.md",
+    "2.5.md",
+    "2.md",
+    "3.1.1.md",
+    "3.1.2.md",
+    "3.1.3.md",
+    "3.1.md",
+    "3.2.1.md",
+    "3.2.2.md",
+    "3.2.3.md",
+    "3.2.4.md",
+    "3.2.5.md",
+    "3.2.md",
+    "3.3.1.md",
+    "3.3.2.md",
+    "3.3.3.md",
+    "3.3.4.md",
+    "3.3.5.md",
+    "3.3.md",
+    "3.4.1.md",
+    "3.4.2.md",
+    "3.4.md",
+    "3.5.1.md",
+    "3.5.2.md",
+    "3.5.3.md",
+    "3.5.4.md",
+    "3.5.5.md",
+    "3.5.md",
+    "3.md",
+    "cover.md",
+    "examples.md",
+    "exercises/exercise-1-11.md",
+    "exercises/exercise-1-12.md",
+    "exercises/exercise-1-16.md",
+    "exercises/exercise-1-17.md",
+    "exercises/exercise-1-18.md",
+    "exercises/exercise-1-19.md",
+    "exercises/exercise-1-2.md",
+    "exercises/exercise-1-22.md",
+    "exercises/exercise-1-23.md",
+    "exercises/exercise-1-24.md",
+    "exercises/exercise-1-27.md",
+    "exercises/exercise-1-28.md",
+    "exercises/exercise-1-29.md",
+    "exercises/exercise-1-3.md",
+    "exercises/exercise-1-30.md",
+    "exercises/exercise-1-31.md",
+    "exercises/exercise-1-32.md",
+    "exercises/exercise-1-33.md",
+    "exercises/exercise-1-35.md",
+    "exercises/exercise-1-36.md",
+    "exercises/exercise-1-37.md",
+    "exercises/exercise-1-38.md",
+    "exercises/exercise-1-39.md",
+    "exercises/exercise-1-40.md",
+    "exercises/exercise-1-41.md",
+    "exercises/exercise-1-42.md",
+    "exercises/exercise-1-43.md",
+    "exercises/exercise-1-44.md",
+    "exercises/exercise-1-45.md",
+    "exercises/exercise-1-46.md",
+    "exercises/exercise-1-7.md",
+    "exercises/exercise-1-8.md",
+    "exercises/exercise-2-1.md",
+    "exercises/exercise-2-10.md",
+    "exercises/exercise-2-11.md",
+    "exercises/exercise-2-12.md",
+    "exercises/exercise-2-14.md",
+    "exercises/exercise-2-17.md",
+    "exercises/exercise-2-18.md",
+    "exercises/exercise-2-19.md",
+    "exercises/exercise-2-2.md",
+    "exercises/exercise-2-20.md",
+    "exercises/exercise-2-21.md",
+    "exercises/exercise-2-23.md",
+    "exercises/exercise-2-25.md",
+    "exercises/exercise-2-27.md",
+    "exercises/exercise-2-28.md",
+    "exercises/exercise-2-29.md",
+    "exercises/exercise-2-3.md",
+    "exercises/exercise-2-30.md",
+    "exercises/exercise-2-31.md",
+    "exercises/exercise-2-32.md",
+    "exercises/exercise-2-33.md",
+    "exercises/exercise-2-34.md",
+    "exercises/exercise-2-35.md",
+    "exercises/exercise-2-36.md",
+    "exercises/exercise-2-37.md",
+    "exercises/exercise-2-39.md",
+    "exercises/exercise-2-4.md",
+    "exercises/exercise-2-40.md",
+    "exercises/exercise-2-41.md",
+    "exercises/exercise-2-42.md",
+    "exercises/exercise-2-44.md",
+    "exercises/exercise-2-45.md",
+    "exercises/exercise-2-46.md",
+    "exercises/exercise-2-47.md",
+    "exercises/exercise-2-48.md",
+    "exercises/exercise-2-49.md",
+    "exercises/exercise-2-5.md",
+    "exercises/exercise-2-50.md",
+    "exercises/exercise-2-51.md",
+    "exercises/exercise-2-52.md",
+    "exercises/exercise-2-54.md",
+    "exercises/exercise-2-56.md",
+    "exercises/exercise-2-57.md",
+    "exercises/exercise-2-58.md",
+    "exercises/exercise-2-59.md",
+    "exercises/exercise-2-6.md",
+    "exercises/exercise-2-60.md",
+    "exercises/exercise-2-61.md",
+    "exercises/exercise-2-62.md",
+    "exercises/exercise-2-65.md",
+    "exercises/exercise-2-66.md",
+    "exercises/exercise-2-68.md",
+    "exercises/exercise-2-69.md",
+    "exercises/exercise-2-7.md",
+    "exercises/exercise-2-73.md",
+    "exercises/exercise-2-74.md",
+    "exercises/exercise-2-75.md",
+    "exercises/exercise-2-78.md",
+    "exercises/exercise-2-79.md",
+    "exercises/exercise-2-8.md",
+    "exercises/exercise-2-80.md",
+    "exercises/exercise-2-81.md",
+    "exercises/exercise-2-82.md",
+    "exercises/exercise-2-83.md",
+    "exercises/exercise-2-84.md",
+    "exercises/exercise-2-85.md",
+    "exercises/exercise-2-86.md",
+    "exercises/exercise-2-87.md",
+    "exercises/exercise-2-88.md",
+    "exercises/exercise-2-89.md",
+    "exercises/exercise-2-90.md",
+    "exercises/exercise-2-91.md",
+    "exercises/exercise-2-92.md",
+    "exercises/exercise-2-93.md",
+    "exercises/exercise-2-94.md",
+    "exercises/exercise-2-95.md",
+    "exercises/exercise-2-96.md",
+    "exercises/exercise-2-97.md",
+    "exercises/exercise-3-1.md",
+    "exercises/exercise-3-17.md",
+    "exercises/exercise-3-18.md",
+    "exercises/exercise-3-19.md",
+    "exercises/exercise-3-2.md",
+    "exercises/exercise-3-21.md",
+    "exercises/exercise-3-22.md",
+    "exercises/exercise-3-23.md",
+    "exercises/exercise-3-24.md",
+    "exercises/exercise-3-25.md",
+    "exercises/exercise-3-26.md",
+    "exercises/exercise-3-28.md",
+    "exercises/exercise-3-29.md",
+    "exercises/exercise-3-3.md",
+    "exercises/exercise-3-30.md",
+    "exercises/exercise-3-33.md",
+    "exercises/exercise-3-35.md",
+    "exercises/exercise-3-37.md",
+    "exercises/exercise-3-4.md",
+    "exercises/exercise-3-47.md",
+    "exercises/exercise-3-48.md",
+    "exercises/exercise-3-5.md",
+    "exercises/exercise-3-50.md",
+    "exercises/exercise-3-54.md",
+    "exercises/exercise-3-55.md",
+    "exercises/exercise-3-56.md",
+    "exercises/exercise-3-59.md",
+    "exercises/exercise-3-6.md",
+    "exercises/exercise-3-60.md",
+    "exercises/exercise-3-61.md",
+    "exercises/exercise-3-62.md",
+    "exercises/exercise-3-64.md",
+    "exercises/exercise-3-65.md",
+    "exercises/exercise-3-67.md",
+    "exercises/exercise-3-69.md",
+    "exercises/exercise-3-7.md",
+    "exercises/exercise-3-70.md",
+    "exercises/exercise-3-71.md",
+    "exercises/exercise-3-72.md",
+    "exercises/exercise-3-73.md",
+    "exercises/exercise-3-74.md",
+    "exercises/exercise-3-75.md",
+    "exercises/exercise-3-76.md",
+    "exercises/exercise-3-77.md",
+    "exercises/exercise-3-78.md",
+    "exercises/exercise-3-79.md",
+    "exercises/exercise-3-8.md",
+    "exercises/exercise-3-80.md",
+    "exercises/exercise-3-81.md",
+    "exercises/exercise-3-82.md",
+    "exercises.md",
+    "figures.md",
+    "index.md",
+    "navbar.md",
+    "notes.md",
+    "references.md",
+    "sidebar.md"
+  ],
+  "scope": "Published Markdown, inline code, Python sources, feedback tests, and raw-included solutions. Actual mathematical formulas and string literal data are preserved."
+}

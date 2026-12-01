@@ -1,0 +1,20 @@
+(load-project "/reference.scm")
+
+(define evaluation-methods '())
+(define (install-evaluator! tag method) (set! evaluation-methods (cons (cons tag method) evaluation-methods)))
+(define original-eval eval)
+(define (eval exp env)
+ (let ((method (and (pair? exp) (assq (car exp) evaluation-methods))))
+  (if method ((cdr method) exp env) (original-eval exp env))))
+(install-evaluator! 'quote (lambda(exp env)(text-of-quotation exp)))
+(install-evaluator! 'set! eval-assignment)
+(install-evaluator! 'define eval-definition)
+(install-evaluator! 'if eval-if)
+(install-evaluator! 'lambda (lambda(exp env)(make-procedure (lambda-parameters exp) (lambda-body exp) env)))
+(install-evaluator! 'begin (lambda(exp env)(eval-sequence (begin-actions exp) env)))
+(install-evaluator! 'cond (lambda(exp env)(eval (cond->if exp) env)))
+
+(define (run-exercise)
+  (eval '(begin (define (square x) (* x x)) (square 7)) the-global-environment))
+
+(run-exercise)

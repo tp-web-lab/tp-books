@@ -1,0 +1,11 @@
+(define (iterative-improve good? improve)
+  (lambda (guess)
+    (let loop ((old guess))
+      (let ((next (improve old)))
+        (if (good? old next) next (loop next))))))
+(define (close? a b) (or (= a b) (< (abs (- a b)) (* 1e-12 (max 1e-300 (abs b))))))
+(define (fixed-point f first) ((iterative-improve close? f) first))
+(define (sqrt-improved x) ((iterative-improve close? (lambda(g)(/ (+ g (/ x g)) 2))) 1.0))
+
+(define (run-exercise)
+  (list (< (abs (- (sqrt-improved 9) 3)) 1e-9) (< (abs (- (fixed-point cos 1.0) 0.739085133215)) 1e-9)))

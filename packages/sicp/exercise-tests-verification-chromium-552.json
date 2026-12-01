@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-11-25T23:00:01.537Z",
+  "browser": "Chromium",
+  "version": "151.0.7922.34",
+  "environment": {
+    "wakeLock": {
+      "method": "caffeinate -i",
+      "active": true
+    },
+    "timingReliable": true,
+    "interruptions": []
+  },
+  "results": [
+    {
+      "number": "5.52",
+      "component": "tp-scheme-playground-question",
+      "test": "exercises/exercise-5-52.test.scm",
+      "solutionSignature": "66e4287e10a563a318b4f2e468d124aeae0e60288bde2d3174893a7d13000cbd",
+      "testSignature": "ddc20a1a2ae0626d0e081026b27c0129d519e661059c0be6d0004422852c5fe1",
+      "checkedAt": "2026-11-25T22:59:13.549Z",
+      "mutantStrategy": "demonstration-only",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "(SICP Exercise 5.52)Program scenariopassed",
+          "(SICP Exercise 5.52)Literal C program includes entry pointfailed((result-kind . fail) (actual-value . #f) (expected-value . #t) (test-name . \"Literal C program includes entry point\"))",
+          "(SICP Exercise 5.52)Different expressions generate different Cfailed((result-kind . fail) (actual-value . #f) (expected-value . #t) (test-name . \"Different expressions generate different C\"))"
+        ],
+        "assertions": [
+          "passed",
+          "failed",
+          "failed"
+        ],
+        "milliseconds": 7969
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "(SICP Exercise 5.52)Program scenariopassed",
+          "(SICP Exercise 5.52)Literal C program includes entry pointpassed",
+          "(SICP Exercise 5.52)Different expressions generate different Cpassed"
+        ],
+        "assertions": [
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "milliseconds": 39491
+      },
+      "passed": true,
+      "milliseconds": 47989,
+      "environment": {
+        "wakeLock": {
+          "method": "caffeinate -i",
+          "active": true
+        },
+        "timingReliable": true,
+        "interruptions": []
+      }
+    }
+  ]
+}

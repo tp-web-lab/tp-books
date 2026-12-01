@@ -1,0 +1,507 @@
+<SUBSECTION>
+  <NAME>
+    Streams as Lazy <SPLITINLINE><SCHEME>Lists</SCHEME><PYTHON>Linked Lists</PYTHON></SPLITINLINE>
+  </NAME>
+
+  <LABEL NAME="sec:lazy-cons"/>
+
+  <INDEX>stream(s)<SUBINDEX>implemented as lazy lists<OPEN/></SUBINDEX></INDEX>
+  <INDEX>lazy list<OPEN/></INDEX>
+  <INDEX>list(s)<SUBINDEX>lazy<OPEN/></SUBINDEX></INDEX>
+  <INDEX>lazy pair<OPEN/></INDEX>
+  <INDEX>pair(s)<SUBINDEX>lazy<OPEN/></SUBINDEX></INDEX>
+
+  <TEXT>
+    In section<SPACE/><REF NAME="sec:delayed-lists"/>, we showed how to
+    implement streams as delayed <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE>.
+    <SPLITINLINE>
+      <SCHEME>
+	<INDEX>special form<SUBINDEX><SPLITINLINE><SCHEME>procedure</SCHEME><PYTHON>function</PYTHON></SPLITINLINE> vs.</SUBINDEX></INDEX>
+	<INDEX><FUNCTION/><SUBINDEX><SPLITINLINE><SCHEME>special</SCHEME><PYTHON>syntactic</PYTHON></SPLITINLINE> form vs.</SUBINDEX></INDEX>
+      </SCHEME>
+      <PYTHON>
+	<INDEX>delayed expression<SUBINDEX>lazy evaluation and</SUBINDEX></INDEX>
+      </PYTHON>
+    </SPLITINLINE>
+    <SPLITINLINE>
+      <SCHEME>
+	We introduced special forms <SCHEMEINLINE>delay</SCHEMEINLINE> and
+	<SCHEMEINLINE>cons-stream</SCHEMEINLINE>, which allowed us
+      </SCHEME>
+      <PYTHON>
+	We used a
+	<INDEX>lambda expression<SUBINDEX>lazy evaluation and</SUBINDEX></INDEX>
+	lambda expression
+      </PYTHON>
+    </SPLITINLINE>
+    to construct a
+    <INDEX>promise to evaluate<SUBINDEX>lazy evaluation and</SUBINDEX></INDEX>
+    <QUOTE>promise</QUOTE> to compute the
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cdr</SCHEMEINLINE></SCHEME>
+      <PYTHON>tail</PYTHON>
+    </SPLITINLINE>
+    of a stream, without actually fulfilling that promise until later.
+    <SPLIT>
+      <SCHEME>
+	We could use this general technique of introducing special forms
+	whenever we need more control over the evaluation process, but this is
+	awkward.  For one thing, a special form is not a first-class object
+	like a procedure, so we cannot use it together with higher-order
+	procedures.<FOOTNOTE>This is precisely the issue with the
+	<SCHEMEINLINE>unless</SCHEMEINLINE> procedure,
+	as in
+	exercise<SPACE/><REF NAME="ex:unless-syntactic-form"/>.</FOOTNOTE>
+	Additionally, we were forced to create streams as a new kind of data
+	object similar but not identical to lists, and this required us to
+    reimplement many ordinary list operations (<SCHEMEINLINE>map</SCHEMEINLINE>,
+    <SCHEMEINLINE>append</SCHEMEINLINE>, and so on) for use with streams.
+      </SCHEME>
+      <PYTHON>
+	We were forced to create streams as a new kind of data object similar
+	but not identical to linked lists, and this required us to reimplement many
+	ordinary linked list operations (<PYTHONINLINE>map</PYTHONINLINE>,
+	<PYTHONINLINE>append</PYTHONINLINE>, and so on) for use with streams.	
+      </PYTHON>
+    </SPLIT>
+  </TEXT>
+
+  <TEXT>
+    With lazy evaluation, streams and <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE> can be identical, so there is
+    no need for <SPLITINLINE><SCHEME>special forms or for</SCHEME></SPLITINLINE>
+    separate <SPLITINLINE><SCHEME>list</SCHEME><PYTHON>linked list</PYTHON></SPLITINLINE> and stream operations. All we need to do is to arrange matters
+    so that
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cons</SCHEMEINLINE></SCHEME>
+      <PYTHON><PYTHONINLINE>pair</PYTHONINLINE></PYTHON>
+    </SPLITINLINE>
+    is non-strict.  One way to accomplish this is to extend the lazy evaluator
+    to allow for non-strict built-in functions, and to implement
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cons</SCHEMEINLINE></SCHEME>
+      <PYTHON><PYTHONINLINE>pair</PYTHONINLINE></PYTHON>
+    </SPLITINLINE>
+    as one of these.  An easier way is to recall
+    (section<SPACE/><REF NAME="sec:data?"/>) that there is no fundamental need
+    to implement
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cons</SCHEMEINLINE></SCHEME>
+      <PYTHON><PYTHONINLINE>pair</PYTHONINLINE></PYTHON>
+    </SPLITINLINE>
+    as a built-in function at all.  Instead, we can represent
+    <INDEX>pair(s)<SUBINDEX>functional representation of</SUBINDEX></INDEX>
+    pairs as
+    <SPLITINLINE><SCHEME>procedures</SCHEME><PYTHON>functions</PYTHON></SPLITINLINE>:<FOOTNOTE>This
+    is the 
+    <SPLITINLINE>
+      <SCHEME>procedural</SCHEME>
+      <PYTHON>functional</PYTHON>
+    </SPLITINLINE>
+    representation described in exercise<SPACE/><REF NAME="ex:lambda-cons"/>.
+    Essentially any 
+    <SPLITINLINE>
+      <SCHEME>procedural</SCHEME>
+      <PYTHON>functional</PYTHON>
+    </SPLITINLINE>
+    representation (e.g., a message-passing implementation) would do as well.
+    Notice that we can install these definitions in the lazy evaluator simply by
+    typing them at the driver loop.  If we had originally included
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cons</SCHEMEINLINE>,</SCHEME>
+      <PYTHON><PYTHONINLINE>pair</PYTHONINLINE>,</PYTHON>
+    </SPLITINLINE>
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>car</SCHEMEINLINE>,</SCHEME>
+      <PYTHON><PYTHONINLINE>head</PYTHONINLINE>,</PYTHON>
+    </SPLITINLINE>
+    and
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cdr</SCHEMEINLINE></SCHEME>
+      <PYTHON><PYTHONINLINE>tail</PYTHONINLINE></PYTHON>
+    </SPLITINLINE>
+    as built-in functions, the definitions typed at the driver loop would shadow them
+    in the global environment.  (Also see
+    exercises<SPACE/><REF NAME="ex:lazy-list-input"/>
+    and<SPACE/><REF NAME="ex:lazy-list-printing"/>.)</FOOTNOTE>
+    <SNIPPET HIDE="yes">
+      <NAME>pair_lazy_header</NAME>
+      <PYTHON>
+my_pair_lazy = """
+      </PYTHON>
+    </SNIPPET>
+    <SNIPPET HIDE="yes">
+      <NAME>pair_lazy_footer</NAME>
+      <PYTHON>
+
+print(head(tail(pair(1, pair(3, 2)))))
+"""
+      </PYTHON>
+    </SNIPPET>
+    <SNIPPET HIDE="yes">
+      <NAME>pair_lazy_example</NAME>
+      <REQUIRES>parse_and_evaluate_lazy</REQUIRES>
+      <REQUIRES>pair_lazy_header</REQUIRES>
+      <REQUIRES>pair_lazy</REQUIRES>
+      <REQUIRES>pair_lazy_footer</REQUIRES>
+      <EXPECTED>3</EXPECTED>
+      <PYTHON>
+parse_and_evaluate(my_pair_lazy)
+</PYTHON>
+    </SNIPPET>
+    <SNIPPET EVAL="no">
+      <INDEX><DECLARATION>pair</DECLARATION> (built-in function)<SUBINDEX>functional implementation of</SUBINDEX></INDEX>
+      <INDEX><DECLARATION>head</DECLARATION> (built-in function)<SUBINDEX>functional implementation of</SUBINDEX></INDEX>
+      <INDEX><DECLARATION>tail</DECLARATION> (built-in function)<SUBINDEX>functional implementation of</SUBINDEX></INDEX>
+      <NAME>pair_lazy</NAME>
+      <SCHEME>
+(define (cons x y)
+  (lambda (m) (m x y)))
+
+(define (car z)
+  (z (lambda (p q) p)))
+
+(define (cdr z)
+  (z (lambda (p q) q)))
+      </SCHEME>
+      <PYTHON>
+def pair(x, y):
+    return lambda m: m(x, y)
+def head(z):
+    return z(lambda p, q: p)
+def tail(z):
+    return z(lambda p, q: q)
+</PYTHON>
+    </SNIPPET>
+  </TEXT>
+
+  <TEXT>
+    In terms of these basic operations, the standard definitions of the <SPLITINLINE><SCHEME>list</SCHEME><PYTHON>linked list</PYTHON></SPLITINLINE>
+    operations will work with infinite <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE> (streams) as well as finite ones,
+    and the stream operations can be implemented as <SPLITINLINE><SCHEME>list</SCHEME><PYTHON>linked list</PYTHON></SPLITINLINE> operations. Here are
+    some examples:
+    <SNIPPET HIDE="yes">
+      <NAME>list_lib_test_header</NAME>
+      <PYTHON>
+my_list_lib_test = """
+      </PYTHON>
+    </SNIPPET>
+    <SNIPPET HIDE="yes">
+      <NAME>list_lib_test_footer</NAME>
+      <REQUIRES>list_ref</REQUIRES>
+      <PYTHON>
+
+print(llist_ref(integers, 17))
+"""
+      </PYTHON>
+    </SNIPPET>
+    <SNIPPET HIDE="yes">
+      <NAME>list_lib_test</NAME>
+      <REQUIRES>parse_and_evaluate_lazy</REQUIRES>
+      <REQUIRES>list_lib_test_header</REQUIRES>
+      <REQUIRES>pair_lazy</REQUIRES>
+      <REQUIRES>list_library_lazy</REQUIRES>
+      <REQUIRES>list_lib_test_header</REQUIRES>
+      <REQUIRES>list_lib_test_footer</REQUIRES>
+      <EXPECTED>18</EXPECTED>
+      <PYTHON>
+parse_and_evaluate(my_list_lib_test)
+</PYTHON>
+    </SNIPPET>
+    <SNIPPET EVAL="no">
+      <INDEX><DECLARATION>llist_ref</DECLARATION></INDEX> 
+      <INDEX><DECLARATION>map</DECLARATION></INDEX> 
+      <INDEX><DECLARATION>scale_llist</DECLARATION></INDEX> 
+      <INDEX><DECLARATION>add_llists</DECLARATION></INDEX> 
+      <INDEX><DECLARATION>ones</DECLARATION> (infinite stream)<SUBINDEX>lazy-list version</SUBINDEX></INDEX>
+      <INDEX><DECLARATION>integers</DECLARATION> (infinite stream)<SUBINDEX>lazy-list version</SUBINDEX></INDEX>
+      <NAME>list_library_lazy</NAME>
+      <SCHEME>
+(define (list-ref items n)
+  (if (= n 0)
+      (car items)
+      (list-ref (cdr items) (- n 1))))
+
+(define (map proc items)
+  (if (null? items)
+      '()
+      (cons (proc (car items))
+            (map proc (cdr items)))))
+
+(define (scale-list items factor)
+  (map (lambda (x) (* x factor))
+       items))
+
+(define (add-lists list1 list2)
+  (cond ((null? list1) list2)
+         ((null? list2) list1)
+         (else (cons (+ (car list1) (car list2))
+                     (add-lists (cdr list1) (cdr list2))))))
+
+(define ones (cons 1 ones))
+
+(define integers (cons 1 (add-lists ones integers)))
+      </SCHEME>
+      <PYTHON>
+def llist_ref(items, n):
+    return head(items) if n == 0 else llist_ref(tail(items), n - 1)
+def map(fun, items):
+    if is_none(items):
+        return None
+    else:
+        return pair(fun(head(items)), map(fun, tail(items)))
+def scale_llist(items, factor):
+    return map(lambda x: x * factor, items)
+def add_llists(list1, list2):
+    if is_none(list1):
+        return list2
+    elif is_none(list2):
+        return list1
+    else:
+        return pair(head(list1) + head(list2),
+                    add_llists(tail(list1), tail(list2)))
+ones = pair(1, ones)
+integers = pair(1, add_llists(ones, integers))
+</PYTHON>
+    </SNIPPET>
+    <SNIPPET EVAL="no">
+      <REQUIRES>list_ref</REQUIRES>
+      <SCHEMEPROMPT>
+;;; L-Eval input:
+      </SCHEMEPROMPT>
+      <SCHEME>
+(list-ref integers 17)
+      </SCHEME>
+      <SCHEMEOUTPUT>
+;;; L-Eval value:
+18
+      </SCHEMEOUTPUT>
+      <PYTHON_PROMPT>
+L-evaluate input:
+      </PYTHON_PROMPT>
+      <PYTHON>
+print(llist_ref(integers, 17))
+      </PYTHON>
+      <PYTHON_OUTPUT>
+18
+      </PYTHON_OUTPUT>
+    </SNIPPET>
+  </TEXT>
+
+  <TEXT>
+    Note that these lazy <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE> are even lazier than the streams of
+    chapter<SPACE/><REF NAME="chap:state"></REF>:  The
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>car</SCHEMEINLINE></SCHEME>
+      <PYTHON><PYTHONINLINE>head</PYTHONINLINE></PYTHON>
+    </SPLITINLINE>
+    of the <SPLITINLINE><SCHEME>list</SCHEME><PYTHON>linked list</PYTHON></SPLITINLINE>, as well as the
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cdr</SCHEMEINLINE>,</SCHEME>
+      <PYTHON><PYTHONINLINE>tail</PYTHONINLINE>,</PYTHON>
+    </SPLITINLINE>
+    is delayed.<FOOTNOTE>This permits us to create delayed versions of more
+    general kinds of
+    <SPLITINLINE><SCHEME>list structures</SCHEME><PYTHON>linked-list structures</PYTHON></SPLITINLINE>, not just sequences.
+    <INDEX>Hughes, R. J. M.</INDEX>
+    <CITATION NAME="HUG90">Hughes 1990</CITATION>
+    discusses some
+    applications of
+    <INDEX>lazy tree</INDEX><INDEX>tree<SUBINDEX>lazy</SUBINDEX></INDEX>
+    <QUOTE>lazy trees.</QUOTE></FOOTNOTE>
+    In fact, even accessing the
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>car</SCHEMEINLINE></SCHEME>
+      <PYTHON><PYTHONINLINE>head</PYTHONINLINE></PYTHON>
+    </SPLITINLINE>
+    or
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cdr</SCHEMEINLINE></SCHEME>
+      <PYTHON><PYTHONINLINE>tail</PYTHONINLINE></PYTHON>
+    </SPLITINLINE>
+    of a lazy pair need not force the value of a <SPLITINLINE><SCHEME>list</SCHEME><PYTHON>linked list</PYTHON></SPLITINLINE> element.  The value will be
+    forced only when it is really needed<EMDASH/>e.g., for use as the argument
+    of a built-in function, or to be printed as an answer.
+  </TEXT>
+
+  <TEXT>
+    Lazy pairs also help with the problem that arose with streams in
+    section<SPACE/><REF NAME="sec:streams-and-delayed-evaluation"/>, where we
+    found that formulating stream models of systems with loops may require us to
+    sprinkle our programs with
+    <SPLITINLINE>
+      <SCHEME>
+	<INDEX><DECLARATION>delay</DECLARATION><SUBINDEX>explicit vs.<SPACE/>automatic</SUBINDEX></INDEX>
+	<INDEX>delayed evaluation<SUBINDEX>explicit vs.<SPACE/>automatic</SUBINDEX></INDEX>
+	explicit
+	<SCHEMEINLINE>delay</SCHEMEINLINE>
+	operations, beyond the ones supplied by
+	<SCHEMEINLINE>cons-stream</SCHEMEINLINE>.
+      </SCHEME>
+      <PYTHON>
+	additional lambda expressions for
+	<INDEX>delayed evaluation<SUBINDEX>explicit vs.<SPACE/>automatic</SUBINDEX></INDEX>
+	<INDEX>delayed expression<SUBINDEX>explicit vs.<SPACE/>automatic</SUBINDEX></INDEX>
+	delays, beyond the ones required to
+	construct a stream pair.
+      </PYTHON>
+    </SPLITINLINE>
+    With lazy evaluation, all arguments to
+    <SPLITINLINE>
+      <SCHEME>procedures</SCHEME>
+      <PYTHON>functions</PYTHON>
+    </SPLITINLINE>
+    are delayed uniformly.  For instance, we can implement
+    <SPLITINLINE>
+      <SCHEME>procedures</SCHEME>
+      <PYTHON>functions</PYTHON>
+    </SPLITINLINE>
+    to integrate <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE> and solve differential equations as we originally
+    intended in section<SPACE/><REF NAME="sec:streams-and-delayed-evaluation"/>:
+    <SNIPPET HIDE="yes">
+      <NAME>lazy_integral_header</NAME>
+      <PYTHON>
+my_integral = """
+      </PYTHON>
+    </SNIPPET>
+    <SNIPPET HIDE="yes">
+      <NAME>lazy_integral_footer</NAME>
+      <REQUIRES>list_ref</REQUIRES>
+      <PYTHON>
+
+print(llist_ref(solve(lambda x: x, 1, 0.1), 10))
+"""
+      </PYTHON>
+    </SNIPPET>
+    <SNIPPET HIDE="yes">
+      <NAME>lazy_integral_test</NAME>
+      <REQUIRES>parse_and_evaluate_lazy</REQUIRES>
+      <REQUIRES>lazy_integral_header</REQUIRES>
+      <REQUIRES>pair_lazy</REQUIRES>
+      <REQUIRES>list_library_lazy</REQUIRES>
+      <REQUIRES>lazy_integral</REQUIRES>
+      <REQUIRES>lazy_integral_footer</REQUIRES>
+      <EXPECTED>2.5937424601</EXPECTED>
+      <PYTHON>
+parse_and_evaluate(my_integral)
+</PYTHON>
+    </SNIPPET>
+    <SNIPPET EVAL="no">
+      <INDEX><DECLARATION>integral</DECLARATION><SUBINDEX>lazy-list version</SUBINDEX></INDEX>
+      <INDEX><DECLARATION>solve</DECLARATION> differential equation<SUBINDEX>lazy-list version</SUBINDEX></INDEX>
+      <NAME>lazy_integral</NAME>
+      <REQUIRES>map</REQUIRES>
+      <SCHEME>
+(define (integral integrand initial-value dt)
+  (define int
+          (cons initial-value
+                (add-lists (scale-list integrand dt)
+                           int)))
+  int)
+
+      (define (solve f y0 dt)
+      (define y (integral dy y0 dt))
+      (define dy (map f y))
+      y)
+      </SCHEME>
+      <SCHEMEOUTPUT>
+      ;;; L-Eval input:
+      (list-ref (solve (lambda (x) x) 1 0.001) 1000)
+      ;;; L-Eval value:
+      2.716924
+      </SCHEMEOUTPUT>
+      <PYTHON>
+def integral(integrand, initial_value, dt):
+    int = pair(initial_value, add_llists(scale_llist(integrand, dt), int))
+    return int
+def solve(f, y0, dt):
+    y = integral(dy, y0, dt)
+    dy = map(f, y)
+    return y
+</PYTHON>
+    </SNIPPET>
+    <SNIPPET EVAL="no" POSTPADDING="no">
+      <REQUIRES>list_ref</REQUIRES>
+      <PYTHON_PROMPT>
+L-evaluate input:
+      </PYTHON_PROMPT>
+      <PYTHON>
+print(llist_ref(solve(lambda x: x, 1, 0.001), 1000))
+</PYTHON>
+      <PYTHON_OUTPUT>
+2.716924
+      </PYTHON_OUTPUT>
+    </SNIPPET>
+  </TEXT>
+
+  <EXERCISE>
+    <LABEL NAME="ex:lazier"/>
+    Give some examples that illustrate the difference between the streams
+    of chapter<SPACE/><REF NAME="chap:state"></REF> and the <QUOTE>lazier</QUOTE> lazy <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE> described in
+    this section. How can you take advantage of this extra laziness?
+  </EXERCISE>
+
+  <EXERCISE>
+    Ben Bitdiddle tests the lazy <SPLITINLINE><SCHEME>list</SCHEME><PYTHON>linked list</PYTHON></SPLITINLINE> implementation given above by
+    evaluating the expression
+    <SNIPPET EVAL="no">
+      <SCHEME>
+(car '(a b c))
+      </SCHEME>
+      <PYTHON>
+head(llist('a', 'b', 'c'))
+      </PYTHON>
+    </SNIPPET>
+    To his surprise, this produces an error.  After some thought, he realizes
+    that the <QUOTE><SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE></QUOTE> obtained
+    <SPLITINLINE>
+      <SCHEME>
+	by reading in quoted expressions
+      </SCHEME>
+      <PYTHON>
+	from the built-in <PYTHONINLINE>llist</PYTHONINLINE> function
+      </PYTHON>
+    </SPLITINLINE>
+    are different from the <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE> manipulated by the new definitions of
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cons</SCHEMEINLINE>,</SCHEME>
+      <PYTHON><PYTHONINLINE>pair</PYTHONINLINE>,</PYTHON>
+    </SPLITINLINE>
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>car</SCHEMEINLINE>,</SCHEME>
+      <PYTHON><PYTHONINLINE>head</PYTHONINLINE>,</PYTHON>
+    </SPLITINLINE>
+    and
+    <SPLITINLINE>
+      <SCHEME><SCHEMEINLINE>cdr</SCHEMEINLINE>.</SCHEME>
+      <PYTHON><PYTHONINLINE>tail</PYTHONINLINE>.</PYTHON>
+    </SPLITINLINE>
+    Modify 
+    <SPLITINLINE>
+      <SCHEME>
+	the evaluator<APOS/>s treatment of	
+	quoted expressions so that quoted lists
+      </SCHEME>
+      <PYTHON>
+	the evaluator such that applications of the built-in <PYTHONINLINE>llist</PYTHONINLINE> function
+      </PYTHON>
+    </SPLITINLINE>
+    typed at the driver loop will produce true lazy <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE>.
+    <LABEL NAME="ex:lazy-list-input"/>
+  </EXERCISE>
+
+  <EXERCISE>
+    Modify the driver loop for the evaluator so that lazy pairs and <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE> will
+    print in some reasonable way.  (What are you going to do about infinite
+    <SPLITINLINE><SCHEME>lists</SCHEME><PYTHON>linked lists</PYTHON></SPLITINLINE>?)  You may also need to modify the representation of lazy pairs so
+    that the evaluator can identify them in order to print them.
+    <LABEL NAME="ex:lazy-list-printing"/>
+  </EXERCISE>
+
+  <INDEX>delayed evaluation<SUBINDEX><ORDER>lazy</ORDER>in lazy evaluator<CLOSE/></SUBINDEX></INDEX>
+  <INDEX>stream(s)<SUBINDEX>implemented as lazy lists<CLOSE/></SUBINDEX></INDEX>
+  <INDEX>lazy list<CLOSE/></INDEX>
+  <INDEX>list(s)<SUBINDEX>lazy<CLOSE/></SUBINDEX></INDEX>
+  <INDEX>lazy pair<CLOSE/></INDEX>
+  <INDEX>pair(s)<SUBINDEX>lazy<CLOSE/></SUBINDEX></INDEX>
+
+</SUBSECTION>

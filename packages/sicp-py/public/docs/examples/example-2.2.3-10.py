@@ -1,0 +1,30 @@
+# Definitions used below.
+def pair(a, b):
+    return [a, b]
+
+def is_pair(x):
+    return isinstance(x, list) and len(x) == 2
+
+def _is_llist_shape(xs):
+    return xs is None or (is_pair(xs) and _is_llist_shape(xs[1]))
+
+def _print_llist_str(xs):
+    if not _is_llist_shape(xs):
+        if not is_pair(xs):
+            return repr(xs)
+        return '[' + _print_llist_str(xs[0]) + ', ' + _print_llist_str(xs[1]) + ']'
+    parts = []
+    current = xs
+    while is_pair(current):
+        parts.append(_print_llist_str(current[0]))
+        current = current[1]
+    return 'llist(' + ', '.join(parts) + ')'
+
+def print_llist(xs):
+    print(_print_llist_str(xs))
+    return None
+
+def enumerate_interval(low, high):
+    return (None if low > high
+            else pair(low,
+                      enumerate_interval(low + 1, high)))

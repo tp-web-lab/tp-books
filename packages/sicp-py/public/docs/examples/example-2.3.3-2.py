@@ -1,0 +1,24 @@
+# Definitions used below.
+def head(p):
+    return p[0]
+
+def is_none(x):
+    return x is None
+
+def pair(a, b):
+    return [a, b]
+
+def tail(p):
+    return p[1]
+
+def is_element_of_set(x, set):
+    return (False
+            if is_none(set)
+            else True
+            if x == head(set)
+            else is_element_of_set(x, tail(set)))
+
+def adjoin_set(x, set):
+    return (set
+            if is_element_of_set(x, set)
+            else pair(x, set))

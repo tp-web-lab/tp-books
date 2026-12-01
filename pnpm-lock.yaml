@@ -8,11 +8,30 @@ importers:
 
   .: {}
 
+  packages/home:
+    dependencies:
+      '@tp/tp-components':
+        specifier: link:../../../tp-components
+        version: link:../../../tp-components
+    devDependencies:
+      '@playwright/test':
+        specifier: 1.62.0
+        version: 1.62.0
+      vite:
+        specifier: 8.1.5
+        version: 8.1.5
+      vite-plugin-static-copy:
+        specifier: 4.1.1
+        version: 4.1.1(vite@8.1.5)
+
   packages/sicp:
     dependencies:
       '@tp/tp-components':
         specifier: link:../../../tp-components
         version: link:../../../tp-components
+      highlight.js:
+        specifier: 11.11.1
+        version: 11.11.1
     devDependencies:
       '@playwright/test':
         specifier: 1.62.0
@@ -23,6 +42,59 @@ importers:
       lips:
         specifier: 1.0.0-beta.23.1
         version: 1.0.0-beta.23.1(bn.js@5.2.5)(cbor-extract@2.2.3)
+      vite:
+        specifier: 8.1.5
+        version: 8.1.5
+      vite-plugin-static-copy:
+        specifier: 4.1.1
+        version: 4.1.1(vite@8.1.5)
+
+  packages/sicp-js:
+    dependencies:
+      '@tp/tp-components':
+        specifier: link:../../../tp-components
+        version: link:../../../tp-components
+      acorn:
+        specifier: 8.18.0
+        version: 8.18.0
+      highlight.js:
+        specifier: 11.11.1
+        version: 11.11.1
+      lz-string:
+        specifier: 1.5.0
+        version: 1.5.0
+    devDependencies:
+      '@playwright/test':
+        specifier: 1.62.0
+        version: 1.62.0
+      '@xmldom/xmldom':
+        specifier: ^0.9.12
+        version: 0.9.12
+      vite:
+        specifier: 8.1.5
+        version: 8.1.5
+      vite-plugin-static-copy:
+        specifier: 4.1.1
+        version: 4.1.1(vite@8.1.5)
+
+  packages/sicp-py:
+    dependencies:
+      '@tp/tp-components':
+        specifier: link:../../../tp-components
+        version: link:../../../tp-components
+      highlight.js:
+        specifier: 11.11.1
+        version: 11.11.1
+      lz-string:
+        specifier: 1.5.0
+        version: 1.5.0
+    devDependencies:
+      '@playwright/test':
+        specifier: 1.62.0
+        version: 1.62.0
+      '@xmldom/xmldom':
+        specifier: ^0.9.12
+        version: 0.9.12
       vite:
         specifier: 8.1.5
         version: 8.1.5
@@ -194,6 +266,11 @@ packages:
     resolution: {integrity: sha512-5AXjrcMClTryPe9LgZrygpB1lj7s0S9E0+W+AHaVKAVyHanafK86iPSvG5xHVSp/jC+VH1UXu0TAEmY279xH7A==}
     engines: {node: '>=14.6'}
 
+  acorn@8.18.0:
+    resolution: {integrity: sha512-lGq+9yr1/GuAWaVYIHRjvvySG5/4VfKIvC8EWxStPdcDh/Ka7FG3twP6v4d5BkravUilhIAsG4Qj83t02LWUPQ==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
   anymatch@3.1.3:
     resolution: {integrity: sha512-KMReFUr0B4t+D+OBkjR3KYqvocp2XaSzO55UcB6mgQMd3KbcE+mWTyvVV7D/zsdEbNnV6acZUutkiHQXvTr1Rw==}
     engines: {node: '>= 8'}
@@ -260,6 +337,10 @@ packages:
   has-flag@4.0.0:
     resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
     engines: {node: '>=8'}
+
+  highlight.js@11.11.1:
+    resolution: {integrity: sha512-Xwwo44whKBVCYoliBQwaPvtd/2tYFkRQtXDWj1nackaV2JPXx3L0+Jvd8/qCJ2p+ML0/XVkJ2q+Mr+UVdpJK5w==}
+    engines: {node: '>=12.0.0'}
 
   is-binary-path@2.1.0:
     resolution: {integrity: sha512-ZMERYes6pDydyuGidse7OsHxtbI7WVeUEozgR/g7rd0xUimYNlvZRE/K2MgZTjWy725IfelLeVcEM97mmtRGXw==}
@@ -353,6 +434,10 @@ packages:
     peerDependencies:
       bn.js: ^5.2.0
       cbor-extract: ^2.2.0
+
+  lz-string@1.5.0:
+    resolution: {integrity: sha512-h5bgJWpxJNswbU7qCrV0tIKQCaS3blPDrqKWx+QxzuzL1zGUzij9XCWLrSLsJPu5t+eWA/ycetzYAO5IOMcWAQ==}
+    hasBin: true
 
   lzjb-pack@0.2.0:
     resolution: {integrity: sha512-kq31VT9O9XoSR5kdXYglGDeDKgAfmu39MWrc7TzYVJBRT6UMc5PSYhkZHdqKiBFKVk9e5DWNyBF3Yji1GifD+Q==}
@@ -602,6 +687,8 @@ snapshots:
 
   '@xmldom/xmldom@0.9.12': {}
 
+  acorn@8.18.0: {}
+
   anymatch@3.1.3:
     dependencies:
       normalize-path: 3.0.0
@@ -667,6 +754,8 @@ snapshots:
       is-glob: 4.0.3
 
   has-flag@4.0.0: {}
+
+  highlight.js@11.11.1: {}
 
   is-binary-path@2.1.0:
     dependencies:
@@ -741,6 +830,8 @@ snapshots:
       prism-cli: 0.5.3
       prismjs: 1.30.0
       unfetch: 5.0.0
+
+  lz-string@1.5.0: {}
 
   lzjb-pack@0.2.0: {}
 

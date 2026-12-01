@@ -1,0 +1,13 @@
+(define (iterative-improve good? improve)
+  (lambda (guess)
+    (let loop ((old guess))
+      (let ((next (improve old)))
+        (if (good? old next) next (loop next))))))
+(define (close? a b) (or (= a b) (< (abs (- a b)) (* 1e-12 (max 1e-300 (abs b))))))
+(define (fixed-point f first) ((iterative-improve close? f) first))
+(define (cubic a b c) (lambda(x)(+ (* x x x) (* a x x) (* b x) c)))
+(define (newtons-method f guess)
+ (fixed-point (lambda(x)(- x (/ (f x) (/ (- (f (+ x 1e-6)) (f x)) 1e-6)))) guess))
+
+(define (run-exercise)
+  (< (abs (newtons-method (cubic 0 0 -8) 1.0)) 2.000001))

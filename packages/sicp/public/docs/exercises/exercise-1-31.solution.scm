@@ -1,0 +1,12 @@
+(define (accumulate combine zero term a next b)
+ (if (> a b) zero (combine (term a) (accumulate combine zero term (next a) next b))))
+(define (accumulate-iter combine zero term a next b)
+ (let loop ((a a) (result zero)) (if (> a b) result (loop (next a) (combine result (term a))))))
+(define (inc x) (+ x 1))
+(define (identity x) x)
+(define (product term a next b) (accumulate * 1 term a next b))
+(define (product-iter term a next b) (accumulate-iter * 1 term a next b))
+(define (pi-product n) (* 4.0 (product-iter (lambda (k) (/ (* 4.0 k (+ k 1)) (* (+ (* 2 k) 1) (+ (* 2 k) 1)))) 1 inc n)))
+
+(define (run-exercise)
+  (list (product identity 1 inc 6) (product-iter identity 1 inc 6) (< (abs (- (pi-product 1000) 3.14159265)) 0.01)))

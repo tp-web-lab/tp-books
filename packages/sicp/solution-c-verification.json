@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-22T17:40:46.377Z",
+  "exercise": "5.52",
+  "signature": "c01b304ff0072fc23a4839e9c93f5158e231fb4bc37434c3e36569ebcbeb7739",
+  "compiler": "cc -std=c11 -O1",
+  "passed": true,
+  "actual": "(120 7)",
+  "interactive": "(120 7)42\nok\n81",
+  "limits": [
+    "C runtime uses double-precision numbers.",
+    "Allocated objects are reclaimed when the process exits; no garbage collector.",
+    "C calls use the native stack; proper tail recursion is not implemented."
+  ]
+}

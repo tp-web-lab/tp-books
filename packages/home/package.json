@@ -1,0 +1,27 @@
+{
+  "name": "@tp/book-home",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:docs": "node scripts/prepare.mjs",
+    "predev": "pnpm --filter @tp/book-sicp build && pnpm --filter @tp/book-sicp-py build && pnpm --filter @tp/book-sicp-js build && pnpm prepare:docs",
+    "dev": "vite",
+    "prebuild": "pnpm --filter @tp/book-sicp build && pnpm --filter @tp/book-sicp-py build && pnpm --filter @tp/book-sicp-js build && pnpm prepare:docs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test scripts/*.test.mjs",
+    "verify:browser": "node scripts/verify-browser.mjs",
+    "verify:history": "node scripts/verify-reading-history.mjs",
+    "verify:history:safari": "node scripts/verify-reading-history-safari.mjs",
+    "verify:history:cycles": "node scripts/verify-history-cycles.mjs"
+  },
+  "dependencies": {
+    "@tp/tp-components": "link:../../../tp-components"
+  },
+  "devDependencies": {
+    "vite": "8.1.5",
+    "vite-plugin-static-copy": "4.1.1",
+    "@playwright/test": "1.62.0"
+  }
+}

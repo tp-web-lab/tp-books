@@ -1,0 +1,16 @@
+(define (make-random seed)
+ (let ((state seed)) (lambda(command . args)
+  (case command ((reset) (set! state (car args)))
+   ((generate) (set! state (modulo (+ (* 48271 state) 1) 2147483647)) state)
+   (else (error "Unknown random command" command))))))
+(define random-source (make-random 12345))
+(define (random-unit) (/ (exact->inexact (random-source 'generate)) 2147483647.0))
+(define (monte-carlo trials experiment)
+ (let loop ((remaining trials) (passed 0))
+  (if (= remaining 0) (/ passed trials) (loop (- remaining 1) (+ passed (if (experiment) 1 0))))))
+(define (estimate-integral predicate x1 x2 y1 y2 trials)
+ (* (- x2 x1) (- y2 y1) (monte-carlo trials
+  (lambda()(predicate (+ x1 (* (- x2 x1) (random-unit))) (+ y1 (* (- y2 y1) (random-unit))))))))
+
+(define (run-exercise)
+  (let ((estimate (estimate-integral (lambda(x y)(<= (+ (* x x) (* y y)) 1)) -1 1 -1 1 200))) (< (abs (- estimate 3.14159)) 0.4)))

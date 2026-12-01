@@ -1,0 +1,76 @@
+// Prerequisites used by this example (explicit local definitions).
+function pair(x,y) { return [x,y]; }
+
+function stream_map(f, s) {
+  return is_null(s)
+    ? null
+    : pair(f(head(s)),
+      () => stream_map(f, stream_tail(s)));
+}
+
+function is_null(x) { return x === null; }
+
+function head(p) { if (!is_pair(p)) throw new Error('head expects a pair'); return p[0]; }
+
+function is_pair(x) { return Array.isArray(x) && x.length === 2; }
+
+function length(xs) {
+  return $length(xs, 0);
+}
+
+function $length(xs, acc) {
+    return is_null(xs) ? acc : $length(tail(xs), acc + 1);
+}
+
+function tail(p) { if (!is_pair(p)) throw new Error('tail expects a pair'); return p[1]; }
+
+function stream_tail(s) { return tail(s)(); }
+
+function eval_stream(s, n) {
+    function es(s, n) {
+        return n === 1 
+               ? list(head(s))
+               : pair(head(s), 
+                      es(stream_tail(s), n - 1));
+    }
+    return n === 0 
+           ? null
+           : es(s, n);
+}
+
+function list(...xs) { return xs.reduceRight((ys,x)=>pair(x,ys),null); }
+
+// A very simple rand_update function computes a number
+// from 0 (inclusive) to 200560490131 (a large prime)
+// from a value x by multiplying it with a constant a,
+// adding a constant b, and then taking the remainder
+// of dividing it by the large prime. We used it here 
+// for illustration only, and do not claim any 
+// statistical properties.
+const m = 200560490131; 
+const a = 1103515245;
+const b = 12345;
+
+function rand_update(x) {
+    return (a * x + b) % m;
+}
+
+const random_init = 123456789;
+
+const random_numbers =
+    pair(random_init,
+         () => stream_map(rand_update, random_numbers));
+
+function gcd(a, b) {
+    return b === 0 ? a : gcd(b, a % b);
+}
+
+function map_successive_pairs(f, s) {
+    return pair(f(head(s), head(stream_tail(s))),
+                () => map_successive_pairs(
+                          f,
+                          stream_tail(stream_tail(s))));
+}
+const dirichlet_stream =
+    map_successive_pairs((r1, r2) => gcd(r1, r2) === 1,
+                         random_numbers);

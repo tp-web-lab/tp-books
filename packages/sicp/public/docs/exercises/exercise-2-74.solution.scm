@@ -1,0 +1,12 @@
+(define adapters '())
+(define (install-division! name search salary) (set! adapters (cons (list name search salary) adapters)))
+(define (get-record employee file)
+ (let* ((adapter (assq (car file) adapters)) (record ((cadr adapter) employee (cdr file)))) (and record (cons (car file) record))))
+(define (get-salary record) ((caddr (assq (car record) adapters)) (cdr record)))
+(define (find-employee-record employee files)
+ (if (null? files) #f (or (get-record employee (car files)) (find-employee-record employee (cdr files)))))
+(install-division! 'east (lambda(name rows)(assoc name rows)) cadr)
+(install-division! 'west (lambda(name rows)(let ((r (find (lambda(r)(equal? name (vector-ref r 1))) rows))) r)) (lambda(r)(vector-ref r 0)))
+
+(define (run-exercise)
+  (get-salary (find-employee-record 'Ben (list '(east (Alyssa 500)) (cons 'west (list (vector 600 'Ben)))))))

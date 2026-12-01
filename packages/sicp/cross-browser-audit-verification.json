@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-23T13:21:21.489Z",
+  "url": "http://127.0.0.1:4345/#/browser-compatibility.md",
+  "rows": [
+    119,
+    257,
+    119,
+    257,
+    119,
+    257
+  ],
+  "download": "http://127.0.0.1:4345/docs/browser-compatibility-results.json",
+  "firefoxIncident": true,
+  "safariTiming": true,
+  "reports": [
+    {
+      "browser": "Chromium",
+      "kind": "Examples",
+      "verified": 119,
+      "total": 119,
+      "failed": 0,
+      "complete": true
+    },
+    {
+      "browser": "Chromium",
+      "kind": "Solutions",
+      "verified": 257,
+      "total": 257,
+      "failed": 0,
+      "complete": true
+    },
+    {
+      "browser": "Firefox",
+      "kind": "Examples",
+      "verified": 119,
+      "total": 119,
+      "failed": 0,
+      "complete": false
+    },
+    {
+      "browser": "Firefox",
+      "kind": "Solutions",
+      "verified": 257,
+      "total": 257,
+      "failed": 0,
+      "complete": true
+    },
+    {
+      "browser": "Safari",
+      "kind": "Examples",
+      "verified": 119,
+      "total": 119,
+      "failed": 0,
+      "complete": true
+    },
+    {
+      "browser": "Safari",
+      "kind": "Solutions",
+      "verified": 257,
+      "total": 257,
+      "failed": 0,
+      "complete": true
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import { getEdition } from "./editions.js";
 import replaceTagWithSymbol from "./processingFunctions/replaceTagWithSymbol.js";
 import recursiveProcessPureText from "./processingFunctions/recursiveProcessPureText.js";
 
+import {recordIndex,codeIndexes} from "../index-source.mjs";
 const lang = getEdition().language;
 
 // Optional linked edition; the canonical/PDF comparison text remains unchanged.
@@ -78,7 +79,13 @@ let exerciseNum = 0;
 let figureNum = 0;
 let tableNum = 0;
 
+export const exerciseRecords = [];
+export function renderExerciseSolution(node) {
+ const out=[]; for (let child=node?.firstChild;child;child=child.nextSibling) processTextMarkdown(child,out);
+ return finalizeMarkdown(out.join(""));
+}
 export const resetMarkdownCounters = () => {
+  exerciseRecords.length=0;
   footnotes.length=0;
   chapterNum = 0;
   sectionNum = 0;
@@ -219,6 +226,7 @@ const recursiveProcessCodeText = (node, writeTo) => {
 
 const fence = (node, writeTo, langTag) => {
   if (!node) return;
+  writeTo.push(codeIndexes(node));
   const codeArr = [];
   recursiveProcessCodeText(node.firstChild, codeArr);
   const code = codeArr.join("").trim();
@@ -228,6 +236,7 @@ const fence = (node, writeTo, langTag) => {
 
 const processSnippetMarkdown = (node, writeTo) => {
   if (node.getAttribute("HIDE") === "yes") return;
+  writeTo.push(codeIndexes(node));
   const promptNode = node.getElementsByTagName(lang.promptTag)[0];
   const codeNode = node.getElementsByTagName(lang.blockTag)[0];
   const runNode = node.getElementsByTagName(lang.runTag)[0];
@@ -247,6 +256,7 @@ const processSnippetMarkdown = (node, writeTo) => {
     // for.
     const target = codeNode || runNode;
     if (target) {
+      writeTo.push(codeIndexes(target));
       const arr = [];
       recursiveProcessCodeText(target.firstChild, arr);
       const text = arr.join("");
@@ -271,6 +281,8 @@ const processExerciseMarkdown = (node, writeTo) => {
   exerciseNum += 1;
   const number = chapterNum + "." + exerciseNum;
   recordLabel(node, number);
+  exerciseRecords.push({number, node});
+  if(linkedBibliography)writeTo.push(`\n\n<!--tp-exercise:${number}-->`);
   writeTo.push("\n\n**Exercise " + number + ".** ");
   // SOLUTION is a child of EXERCISE; recursing into firstChild's siblings
   // would include it, so walk siblings and skip SOLUTION explicitly.
@@ -278,6 +290,7 @@ const processExerciseMarkdown = (node, writeTo) => {
     if (child.nodeName === "SOLUTION") continue;
     processTextMarkdown(child, writeTo);
   }
+  if(linkedBibliography)writeTo.push(`\n\n<!--/tp-exercise:${number}-->`);
   writeTo.push("\n\n");
 };
 
@@ -297,6 +310,8 @@ const processFigureMarkdown = (node, writeTo) => {
   figureNum += 1;
   const number = chapterNum + "." + figureNum;
   recordLabel(node, number);
+  if(linkedBibliography)writeTo.push(`\n\n<!--tp-figure:${number}-->\n\n`);
+  writeTo.push(codeIndexes(node));
 
   // src can live directly on this FIGURE, on a nested caption-less
   // <FIGURE src="..."> (the Python edition's usual shape: an outer FIGURE
@@ -320,6 +335,7 @@ const processFigureMarkdown = (node, writeTo) => {
     "\n\n**Figure " + number + ".** " + captionArr.join("").trim() + "\n\n"
   );
 
+  if(linkedBibliography)writeTo.push("\n\n<!--/tp-figure-->\n\n");
   if((node.getAttribute("CONTINUED")??"").toLowerCase()==="yes")figureNum--;
 };
 
@@ -408,10 +424,7 @@ const processTextFunctionsMarkdown = {
     writeTo.push(value);
   },
 
-  INDEX: () => {
-    // Index-only bookkeeping: its text content duplicates nearby running
-    // prose (see xml_py source convention) and must not be rendered.
-  },
+  INDEX: (node, writeTo) => { writeTo.push(recordIndex(node)); },
 
   SPLITINLINE: (node, writeTo) => {
     recursiveProcessTextMarkdown(node.firstChild, writeTo);
@@ -632,6 +645,7 @@ const processTextFunctionsMarkdown = {
   },
 
   ATTRIBUTION: (node, writeTo) => {
+    writeTo.push(codeIndexes(node));
     const parts = [];
     for (const tag of ["AUTHOR", "TITLE", "DATE"]) {
       const child = getChildrenByTagName(node, tag)[0];

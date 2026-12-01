@@ -1,0 +1,78 @@
+{
+  "checkedAt": "2026-11-25T18:29:51.259Z",
+  "browser": "Chromium",
+  "results": [
+    {
+      "number": "4.1",
+      "component": "tp-scheme-playground-question",
+      "test": "exercises/exercise-4-1.test.scm",
+      "solutionSignature": "1be50e96cfecdbcdbf1748c6815ac0a7c0f339e4099f4b687d737ca6690193fd",
+      "testSignature": "81e8d6e35486d4b1cef8fdfc7447a675efe22eb82d8cba80fb02f4efb334b5ca",
+      "checkedAt": "2026-11-25T18:28:46.658Z",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "(SICP Exercise 4.1)Program scenariofailed((result-kind . fail) (actual-value . \"tp-deliberately-wrong-result\") (expected-value . \"((1 2) (2 1))\") (test-name . \"Program scenario\"))"
+        ],
+        "milliseconds": 888
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "(SICP Exercise 4.1)Program scenariopassed"
+        ],
+        "milliseconds": 927
+      },
+      "passed": true,
+      "milliseconds": 2386
+    },
+    {
+      "number": "4.52",
+      "component": "tp-scheme-playground-question",
+      "test": "exercises/exercise-4-52.test.scm",
+      "solutionSignature": "a35c00f0afc1c5344827945633e83c5f707f554f29ecd752049c5a573cd49d02",
+      "testSignature": "b2aba019b9cb2123c4394d91aa5d8c959f859ac9d63fdbbaf54b6d97e343cd88",
+      "checkedAt": "2026-11-25T18:28:49.108Z",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "(SICP Exercise 4.52)Program scenariofailed((result-kind . fail) (actual-value . \"tp-deliberately-wrong-result\") (expected-value . \"((3) 3)\") (test-name . \"Program scenario\"))"
+        ],
+        "milliseconds": 952
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "(SICP Exercise 4.52)Program scenariopassed"
+        ],
+        "milliseconds": 1313
+      },
+      "passed": true,
+      "milliseconds": 2776
+    },
+    {
+      "number": "4.61",
+      "component": "tp-scheme-playground-question",
+      "test": "exercises/exercise-4-61.test.scm",
+      "solutionSignature": "dfe96c3ba596fc613d2c0d2abebbcbe07233117e0f2e0c28e9d5f5d64f8c53dc",
+      "testSignature": "cf86c26311188a17d6f01fb714a2fcaa1a0ab24fd84749fccbcf4f20b1f992a0",
+      "checkedAt": "2026-11-25T18:28:51.947Z",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "(SICP Exercise 4.61)Program scenariofailed((result-kind . fail) (actual-value . \"tp-deliberately-wrong-result\") (expected-value . \"4\") (test-name . \"Program scenario\"))"
+        ],
+        "milliseconds": 786
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "(SICP Exercise 4.61)Program scenariopassed"
+        ],
+        "milliseconds": 58004
+      },
+      "passed": true,
+      "milliseconds": 59312
+    }
+  ]
+}

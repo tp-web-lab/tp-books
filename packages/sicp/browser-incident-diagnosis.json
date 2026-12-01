@@ -1,0 +1,166 @@
+{
+  "checkedAt": "2026-11-23T15:18:51.132Z",
+  "transitions": [
+    {
+      "at": "2026-11-23T12:02:52.000Z",
+      "kind": "Sleep",
+      "reason": "Idle Sleep"
+    },
+    {
+      "at": "2026-11-23T12:07:25.000Z",
+      "kind": "DarkWake",
+      "reason": "DarkWake"
+    },
+    {
+      "at": "2026-11-23T12:08:10.000Z",
+      "kind": "Sleep",
+      "reason": "Maintenance Sleep"
+    },
+    {
+      "at": "2026-11-23T12:24:44.000Z",
+      "kind": "DarkWake",
+      "reason": "DarkWake"
+    },
+    {
+      "at": "2026-11-23T12:27:42.000Z",
+      "kind": "Wake",
+      "reason": "Wake"
+    },
+    {
+      "at": "2026-11-23T12:38:53.000Z",
+      "kind": "Sleep",
+      "reason": "Idle Sleep"
+    },
+    {
+      "at": "2026-11-23T12:39:00.000Z",
+      "kind": "DarkWake",
+      "reason": "DarkWake"
+    },
+    {
+      "at": "2026-11-23T12:39:45.000Z",
+      "kind": "Sleep",
+      "reason": "Maintenance Sleep"
+    },
+    {
+      "at": "2026-11-23T12:55:51.000Z",
+      "kind": "DarkWake",
+      "reason": "DarkWake"
+    },
+    {
+      "at": "2026-11-23T12:56:37.000Z",
+      "kind": "Sleep",
+      "reason": "Maintenance Sleep"
+    },
+    {
+      "at": "2026-11-23T13:12:17.000Z",
+      "kind": "DarkWake",
+      "reason": "DarkWake"
+    },
+    {
+      "at": "2026-11-23T13:13:53.000Z",
+      "kind": "Sleep",
+      "reason": "Maintenance Sleep"
+    },
+    {
+      "at": "2026-11-23T13:15:16.000Z",
+      "kind": "Wake",
+      "reason": "Wake"
+    }
+  ],
+  "affected": [
+    {
+      "number": "5.23",
+      "checkedAt": "2026-11-23T12:25:01.112Z",
+      "caseStart": "2026-11-23T12:02:30.508Z",
+      "milliseconds": 1350604,
+      "executionMilliseconds": 88521,
+      "sleep": {
+        "milliseconds": 1267000,
+        "intervals": [
+          {
+            "from": "2026-11-23T12:02:52.000Z",
+            "to": "2026-11-23T12:07:25.000Z",
+            "milliseconds": 273000
+          },
+          {
+            "from": "2026-11-23T12:08:10.000Z",
+            "to": "2026-11-23T12:24:44.000Z",
+            "milliseconds": 994000
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.50",
+      "checkedAt": "2026-11-23T13:13:02.555Z",
+      "caseStart": "2026-11-23T12:30:00.651Z",
+      "milliseconds": 2581904,
+      "executionMilliseconds": 678555,
+      "sleep": {
+        "milliseconds": 1913000,
+        "intervals": [
+          {
+            "from": "2026-11-23T12:38:53.000Z",
+            "to": "2026-11-23T12:39:00.000Z",
+            "milliseconds": 7000
+          },
+          {
+            "from": "2026-11-23T12:39:45.000Z",
+            "to": "2026-11-23T12:55:51.000Z",
+            "milliseconds": 966000
+          },
+          {
+            "from": "2026-11-23T12:56:37.000Z",
+            "to": "2026-11-23T13:12:17.000Z",
+            "milliseconds": 940000
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.52",
+      "checkedAt": "2026-11-23T13:15:33.162Z",
+      "caseStart": "2026-11-23T13:13:02.559Z",
+      "milliseconds": 150603,
+      "executionMilliseconds": 64870,
+      "sleep": {
+        "milliseconds": 83000,
+        "intervals": [
+          {
+            "from": "2026-11-23T13:13:53.000Z",
+            "to": "2026-11-23T13:15:16.000Z",
+            "milliseconds": 83000
+          }
+        ]
+      }
+    }
+  ],
+  "safariCause": "Recorded operating-system sleep overlaps the abnormal measurements. Functional outputs remain valid; these timings must not be treated as uninterrupted execution.",
+  "firefoxCause": "Firefox automation retains debugger state during a long evaluate(async el => await el.run()). The profile identifies MarkDebugger as the dominant nursery-GC phase. The verifier now schedules the real Run click handler after returning from evaluation, observes aria-busy and reads the finished result in short evaluations polled from Node. Compiler append and native-loader experiments were inconclusive and have been reverted.",
+  "firefoxProfile": {
+    "browser": "Firefox 153.0",
+    "tailMilliseconds": 45000,
+    "mainThreadSamples": 4497,
+    "minorGcSamples": 4326,
+    "minorGcPercent": 96.1974649766511,
+    "hotspots": [
+      "MarkDebugger during minor GC while a long Playwright evaluation awaits Scheme execution"
+    ],
+    "original": "/tmp/sicp-firefox-profile.json",
+    "minorCollections": 8090,
+    "minorGcMilliseconds": 43192.364,
+    "debuggerMarkMilliseconds": 42774.47,
+    "nurseryBytes": 262144
+  },
+  "firefoxCorrection": {
+    "files": [
+      "scripts/run-interpreter-ui.mjs",
+      "scripts/verify-browser.mjs"
+    ],
+    "unchanged": [
+      "all 119 Scheme programs",
+      "all queries and expected results",
+      "tp-scheme engine and source-loading path"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+(define make-point cons)
+(define x-point car)
+(define y-point cdr)
+(define make-segment cons)
+(define start-segment car)
+(define end-segment cdr)
+(define (midpoint-segment s)
+ (make-point (/ (+ (x-point (start-segment s)) (x-point (end-segment s))) 2)
+             (/ (+ (y-point (start-segment s)) (y-point (end-segment s))) 2)))
+
+(define (run-exercise)
+  (midpoint-segment (make-segment (make-point 0 2) (make-point 4 6))))

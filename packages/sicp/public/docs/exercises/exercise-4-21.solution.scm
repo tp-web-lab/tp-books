@@ -1,0 +1,20 @@
+(load-project "/reference.scm")
+
+(define (let->combination exp)
+ (cons (cons 'lambda (cons (map car (cadr exp)) (cddr exp))) (map cadr (cadr exp))))
+(define (letrec->let exp)
+ (let ((bindings (cadr exp)))
+  (cons 'let (cons (map (lambda(b)(list (car b) (list 'quote '*unassigned*))) bindings)
+   (append (map (lambda(b)(list 'set! (car b) (cadr b))) bindings) (cddr exp))))))
+(define old-lookup lookup-variable-value)
+(define (lookup-variable-value var env)
+ (let ((v (old-lookup var env))) (if (eq? v '*unassigned*) (error "Unassigned variable" var) v)))
+(define original-eval eval)
+(define (eval exp env)
+ (cond ((tagged-list? exp 'letrec) (eval (letrec->let exp) env))
+ ((tagged-list? exp 'let) (eval (let->combination exp) env)) (else (original-eval exp env))))
+
+(define (run-exercise)
+  (eval '(letrec ((fact (lambda(n)(if (= n 0) 1 (* n (fact (- n 1))))))) (fact 5)) the-global-environment))
+
+(run-exercise)

@@ -1,0 +1,16 @@
+(define next-account-id 0)
+(define (make-serialized-account balance)
+ (set! next-account-id (+ next-account-id 1))
+ (let ((id next-account-id) (locked? #f))
+  (define (serialize f) (lambda args
+   (if locked? (error "Account already locked" id))
+   (dynamic-wind (lambda()(set! locked? #t)) (lambda()(apply f args)) (lambda()(set! locked? #f)))))
+  (lambda(message . args)
+   (case message ((id) id) ((balance) balance) ((set!) (set! balance (car args))) ((serializer) serialize)))))
+(define (serialized-exchange a b)
+ (if (not (eq? a b))
+  (let* ((first (if (< (a 'id) (b 'id)) a b)) (second (if (eq? first a) b a)))
+   (((first 'serializer) ((second 'serializer) (lambda()(let ((value (a 'balance))) (a 'set! (b 'balance)) (b 'set! value)))))))))
+
+(define (run-exercise)
+  (let ((a (make-serialized-account 10)) (b (make-serialized-account 20))) (serialized-exchange b a) (list (a 'balance) (b 'balance))))

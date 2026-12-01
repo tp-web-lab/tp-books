@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-23T15:35:54.718Z",
+  "engine": "Safari / LIPS",
+  "results": [
+    {
+      "number": "5.23",
+      "component": "tp-scheme-playground",
+      "filename": "exercise-5-23.solution.scm",
+      "expected": "9",
+      "signature": "ed0995cfb15d196b165839ff43194b5c5282e124d2ca57c0c4386cb7cf2c0755",
+      "sourceSignature": "3925ca280810788972cfe8ea2295f944638ca9d748b58e41222c60a3d9c3bd52",
+      "actual": "9",
+      "sourceMatches": true,
+      "executionMilliseconds": 8996,
+      "shadow": false,
+      "passed": true,
+      "commandTimings": [
+        {
+          "command": "/timeouts",
+          "milliseconds": 1
+        },
+        {
+          "command": "/url",
+          "milliseconds": 27
+        },
+        {
+          "command": "/execute/async",
+          "milliseconds": 9226
+        }
+      ],
+      "environment": {
+        "wakeLock": {
+          "method": "caffeinate -i",
+          "active": true
+        },
+        "timingReliable": true,
+        "interruptions": []
+      },
+      "runId": "2026-11-23T15:31:32.328Z",
+      "checkedAt": "2026-11-23T15:31:41.586Z",
+      "milliseconds": 9256
+    },
+    {
+      "number": "5.50",
+      "component": "tp-scheme-playground",
+      "filename": "exercise-5-50.solution.scm",
+      "expected": "(120 7)",
+      "signature": "07e5384124b8c3c0d0ae5cfd625c3fd3f0c8959f090149b4b4eac8fded72b194",
+      "sourceSignature": "255bc2560b173ecd298f1c73de9f4f9a64481e098ebeebed157ef78c86c0e2b4",
+      "actual": "(120 7)",
+      "sourceMatches": true,
+      "executionMilliseconds": 243692,
+      "shadow": false,
+      "passed": true,
+      "commandTimings": [
+        {
+          "command": "/timeouts",
+          "milliseconds": 2
+        },
+        {
+          "command": "/url",
+          "milliseconds": 11
+        },
+        {
+          "command": "/execute/async",
+          "milliseconds": 243846
+        }
+      ],
+      "environment": {
+        "wakeLock": {
+          "method": "caffeinate -i",
+          "active": true
+        },
+        "timingReliable": true,
+        "interruptions": []
+      },
+      "runId": "2026-11-23T15:31:32.328Z",
+      "checkedAt": "2026-11-23T15:35:45.450Z",
+      "milliseconds": 243861
+    },
+    {
+      "number": "5.52",
+      "component": "tp-scheme-playground",
+      "filename": "exercise-5-52.solution.scm",
+      "expected": "#t",
+      "signature": "1c7d4f08b36c9c42a49c8c14082099e6e197792b21bc537c8fe3ebc30df2b8ea",
+      "sourceSignature": "182420fb5bf51151b5be98623abe2fd95538ed4c63fc8db5288c285667bdeed3",
+      "actual": "#t",
+      "sourceMatches": true,
+      "executionMilliseconds": 8999,
+      "shadow": false,
+      "passed": true,
+      "commandTimings": [
+        {
+          "command": "/timeouts",
+          "milliseconds": 6
+        },
+        {
+          "command": "/url",
+          "milliseconds": 89
+        },
+        {
+          "command": "/execute/async",
+          "milliseconds": 9169
+        }
+      ],
+      "environment": {
+        "wakeLock": {
+          "method": "caffeinate -i",
+          "active": true
+        },
+        "timingReliable": true,
+        "interruptions": []
+      },
+      "runId": "2026-11-23T15:31:32.328Z",
+      "checkedAt": "2026-11-23T15:35:54.718Z",
+      "milliseconds": 9267
+    }
+  ]
+}

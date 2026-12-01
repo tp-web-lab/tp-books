@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-11-26T07:43:21.751Z",
+  "browser": "firefox",
+  "version": "153.0",
+  "kind": "exercise",
+  "execution": "fresh page and real component per case",
+  "results": [
+    {
+      "id": "2.42",
+      "testHash": "665698431abcb7c427397488f9cfe51d8d8ddc47842404bf010de9636a487f7a",
+      "sourceHash": "1b8ec78834410c2b39356fd72fc0e14d154f3b50fbb45660a2494645361e3a08",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "ExerciseTeststest_demonstration_outputpassed",
+          "ExerciseTeststest_demonstration_resultfailedTraceback (most recent call last):\n  File \"/lib/python313.zip/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/lib/python313.zip/unittest/case.py\", line 651, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/lib/python313.zip/unittest/case.py\", line 606, in _callTestMethod\n    if method() is not None:\n       ~~~~~~^^\n  File \"/project/exercise-2-42.test.py\", line 31, in test_demonstration_result\n    self.check_value(value, EXPECTED)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/project/exercise-2-42.test.py\", line 27, in check_value\n    self.assertEqual(actual, expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\nAssertionError: 'wrong answer' != 92\n"
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "ExerciseTeststest_demonstration_outputpassed",
+          "ExerciseTeststest_demonstration_resultpassed"
+        ]
+      },
+      "passed": true,
+      "milliseconds": 5642
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "startedAt": "2026-11-23T11:07:09.230Z",
+  "finishedAt": "2026-11-23T11:31:16.053Z",
+  "milliseconds": 1446776,
+  "browser": "Safari",
+  "version": "26.6.2",
+  "base": "http://127.0.0.1:4345/",
+  "requested": 119,
+  "completed": 119,
+  "failed": 0,
+  "passed": 119,
+  "statuses": {
+    "passed": 108,
+    "equivalent": 7,
+    "exercise-result": 3,
+    "expected-error": 1
+  }
+}

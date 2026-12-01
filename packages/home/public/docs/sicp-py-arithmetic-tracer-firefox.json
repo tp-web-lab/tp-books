@@ -1,0 +1,523 @@
+{
+  "browser": "firefox",
+  "checkedAt": "2026-11-26T13:35:13.051Z",
+  "probe": false,
+  "results": [
+    {
+      "book": "sicp-py",
+      "id": "1.1.1-9",
+      "sourceHash": "2dcc2f9163359d7e777c6a265145c0a78f922530e331e929f1412af46a3f43dc",
+      "query": "(3 * 5) + (10 - 6)",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "expression",
+        "expression",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        15,
+        4,
+        19
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 6,
+      "output": "",
+      "value": "19",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 7114,
+      "reference": "book and independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.1-10",
+      "sourceHash": "2dcc2f9163359d7e777c6a265145c0a78f922530e331e929f1412af46a3f43dc",
+      "query": "3 * 5 + 10 / 2",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "expression",
+        "expression",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        15,
+        5,
+        20
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 6,
+      "output": "",
+      "value": "20.0",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 4316,
+      "reference": "independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.1-11",
+      "sourceHash": "2dcc2f9163359d7e777c6a265145c0a78f922530e331e929f1412af46a3f43dc",
+      "query": "(3 * 5) + (10 / 2)",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "expression",
+        "expression",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        15,
+        5,
+        20
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 6,
+      "output": "",
+      "value": "20.0",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 3927,
+      "reference": "independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.1-12",
+      "sourceHash": "2dcc2f9163359d7e777c6a265145c0a78f922530e331e929f1412af46a3f43dc",
+      "query": "1 - 5 / 2 * 4 + 3",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        2.5,
+        10,
+        -9,
+        -6
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 7,
+      "output": "",
+      "value": "-6.0",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 3998,
+      "reference": "independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.1-13",
+      "sourceHash": "2dcc2f9163359d7e777c6a265145c0a78f922530e331e929f1412af46a3f43dc",
+      "query": "(1 - ((5 / 2) * 4)) + 3",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        2.5,
+        10,
+        -9,
+        -6
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 7,
+      "output": "",
+      "value": "-6.0",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 4028,
+      "reference": "independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.1-14",
+      "sourceHash": "2dcc2f9163359d7e777c6a265145c0a78f922530e331e929f1412af46a3f43dc",
+      "query": "3 * (2 * 4 + (3 + 5)) + ((10 - 7) + 6)",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        8,
+        8,
+        16,
+        48,
+        3,
+        9,
+        57
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 10,
+      "output": "",
+      "value": "57",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 3981,
+      "reference": "independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.1-15",
+      "sourceHash": "2dcc2f9163359d7e777c6a265145c0a78f922530e331e929f1412af46a3f43dc",
+      "query": "(3 * (2 * 4 + (3 + 5))\n +\n ((10 - 7) + 6))",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        8,
+        8,
+        16,
+        48,
+        3,
+        9,
+        57
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 10,
+      "output": "",
+      "value": "57",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 3982,
+      "reference": "independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.2-3",
+      "sourceHash": "4a397b8961d5608c42b00d1580bb6862755c2a817b0cc5e5a74544c17ba1d45c",
+      "query": "5 * size",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "step_line",
+        "step_line",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        10
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 6,
+      "output": "",
+      "value": "10",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 4004,
+      "reference": "book and independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.2-4",
+      "sourceHash": "4a397b8961d5608c42b00d1580bb6862755c2a817b0cc5e5a74544c17ba1d45c",
+      "query": "5 * size",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "step_line",
+        "step_line",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        10
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 6,
+      "output": "",
+      "value": "10",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 3920,
+      "reference": "independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.2-5",
+      "sourceHash": "4a397b8961d5608c42b00d1580bb6862755c2a817b0cc5e5a74544c17ba1d45c",
+      "query": "5 * size",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "step_line",
+        "step_line",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        10
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 6,
+      "output": "",
+      "value": "10",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 4005,
+      "reference": "independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.2-8",
+      "sourceHash": "a263d86f3c502f8c7a4740b14e95b648a7b224c5eda60a399815adf608611664",
+      "query": "pi * radius * radius",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "step_line",
+        "step_line",
+        "step_line",
+        "step_line",
+        "expression",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        31.4159,
+        314.159
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 9,
+      "output": "",
+      "value": "314.159",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 4168,
+      "reference": "book and independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.2-9",
+      "sourceHash": "73e97be4f8dada8dfd47f859133f8edd113318e2373c15227b075d359bfb098b",
+      "query": "circumference",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "step_line",
+        "step_line",
+        "step_line",
+        "step_line",
+        "expression",
+        "expression",
+        "step_line",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        6.28318,
+        62.8318
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 10,
+      "output": "",
+      "value": "62.8318",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 3974,
+      "reference": "book and independent CPython execution"
+    },
+    {
+      "book": "sicp-py",
+      "id": "1.1.3-1",
+      "sourceHash": "2dcc2f9163359d7e777c6a265145c0a78f922530e331e929f1412af46a3f43dc",
+      "query": "(2 + 4 * 6) * (3 + 12)",
+      "published": true,
+      "verificationVersion": 2,
+      "events": [
+        "step_line",
+        "expression",
+        "expression",
+        "expression",
+        "expression",
+        "step_line",
+        "return"
+      ],
+      "drawerWidth": "75%",
+      "hasSource": true,
+      "expressionValues": [
+        24,
+        26,
+        15,
+        390
+      ],
+      "sourceHighlights": true,
+      "previousNext": true,
+      "lightDark": true,
+      "replayUnchanged": true,
+      "buttonClick": true,
+      "steps": 7,
+      "output": "",
+      "value": "390",
+      "comparison": {
+        "kind": "book-result",
+        "passed": true
+      },
+      "passed": true,
+      "milliseconds": 3908,
+      "reference": "independent CPython execution"
+    }
+  ],
+  "version": "153.0"
+}

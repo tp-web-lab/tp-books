@@ -1,0 +1,11 @@
+(define (iterative-improve good? improve)
+  (lambda (guess)
+    (let loop ((old guess))
+      (let ((next (improve old)))
+        (if (good? old next) next (loop next))))))
+(define (close? a b) (or (= a b) (< (abs (- a b)) (* 1e-12 (max 1e-300 (abs b))))))
+(define (cube-root x)
+ (if (= x 0) 0 ((iterative-improve close? (lambda (g) (/ (+ (/ x (* g g)) (* 2 g)) 3))) (if (< x 0) -1.0 1.0))))
+
+(define (run-exercise)
+  (list (< (abs (- (cube-root 27) 3)) 1e-9) (< (abs (+ (cube-root -8) 2)) 1e-9)))

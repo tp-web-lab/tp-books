@@ -1,0 +1,10 @@
+(define (enumerate low high) (if (> low high) '() (cons low (enumerate (+ low 1) high))))
+(define (flatmap f xs) (apply append (map f xs)))
+(define (unique-pairs n) (flatmap (lambda(i)(map (lambda(j)(list i j)) (enumerate 1 (- i 1)))) (enumerate 1 n)))
+(define (prime? n) (and (> n 1) (let loop ((d 2)) (or (> (* d d) n) (and (not (= (remainder n d) 0)) (loop (+ d 1)))))))
+(define (triples n sum)
+ (filter (lambda(t)(= (apply + t) sum))
+  (flatmap (lambda(i)(flatmap (lambda(j)(map (lambda(k)(list i j k)) (enumerate 1 (- j 1)))) (enumerate 1 (- i 1)))) (enumerate 1 n))))
+
+(define (run-exercise)
+  (triples 6 10))

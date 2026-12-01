@@ -1,0 +1,3066 @@
+[
+  {
+    "id": "example-001",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:54:19.794Z"
+  },
+  {
+    "id": "example-001",
+    "phase": "query",
+    "at": "2026-11-23T15:54:20.437Z"
+  },
+  {
+    "id": "example-001",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:20.455Z"
+  },
+  {
+    "id": "example-001",
+    "phase": "query",
+    "at": "2026-11-23T15:54:20.482Z"
+  },
+  {
+    "id": "example-001",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:20.537Z"
+  },
+  {
+    "id": "example-002",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:54:20.930Z"
+  },
+  {
+    "id": "example-002",
+    "phase": "query",
+    "at": "2026-11-23T15:54:21.349Z"
+  },
+  {
+    "id": "example-002",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:21.349Z"
+  },
+  {
+    "id": "example-002",
+    "phase": "query",
+    "at": "2026-11-23T15:54:21.364Z"
+  },
+  {
+    "id": "example-002",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:21.395Z"
+  },
+  {
+    "id": "example-003",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:54:21.701Z"
+  },
+  {
+    "id": "example-003",
+    "phase": "query",
+    "at": "2026-11-23T15:54:22.059Z"
+  },
+  {
+    "id": "example-003",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:22.061Z"
+  },
+  {
+    "id": "example-003",
+    "phase": "query",
+    "at": "2026-11-23T15:54:22.087Z"
+  },
+  {
+    "id": "example-003",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:22.088Z"
+  },
+  {
+    "id": "example-004",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:54:22.372Z"
+  },
+  {
+    "id": "example-004",
+    "phase": "query",
+    "at": "2026-11-23T15:54:22.837Z"
+  },
+  {
+    "id": "example-004",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:22.843Z"
+  },
+  {
+    "id": "example-004",
+    "phase": "query",
+    "at": "2026-11-23T15:54:22.949Z"
+  },
+  {
+    "id": "example-004",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:23.009Z"
+  },
+  {
+    "id": "example-005",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T15:54:23.310Z"
+  },
+  {
+    "id": "example-005",
+    "phase": "query",
+    "at": "2026-11-23T15:54:23.721Z"
+  },
+  {
+    "id": "example-005",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:23.724Z"
+  },
+  {
+    "id": "example-005",
+    "phase": "query",
+    "at": "2026-11-23T15:54:23.743Z"
+  },
+  {
+    "id": "example-005",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:23.745Z"
+  },
+  {
+    "id": "example-006",
+    "phase": "engine startup",
+    "frames": 5,
+    "at": "2026-11-23T15:54:24.021Z"
+  },
+  {
+    "id": "example-006",
+    "phase": "query",
+    "at": "2026-11-23T15:54:24.494Z"
+  },
+  {
+    "id": "example-006",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:24.496Z"
+  },
+  {
+    "id": "example-006",
+    "phase": "query",
+    "at": "2026-11-23T15:54:24.525Z"
+  },
+  {
+    "id": "example-006",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:24.527Z"
+  },
+  {
+    "id": "example-007",
+    "phase": "engine startup",
+    "frames": 6,
+    "at": "2026-11-23T15:54:24.908Z"
+  },
+  {
+    "id": "example-007",
+    "phase": "query",
+    "at": "2026-11-23T15:54:25.365Z"
+  },
+  {
+    "id": "example-007",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:25.373Z"
+  },
+  {
+    "id": "example-007",
+    "phase": "query",
+    "at": "2026-11-23T15:54:25.398Z"
+  },
+  {
+    "id": "example-007",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:25.431Z"
+  },
+  {
+    "id": "example-008",
+    "phase": "engine startup",
+    "frames": 7,
+    "at": "2026-11-23T15:54:25.847Z"
+  },
+  {
+    "id": "example-008",
+    "phase": "query",
+    "at": "2026-11-23T15:54:26.377Z"
+  },
+  {
+    "id": "example-008",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:26.386Z"
+  },
+  {
+    "id": "example-008",
+    "phase": "query",
+    "at": "2026-11-23T15:54:26.471Z"
+  },
+  {
+    "id": "example-008",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:26.473Z"
+  },
+  {
+    "id": "example-009",
+    "phase": "engine startup",
+    "frames": 8,
+    "at": "2026-11-23T15:54:26.817Z"
+  },
+  {
+    "id": "example-009",
+    "phase": "query",
+    "at": "2026-11-23T15:54:27.216Z"
+  },
+  {
+    "id": "example-009",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:27.222Z"
+  },
+  {
+    "id": "example-009",
+    "phase": "query",
+    "at": "2026-11-23T15:54:27.248Z"
+  },
+  {
+    "id": "example-009",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:27.249Z"
+  },
+  {
+    "id": "example-010",
+    "phase": "engine startup",
+    "frames": 9,
+    "at": "2026-11-23T15:54:27.555Z"
+  },
+  {
+    "id": "example-010",
+    "phase": "query",
+    "at": "2026-11-23T15:54:27.966Z"
+  },
+  {
+    "id": "example-010",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:27.989Z"
+  },
+  {
+    "id": "example-010",
+    "phase": "query",
+    "at": "2026-11-23T15:54:28.022Z"
+  },
+  {
+    "id": "example-010",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:28.089Z"
+  },
+  {
+    "id": "example-011",
+    "phase": "engine startup",
+    "frames": 10,
+    "at": "2026-11-23T15:54:28.363Z"
+  },
+  {
+    "id": "example-011",
+    "phase": "query",
+    "at": "2026-11-23T15:54:28.864Z"
+  },
+  {
+    "id": "example-011",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:28.900Z"
+  },
+  {
+    "id": "example-011",
+    "phase": "query",
+    "at": "2026-11-23T15:54:28.944Z"
+  },
+  {
+    "id": "example-011",
+    "phase": "query completed",
+    "at": "2026-11-23T15:54:28.997Z"
+  },
+  {
+    "id": "example-012",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:54:36.417Z"
+  },
+  {
+    "id": "example-012",
+    "phase": "program loading",
+    "at": "2026-11-23T15:54:37.096Z"
+  },
+  {
+    "id": "example-012",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:54:37.111Z"
+  },
+  {
+    "id": "example-012",
+    "phase": "query",
+    "at": "2026-11-23T15:54:37.141Z"
+  },
+  {
+    "id": "example-012",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:02.048Z"
+  },
+  {
+    "id": "example-013",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:55:12.390Z"
+  },
+  {
+    "id": "example-013",
+    "phase": "query",
+    "at": "2026-11-23T15:55:12.746Z"
+  },
+  {
+    "id": "example-013",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:12.755Z"
+  },
+  {
+    "id": "example-013",
+    "phase": "query",
+    "at": "2026-11-23T15:55:12.774Z"
+  },
+  {
+    "id": "example-013",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:12.776Z"
+  },
+  {
+    "id": "example-014",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:55:13.273Z"
+  },
+  {
+    "id": "example-014",
+    "phase": "query",
+    "at": "2026-11-23T15:55:14.064Z"
+  },
+  {
+    "id": "example-014",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:14.068Z"
+  },
+  {
+    "id": "example-014",
+    "phase": "query",
+    "at": "2026-11-23T15:55:14.084Z"
+  },
+  {
+    "id": "example-014",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:14.086Z"
+  },
+  {
+    "id": "example-015",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:55:14.529Z"
+  },
+  {
+    "id": "example-015",
+    "phase": "query",
+    "at": "2026-11-23T15:55:14.863Z"
+  },
+  {
+    "id": "example-015",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:14.869Z"
+  },
+  {
+    "id": "example-015",
+    "phase": "query",
+    "at": "2026-11-23T15:55:14.892Z"
+  },
+  {
+    "id": "example-015",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:14.907Z"
+  },
+  {
+    "id": "example-016",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:55:15.457Z"
+  },
+  {
+    "id": "example-016",
+    "phase": "query",
+    "at": "2026-11-23T15:55:16.149Z"
+  },
+  {
+    "id": "example-016",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:16.163Z"
+  },
+  {
+    "id": "example-016",
+    "phase": "query",
+    "at": "2026-11-23T15:55:16.188Z"
+  },
+  {
+    "id": "example-016",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:16.275Z"
+  },
+  {
+    "id": "example-017",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T15:55:16.901Z"
+  },
+  {
+    "id": "example-017",
+    "phase": "query",
+    "at": "2026-11-23T15:55:17.832Z"
+  },
+  {
+    "id": "example-017",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:17.837Z"
+  },
+  {
+    "id": "example-017",
+    "phase": "query",
+    "at": "2026-11-23T15:55:17.858Z"
+  },
+  {
+    "id": "example-017",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:17.858Z"
+  },
+  {
+    "id": "example-018",
+    "phase": "engine startup",
+    "frames": 5,
+    "at": "2026-11-23T15:55:18.195Z"
+  },
+  {
+    "id": "example-018",
+    "phase": "query",
+    "at": "2026-11-23T15:55:18.663Z"
+  },
+  {
+    "id": "example-018",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:18.669Z"
+  },
+  {
+    "id": "example-018",
+    "phase": "query",
+    "at": "2026-11-23T15:55:18.703Z"
+  },
+  {
+    "id": "example-018",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:18.729Z"
+  },
+  {
+    "id": "example-019",
+    "phase": "engine startup",
+    "frames": 6,
+    "at": "2026-11-23T15:55:19.006Z"
+  },
+  {
+    "id": "example-019",
+    "phase": "query",
+    "at": "2026-11-23T15:55:19.368Z"
+  },
+  {
+    "id": "example-019",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:19.379Z"
+  },
+  {
+    "id": "example-019",
+    "phase": "query",
+    "at": "2026-11-23T15:55:19.400Z"
+  },
+  {
+    "id": "example-019",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:20.789Z"
+  },
+  {
+    "id": "example-020",
+    "phase": "engine startup",
+    "frames": 7,
+    "at": "2026-11-23T15:55:21.073Z"
+  },
+  {
+    "id": "example-020",
+    "phase": "query",
+    "at": "2026-11-23T15:55:21.433Z"
+  },
+  {
+    "id": "example-020",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:21.446Z"
+  },
+  {
+    "id": "example-020",
+    "phase": "query",
+    "at": "2026-11-23T15:55:21.467Z"
+  },
+  {
+    "id": "example-020",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:23.838Z"
+  },
+  {
+    "id": "example-021",
+    "phase": "engine startup",
+    "frames": 8,
+    "at": "2026-11-23T15:55:24.187Z"
+  },
+  {
+    "id": "example-021",
+    "phase": "query",
+    "at": "2026-11-23T15:55:24.914Z"
+  },
+  {
+    "id": "example-021",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:24.924Z"
+  },
+  {
+    "id": "example-021",
+    "phase": "query",
+    "at": "2026-11-23T15:55:24.981Z"
+  },
+  {
+    "id": "example-021",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:24.983Z"
+  },
+  {
+    "id": "example-022",
+    "phase": "engine startup",
+    "frames": 9,
+    "at": "2026-11-23T15:55:25.370Z"
+  },
+  {
+    "id": "example-022",
+    "phase": "query",
+    "at": "2026-11-23T15:55:25.807Z"
+  },
+  {
+    "id": "example-022",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:25.811Z"
+  },
+  {
+    "id": "example-022",
+    "phase": "query",
+    "at": "2026-11-23T15:55:25.834Z"
+  },
+  {
+    "id": "example-022",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:25.836Z"
+  },
+  {
+    "id": "example-023",
+    "phase": "engine startup",
+    "frames": 10,
+    "at": "2026-11-23T15:55:26.152Z"
+  },
+  {
+    "id": "example-023",
+    "phase": "query",
+    "at": "2026-11-23T15:55:26.560Z"
+  },
+  {
+    "id": "example-023",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:26.565Z"
+  },
+  {
+    "id": "example-023",
+    "phase": "query",
+    "at": "2026-11-23T15:55:26.610Z"
+  },
+  {
+    "id": "example-023",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:26.612Z"
+  },
+  {
+    "id": "example-024",
+    "phase": "engine startup",
+    "frames": 11,
+    "at": "2026-11-23T15:55:26.929Z"
+  },
+  {
+    "id": "example-024",
+    "phase": "query",
+    "at": "2026-11-23T15:55:27.373Z"
+  },
+  {
+    "id": "example-024",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:27.379Z"
+  },
+  {
+    "id": "example-024",
+    "phase": "query",
+    "at": "2026-11-23T15:55:27.411Z"
+  },
+  {
+    "id": "example-024",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:27.413Z"
+  },
+  {
+    "id": "example-025",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:55:31.403Z"
+  },
+  {
+    "id": "example-025",
+    "phase": "query",
+    "at": "2026-11-23T15:55:31.782Z"
+  },
+  {
+    "id": "example-025",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:31.787Z"
+  },
+  {
+    "id": "example-025",
+    "phase": "query",
+    "at": "2026-11-23T15:55:31.795Z"
+  },
+  {
+    "id": "example-025",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:31.807Z"
+  },
+  {
+    "id": "example-026",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:55:32.036Z"
+  },
+  {
+    "id": "example-026",
+    "phase": "query",
+    "at": "2026-11-23T15:55:32.363Z"
+  },
+  {
+    "id": "example-026",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:32.371Z"
+  },
+  {
+    "id": "example-026",
+    "phase": "query",
+    "at": "2026-11-23T15:55:32.379Z"
+  },
+  {
+    "id": "example-026",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:32.391Z"
+  },
+  {
+    "id": "example-027",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:55:32.630Z"
+  },
+  {
+    "id": "example-027",
+    "phase": "query",
+    "at": "2026-11-23T15:55:32.968Z"
+  },
+  {
+    "id": "example-027",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:32.974Z"
+  },
+  {
+    "id": "example-027",
+    "phase": "query",
+    "at": "2026-11-23T15:55:32.981Z"
+  },
+  {
+    "id": "example-027",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:32.990Z"
+  },
+  {
+    "id": "example-028",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:55:33.463Z"
+  },
+  {
+    "id": "example-028",
+    "phase": "program loading",
+    "at": "2026-11-23T15:55:33.744Z"
+  },
+  {
+    "id": "example-028",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:55:33.769Z"
+  },
+  {
+    "id": "example-028",
+    "phase": "query",
+    "at": "2026-11-23T15:55:33.775Z"
+  },
+  {
+    "id": "example-028",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:33.785Z"
+  },
+  {
+    "id": "example-029",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T15:55:33.989Z"
+  },
+  {
+    "id": "example-029",
+    "phase": "program loading",
+    "at": "2026-11-23T15:55:34.360Z"
+  },
+  {
+    "id": "example-029",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:55:34.382Z"
+  },
+  {
+    "id": "example-029",
+    "phase": "query",
+    "at": "2026-11-23T15:55:34.390Z"
+  },
+  {
+    "id": "example-029",
+    "phase": "query completed",
+    "at": "2026-11-23T15:55:34.399Z"
+  },
+  {
+    "id": "example-030",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:56:04.649Z"
+  },
+  {
+    "id": "example-030",
+    "phase": "query",
+    "at": "2026-11-23T15:56:05.392Z"
+  },
+  {
+    "id": "example-030",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:05.393Z"
+  },
+  {
+    "id": "example-030",
+    "phase": "query",
+    "at": "2026-11-23T15:56:05.444Z"
+  },
+  {
+    "id": "example-030",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:05.447Z"
+  },
+  {
+    "id": "example-031",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:56:09.649Z"
+  },
+  {
+    "id": "example-031",
+    "phase": "query",
+    "at": "2026-11-23T15:56:10.049Z"
+  },
+  {
+    "id": "example-031",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:10.059Z"
+  },
+  {
+    "id": "example-031",
+    "phase": "query",
+    "at": "2026-11-23T15:56:10.106Z"
+  },
+  {
+    "id": "example-031",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:10.164Z"
+  },
+  {
+    "id": "example-032",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:56:10.802Z"
+  },
+  {
+    "id": "example-032",
+    "phase": "query",
+    "at": "2026-11-23T15:56:11.121Z"
+  },
+  {
+    "id": "example-032",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:11.124Z"
+  },
+  {
+    "id": "example-032",
+    "phase": "query",
+    "at": "2026-11-23T15:56:11.172Z"
+  },
+  {
+    "id": "example-032",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:11.173Z"
+  },
+  {
+    "id": "example-033",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:56:11.489Z"
+  },
+  {
+    "id": "example-033",
+    "phase": "query",
+    "at": "2026-11-23T15:56:11.980Z"
+  },
+  {
+    "id": "example-033",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:11.989Z"
+  },
+  {
+    "id": "example-033",
+    "phase": "query",
+    "at": "2026-11-23T15:56:12.052Z"
+  },
+  {
+    "id": "example-033",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:12.110Z"
+  },
+  {
+    "id": "example-034",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T15:56:12.459Z"
+  },
+  {
+    "id": "example-034",
+    "phase": "query",
+    "at": "2026-11-23T15:56:12.908Z"
+  },
+  {
+    "id": "example-034",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:12.911Z"
+  },
+  {
+    "id": "example-034",
+    "phase": "query",
+    "at": "2026-11-23T15:56:12.950Z"
+  },
+  {
+    "id": "example-034",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:12.952Z"
+  },
+  {
+    "id": "example-035",
+    "phase": "engine startup",
+    "frames": 5,
+    "at": "2026-11-23T15:56:13.279Z"
+  },
+  {
+    "id": "example-035",
+    "phase": "query",
+    "at": "2026-11-23T15:56:13.639Z"
+  },
+  {
+    "id": "example-035",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:13.640Z"
+  },
+  {
+    "id": "example-035",
+    "phase": "query",
+    "at": "2026-11-23T15:56:13.694Z"
+  },
+  {
+    "id": "example-035",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:13.698Z"
+  },
+  {
+    "id": "example-036",
+    "phase": "engine startup",
+    "frames": 6,
+    "at": "2026-11-23T15:56:14.148Z"
+  },
+  {
+    "id": "example-036",
+    "phase": "program loading",
+    "at": "2026-11-23T15:56:14.501Z"
+  },
+  {
+    "id": "example-036",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:56:14.523Z"
+  },
+  {
+    "id": "example-036",
+    "phase": "query",
+    "at": "2026-11-23T15:56:14.558Z"
+  },
+  {
+    "id": "example-036",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:14.841Z"
+  },
+  {
+    "id": "example-037",
+    "phase": "engine startup",
+    "frames": 7,
+    "at": "2026-11-23T15:56:15.169Z"
+  },
+  {
+    "id": "example-037",
+    "phase": "query",
+    "at": "2026-11-23T15:56:15.500Z"
+  },
+  {
+    "id": "example-037",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:15.507Z"
+  },
+  {
+    "id": "example-037",
+    "phase": "query",
+    "at": "2026-11-23T15:56:15.557Z"
+  },
+  {
+    "id": "example-037",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:15.602Z"
+  },
+  {
+    "id": "example-038",
+    "phase": "engine startup",
+    "frames": 8,
+    "at": "2026-11-23T15:56:15.908Z"
+  },
+  {
+    "id": "example-038",
+    "phase": "query",
+    "at": "2026-11-23T15:56:16.207Z"
+  },
+  {
+    "id": "example-038",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:16.209Z"
+  },
+  {
+    "id": "example-038",
+    "phase": "query",
+    "at": "2026-11-23T15:56:16.246Z"
+  },
+  {
+    "id": "example-038",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:16.247Z"
+  },
+  {
+    "id": "example-039",
+    "phase": "engine startup",
+    "frames": 9,
+    "at": "2026-11-23T15:56:16.580Z"
+  },
+  {
+    "id": "example-039",
+    "phase": "query",
+    "at": "2026-11-23T15:56:16.878Z"
+  },
+  {
+    "id": "example-039",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:16.885Z"
+  },
+  {
+    "id": "example-039",
+    "phase": "query",
+    "at": "2026-11-23T15:56:16.928Z"
+  },
+  {
+    "id": "example-039",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:16.977Z"
+  },
+  {
+    "id": "example-040",
+    "phase": "engine startup",
+    "frames": 10,
+    "at": "2026-11-23T15:56:17.293Z"
+  },
+  {
+    "id": "example-040",
+    "phase": "query",
+    "at": "2026-11-23T15:56:17.585Z"
+  },
+  {
+    "id": "example-040",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:17.590Z"
+  },
+  {
+    "id": "example-040",
+    "phase": "query",
+    "at": "2026-11-23T15:56:17.626Z"
+  },
+  {
+    "id": "example-040",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:17.631Z"
+  },
+  {
+    "id": "example-041",
+    "phase": "engine startup",
+    "frames": 11,
+    "at": "2026-11-23T15:56:17.948Z"
+  },
+  {
+    "id": "example-041",
+    "phase": "query",
+    "at": "2026-11-23T15:56:18.251Z"
+  },
+  {
+    "id": "example-041",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:18.255Z"
+  },
+  {
+    "id": "example-041",
+    "phase": "query",
+    "at": "2026-11-23T15:56:18.293Z"
+  },
+  {
+    "id": "example-041",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:18.337Z"
+  },
+  {
+    "id": "example-042",
+    "phase": "engine startup",
+    "frames": 12,
+    "at": "2026-11-23T15:56:18.647Z"
+  },
+  {
+    "id": "example-042",
+    "phase": "query",
+    "at": "2026-11-23T15:56:18.938Z"
+  },
+  {
+    "id": "example-042",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:18.947Z"
+  },
+  {
+    "id": "example-042",
+    "phase": "query",
+    "at": "2026-11-23T15:56:18.984Z"
+  },
+  {
+    "id": "example-042",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:19.062Z"
+  },
+  {
+    "id": "example-043",
+    "phase": "engine startup",
+    "frames": 13,
+    "at": "2026-11-23T15:56:19.369Z"
+  },
+  {
+    "id": "example-043",
+    "phase": "query",
+    "at": "2026-11-23T15:56:19.661Z"
+  },
+  {
+    "id": "example-043",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:19.668Z"
+  },
+  {
+    "id": "example-043",
+    "phase": "query",
+    "at": "2026-11-23T15:56:19.705Z"
+  },
+  {
+    "id": "example-043",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:19.755Z"
+  },
+  {
+    "id": "example-044",
+    "phase": "engine startup",
+    "frames": 14,
+    "at": "2026-11-23T15:56:20.061Z"
+  },
+  {
+    "id": "example-044",
+    "phase": "query",
+    "at": "2026-11-23T15:56:20.358Z"
+  },
+  {
+    "id": "example-044",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:20.365Z"
+  },
+  {
+    "id": "example-044",
+    "phase": "query",
+    "at": "2026-11-23T15:56:20.406Z"
+  },
+  {
+    "id": "example-044",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:20.477Z"
+  },
+  {
+    "id": "example-045",
+    "phase": "engine startup",
+    "frames": 15,
+    "at": "2026-11-23T15:56:20.791Z"
+  },
+  {
+    "id": "example-045",
+    "phase": "query",
+    "at": "2026-11-23T15:56:21.094Z"
+  },
+  {
+    "id": "example-045",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:21.099Z"
+  },
+  {
+    "id": "example-045",
+    "phase": "query",
+    "at": "2026-11-23T15:56:21.139Z"
+  },
+  {
+    "id": "example-045",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:21.156Z"
+  },
+  {
+    "id": "example-046",
+    "phase": "engine startup",
+    "frames": 16,
+    "at": "2026-11-23T15:56:21.475Z"
+  },
+  {
+    "id": "example-046",
+    "phase": "query",
+    "at": "2026-11-23T15:56:21.803Z"
+  },
+  {
+    "id": "example-046",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:21.809Z"
+  },
+  {
+    "id": "example-046",
+    "phase": "query",
+    "at": "2026-11-23T15:56:21.844Z"
+  },
+  {
+    "id": "example-046",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:21.860Z"
+  },
+  {
+    "id": "example-047",
+    "phase": "engine startup",
+    "frames": 17,
+    "at": "2026-11-23T15:56:22.240Z"
+  },
+  {
+    "id": "example-047",
+    "phase": "query",
+    "at": "2026-11-23T15:56:22.563Z"
+  },
+  {
+    "id": "example-047",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:22.569Z"
+  },
+  {
+    "id": "example-047",
+    "phase": "query",
+    "at": "2026-11-23T15:56:22.609Z"
+  },
+  {
+    "id": "example-047",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:22.611Z"
+  },
+  {
+    "id": "example-048",
+    "phase": "engine startup",
+    "frames": 18,
+    "at": "2026-11-23T15:56:22.936Z"
+  },
+  {
+    "id": "example-048",
+    "phase": "query",
+    "at": "2026-11-23T15:56:23.248Z"
+  },
+  {
+    "id": "example-048",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:23.254Z"
+  },
+  {
+    "id": "example-048",
+    "phase": "query",
+    "at": "2026-11-23T15:56:23.293Z"
+  },
+  {
+    "id": "example-048",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:23.300Z"
+  },
+  {
+    "id": "example-049",
+    "phase": "engine startup",
+    "frames": 19,
+    "at": "2026-11-23T15:56:23.608Z"
+  },
+  {
+    "id": "example-049",
+    "phase": "query",
+    "at": "2026-11-23T15:56:23.934Z"
+  },
+  {
+    "id": "example-049",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:23.943Z"
+  },
+  {
+    "id": "example-049",
+    "phase": "query",
+    "at": "2026-11-23T15:56:23.982Z"
+  },
+  {
+    "id": "example-049",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:24.027Z"
+  },
+  {
+    "id": "example-050",
+    "phase": "engine startup",
+    "frames": 20,
+    "at": "2026-11-23T15:56:24.352Z"
+  },
+  {
+    "id": "example-050",
+    "phase": "query",
+    "at": "2026-11-23T15:56:24.694Z"
+  },
+  {
+    "id": "example-050",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:24.697Z"
+  },
+  {
+    "id": "example-050",
+    "phase": "query",
+    "at": "2026-11-23T15:56:24.816Z"
+  },
+  {
+    "id": "example-050",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:24.818Z"
+  },
+  {
+    "id": "example-051",
+    "phase": "engine startup",
+    "frames": 21,
+    "at": "2026-11-23T15:56:25.305Z"
+  },
+  {
+    "id": "example-051",
+    "phase": "query",
+    "at": "2026-11-23T15:56:25.632Z"
+  },
+  {
+    "id": "example-051",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:25.636Z"
+  },
+  {
+    "id": "example-051",
+    "phase": "query",
+    "at": "2026-11-23T15:56:25.676Z"
+  },
+  {
+    "id": "example-051",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:25.689Z"
+  },
+  {
+    "id": "example-052",
+    "phase": "engine startup",
+    "frames": 22,
+    "at": "2026-11-23T15:56:25.996Z"
+  },
+  {
+    "id": "example-052",
+    "phase": "query",
+    "at": "2026-11-23T15:56:26.292Z"
+  },
+  {
+    "id": "example-052",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:26.302Z"
+  },
+  {
+    "id": "example-052",
+    "phase": "query",
+    "at": "2026-11-23T15:56:26.341Z"
+  },
+  {
+    "id": "example-052",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:26.682Z"
+  },
+  {
+    "id": "example-053",
+    "phase": "engine startup",
+    "frames": 23,
+    "at": "2026-11-23T15:56:27.002Z"
+  },
+  {
+    "id": "example-053",
+    "phase": "query",
+    "at": "2026-11-23T15:56:27.303Z"
+  },
+  {
+    "id": "example-053",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:27.313Z"
+  },
+  {
+    "id": "example-053",
+    "phase": "query",
+    "at": "2026-11-23T15:56:27.349Z"
+  },
+  {
+    "id": "example-053",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:27.358Z"
+  },
+  {
+    "id": "example-054",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:56:30.591Z"
+  },
+  {
+    "id": "example-054",
+    "phase": "query",
+    "at": "2026-11-23T15:56:30.896Z"
+  },
+  {
+    "id": "example-054",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:30.907Z"
+  },
+  {
+    "id": "example-054",
+    "phase": "query",
+    "at": "2026-11-23T15:56:30.917Z"
+  },
+  {
+    "id": "example-054",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:30.934Z"
+  },
+  {
+    "id": "example-055",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:56:31.135Z"
+  },
+  {
+    "id": "example-055",
+    "phase": "query",
+    "at": "2026-11-23T15:56:31.397Z"
+  },
+  {
+    "id": "example-055",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:31.402Z"
+  },
+  {
+    "id": "example-055",
+    "phase": "query",
+    "at": "2026-11-23T15:56:31.410Z"
+  },
+  {
+    "id": "example-055",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:31.423Z"
+  },
+  {
+    "id": "example-056",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:56:31.635Z"
+  },
+  {
+    "id": "example-056",
+    "phase": "program loading",
+    "at": "2026-11-23T15:56:31.877Z"
+  },
+  {
+    "id": "example-056",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:56:31.894Z"
+  },
+  {
+    "id": "example-056",
+    "phase": "query",
+    "at": "2026-11-23T15:56:31.903Z"
+  },
+  {
+    "id": "example-056",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:31.935Z"
+  },
+  {
+    "id": "example-057",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:56:32.136Z"
+  },
+  {
+    "id": "example-057",
+    "phase": "program loading",
+    "at": "2026-11-23T15:56:32.389Z"
+  },
+  {
+    "id": "example-057",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:56:32.416Z"
+  },
+  {
+    "id": "example-057",
+    "phase": "query",
+    "at": "2026-11-23T15:56:32.426Z"
+  },
+  {
+    "id": "example-057",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:32.477Z"
+  },
+  {
+    "id": "example-058",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:56:33.624Z"
+  },
+  {
+    "id": "example-058",
+    "phase": "program loading",
+    "at": "2026-11-23T15:56:33.861Z"
+  },
+  {
+    "id": "example-058",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:56:33.880Z"
+  },
+  {
+    "id": "example-058",
+    "phase": "query",
+    "at": "2026-11-23T15:56:33.885Z"
+  },
+  {
+    "id": "example-058",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:33.895Z"
+  },
+  {
+    "id": "example-059",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:56:37.068Z"
+  },
+  {
+    "id": "example-059",
+    "phase": "query",
+    "at": "2026-11-23T15:56:37.397Z"
+  },
+  {
+    "id": "example-059",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:37.405Z"
+  },
+  {
+    "id": "example-059",
+    "phase": "query",
+    "at": "2026-11-23T15:56:37.414Z"
+  },
+  {
+    "id": "example-059",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:37.432Z"
+  },
+  {
+    "id": "example-060",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:56:37.680Z"
+  },
+  {
+    "id": "example-060",
+    "phase": "query",
+    "at": "2026-11-23T15:56:37.948Z"
+  },
+  {
+    "id": "example-060",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:37.962Z"
+  },
+  {
+    "id": "example-060",
+    "phase": "query",
+    "at": "2026-11-23T15:56:37.972Z"
+  },
+  {
+    "id": "example-060",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:37.990Z"
+  },
+  {
+    "id": "example-061",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:56:38.202Z"
+  },
+  {
+    "id": "example-061",
+    "phase": "query",
+    "at": "2026-11-23T15:56:38.445Z"
+  },
+  {
+    "id": "example-061",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:38.456Z"
+  },
+  {
+    "id": "example-061",
+    "phase": "query",
+    "at": "2026-11-23T15:56:38.463Z"
+  },
+  {
+    "id": "example-061",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:38.484Z"
+  },
+  {
+    "id": "example-062",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:56:38.728Z"
+  },
+  {
+    "id": "example-062",
+    "phase": "query",
+    "at": "2026-11-23T15:56:39.170Z"
+  },
+  {
+    "id": "example-062",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:39.176Z"
+  },
+  {
+    "id": "example-062",
+    "phase": "query",
+    "at": "2026-11-23T15:56:39.186Z"
+  },
+  {
+    "id": "example-062",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:39.199Z"
+  },
+  {
+    "id": "example-063",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T15:56:39.418Z"
+  },
+  {
+    "id": "example-063",
+    "phase": "query",
+    "at": "2026-11-23T15:56:39.655Z"
+  },
+  {
+    "id": "example-063",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:39.660Z"
+  },
+  {
+    "id": "example-063",
+    "phase": "query",
+    "at": "2026-11-23T15:56:39.669Z"
+  },
+  {
+    "id": "example-063",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:39.683Z"
+  },
+  {
+    "id": "example-064",
+    "phase": "engine startup",
+    "frames": 5,
+    "at": "2026-11-23T15:56:39.881Z"
+  },
+  {
+    "id": "example-064",
+    "phase": "query",
+    "at": "2026-11-23T15:56:40.158Z"
+  },
+  {
+    "id": "example-064",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:40.166Z"
+  },
+  {
+    "id": "example-064",
+    "phase": "query",
+    "at": "2026-11-23T15:56:40.176Z"
+  },
+  {
+    "id": "example-064",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:40.190Z"
+  },
+  {
+    "id": "example-065",
+    "phase": "engine startup",
+    "frames": 6,
+    "at": "2026-11-23T15:56:40.393Z"
+  },
+  {
+    "id": "example-065",
+    "phase": "query",
+    "at": "2026-11-23T15:56:40.641Z"
+  },
+  {
+    "id": "example-065",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:40.646Z"
+  },
+  {
+    "id": "example-065",
+    "phase": "query",
+    "at": "2026-11-23T15:56:40.655Z"
+  },
+  {
+    "id": "example-065",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:40.666Z"
+  },
+  {
+    "id": "example-066",
+    "phase": "engine startup",
+    "frames": 7,
+    "at": "2026-11-23T15:56:40.866Z"
+  },
+  {
+    "id": "example-066",
+    "phase": "query",
+    "at": "2026-11-23T15:56:41.177Z"
+  },
+  {
+    "id": "example-066",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:41.182Z"
+  },
+  {
+    "id": "example-066",
+    "phase": "query",
+    "at": "2026-11-23T15:56:41.190Z"
+  },
+  {
+    "id": "example-066",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:41.202Z"
+  },
+  {
+    "id": "example-067",
+    "phase": "engine startup",
+    "frames": 8,
+    "at": "2026-11-23T15:56:41.402Z"
+  },
+  {
+    "id": "example-067",
+    "phase": "query",
+    "at": "2026-11-23T15:56:41.650Z"
+  },
+  {
+    "id": "example-067",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:41.658Z"
+  },
+  {
+    "id": "example-067",
+    "phase": "query",
+    "at": "2026-11-23T15:56:41.666Z"
+  },
+  {
+    "id": "example-067",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:41.682Z"
+  },
+  {
+    "id": "example-068",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:56:42.308Z"
+  },
+  {
+    "id": "example-068",
+    "phase": "query",
+    "at": "2026-11-23T15:56:42.540Z"
+  },
+  {
+    "id": "example-068",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:42.546Z"
+  },
+  {
+    "id": "example-068",
+    "phase": "query",
+    "at": "2026-11-23T15:56:42.548Z"
+  },
+  {
+    "id": "example-068",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:42.549Z"
+  },
+  {
+    "id": "example-069",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:56:42.723Z"
+  },
+  {
+    "id": "example-069",
+    "phase": "query",
+    "at": "2026-11-23T15:56:42.956Z"
+  },
+  {
+    "id": "example-069",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:42.961Z"
+  },
+  {
+    "id": "example-069",
+    "phase": "query",
+    "at": "2026-11-23T15:56:42.963Z"
+  },
+  {
+    "id": "example-069",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:42.964Z"
+  },
+  {
+    "id": "example-070",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:56:43.135Z"
+  },
+  {
+    "id": "example-070",
+    "phase": "program loading",
+    "at": "2026-11-23T15:56:43.362Z"
+  },
+  {
+    "id": "example-070",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:56:43.377Z"
+  },
+  {
+    "id": "example-070",
+    "phase": "query",
+    "at": "2026-11-23T15:56:43.380Z"
+  },
+  {
+    "id": "example-070",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:43.388Z"
+  },
+  {
+    "id": "example-071",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:56:56.014Z"
+  },
+  {
+    "id": "example-071",
+    "phase": "query",
+    "at": "2026-11-23T15:56:56.488Z"
+  },
+  {
+    "id": "example-071",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:56.495Z"
+  },
+  {
+    "id": "example-071",
+    "phase": "query",
+    "at": "2026-11-23T15:56:56.517Z"
+  },
+  {
+    "id": "example-071",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:56.542Z"
+  },
+  {
+    "id": "example-072",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:56:57.002Z"
+  },
+  {
+    "id": "example-072",
+    "phase": "query",
+    "at": "2026-11-23T15:56:57.282Z"
+  },
+  {
+    "id": "example-072",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:57.291Z"
+  },
+  {
+    "id": "example-072",
+    "phase": "query",
+    "at": "2026-11-23T15:56:57.314Z"
+  },
+  {
+    "id": "example-072",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:57.340Z"
+  },
+  {
+    "id": "example-073",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:56:57.599Z"
+  },
+  {
+    "id": "example-073",
+    "phase": "query",
+    "at": "2026-11-23T15:56:57.916Z"
+  },
+  {
+    "id": "example-073",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:57.927Z"
+  },
+  {
+    "id": "example-073",
+    "phase": "query",
+    "at": "2026-11-23T15:56:57.951Z"
+  },
+  {
+    "id": "example-073",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:57.987Z"
+  },
+  {
+    "id": "example-074",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:56:58.273Z"
+  },
+  {
+    "id": "example-074",
+    "phase": "query",
+    "at": "2026-11-23T15:56:58.536Z"
+  },
+  {
+    "id": "example-074",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:58.539Z"
+  },
+  {
+    "id": "example-074",
+    "phase": "query",
+    "at": "2026-11-23T15:56:58.561Z"
+  },
+  {
+    "id": "example-074",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:58.561Z"
+  },
+  {
+    "id": "example-075",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T15:56:58.815Z"
+  },
+  {
+    "id": "example-075",
+    "phase": "program loading",
+    "at": "2026-11-23T15:56:59.119Z"
+  },
+  {
+    "id": "example-075",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:56:59.135Z"
+  },
+  {
+    "id": "example-075",
+    "phase": "query",
+    "at": "2026-11-23T15:56:59.156Z"
+  },
+  {
+    "id": "example-075",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:59.192Z"
+  },
+  {
+    "id": "example-076",
+    "phase": "engine startup",
+    "frames": 5,
+    "at": "2026-11-23T15:56:59.448Z"
+  },
+  {
+    "id": "example-076",
+    "phase": "program loading",
+    "at": "2026-11-23T15:56:59.728Z"
+  },
+  {
+    "id": "example-076",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:56:59.776Z"
+  },
+  {
+    "id": "example-076",
+    "phase": "query",
+    "at": "2026-11-23T15:56:59.798Z"
+  },
+  {
+    "id": "example-076",
+    "phase": "query completed",
+    "at": "2026-11-23T15:56:59.854Z"
+  },
+  {
+    "id": "example-077",
+    "phase": "engine startup",
+    "frames": 6,
+    "at": "2026-11-23T15:57:00.102Z"
+  },
+  {
+    "id": "example-077",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:00.369Z"
+  },
+  {
+    "id": "example-077",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:00.393Z"
+  },
+  {
+    "id": "example-077",
+    "phase": "query",
+    "at": "2026-11-23T15:57:00.416Z"
+  },
+  {
+    "id": "example-077",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:00.446Z"
+  },
+  {
+    "id": "example-078",
+    "phase": "engine startup",
+    "frames": 7,
+    "at": "2026-11-23T15:57:00.703Z"
+  },
+  {
+    "id": "example-078",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:00.978Z"
+  },
+  {
+    "id": "example-078",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:01.103Z"
+  },
+  {
+    "id": "example-078",
+    "phase": "query",
+    "at": "2026-11-23T15:57:01.122Z"
+  },
+  {
+    "id": "example-078",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:01.202Z"
+  },
+  {
+    "id": "example-079",
+    "phase": "engine startup",
+    "frames": 8,
+    "at": "2026-11-23T15:57:01.450Z"
+  },
+  {
+    "id": "example-079",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:01.715Z"
+  },
+  {
+    "id": "example-079",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:01.940Z"
+  },
+  {
+    "id": "example-079",
+    "phase": "query",
+    "at": "2026-11-23T15:57:01.958Z"
+  },
+  {
+    "id": "example-079",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:02.001Z"
+  },
+  {
+    "id": "example-080",
+    "phase": "engine startup",
+    "frames": 9,
+    "at": "2026-11-23T15:57:02.247Z"
+  },
+  {
+    "id": "example-080",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:02.510Z"
+  },
+  {
+    "id": "example-080",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:02.557Z"
+  },
+  {
+    "id": "example-080",
+    "phase": "query",
+    "at": "2026-11-23T15:57:02.578Z"
+  },
+  {
+    "id": "example-080",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:02.647Z"
+  },
+  {
+    "id": "example-081",
+    "phase": "engine startup",
+    "frames": 10,
+    "at": "2026-11-23T15:57:02.902Z"
+  },
+  {
+    "id": "example-081",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:03.189Z"
+  },
+  {
+    "id": "example-081",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:03.321Z"
+  },
+  {
+    "id": "example-081",
+    "phase": "query",
+    "at": "2026-11-23T15:57:03.345Z"
+  },
+  {
+    "id": "example-081",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:03.407Z"
+  },
+  {
+    "id": "example-082",
+    "phase": "engine startup",
+    "frames": 11,
+    "at": "2026-11-23T15:57:03.659Z"
+  },
+  {
+    "id": "example-082",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:03.951Z"
+  },
+  {
+    "id": "example-082",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:04.163Z"
+  },
+  {
+    "id": "example-082",
+    "phase": "query",
+    "at": "2026-11-23T15:57:04.183Z"
+  },
+  {
+    "id": "example-083",
+    "phase": "engine startup",
+    "frames": 12,
+    "at": "2026-11-23T15:57:04.472Z"
+  },
+  {
+    "id": "example-083",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:04.751Z"
+  },
+  {
+    "id": "example-083",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:04.952Z"
+  },
+  {
+    "id": "example-083",
+    "phase": "query",
+    "at": "2026-11-23T15:57:04.973Z"
+  },
+  {
+    "id": "example-083",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:05.040Z"
+  },
+  {
+    "id": "example-084",
+    "phase": "engine startup",
+    "frames": 13,
+    "at": "2026-11-23T15:57:05.287Z"
+  },
+  {
+    "id": "example-084",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:05.604Z"
+  },
+  {
+    "id": "example-084",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:05.856Z"
+  },
+  {
+    "id": "example-084",
+    "phase": "query",
+    "at": "2026-11-23T15:57:05.875Z"
+  },
+  {
+    "id": "example-084",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:05.937Z"
+  },
+  {
+    "id": "example-085",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:57:07.330Z"
+  },
+  {
+    "id": "example-085",
+    "phase": "query",
+    "at": "2026-11-23T15:57:07.577Z"
+  },
+  {
+    "id": "example-085",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:07.584Z"
+  },
+  {
+    "id": "example-085",
+    "phase": "query",
+    "at": "2026-11-23T15:57:07.593Z"
+  },
+  {
+    "id": "example-085",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:07.605Z"
+  },
+  {
+    "id": "example-086",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:57:17.694Z"
+  },
+  {
+    "id": "example-086",
+    "phase": "query",
+    "at": "2026-11-23T15:57:17.990Z"
+  },
+  {
+    "id": "example-086",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:18.022Z"
+  },
+  {
+    "id": "example-086",
+    "phase": "query",
+    "at": "2026-11-23T15:57:18.046Z"
+  },
+  {
+    "id": "example-086",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:20.257Z"
+  },
+  {
+    "id": "example-087",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:57:20.741Z"
+  },
+  {
+    "id": "example-087",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:21.060Z"
+  },
+  {
+    "id": "example-087",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:21.114Z"
+  },
+  {
+    "id": "example-087",
+    "phase": "query",
+    "at": "2026-11-23T15:57:21.136Z"
+  },
+  {
+    "id": "example-087",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:38.905Z"
+  },
+  {
+    "id": "example-088",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:57:39.390Z"
+  },
+  {
+    "id": "example-088",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:39.676Z"
+  },
+  {
+    "id": "example-088",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:39.710Z"
+  },
+  {
+    "id": "example-088",
+    "phase": "query",
+    "at": "2026-11-23T15:57:39.734Z"
+  },
+  {
+    "id": "example-088",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:39.827Z"
+  },
+  {
+    "id": "example-089",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:57:40.211Z"
+  },
+  {
+    "id": "example-089",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:40.644Z"
+  },
+  {
+    "id": "example-089",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:40.756Z"
+  },
+  {
+    "id": "example-089",
+    "phase": "query",
+    "at": "2026-11-23T15:57:40.778Z"
+  },
+  {
+    "id": "example-089",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:41.328Z"
+  },
+  {
+    "id": "example-090",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T15:57:41.686Z"
+  },
+  {
+    "id": "example-090",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:41.990Z"
+  },
+  {
+    "id": "example-090",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:42.111Z"
+  },
+  {
+    "id": "example-090",
+    "phase": "query",
+    "at": "2026-11-23T15:57:42.135Z"
+  },
+  {
+    "id": "example-090",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:43.002Z"
+  },
+  {
+    "id": "example-091",
+    "phase": "engine startup",
+    "frames": 5,
+    "at": "2026-11-23T15:57:43.287Z"
+  },
+  {
+    "id": "example-091",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:43.934Z"
+  },
+  {
+    "id": "example-091",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:44.052Z"
+  },
+  {
+    "id": "example-091",
+    "phase": "query",
+    "at": "2026-11-23T15:57:44.078Z"
+  },
+  {
+    "id": "example-091",
+    "phase": "query completed",
+    "at": "2026-11-23T15:57:46.185Z"
+  },
+  {
+    "id": "example-092",
+    "phase": "engine startup",
+    "frames": 6,
+    "at": "2026-11-23T15:57:46.857Z"
+  },
+  {
+    "id": "example-092",
+    "phase": "program loading",
+    "at": "2026-11-23T15:57:47.151Z"
+  },
+  {
+    "id": "example-092",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:57:47.182Z"
+  },
+  {
+    "id": "example-092",
+    "phase": "query",
+    "at": "2026-11-23T15:57:47.209Z"
+  },
+  {
+    "id": "example-092",
+    "phase": "query completed",
+    "at": "2026-11-23T15:58:19.691Z"
+  },
+  {
+    "id": "example-093",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:58:24.330Z"
+  },
+  {
+    "id": "example-093",
+    "phase": "program loading",
+    "at": "2026-11-23T15:58:24.680Z"
+  },
+  {
+    "id": "example-093",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:58:24.879Z"
+  },
+  {
+    "id": "example-093",
+    "phase": "query",
+    "at": "2026-11-23T15:58:24.896Z"
+  },
+  {
+    "id": "example-093",
+    "phase": "query completed",
+    "at": "2026-11-23T15:58:24.953Z"
+  },
+  {
+    "id": "example-094",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:58:25.294Z"
+  },
+  {
+    "id": "example-094",
+    "phase": "program loading",
+    "at": "2026-11-23T15:58:25.551Z"
+  },
+  {
+    "id": "example-094",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:58:25.783Z"
+  },
+  {
+    "id": "example-094",
+    "phase": "query",
+    "at": "2026-11-23T15:58:25.801Z"
+  },
+  {
+    "id": "example-094",
+    "phase": "query completed",
+    "at": "2026-11-23T15:58:26.301Z"
+  },
+  {
+    "id": "example-095",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:58:27.868Z"
+  },
+  {
+    "id": "example-095",
+    "phase": "program loading",
+    "at": "2026-11-23T15:58:28.158Z"
+  },
+  {
+    "id": "example-095",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:58:28.426Z"
+  },
+  {
+    "id": "example-095",
+    "phase": "query",
+    "at": "2026-11-23T15:58:28.431Z"
+  },
+  {
+    "id": "example-095",
+    "phase": "query completed",
+    "at": "2026-11-23T15:58:28.477Z"
+  },
+  {
+    "id": "example-096",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:58:28.705Z"
+  },
+  {
+    "id": "example-096",
+    "phase": "program loading",
+    "at": "2026-11-23T15:58:28.945Z"
+  },
+  {
+    "id": "example-096",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:58:29.258Z"
+  },
+  {
+    "id": "example-096",
+    "phase": "query",
+    "at": "2026-11-23T15:58:29.264Z"
+  },
+  {
+    "id": "example-096",
+    "phase": "query completed",
+    "at": "2026-11-23T15:58:29.536Z"
+  },
+  {
+    "id": "example-097",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:58:29.886Z"
+  },
+  {
+    "id": "example-097",
+    "phase": "program loading",
+    "at": "2026-11-23T15:58:30.119Z"
+  },
+  {
+    "id": "example-097",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:58:30.368Z"
+  },
+  {
+    "id": "example-097",
+    "phase": "query",
+    "at": "2026-11-23T15:58:30.374Z"
+  },
+  {
+    "id": "example-097",
+    "phase": "query completed",
+    "at": "2026-11-23T15:58:31.539Z"
+  },
+  {
+    "id": "example-098",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:58:31.727Z"
+  },
+  {
+    "id": "example-098",
+    "phase": "program loading",
+    "at": "2026-11-23T15:58:31.972Z"
+  },
+  {
+    "id": "example-098",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:58:32.579Z"
+  },
+  {
+    "id": "example-098",
+    "phase": "query",
+    "at": "2026-11-23T15:58:32.585Z"
+  },
+  {
+    "id": "example-098",
+    "phase": "query completed",
+    "at": "2026-11-23T15:59:04.075Z"
+  },
+  {
+    "id": "example-099",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T15:59:04.291Z"
+  },
+  {
+    "id": "example-099",
+    "phase": "program loading",
+    "at": "2026-11-23T15:59:04.526Z"
+  },
+  {
+    "id": "example-099",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:59:04.550Z"
+  },
+  {
+    "id": "example-099",
+    "phase": "query",
+    "at": "2026-11-23T15:59:04.555Z"
+  },
+  {
+    "id": "example-099",
+    "phase": "query completed",
+    "at": "2026-11-23T15:59:36.013Z"
+  },
+  {
+    "id": "example-100",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T15:59:40.399Z"
+  },
+  {
+    "id": "example-100",
+    "phase": "program loading",
+    "at": "2026-11-23T15:59:40.742Z"
+  },
+  {
+    "id": "example-100",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:59:41.454Z"
+  },
+  {
+    "id": "example-100",
+    "phase": "query",
+    "at": "2026-11-23T15:59:41.465Z"
+  },
+  {
+    "id": "example-100",
+    "phase": "query completed",
+    "at": "2026-11-23T15:59:44.920Z"
+  },
+  {
+    "id": "example-101",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T15:59:45.142Z"
+  },
+  {
+    "id": "example-101",
+    "phase": "program loading",
+    "at": "2026-11-23T15:59:45.406Z"
+  },
+  {
+    "id": "example-101",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:59:46.134Z"
+  },
+  {
+    "id": "example-101",
+    "phase": "query",
+    "at": "2026-11-23T15:59:46.146Z"
+  },
+  {
+    "id": "example-101",
+    "phase": "query completed",
+    "at": "2026-11-23T15:59:49.672Z"
+  },
+  {
+    "id": "example-102",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T15:59:49.948Z"
+  },
+  {
+    "id": "example-102",
+    "phase": "program loading",
+    "at": "2026-11-23T15:59:50.251Z"
+  },
+  {
+    "id": "example-102",
+    "phase": "program loading completed",
+    "at": "2026-11-23T15:59:54.420Z"
+  },
+  {
+    "id": "example-102",
+    "phase": "query",
+    "at": "2026-11-23T15:59:54.431Z"
+  },
+  {
+    "id": "example-102",
+    "phase": "query completed",
+    "at": "2026-11-23T15:59:56.806Z"
+  },
+  {
+    "id": "example-103",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T15:59:57.019Z"
+  },
+  {
+    "id": "example-103",
+    "phase": "program loading",
+    "at": "2026-11-23T15:59:57.382Z"
+  },
+  {
+    "id": "example-103",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:00:03.878Z"
+  },
+  {
+    "id": "example-103",
+    "phase": "query",
+    "at": "2026-11-23T16:00:03.889Z"
+  },
+  {
+    "id": "example-103",
+    "phase": "query completed",
+    "at": "2026-11-23T16:00:09.747Z"
+  },
+  {
+    "id": "example-104",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T16:00:10.011Z"
+  },
+  {
+    "id": "example-104",
+    "phase": "program loading",
+    "at": "2026-11-23T16:00:10.264Z"
+  },
+  {
+    "id": "example-104",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:00:10.994Z"
+  },
+  {
+    "id": "example-104",
+    "phase": "query",
+    "at": "2026-11-23T16:00:11.005Z"
+  },
+  {
+    "id": "example-104",
+    "phase": "query completed",
+    "at": "2026-11-23T16:00:18.223Z"
+  },
+  {
+    "id": "example-105",
+    "phase": "engine startup",
+    "frames": 5,
+    "at": "2026-11-23T16:00:18.432Z"
+  },
+  {
+    "id": "example-105",
+    "phase": "program loading",
+    "at": "2026-11-23T16:00:18.683Z"
+  },
+  {
+    "id": "example-105",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:00:20.150Z"
+  },
+  {
+    "id": "example-105",
+    "phase": "query",
+    "at": "2026-11-23T16:00:20.161Z"
+  },
+  {
+    "id": "example-105",
+    "phase": "query completed",
+    "at": "2026-11-23T16:00:22.076Z"
+  },
+  {
+    "id": "example-106",
+    "phase": "engine startup",
+    "frames": 6,
+    "at": "2026-11-23T16:00:22.347Z"
+  },
+  {
+    "id": "example-106",
+    "phase": "program loading",
+    "at": "2026-11-23T16:00:22.599Z"
+  },
+  {
+    "id": "example-106",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:00:23.404Z"
+  },
+  {
+    "id": "example-106",
+    "phase": "query",
+    "at": "2026-11-23T16:00:23.416Z"
+  },
+  {
+    "id": "example-106",
+    "phase": "query completed",
+    "at": "2026-11-23T16:00:25.002Z"
+  },
+  {
+    "id": "example-107",
+    "phase": "engine startup",
+    "frames": 7,
+    "at": "2026-11-23T16:00:25.222Z"
+  },
+  {
+    "id": "example-107",
+    "phase": "program loading",
+    "at": "2026-11-23T16:00:25.482Z"
+  },
+  {
+    "id": "example-107",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:00:26.275Z"
+  },
+  {
+    "id": "example-107",
+    "phase": "query",
+    "at": "2026-11-23T16:00:26.288Z"
+  },
+  {
+    "id": "example-107",
+    "phase": "query completed",
+    "at": "2026-11-23T16:00:29.170Z"
+  },
+  {
+    "id": "example-108",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T16:00:40.215Z"
+  },
+  {
+    "id": "example-108",
+    "phase": "program loading",
+    "at": "2026-11-23T16:00:40.740Z"
+  },
+  {
+    "id": "example-108",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:00:41.038Z"
+  },
+  {
+    "id": "example-108",
+    "phase": "query",
+    "at": "2026-11-23T16:00:41.063Z"
+  },
+  {
+    "id": "example-108",
+    "phase": "query completed",
+    "at": "2026-11-23T16:00:45.894Z"
+  },
+  {
+    "id": "example-109",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T16:00:46.212Z"
+  },
+  {
+    "id": "example-109",
+    "phase": "program loading",
+    "at": "2026-11-23T16:00:46.594Z"
+  },
+  {
+    "id": "example-109",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:00:46.866Z"
+  },
+  {
+    "id": "example-109",
+    "phase": "query",
+    "at": "2026-11-23T16:00:46.890Z"
+  },
+  {
+    "id": "example-109",
+    "phase": "query completed",
+    "at": "2026-11-23T16:00:51.009Z"
+  },
+  {
+    "id": "example-110",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T16:00:51.294Z"
+  },
+  {
+    "id": "example-110",
+    "phase": "program loading",
+    "at": "2026-11-23T16:00:51.586Z"
+  },
+  {
+    "id": "example-110",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:00:51.859Z"
+  },
+  {
+    "id": "example-110",
+    "phase": "query",
+    "at": "2026-11-23T16:00:51.882Z"
+  },
+  {
+    "id": "example-110",
+    "phase": "query completed",
+    "at": "2026-11-23T16:01:17.992Z"
+  },
+  {
+    "id": "example-111",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T16:01:18.841Z"
+  },
+  {
+    "id": "example-111",
+    "phase": "program loading",
+    "at": "2026-11-23T16:01:19.188Z"
+  },
+  {
+    "id": "example-111",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:01:19.483Z"
+  },
+  {
+    "id": "example-111",
+    "phase": "query",
+    "at": "2026-11-23T16:01:19.485Z"
+  },
+  {
+    "id": "example-111",
+    "phase": "query completed",
+    "at": "2026-11-23T16:01:19.596Z"
+  },
+  {
+    "id": "example-112",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T16:01:20.763Z"
+  },
+  {
+    "id": "example-112",
+    "phase": "program loading",
+    "at": "2026-11-23T16:01:21.099Z"
+  },
+  {
+    "id": "example-112",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:01:27.124Z"
+  },
+  {
+    "id": "example-112",
+    "phase": "query",
+    "at": "2026-11-23T16:01:27.131Z"
+  },
+  {
+    "id": "example-112",
+    "phase": "query completed",
+    "at": "2026-11-23T16:01:30.870Z"
+  },
+  {
+    "id": "example-113",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T16:01:43.808Z"
+  },
+  {
+    "id": "example-113",
+    "phase": "program loading",
+    "at": "2026-11-23T16:01:44.177Z"
+  },
+  {
+    "id": "example-113",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:01:44.201Z"
+  },
+  {
+    "id": "example-113",
+    "phase": "query",
+    "at": "2026-11-23T16:01:44.230Z"
+  },
+  {
+    "id": "example-113",
+    "phase": "query completed",
+    "at": "2026-11-23T16:01:44.284Z"
+  },
+  {
+    "id": "example-114",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T16:01:44.668Z"
+  },
+  {
+    "id": "example-114",
+    "phase": "program loading",
+    "at": "2026-11-23T16:01:44.987Z"
+  },
+  {
+    "id": "example-114",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:01:52.104Z"
+  },
+  {
+    "id": "example-114",
+    "phase": "query",
+    "at": "2026-11-23T16:01:52.155Z"
+  },
+  {
+    "id": "example-114",
+    "phase": "query completed",
+    "at": "2026-11-23T16:01:55.102Z"
+  },
+  {
+    "id": "example-115",
+    "phase": "engine startup",
+    "frames": 2,
+    "at": "2026-11-23T16:01:55.575Z"
+  },
+  {
+    "id": "example-115",
+    "phase": "program loading",
+    "at": "2026-11-23T16:01:55.934Z"
+  },
+  {
+    "id": "example-115",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:02:06.338Z"
+  },
+  {
+    "id": "example-115",
+    "phase": "query",
+    "at": "2026-11-23T16:02:06.392Z"
+  },
+  {
+    "id": "example-115",
+    "phase": "query completed",
+    "at": "2026-11-23T16:02:07.683Z"
+  },
+  {
+    "id": "example-116",
+    "phase": "engine startup",
+    "frames": 3,
+    "at": "2026-11-23T16:02:08.082Z"
+  },
+  {
+    "id": "example-116",
+    "phase": "program loading",
+    "at": "2026-11-23T16:02:08.684Z"
+  },
+  {
+    "id": "example-116",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:02:16.980Z"
+  },
+  {
+    "id": "example-116",
+    "phase": "query",
+    "at": "2026-11-23T16:02:17.029Z"
+  },
+  {
+    "id": "example-116",
+    "phase": "query completed",
+    "at": "2026-11-23T16:02:20.672Z"
+  },
+  {
+    "id": "example-117",
+    "phase": "engine startup",
+    "frames": 4,
+    "at": "2026-11-23T16:02:21.028Z"
+  },
+  {
+    "id": "example-117",
+    "phase": "program loading",
+    "at": "2026-11-23T16:02:21.471Z"
+  },
+  {
+    "id": "example-117",
+    "phase": "program loading completed",
+    "at": "2026-11-23T16:05:17.654Z"
+  },
+  {
+    "id": "example-117",
+    "phase": "query",
+    "at": "2026-11-23T16:05:17.696Z"
+  },
+  {
+    "id": "example-118",
+    "phase": "engine startup",
+    "frames": 0,
+    "at": "2026-11-23T16:05:30.314Z"
+  },
+  {
+    "id": "example-118",
+    "phase": "query",
+    "at": "2026-11-23T16:05:36.769Z"
+  },
+  {
+    "id": "example-118",
+    "phase": "query completed",
+    "at": "2026-11-23T16:05:39.162Z"
+  },
+  {
+    "id": "example-119",
+    "phase": "engine startup",
+    "frames": 1,
+    "at": "2026-11-23T16:05:39.521Z"
+  },
+  {
+    "id": "example-119",
+    "phase": "query",
+    "at": "2026-11-23T16:05:48.223Z"
+  },
+  {
+    "id": "example-119",
+    "phase": "query completed",
+    "at": "2026-11-23T16:05:49.281Z"
+  }
+]

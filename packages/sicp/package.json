@@ -11,11 +11,19 @@
     "adapt": "node scripts/canonical.mjs && node scripts/adapt.mjs && node scripts/audit.mjs",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test scripts/*.test.mjs",
-    "verify": "node scripts/verify.mjs"
+    "test": "node --test --test-concurrency=2 scripts/*.test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "verify:solutions": "node scripts/exercises/solutions/verify.mjs",
+    "verify:solutions:browser": "node scripts/verify-solutions-browser.mjs",
+    "verify:solutions:c": "node scripts/verify-c-solution.mjs",
+    "predev": "pnpm --filter @tp/book-home build",
+    "tests:sync": "node scripts/exercise-tests/generate.mjs",
+    "verify:tests": "node scripts/verify-exercise-tests.mjs",
+    "verify:tests:safari": "node scripts/verify-exercise-tests-safari.mjs"
   },
   "dependencies": {
-    "@tp/tp-components": "link:../../../tp-components"
+    "@tp/tp-components": "link:../../../tp-components",
+    "highlight.js": "11.11.1"
   },
   "devDependencies": {
     "@playwright/test": "1.62.0",

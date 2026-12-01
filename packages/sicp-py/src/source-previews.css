@@ -1,0 +1,17 @@
+tp-tooltip.sicp-source-preview {
+ border: 1px solid var(--tp-brand-stroke-soft);
+ background: var(--tp-background-color);
+ color: var(--tp-text-body);
+ padding: 0;
+ max-inline-size: min(60rem, calc(100vw - 2rem));
+ max-block-size: min(34rem, 65vh);
+ overflow: hidden;
+}
+tp-tooltip.sicp-source-preview pre {
+ margin: 0;
+ max-block-size: min(32rem, 60vh);
+ overflow: auto;
+ overscroll-behavior: contain;
+ white-space: pre-wrap;
+ overflow-wrap: anywhere;
+}

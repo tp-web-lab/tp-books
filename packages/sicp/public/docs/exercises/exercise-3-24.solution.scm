@@ -1,0 +1,11 @@
+(define (make-table same-key?)
+ (let ((records '()))
+  (define (find key) (let loop ((xs records)) (cond ((null? xs) #f) ((same-key? key (caar xs)) (car xs)) (else (loop (cdr xs))))))
+  (lambda(message key . values)
+   (let ((record (find key)))
+    (case message ((lookup) (if record (cdr record) #f))
+     ((insert!) (if record (set-cdr! record (car values)) (set! records (cons (cons key (car values)) records))))
+     (else (error "Unknown table message" message)))))))
+
+(define (run-exercise)
+  (let ((t (make-table (lambda(a b)(< (abs (- a b)) 0.1))))) (t 'insert! 1.0 'near) (t 'lookup 1.05)))

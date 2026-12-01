@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-11-25T18:32:29.993Z",
+  "browser": "Chromium",
+  "results": [
+    {
+      "number": "1.3",
+      "component": "tp-scheme-interpreter-question",
+      "test": "exercises/exercise-1-3.test.scm",
+      "solutionSignature": "e5262867ba6fdd6847d1b1002a2ade3d4137274c00a809c5ecce9089df62fd0e",
+      "testSignature": "bfbd006cd7eaad9702ea363fc9d8c8d777dd1fb0f83375b53203a695a76f00ac",
+      "checkedAt": "2026-11-25T18:32:26.275Z",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "(SICP Exercise 1.3)Demonstration resultfailed((result-kind . fail) (actual-value . tp-deliberately-wrong-result) (expected-value 13 5 8) (test-name . \"Demonstration result\"))",
+          "(SICP Exercise 1.3)Tied maximafailed((result-kind . fail) (actual-value . #f) (expected-value . 32) (test-name . \"Tied maxima\"))",
+          "(SICP Exercise 1.3)All equalfailed((result-kind . fail) (actual-value . #f) (expected-value . 8) (test-name . \"All equal\"))",
+          "(SICP Exercise 1.3)Negative orderfailed((result-kind . fail) (actual-value . #f) (expected-value . 13) (test-name . \"Negative order\"))",
+          "(SICP Exercise 1.3)Argument permutationfailed((result-kind . fail) (actual-value . #f) (expected-value . 13) (test-name . \"Argument permutation\"))"
+        ],
+        "milliseconds": 670
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "(SICP Exercise 1.3)Demonstration resultpassed",
+          "(SICP Exercise 1.3)Tied maximapassed",
+          "(SICP Exercise 1.3)All equalpassed",
+          "(SICP Exercise 1.3)Negative orderpassed",
+          "(SICP Exercise 1.3)Argument permutationpassed"
+        ],
+        "milliseconds": 629
+      },
+      "passed": true,
+      "milliseconds": 1646
+    },
+    {
+      "number": "4.1",
+      "component": "tp-scheme-playground-question",
+      "test": "exercises/exercise-4-1.test.scm",
+      "solutionSignature": "1be50e96cfecdbcdbf1748c6815ac0a7c0f339e4099f4b687d737ca6690193fd",
+      "testSignature": "81e8d6e35486d4b1cef8fdfc7447a675efe22eb82d8cba80fb02f4efb334b5ca",
+      "checkedAt": "2026-11-25T18:32:27.965Z",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "(SICP Exercise 4.1)Program scenariofailed((result-kind . fail) (actual-value . \"tp-deliberately-wrong-result\") (expected-value . \"((1 2) (2 1))\") (test-name . \"Program scenario\"))"
+        ],
+        "milliseconds": 848
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "(SICP Exercise 4.1)Program scenariopassed"
+        ],
+        "milliseconds": 815
+      },
+      "passed": true,
+      "milliseconds": 2028
+    }
+  ]
+}

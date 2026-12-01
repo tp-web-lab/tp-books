@@ -1,0 +1,303 @@
+{
+  "run": {
+    "startedAt": "2026-11-23T15:32:07.247Z",
+    "finishedAt": "2026-11-23T15:45:11.889Z",
+    "milliseconds": 784640,
+    "base": "http://127.0.0.1:4346/",
+    "browser": "firefox",
+    "version": "153.0",
+    "environment": {
+      "wakeLock": {
+        "method": "caffeinate -i",
+        "active": true
+      },
+      "timingReliable": true,
+      "interruptions": []
+    },
+    "requested": 119,
+    "completed": 119,
+    "statuses": {
+      "passed": 107,
+      "equivalent": 7,
+      "exercise-result": 3,
+      "expected-error": 1,
+      "error": 1
+    }
+  },
+  "results": [
+    {
+      "id": "example-113",
+      "checkedAt": "2026-11-23T15:39:20.446Z",
+      "runId": "2026-11-23T15:32:07.247Z",
+      "expected": "(1 2)\n(2 0)\nnot-found",
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "status": "passed",
+      "executionMilliseconds": 472,
+      "actual": "(1 2)\n(2 0)\nnot-found",
+      "transcript": "> (run-example)\n(1 2)\n(2 0)\nnot-found\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 2385
+    },
+    {
+      "id": "example-114",
+      "checkedAt": "2026-11-23T15:39:29.682Z",
+      "runId": "2026-11-23T15:32:07.247Z",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "status": "passed",
+      "executionMilliseconds": 9019,
+      "actual": ";;; EC-Eval value:\nok",
+      "transcript": "> (machine-value '(define (factorial n) (if (= n 1) 1 (* (factorial (- n 1)) n))) #t #f #t)\n;;; EC-Eval value:\nok\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 9216
+    },
+    {
+      "id": "example-115",
+      "checkedAt": "2026-11-23T15:39:40.081Z",
+      "runId": "2026-11-23T15:32:07.247Z",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "status": "passed",
+      "executionMilliseconds": 10100,
+      "actual": ";;; EC-Eval value:\n120",
+      "transcript": "> (machine-value '(factorial 5) #f #f #t)\n;;; EC-Eval value:\n120\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 10378
+    },
+    {
+      "id": "example-116",
+      "checkedAt": "2026-11-23T15:39:49.879Z",
+      "runId": "2026-11-23T15:32:07.247Z",
+      "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "signature": "85ba7903dc328ed2156fe5b1651f30b75fa4f406a3c19b23979582aed1c130f5",
+      "status": "passed",
+      "executionMilliseconds": 9576,
+      "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "transcript": "> (machine-value '(define (factorial n) (if (= n 1) 1 (* (factorial (- n 1)) n))) #t #t #t)\n\n(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 9779
+    },
+    {
+      "id": "example-117",
+      "checkedAt": "2026-11-23T15:40:01.728Z",
+      "runId": "2026-11-23T15:32:07.247Z",
+      "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "signature": "d46a3d2dc2b2b26faa4ce6f7f26c1a31a736601aba5322e4cb68c4e37d839125",
+      "status": "passed",
+      "executionMilliseconds": 11623,
+      "actual": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "transcript": "> (machine-value '(factorial 5) #f #t #t)\n\n(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 11809
+    },
+    {
+      "id": "example-118",
+      "checkedAt": "2026-11-23T15:42:11.620Z",
+      "runId": "2026-11-23T15:32:07.247Z",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "status": "passed",
+      "executionMilliseconds": 129493,
+      "actual": ";;; EC-Eval value:\nok",
+      "transcript": "> (machine-value '(define (factorial n) (if (= n 1) 1 (* (factorial (- n 1)) n))) #t #f #t)\n;;; EC-Eval value:\nok\n\n",
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "milliseconds": 129787
+    },
+    {
+      "id": "example-119",
+      "checkedAt": "2026-11-23T15:45:11.887Z",
+      "runId": "2026-11-23T15:32:07.247Z",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "status": "error",
+      "reason": "Browser execution exceeded 180000 ms",
+      "actual": "",
+      "error": "Browser execution exceeded 180000 ms",
+      "sourceMatches": false,
+      "queryMatches": false,
+      "shadow": false,
+      "milliseconds": 180206
+    }
+  ],
+  "phases": [
+    {
+      "id": "example-113",
+      "phase": "engine startup",
+      "frames": 0,
+      "at": "2026-11-23T15:39:19.974Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "program loading",
+      "at": "2026-11-23T15:39:20.281Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:39:20.325Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query",
+      "at": "2026-11-23T15:39:20.346Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query completed",
+      "at": "2026-11-23T15:39:20.393Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "engine startup",
+      "frames": 1,
+      "at": "2026-11-23T15:39:20.663Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "program loading",
+      "at": "2026-11-23T15:39:20.977Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:39:27.243Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query",
+      "at": "2026-11-23T15:39:27.263Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query completed",
+      "at": "2026-11-23T15:39:29.627Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "engine startup",
+      "frames": 2,
+      "at": "2026-11-23T15:39:29.982Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "program loading",
+      "at": "2026-11-23T15:39:30.248Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:39:38.890Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query",
+      "at": "2026-11-23T15:39:38.912Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query completed",
+      "at": "2026-11-23T15:39:40.020Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "engine startup",
+      "frames": 3,
+      "at": "2026-11-23T15:39:40.305Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "program loading",
+      "at": "2026-11-23T15:39:40.597Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:39:47.292Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query",
+      "at": "2026-11-23T15:39:47.317Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query completed",
+      "at": "2026-11-23T15:39:49.819Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "engine startup",
+      "frames": 4,
+      "at": "2026-11-23T15:39:50.106Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "program loading",
+      "at": "2026-11-23T15:39:50.453Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:40:00.282Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query",
+      "at": "2026-11-23T15:40:00.303Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query completed",
+      "at": "2026-11-23T15:40:01.666Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "engine startup",
+      "frames": 5,
+      "at": "2026-11-23T15:40:02.128Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "program loading",
+      "at": "2026-11-23T15:40:02.420Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:41:06.477Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query",
+      "at": "2026-11-23T15:41:06.514Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query completed",
+      "at": "2026-11-23T15:42:11.513Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "engine startup",
+      "frames": 6,
+      "at": "2026-11-23T15:42:11.887Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "program loading",
+      "at": "2026-11-23T15:42:16.998Z"
+    }
+  ]
+}

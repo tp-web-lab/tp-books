@@ -1,0 +1,22 @@
+{
+  "startedAt": "2026-11-23T16:19:41.012Z",
+  "finishedAt": "2026-11-23T16:20:17.593Z",
+  "milliseconds": 36581,
+  "base": "http://127.0.0.1:4346/",
+  "browser": "chromium",
+  "version": "151.0.7922.34",
+  "input": "Run (scheduled click)",
+  "environment": {
+    "wakeLock": {
+      "method": "caffeinate -i",
+      "active": true
+    },
+    "timingReliable": true,
+    "interruptions": []
+  },
+  "requested": 6,
+  "completed": 6,
+  "statuses": {
+    "passed": 6
+  }
+}

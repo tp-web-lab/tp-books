@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SICP JavaScript - TP Books</title>
+  <script vite-ignore type="module" src="./@tp/tp-components/tp-loader.js"></script>
+  <script type="module" src="./src/book-navigation.js"></script>
+  <script type="module" src="./src/source-previews.js"></script>
+</head>
+<body>
+  <tp-markdown-multi-pages menu repository="./docs" label="SICP JavaScript" lang="en" langs="en"></tp-markdown-multi-pages>
+  <script>
+    // Resolve against the site directory, including when a book is hosted below home.
+    document.querySelector('tp-markdown-multi-pages').setAttribute(
+      'repository', new URL('./docs', document.baseURI).pathname
+    );
+  </script>
+</body>
+</html>

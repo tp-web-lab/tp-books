@@ -1,0 +1,651 @@
+{
+  "tolerance": 1e-12,
+  "method": "Expected literals, Source list notation and output sequences from preserved JSON; no execution of expected source strings",
+  "results": [
+    {
+      "id": "1.1.1-2",
+      "expected": "486",
+      "passed": true
+    },
+    {
+      "id": "1.1.1-3",
+      "expected": "666",
+      "passed": true
+    },
+    {
+      "id": "1.1.1-4",
+      "expected": "495",
+      "passed": true
+    },
+    {
+      "id": "1.1.1-5",
+      "expected": "2.5",
+      "passed": true
+    },
+    {
+      "id": "1.1.1-6",
+      "expected": "12.7",
+      "passed": true
+    },
+    {
+      "id": "1.1.1-7",
+      "expected": "19",
+      "passed": true
+    },
+    {
+      "id": "1.1.2-2",
+      "expected": "2",
+      "passed": true
+    },
+    {
+      "id": "1.1.2-3",
+      "expected": "10",
+      "passed": true
+    },
+    {
+      "id": "1.1.2-8",
+      "expected": "314.159",
+      "passed": true
+    },
+    {
+      "id": "1.1.2-10",
+      "expected": "62.8318",
+      "passed": true
+    },
+    {
+      "id": "1.1.4-3",
+      "expected": "441",
+      "passed": true
+    },
+    {
+      "id": "1.1.4-4",
+      "expected": "49",
+      "passed": true
+    },
+    {
+      "id": "1.1.4-5",
+      "expected": "81",
+      "passed": true
+    },
+    {
+      "id": "1.1.4-8",
+      "expected": "25",
+      "passed": true
+    },
+    {
+      "id": "1.1.4-10",
+      "expected": "136",
+      "passed": true
+    },
+    {
+      "id": "1.1.7-6",
+      "expected": "3.00009155413138",
+      "passed": true
+    },
+    {
+      "id": "1.1.7-7",
+      "expected": "11.704699917758145",
+      "passed": true
+    },
+    {
+      "id": "1.1.7-8",
+      "expected": "1.7739279023207892",
+      "passed": true
+    },
+    {
+      "id": "1.1.7-9",
+      "expected": "1000.000369924366",
+      "passed": true
+    },
+    {
+      "id": "1.2.2-4",
+      "expected": "292",
+      "passed": true
+    },
+    {
+      "id": "1.3.1-6",
+      "expected": "3025",
+      "passed": true
+    },
+    {
+      "id": "1.3.1-9",
+      "expected": "55",
+      "passed": true
+    },
+    {
+      "id": "1.3.1-11",
+      "expected": "3.139592655589783",
+      "passed": true
+    },
+    {
+      "id": "1.3.1-13",
+      "expected": "0.24998750000000042",
+      "passed": true
+    },
+    {
+      "id": "1.3.1-14",
+      "expected": "0.249999875000001",
+      "passed": true
+    },
+    {
+      "id": "1.3.2-8",
+      "expected": "12",
+      "passed": true
+    },
+    {
+      "id": "1.3.3-4",
+      "expected": "3.14111328125",
+      "passed": true
+    },
+    {
+      "id": "1.3.3-5",
+      "expected": "1.89306640625",
+      "passed": true
+    },
+    {
+      "id": "1.3.3-7",
+      "expected": "0.7390822985224023",
+      "passed": true
+    },
+    {
+      "id": "1.3.3-8",
+      "expected": "1.2587315962971173",
+      "passed": true
+    },
+    {
+      "id": "1.3.4-2",
+      "expected": "55",
+      "passed": true
+    },
+    {
+      "id": "1.3.4-7",
+      "expected": "75.00014999664018",
+      "passed": true
+    },
+    {
+      "id": "2.1.1-3",
+      "expected": "1",
+      "passed": true
+    },
+    {
+      "id": "2.1.1-4",
+      "expected": "2",
+      "passed": true
+    },
+    {
+      "id": "2.1.1-6",
+      "expected": "1",
+      "passed": true
+    },
+    {
+      "id": "2.1.1-7",
+      "expected": "3",
+      "passed": true
+    },
+    {
+      "id": "2.1.1-10",
+      "expected": "\"1 / 2\"",
+      "passed": true
+    },
+    {
+      "id": "2.1.1-12",
+      "expected": "\"5 / 6\"",
+      "passed": true
+    },
+    {
+      "id": "2.1.1-13",
+      "expected": "\"1 / 6\"",
+      "passed": true
+    },
+    {
+      "id": "2.1.1-14",
+      "expected": "\"6 / 9\"",
+      "passed": true
+    },
+    {
+      "id": "2.1.1-16",
+      "expected": "\"2 / 3\"",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-3",
+      "expected": "[1, [2, [3, [4, null]]]]",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-4",
+      "expected": "1",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-5",
+      "expected": "[2, [3, [4, null]]]",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-6",
+      "expected": "2",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-7",
+      "expected": "[10, [1, [2, [3, [4, null]]]]]",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-8",
+      "expected": "[5, [1, [2, [3, [4, null]]]]]",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-12",
+      "expected": "16",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-14",
+      "expected": "4",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-16",
+      "expected": "list(1, 4, 9, 16, 25, 1, 3, 5, 7)",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-17",
+      "expected": "list(1, 3, 5, 7, 1, 4, 9, 16, 25)",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-40",
+      "expected": "[10, [2.5, [11.6, [17, null]]]]",
+      "passed": true
+    },
+    {
+      "id": "2.2.1-41",
+      "expected": "[1, [4, [9, [16, null]]]]",
+      "passed": true
+    },
+    {
+      "id": "2.2.2-3",
+      "expected": "3",
+      "passed": true
+    },
+    {
+      "id": "2.2.2-4",
+      "expected": "4",
+      "passed": true
+    },
+    {
+      "id": "2.2.2-5",
+      "expected": "list(list(list(1, 2), 3, 4), list(list(1, 2), 3, 4))",
+      "passed": true
+    },
+    {
+      "id": "2.2.2-6",
+      "expected": "2",
+      "passed": true
+    },
+    {
+      "id": "2.2.2-7",
+      "expected": "8",
+      "passed": true
+    },
+    {
+      "id": "2.2.2-38",
+      "expected": "list(10, list(20, list(30, 40), 50), list(60, 70))",
+      "passed": true
+    },
+    {
+      "id": "2.2.3-3",
+      "expected": "list(1, 4, 9, 16, 25)",
+      "passed": true
+    },
+    {
+      "id": "2.2.3-5",
+      "expected": "list(1, 3, 5)",
+      "passed": true
+    },
+    {
+      "id": "2.2.3-7",
+      "expected": "15",
+      "passed": true
+    },
+    {
+      "id": "2.2.3-8",
+      "expected": "120",
+      "passed": true
+    },
+    {
+      "id": "2.2.3-9",
+      "expected": "list(1, 2, 3, 4, 5)",
+      "passed": true
+    },
+    {
+      "id": "2.2.3-11",
+      "expected": "list(2, 3, 4, 5, 6, 7)",
+      "passed": true
+    },
+    {
+      "id": "2.2.3-13",
+      "expected": "list(1, 2, 3, 4, 5)",
+      "passed": true
+    },
+    {
+      "id": "2.2.3-17",
+      "expected": "list(0, 1, 1, 4, 9, 25, 64, 169, 441, 1156, 3025)",
+      "passed": true
+    },
+    {
+      "id": "2.2.3-19",
+      "expected": "225",
+      "passed": true
+    },
+    {
+      "id": "2.3.1-2",
+      "expected": "[1, [2, null]]",
+      "passed": true
+    },
+    {
+      "id": "2.3.1-3",
+      "expected": "[\"a\", [\"b\", null]]",
+      "passed": true
+    },
+    {
+      "id": "2.3.1-4",
+      "expected": "[\"a\", [2, null]]",
+      "passed": true
+    },
+    {
+      "id": "2.3.2-11",
+      "expected": "list(\"+\", 1, 0)",
+      "passed": true
+    },
+    {
+      "id": "2.3.2-12",
+      "expected": "list(\"+\", list(\"*\", \"x\", 0), list(\"*\", 1, \"y\"))",
+      "passed": true
+    },
+    {
+      "id": "2.3.2-13",
+      "expected": "list(\"+\", list(\"*\", list(\"*\", \"x\", \"y\"), list(\"+\", 1, 0)),\n          list(\"*\", list(\"+\", list(\"*\", \"x\", 0), list(\"*\", 1, \"y\")),\n                    list(\"+\", \"x\", 3)))",
+      "passed": true
+    },
+    {
+      "id": "2.3.2-17",
+      "expected": "1",
+      "passed": true
+    },
+    {
+      "id": "2.3.2-18",
+      "expected": "\"y\"",
+      "passed": true
+    },
+    {
+      "id": "2.3.2-19",
+      "expected": "list(\"+\", list(\"*\", \"x\", \"y\"), list(\"*\", \"y\", list(\"+\", \"x\", 3)))",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-1",
+      "expected": "75",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-2",
+      "expected": "50",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-3",
+      "expected": "\"Insufficient funds\"",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-4",
+      "expected": "35",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-10",
+      "expected": "50",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-11",
+      "expected": "30",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-12",
+      "expected": "\"Insufficient funds\"",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-13",
+      "expected": "10",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-16",
+      "expected": "50",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-17",
+      "expected": "\"Insufficient funds\"",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-18",
+      "expected": "90",
+      "passed": true
+    },
+    {
+      "id": "3.1.1-19",
+      "expected": "30",
+      "passed": true
+    },
+    {
+      "id": "3.1.3-3",
+      "expected": "5",
+      "passed": true
+    },
+    {
+      "id": "3.1.3-4",
+      "expected": "-5",
+      "passed": true
+    },
+    {
+      "id": "3.1.3-7",
+      "expected": "5",
+      "passed": true
+    },
+    {
+      "id": "3.1.3-8",
+      "expected": "15",
+      "passed": true
+    },
+    {
+      "id": "3.1.3-17",
+      "expected": "5",
+      "passed": true
+    },
+    {
+      "id": "3.1.3-18",
+      "expected": "-15",
+      "passed": true
+    },
+    {
+      "id": "3.1.3-19",
+      "expected": "5",
+      "passed": true
+    },
+    {
+      "id": "3.2.3-3",
+      "expected": "50",
+      "passed": true
+    },
+    {
+      "id": "3.3.1-23",
+      "expected": "[[\"a\", [\"b\", null]], [\"a\", [\"b\", null]]]",
+      "passed": true
+    },
+    {
+      "id": "3.3.1-24",
+      "expected": "[[\"wow\", [\"b\", null]], [\"wow\", [\"b\", null]]]",
+      "passed": true
+    },
+    {
+      "id": "3.3.1-25",
+      "expected": ">\n[[\"a\", [\"b\", null]], [\"a\", [\"b\", null]]]",
+      "passed": true
+    },
+    {
+      "id": "3.3.1-26",
+      "expected": "[[\"wow\", [\"b\", null]], [\"a\", [\"b\", null]]]",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-2",
+      "expected": "\"ok\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-3",
+      "expected": "\"ok\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-4",
+      "expected": "\"ok\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-5",
+      "expected": "\"ok\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-20",
+      "expected": "\"sum 0, new value = 0\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-21",
+      "expected": "\"carry 0, new value = 0\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-22",
+      "expected": "\"ok\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-23",
+      "expected": "\"done\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-24",
+      "expected": "\"sum 8, new value = 1\"\n\"done\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-25",
+      "expected": "\"done\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.4-26",
+      "expected": "\"carry 11, new value = 1\"\n\"sum 16, new value = 0\"\n\"done\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.5-1",
+      "expected": "\"ok\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.5-4",
+      "expected": "\"Probe: Celsius temp = 25\"\n\"Probe: Fahrenheit temp = 77\"\n\"done\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.5-6",
+      "expected": "\"Probe: Celsius temp = ?\"\n\"Probe: Fahrenheit temp = ?\"\n\"done\"",
+      "passed": true
+    },
+    {
+      "id": "3.3.5-7",
+      "expected": "\"Probe: Fahrenheit temp = 212\"\n\"Probe: Celsius temp = 100\"\n\"done\"",
+      "passed": true
+    },
+    {
+      "id": "3.4-1",
+      "expected": "75",
+      "passed": true
+    },
+    {
+      "id": "3.4-2",
+      "expected": "50",
+      "passed": true
+    },
+    {
+      "id": "3.5.2-5",
+      "expected": "117",
+      "passed": true
+    },
+    {
+      "id": "3.5.2-8",
+      "expected": "233",
+      "passed": true
+    },
+    {
+      "id": "3.5.3-3",
+      "expected": "1\n1.5\n1.4166666666666665\n1.4142156862745097\n1.4142135623746899\n...",
+      "passed": true
+    },
+    {
+      "id": "3.5.3-5",
+      "expected": "4\n2.666666666666667\n3.466666666666667\n2.8952380952380956\n3.3396825396825403\n2.9760461760461765\n3.2837384837384844\n3.017071817071818\n...",
+      "passed": true
+    },
+    {
+      "id": "3.5.3-6",
+      "expected": "3.166666666666667\n3.1333333333333337\n3.1452380952380956\n3.13968253968254\n3.1427128427128435\n3.1408813408813416\n3.142071817071818\n3.1412548236077655\n...",
+      "passed": true
+    },
+    {
+      "id": "3.5.3-9",
+      "expected": "4\n3.166666666666667\n3.142105263157895\n3.141599357319005\n3.1415927140337785\n3.1415926539752927\n3.1415926535911765\n3.141592653589778\n...",
+      "passed": true
+    },
+    {
+      "id": "3.5.4-5",
+      "expected": "2.716923932235896",
+      "passed": true
+    },
+    {
+      "id": "5.2-2",
+      "expected": "\"done\"",
+      "passed": true
+    },
+    {
+      "id": "5.2-3",
+      "expected": "\"done\"",
+      "passed": true
+    },
+    {
+      "id": "5.2-4",
+      "expected": "\"done\"",
+      "passed": true
+    },
+    {
+      "id": "5.2-5",
+      "expected": "2",
+      "passed": true
+    }
+  ]
+}

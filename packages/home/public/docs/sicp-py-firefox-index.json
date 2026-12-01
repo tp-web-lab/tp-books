@@ -1,0 +1,934 @@
+{
+  "checkedAt": "2026-11-26T10:18:15.289Z",
+  "catalogHash": "ae4cf72cc542aca943a6a3be95b229b0bd95d729472ff11359afc0e324efc856",
+  "browser": "firefox",
+  "version": "153.0",
+  "results": [
+    {
+      "id": "1",
+      "occurrences": 32,
+      "expected": 32,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 266
+    },
+    {
+      "id": "1.1",
+      "occurrences": 16,
+      "expected": 16,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 84
+    },
+    {
+      "id": "1.1.1",
+      "occurrences": 30,
+      "expected": 30,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 89
+    },
+    {
+      "id": "1.1.2",
+      "occurrences": 14,
+      "expected": 14,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 655
+    },
+    {
+      "id": "1.1.3",
+      "occurrences": 19,
+      "expected": 19,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 587
+    },
+    {
+      "id": "1.1.4",
+      "occurrences": 43,
+      "expected": 43,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 188
+    },
+    {
+      "id": "1.1.5",
+      "occurrences": 8,
+      "expected": 8,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 525
+    },
+    {
+      "id": "1.1.6",
+      "occurrences": 87,
+      "expected": 87,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 182
+    },
+    {
+      "id": "1.1.7",
+      "occurrences": 30,
+      "expected": 30,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 650
+    },
+    {
+      "id": "1.1.8",
+      "occurrences": 40,
+      "expected": 40,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 1186
+    },
+    {
+      "id": "1.2",
+      "occurrences": 3,
+      "expected": 3,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 614
+    },
+    {
+      "id": "1.2.1",
+      "occurrences": 47,
+      "expected": 47,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 376
+    },
+    {
+      "id": "1.2.2",
+      "occurrences": 24,
+      "expected": 24,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 410
+    },
+    {
+      "id": "1.2.3",
+      "occurrences": 21,
+      "expected": 21,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 260
+    },
+    {
+      "id": "1.2.4",
+      "occurrences": 27,
+      "expected": 27,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 395
+    },
+    {
+      "id": "1.2.5",
+      "occurrences": 13,
+      "expected": 13,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 417
+    },
+    {
+      "id": "1.2.6",
+      "occurrences": 61,
+      "expected": 61,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 1244
+    },
+    {
+      "id": "1.3",
+      "occurrences": 2,
+      "expected": 2,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 137
+    },
+    {
+      "id": "1.3.1",
+      "occurrences": 36,
+      "expected": 36,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 334
+    },
+    {
+      "id": "1.3.2",
+      "occurrences": 40,
+      "expected": 40,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 1624
+    },
+    {
+      "id": "1.3.3",
+      "occurrences": 43,
+      "expected": 43,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 3038
+    },
+    {
+      "id": "1.3.4",
+      "occurrences": 55,
+      "expected": 55,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 2196
+    },
+    {
+      "id": "2",
+      "occurrences": 15,
+      "expected": 15,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 107
+    },
+    {
+      "id": "2.1",
+      "occurrences": 7,
+      "expected": 7,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 81
+    },
+    {
+      "id": "2.1.1",
+      "occurrences": 41,
+      "expected": 41,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 603
+    },
+    {
+      "id": "2.1.2",
+      "occurrences": 18,
+      "expected": 18,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 1295
+    },
+    {
+      "id": "2.1.3",
+      "occurrences": 38,
+      "expected": 38,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 228
+    },
+    {
+      "id": "2.1.4",
+      "occurrences": 26,
+      "expected": 26,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 1053
+    },
+    {
+      "id": "2.2",
+      "occurrences": 8,
+      "expected": 8,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 522
+    },
+    {
+      "id": "2.2.1",
+      "occurrences": 67,
+      "expected": 67,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 486
+    },
+    {
+      "id": "2.2.2",
+      "occurrences": 29,
+      "expected": 29,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 2781
+    },
+    {
+      "id": "2.2.3",
+      "occurrences": 72,
+      "expected": 72,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 1658
+    },
+    {
+      "id": "2.2.4",
+      "occurrences": 69,
+      "expected": 69,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 12640
+    },
+    {
+      "id": "2.3",
+      "occurrences": 2,
+      "expected": 2,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 192
+    },
+    {
+      "id": "2.3.1",
+      "occurrences": 26,
+      "expected": 26,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 171
+    },
+    {
+      "id": "2.3.2",
+      "occurrences": 36,
+      "expected": 36,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 678
+    },
+    {
+      "id": "2.3.3",
+      "occurrences": 64,
+      "expected": 64,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 1952
+    },
+    {
+      "id": "2.3.4",
+      "occurrences": 38,
+      "expected": 38,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 197
+    },
+    {
+      "id": "2.4",
+      "occurrences": 10,
+      "expected": 10,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 541
+    },
+    {
+      "id": "2.4.1",
+      "occurrences": 26,
+      "expected": 26,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 108
+    },
+    {
+      "id": "2.4.2",
+      "occurrences": 37,
+      "expected": 37,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 201
+    },
+    {
+      "id": "2.4.3",
+      "occurrences": 39,
+      "expected": 39,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 859
+    },
+    {
+      "id": "2.5",
+      "occurrences": 4,
+      "expected": 4,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 688
+    },
+    {
+      "id": "2.5.1",
+      "occurrences": 36,
+      "expected": 36,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 209
+    },
+    {
+      "id": "2.5.2",
+      "occurrences": 40,
+      "expected": 40,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 382
+    },
+    {
+      "id": "2.5.3",
+      "occurrences": 102,
+      "expected": 102,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 2652
+    },
+    {
+      "id": "3",
+      "occurrences": 8,
+      "expected": 8,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 95
+    },
+    {
+      "id": "3.1",
+      "occurrences": 4,
+      "expected": 4,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 81
+    },
+    {
+      "id": "3.1.1",
+      "occurrences": 38,
+      "expected": 38,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 397
+    },
+    {
+      "id": "3.1.2",
+      "occurrences": 28,
+      "expected": 28,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 2808
+    },
+    {
+      "id": "3.1.3",
+      "occurrences": 35,
+      "expected": 35,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 422
+    },
+    {
+      "id": "3.2",
+      "occurrences": 16,
+      "expected": 16,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 2313
+    },
+    {
+      "id": "3.2.1",
+      "occurrences": 19,
+      "expected": 19,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 87
+    },
+    {
+      "id": "3.2.2",
+      "occurrences": 11,
+      "expected": 11,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 180
+    },
+    {
+      "id": "3.2.4",
+      "occurrences": 10,
+      "expected": 10,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 473
+    },
+    {
+      "id": "3.2.5",
+      "occurrences": 15,
+      "expected": 15,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 121
+    },
+    {
+      "id": "3.3",
+      "occurrences": 2,
+      "expected": 2,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 377
+    },
+    {
+      "id": "3.3.1",
+      "occurrences": 52,
+      "expected": 52,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 457
+    },
+    {
+      "id": "3.3.2",
+      "occurrences": 25,
+      "expected": 25,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 2335
+    },
+    {
+      "id": "3.3.3",
+      "occurrences": 34,
+      "expected": 34,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 449
+    },
+    {
+      "id": "3.3.4",
+      "occurrences": 84,
+      "expected": 84,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 3956
+    },
+    {
+      "id": "3.3.5",
+      "occurrences": 47,
+      "expected": 47,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 1534
+    },
+    {
+      "id": "3.4",
+      "occurrences": 4,
+      "expected": 4,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 297
+    },
+    {
+      "id": "3.4.1",
+      "occurrences": 15,
+      "expected": 15,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 166
+    },
+    {
+      "id": "3.4.2",
+      "occurrences": 70,
+      "expected": 70,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 603
+    },
+    {
+      "id": "3.5",
+      "occurrences": 3,
+      "expected": 3,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 85
+    },
+    {
+      "id": "3.5.1",
+      "occurrences": 36,
+      "expected": 36,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 276
+    },
+    {
+      "id": "3.5.2",
+      "occurrences": 53,
+      "expected": 53,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 2086
+    },
+    {
+      "id": "3.5.3",
+      "occurrences": 62,
+      "expected": 62,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 5177
+    },
+    {
+      "id": "3.5.4",
+      "occurrences": 38,
+      "expected": 38,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 1211
+    },
+    {
+      "id": "3.5.5",
+      "occurrences": 41,
+      "expected": 41,
+      "anchors": true,
+      "missingDefinitions": [],
+      "leaked": 0,
+      "passed": true,
+      "milliseconds": 710
+    },
+    {
+      "id": "index",
+      "terms": 2022,
+      "letters": [
+        "Symbols",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "closed": true,
+      "links": 2291,
+      "allHrefsMatch": true,
+      "crossrefs": 138,
+      "crossTargets": true,
+      "navigation": [
+        {
+          "id": "index-occ-2a2e28ccb2f9dbaa",
+          "page": "1.md",
+          "context": {
+            "paragraph": "p1"
+          },
+          "visible": true
+        },
+        {
+          "id": "index-occ-386518483f23dc90",
+          "page": "1.1.6.md",
+          "context": {
+            "exercise": "1.1"
+          },
+          "visible": true
+        },
+        {
+          "id": "index-occ-cd0656c802019259",
+          "page": "1.1.md",
+          "context": {
+            "note": "note-1.1-1"
+          },
+          "visible": true
+        }
+      ],
+      "crossLetterNavigation": true,
+      "restoredNavigation": [
+        {
+          "source": [
+            ";"
+          ],
+          "target": "semicolon (Python statement separator)",
+          "visited": [
+            {
+              "page": "1.1.2.md",
+              "paragraph": "python-semicolon",
+              "id": "index-occ-eb5baaefe65826c6",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "source": [
+            "array"
+          ],
+          "target": "indexed sequences (Python list)",
+          "visited": [
+            {
+              "page": "2.2.1.md",
+              "paragraph": "python-indexed-sequences",
+              "id": "index-occ-0187427c5375265f",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "source": [
+            "break (keyword)"
+          ],
+          "target": "break (Python loop control)",
+          "visited": [
+            {
+              "page": "1.2.1.md",
+              "paragraph": "python-break",
+              "id": "index-occ-2ce3f2c6ae2aa9ea",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "source": [
+            "compilation"
+          ],
+          "target": "Python compilation (bytecode and JIT)",
+          "visited": [
+            {
+              "page": "1.md",
+              "paragraph": "p8",
+              "id": "index-occ-6cf72ba92f84f261",
+              "visible": true
+            },
+            {
+              "page": "1.md",
+              "paragraph": "p9",
+              "id": "index-occ-3c8a00569ea02882",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "source": [
+            "continue (keyword)"
+          ],
+          "target": "continue (Python loop control)",
+          "visited": [
+            {
+              "page": "1.2.1.md",
+              "paragraph": "python-continue",
+              "id": "index-occ-dc59297e2f52f1b3",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "source": [
+            "interpreter"
+          ],
+          "target": "evaluation of Python expressions",
+          "visited": [
+            {
+              "page": "1.1.3.md",
+              "paragraph": "p1",
+              "id": "index-occ-62c3439f078dcac1",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "source": [
+            "looping constructs"
+          ],
+          "target": "while loop (Python)",
+          "visited": [
+            {
+              "page": "1.2.1.md",
+              "paragraph": "p9",
+              "id": "index-occ-9ca5872fa0dbd874",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "source": [
+            "read-evaluate-print loop"
+          ],
+          "target": "interpreter cycle (read, evaluate, display)",
+          "visited": [
+            {
+              "page": "1.1.1.md",
+              "paragraph": "p8",
+              "id": "index-occ-3bc55e542a8c54bb",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "source": [
+            "syntax",
+            "symbolic expression representation"
+          ],
+          "target": "representation of symbolic expressions",
+          "visited": [
+            {
+              "page": "2.3.2.md",
+              "paragraph": "p6",
+              "id": "index-occ-4b4771bda879845d",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "source": [
+            "while (keyword)"
+          ],
+          "target": "while loop (Python)",
+          "visited": [
+            {
+              "page": "1.2.1.md",
+              "paragraph": "p9",
+              "id": "index-occ-9ca5872fa0dbd874",
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "passed": true,
+      "milliseconds": 36871
+    }
+  ]
+}

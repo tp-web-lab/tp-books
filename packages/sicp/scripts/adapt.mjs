@@ -1,9 +1,19 @@
+import {supportsTracer} from './tracer-candidates.mjs';
+import {numberBookExercises} from './exercise-numbering.mjs';
+import {numberBookSections} from "./section-numbering.mjs";
+import {numberBookFigures} from "./figure-numbering.mjs";
+import {decorateBookPages} from './page-navigation.mjs';
+import {generateExercises} from "./exercises.mjs";
+import {buildIndexCatalog} from './index-catalog.mjs';
+import {indexKey} from './index-source.mjs';
 import {adaptExecution} from './execution-adaptations.mjs';
 import {mathMarkup} from './math-markup.mjs';
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 const root=fileURLToPath(new URL('../',import.meta.url));
+mkdirSync(`${root}public/docs/examples`,{recursive:true});
+const figureOccurrences=new Map();
 export const source=readFileSync(`${root}.generated/sicp-linked.md`,'utf8');
 export function forms(code) {
  const out=[]; let start=-1,depth=0,string=false,escape=false,comment=false;
@@ -127,10 +137,25 @@ const citedBibliographyKeys=new Set(bibliography.citations.map(c=>c.key));
 const bibliographyByKey=new Map(bibliography.entries.map(entry=>[entry.key,entry]));
 const missing=[...new Set(bibliography.citations.map(c=>c.key).filter(key=>!bibliographyByKey.has(key)))];
 if(missing.length)throw Error('Missing bibliography definitions: '+missing.join(', '));
+const indexCatalog=buildIndexCatalog(JSON.parse(readFileSync(`${root}index-records.json`,'utf8')));
+const indexEntries=new Map(indexCatalog.entries.map(entry=>[entry.ref,entry]));
+const indexBlock=entry=>{
+ const attributes={ref:entry.ref,title:entry.title,'sort-key':entry.sortKey};
+ if(entry.parent)attributes.parent=entry.parent;
+ for(const [key,attribute] of [['see','see'],['seeAlso','see-also']])if(entry[key].length)attributes[attribute]=JSON.stringify(entry[key].map(t=>({ref:t.ref??t.label,label:t.label})));
+ return `::: tp-index {${Object.entries(attributes).map(([key,value])=>{
+  if(key==='see'||key==='see-also')return `${key}='${value.replaceAll("'", "\\u0027")}'`;
+  const quote=value.includes('"')?"'":'"';
+  if(value.includes(quote))throw Error('Index attribute requires mixed quoting: '+value);
+  return `${key}=${quote}${value}${quote}`;
+ }).join(' ')}}\n:::`;
+};
+const indexOccurrences=[];
 const bibliographyBlock=entry=>`::: tp-biblio {ref="${attr(entry.key)}" label="${attr(entry.label)}" id="bib-${entry.key.toLowerCase()}"}\n${entry.content}\n:::`;
 
 for(const page of pages){
  let text=source.slice(page.start,page.end);
+ const occurrences=indexCatalog.records.filter(r=>r.offset!==undefined&&r.offset>=page.start&&r.offset<page.end).map(r=>({...r,position:r.offset-page.start,ref:indexKey(r.parts.map(p=>p.title))}));
  const items=groups.filter(g=>g[0].input.start>=page.start&&g.at(-1).result.end<=page.end);
  for(const group of items.toReversed()){
   const id=`example-${String(groups.indexOf(group)+1).padStart(3,'0')}`;
@@ -145,21 +170,53 @@ for(const page of pages){
   const item={id,exercise,page:page.file,line:group[0].input.line,program:code,query:q,expected,pairs:group.length};
   adaptExecution(item,{definitions,forms,group});code=item.program;q=item.query;
   if(q.includes("\n")||(q.includes("\"")&&q.includes("'"))){code+="\n(define (run-adapted-example) "+q+")";q="(run-adapted-example)";item.program=code;item.query=q;}
+  if(!code.trim()){code="; No supporting definitions are needed for this example.\n; Run the query shown in the interpreter.";item.program=code;}
   queryAttribute=q.includes("\"")?`'${q}'`:`"${q}"`;manifest.unshift(item);
-  const replacement=`::: tp-scheme {mode="simple" id="${id}" filename="${id}.scm" query=${queryAttribute}}\n:::: script {type="tp/scheme"}\n${code}\n::::\n:::\n\n<details>\n<summary>Expected result in the source</summary>\n\n\`\`\`text\n${expected}\n\`\`\`\n\n</details>`;
+  writeFileSync(`${root}public/docs/examples/${id}.scm`,code+"\n");
+  const replacement=`::: tp-scheme {mode="simple" id="${id}" title="Example ${Number(id.slice(8))}" filename="${id}.scm" src="examples/${id}.scm"${supportsTracer(item)?" tracer":""} query=${queryAttribute}}\n:::\n\n<details>\n<summary>Expected result in the source</summary>\n\n\`\`\`text\n${expected}\n\`\`\`\n\n</details>`;
+  const begin=group[0].input.start-page.start,end=group.at(-1).result.end-page.start;
+  for(const occurrence of occurrences){if(occurrence.position>=end)occurrence.position+=replacement.length-(end-begin);else if(occurrence.position>=begin)occurrence.position=begin;}
   text=text.slice(0,group[0].input.start-page.start)+replacement+text.slice(group.at(-1).result.end-page.start);
  }
+ // Attach metadata outside literal code/math and link syntax; never change runnable source.
+ const protectedBlocks=[...text.matchAll(/^```[^\n]*\n[\s\S]*?^```[ \t]*$/gm),...text.matchAll(/^::: tp-scheme [\s\S]*?^:::[ \t]*$/gm)];
+ const protectedInline=[...text.matchAll(/^\[\^\d+-\d+\]: /gm),...text.matchAll(/`[^`\n]+`|(?<!\\)\$(?:\\.|[^$\n])+\$|!?\[[^\]\n]*\]\([^\n)]*\)/g)];
+ const insertions=new Map();
+ for(const occurrence of occurrences){
+  let position=occurrence.position,block=false;
+  const literal=protectedBlocks.find(m=>position>=m.index&&position<=m.index+m[0].length);
+  if(literal){position=literal.index;block=true;}else{const inline=protectedInline.find(m=>position>m.index&&position<m.index+m[0].length);if(inline)position=inline.index+inline[0].length;}
+  const marker=`:tp-ref:{href="!${occurrence.ref}" silent id="${occurrence.id}"${occurrence.range?` data-index-range="${occurrence.range}"`:''}}`;
+  if(/<\/(?:details|summary|div|figure)>\s*$/.test(text.slice(Math.max(0,position-60),position)))block=true;
+  const existing=insertions.get(position)??{markers:[],block:false};existing.markers.push(marker);existing.block ||= block;insertions.set(position,existing);
+  indexOccurrences.push({id:occurrence.id,ref:occurrence.ref,page:page.file,range:occurrence.range,source:occurrence.source,contexts:occurrence.contexts});
+ }
+ for(const [position,insertion] of [...insertions].sort((a,b)=>b[0]-a[0]))text=text.slice(0,position)+(insertion.block?'\n\n':'')+insertion.markers.join('')+(insertion.block?'\n\n':'')+text.slice(position);
+ const localIndexKeys=new Set();
+ for(const occurrence of occurrences){let entry=indexEntries.get(occurrence.ref);while(entry){localIndexKeys.add(entry.ref);entry=indexEntries.get(entry.parent);}}
+ text+='\n\n'+[...localIndexKeys].map(key=>indexBlock(indexEntries.get(key))).join('\n\n');
  for(const c of corrections)text=text.replace(c.before,c.after);
  // Keep the printed chapter-local note numbers when splitting the book.
  text=text.replace(/^\[\^(\d+)-(\d+)\]: ([^\n]*(?:\n(?:    [^\n]*|(?=\n    )[^\n]*))*)/gm,(_all,chapter,number,body)=>
-  `::::: aside {id="note-${chapter}-${number}"}\n**${number}.** ${body.replace(/^    /gm,'').trim()}\n:::::`);
- text=text.replace(/\[\^(\d+)-(\d+)\]/g,(_all,chapter,number)=>`<sup><a href="#note-${chapter}-${number}">${number}</a></sup>`);
+  `::::: tp-note {ref="${chapter}-${number}" number="${number}" id="note-${chapter}-${number}"}\n${body.replace(/^    /gm,'').trim()}\n:::::`);
+ text=text.replace(/\[\^(\d+)-(\d+)\]/g,(_all,chapter,number)=>`:tp-ref:{href="^${chapter}-${number}"}`);
+ if(text.includes("::::: tp-note"))text+='\n\n## Notes on this page\n\n::: tp-listof {selector="tp-note"}\n:::\n';
  const cited=[...new Set([...text.matchAll(/:tp-ref:\{href="@([^"]+)"/g)].map(m=>m[1]))];
  if(page.title==='References'){
-  text='# References\n\nThis bibliography collects the entries from every page and links back to their citations. **TP correction:** eight notices cited in the supplied PDF but omitted from its bibliography are restored from the original XML or the original SICP bibliography. The [adaptation audit](audit.md#bibliography-and-citations) lists these additions and their provenance.\n\n'+bibliography.entries.filter(entry=>!citedBibliographyKeys.has(entry.key)).map(bibliographyBlock).join('\n\n')+'\n\n::: tp-global-listof {selector="tp-biblio" merge}\n:::\n';
+  text='# References\n\nThis bibliography collects the entries from every page and links back to their citations.\n\n'+bibliography.entries.filter(entry=>!citedBibliographyKeys.has(entry.key)).map(bibliographyBlock).join('\n\n')+'\n\n::: tp-global-listof {selector="tp-biblio" merge}\n:::\n';
  } else if(cited.length){
   text+='\n\n## References on this page\n\n'+cited.map(key=>bibliographyBlock(bibliographyByKey.get(key))).join('\n\n')+'\n\n::: tp-listof {selector="tp-biblio"}\n:::\n';
  }
+ text=text.replace(/<!--tp-figure:([\d.]+)-->([\s\S]*?)<!--\/tp-figure-->/g,(_all,number,body)=>{
+  const captionMarker=`**Figure ${number}.**`;
+  const position=body.lastIndexOf(captionMarker);
+  if(position<0)throw Error(`Missing figure caption: ${number}`);
+  const count=(figureOccurrences.get(number)??0)+1;figureOccurrences.set(number,count);
+  const id=`sicp-figure-${number.replaceAll('.','-')}${count>1?'-'+count:''}`;
+  return `\n\n:::::::: figure {id="${id}" data-sicp-figure}\n${body.slice(0,position).trim()}\n\n::::::: figcaption\n${body.slice(position).trim()}\n:::::::\n::::::::\n\n`;
+ });
+ text=text.replace(/^\*\*Exercise (\d+\.\d+)\.\*\*/gm,(_all,number)=>
+  `:strong:\`Exercise ${number}.\`{id="sicp-exercise-${number.replace('.','-')}" title="Exercise ${number}" data-sicp-exercise}`);
  text=mathMarkup(text);
  text=text.replaceAll("https://sicp.sourceacademy.org/", "docs/");
  const pdf=pdfSections.find(p=>p.heading===page.title);
@@ -167,30 +224,50 @@ for(const page of pages){
  page.title=corrections.find(c=>c.before===`${'#'.repeat(page.level)} ${page.title}`)?.after.replace(/^#+ /,'')??page.title;
  writeFileSync(`${root}public/docs/${page.file}`,'---\nmath: latexmath\n---\n\n'+text.trim()+'\n');
 }
+writeFileSync(`${root}public/docs/notes.md`, '# Notes\n\nThe original notes are collected by section below. Each note retains its chapter-local number and a link to its page of origin. The same notes are available beside their references as tooltips and in the notes list on each reading page.\n\n::: tp-global-listof {selector="tp-note"}\n:::\n');
+writeFileSync(`${root}public/docs/figures.md`, '# List of figures\n\nFigures are grouped by their original section in initially closed accordions. Each entry preserves its number and caption and links to the original figure. Images appear as thumbnails; figures containing code or tables retain that content.\n\n::: tp-global-listof {selector="figure[data-sicp-figure]"}\n:::\n');
+writeFileSync(`${root}public/docs/exercises.md`, '# List of exercises\n\nExercises are grouped by section in initially closed accordions. Each number links directly to the original exercise in the book.\n\n::: tp-global-listof {selector="strong[data-sicp-exercise]"}\n:::\n');
+const definedIndexKeys=new Set(indexOccurrences.flatMap(o=>{const keys=[];let entry=indexEntries.get(o.ref);while(entry){keys.push(entry.ref);entry=indexEntries.get(entry.parent);}return keys;}));
+writeFileSync(`${root}public/docs/index.md`, '# Index\n\nEach letter has its own initially closed accordion, with non-letter terms under Symbols. This alphabetical index preserves the original terms, subentries and “see / see also” cross-references. Occurrence links are grouped by section and lead to the indexed passages, including notes and code examples. Printed page ranges are represented by links to their original start and end.\n\n'+indexCatalog.entries.filter(e=>!definedIndexKeys.has(e.ref)).map(indexBlock).join('\n\n')+'\n\n::: tp-global-listof {selector="tp-index" merge group-by="letter"}\n:::\n');
+writeFileSync(`${root}index-catalog.json`,JSON.stringify({...indexCatalog,records:undefined,occurrences:indexOccurrences},null,2)+'\n');
 manifest.sort((a,b)=>a.line-b.line);
-writeFileSync(`${root}public/docs/sidebar.md`,'- [Introduction](cover.md)\n'+pages.map(p=>`${p.level===2?'  ':''}- [${p.title}](${p.file})`).join('\n')+'\n- [Adaptation audit](audit.md)\n- [Text conformity](text-conformity.md)\n');
+const exampleSections=pages.map(page=>({page,items:manifest.filter(item=>item.page===page.file)})).filter(section=>section.items.length);
+writeFileSync(`${root}public/docs/examples.md`, '# List of examples\n\nInteractive examples are grouped by reading section in initially closed accordions. Each entry shows its query and links to its interpreter in the book and to its Scheme source file. Hover over or focus a filename to preview its code. Move into the preview to scroll long files; click the filename to open the complete file separately. Example numbers identify this interactive edition, not the original book.\n\n'+exampleSections.map(({page,items})=>`::: tp-accordion\n${page.title}\n:\n${items.map(item=>`  - [Example ${Number(item.id.slice(8))}](${page.file}#${item.id}) — Query: \`${item.query}\` — [${item.id}.scm](docs/examples/${item.id}.scm){target="_blank" rel="noopener" data-sicp-source-preview}`).join('\n')}\n:::`).join('\n\n')+'\n');
+
+writeFileSync(`${root}public/docs/sidebar.md`,'- [Introduction](cover.md)\n'+pages.map(p=>`${p.level===2?'  ':''}- [${p.title}](${p.file})`).join('\n')+'\n- [Notes](notes.md)\n- [List of figures](figures.md)\n- [List of exercises](exercises.md)\n- [List of examples](examples.md)\n- [Index](index.md)\n');
 writeFileSync(`${root}examples.json`,JSON.stringify(manifest,null,2)+'\n');
 writeFileSync(`${root}pages.json`,JSON.stringify(pages,null,2)+'\n');
 writeFileSync(`${root}public/docs/cover.md`, `# Structure and Interpretation of Computer Programs
 
 Harold Abelson and Gerald Jay Sussman, with Julie Sussman.
 
-## The original Scheme text
+## Read and experiment
 
-This interactive edition follows the **Scheme Edition PDF supplied for this project**. Its ${pages.length} reading pages cover the foreword, prefaces, acknowledgments, five chapters and references, split at level-one and level-two headings. Deeper headings remain within their section.
+This book explores procedural and data abstraction, state, interpreters and compilation using Scheme. Start with [The Elements of Programming](07-1-1-the-elements-of-programming.md), or use the navigation menu to choose a chapter.
 
-The initially supplied Markdown was incomplete: its exporter discarded Scheme-specific prose and programs. It is retained unchanged for provenance, but is **not the text used by this edition**. The reading text is regenerated from the original XML sources, retaining Scheme and PDF-only content, the original exercises, notes, formulas and figures. The upstream revision is recorded in source/upstream.json. Each section links to its corresponding PDF page. Unresolved references printed as “??” in the PDF are retained as such; they are not silently rewritten.
+Interactive examples let you edit the program and try a query. Press **Return** in the query field to execute; **Shift+Return** is equivalent. If you changed the program, it is reloaded before the query. Nothing runs automatically. The printed result from the book remains available for comparison.
 
-[Open the complete original PDF](original/sicp.pdf), including the title pages and the original printed index. [Open the original index](original/sicp.pdf#page=583).
+Where available, use **Trace execution** next to the query to inspect the program step by step. The drawer shows the source, variables, calls and shared objects; close it to return to the book. Next follows the highlighted expressions and groups consecutive steps with no visible change.
 
-## Interactive additions
+## Find your way
 
-Examples with printed results use **tp-scheme in simple mode**, powered by LIPS. Press **Return** in the query field to execute; **Shift+Return** is equivalent. Edited source is reloaded before the query and displays **> Program reloaded.**. Consecutive queries share one interpreter. Dependencies are included in the editable source so that a section can be opened directly. Nothing runs automatically.
+- [List of examples](examples.md): queries, editable examples and their Scheme source files.
+- [List of exercises](exercises.md): exercises grouped by section.
+- [List of figures](figures.md): figures, captions and links to the text.
+- [Notes](notes.md), [References](33-references.md) and [Index](index.md).
 
-The book’s printed result is retained beneath each example. The editable program may include support definitions or a run-example procedure to execute several queries in order; these are TP presentation adaptations, not changes to the authors’ prose. Some interactive exercises include editable TP reference implementations, clearly identified next to the cell. Advanced transcripts include their evaluator or register-machine support; the [execution audit](audit.md) records results, numerical equivalences, intentional errors, adaptations and any unresolved cases. Text fidelity and execution compatibility are separate checks. See the [text conformity audit](text-conformity.md) for the comparison of all reading sections and the documented corrections to defects in the PDF.
+[Read the original PDF](original/sicp.pdf).
 
 ## Attribution
 
 The original text is by Harold Abelson and Gerald Jay Sussman, with Julie Sussman. The source archive is maintained by Source Academy. Figures credit Andres Raba, Martin Henz and Tobias Wrigstad. The supplied PDF’s copyright page (page 4) specifies CC BY-NC-SA 4.0 for the publication, CC BY-SA 4.0 for the underlying text and figures, and GPLv3 for Scheme programs. Those notices apply to the retained material; TP adaptations are identified separately. See NOTICE.md in the repository for links and attribution.
 `);
 console.log(`${pages.length} pages; ${pairs.length} query/result pairs grouped into ${manifest.length} interpreters.`);
+
+generateExercises(pages,forms);
+numberBookFigures();
+
+decorateBookPages();
+numberBookSections();
+
+numberBookExercises();

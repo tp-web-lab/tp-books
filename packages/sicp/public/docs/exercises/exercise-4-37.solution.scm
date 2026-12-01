@@ -1,0 +1,28 @@
+(load-project "/reference.scm")
+
+(define original-analyze analyze)
+(define (analyze exp)
+ (cond ((tagged-list? exp 'amb) (analyze-amb exp))
+ ((tagged-list? exp 'let)
+  (analyze (cons (make-lambda (map car (cadr exp)) (cddr exp)) (map cadr (cadr exp)))))
+  (else (original-analyze exp))))
+(define (amb-load expression)
+ (ambeval expression the-global-environment (lambda(v next) v) (lambda()(error "Definition failed"))))
+(define (amb-values expression limit)
+ (let ((answer '()) (remaining limit))
+  (ambeval expression the-global-environment
+   (lambda(v next) (set! answer (cons v answer)) (set! remaining (- remaining 1)) (if (> remaining 0) (next) 'done))
+   (lambda() 'done))
+  (reverse answer)))
+(amb-load '(define (require p) (if (not p) (amb) false)))
+(amb-load '(define (an-element-of xs) (require (not (null? xs))) (amb (car xs) (an-element-of (cdr xs)))))
+(amb-load '(define (an-integer-between lo hi) (require (<= lo hi)) (amb lo (an-integer-between (+ lo 1) hi))))
+(amb-load '(define (integer-from n) (amb n (integer-from (+ n 1)))))
+(amb-load '(define (triples)
+ (let ((k (integer-from 1))) (let ((i (an-integer-between 1 k))) (let ((j (an-integer-between i k)))
+ (require (= (+ (* i i) (* j j)) (* k k))) (list i j k))))))
+
+(define (run-exercise)
+  (amb-values '(triples) 1))
+
+(run-exercise)

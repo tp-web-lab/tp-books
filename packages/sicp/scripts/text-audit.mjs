@@ -1,3 +1,6 @@
+import { mkdirSync } from "node:fs";
+mkdirSync(new URL("../reports/", import.meta.url), { recursive: true });
+import {decorateBookPages} from './page-navigation.mjs';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 const root=new URL('../',import.meta.url);
@@ -49,7 +52,7 @@ The user requested that corrected source text be retained, with exceptions docum
 
 Bibliographic citations now use tp-ref, with local tp-listof bibliographies and a merged tp-global-listof in References. Eight missing notices are explicitly restored in the reading edition; see the [bibliography audit](audit.md#bibliography-and-citations) for their provenance. The canonical comparison text and original PDF are unchanged.
 
-Unresolved cross-references printed as “??” in the PDF remain “??”: no reference has been invented. Interactive support definitions and execution notices remain identified as TP additions. The separate execution audit records actual interpreter results, adaptations, expected errors and any remaining execution differences; text conformity is not an execution check.
+Unresolved cross-references printed as “??” in the PDF remain “??”: no reference has been invented. Interactive support definitions are documented as TP additions in the home site; technical verification notices are not inserted into reading pages. The separate execution audit records actual interpreter results, adaptations, expected errors and any remaining execution differences; text conformity is not an execution check.
 
 ## Browser verification
 
@@ -69,4 +72,6 @@ ${report.sections.map((s,i)=>`| [${s.section}](${pages[i].file}) | ${s.pdfPages.
 
 Run \`pnpm adapt\`, install \`pymupdf==2.1\` in a Python environment, then run \`python3 packages/sicp/scripts/verify-text.py\` and \`pnpm adapt\`. The checker fails on a new, unreviewed discrepancy. Reviewed fragments are identified by SHA-256 in \`source/text-review.json\`; changing their text invalidates that review. Results and source hashes are stored in \`text-verification.json\`.
 `;
-writeFileSync(new URL('public/docs/text-conformity.md',root),text);
+writeFileSync(new URL('reports/text-conformity.md',root),text);
+
+decorateBookPages();

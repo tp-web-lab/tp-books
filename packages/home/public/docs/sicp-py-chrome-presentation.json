@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-11-26T09:56:27.547Z",
+  "browser": "chrome",
+  "version": "158.0.8127.38",
+  "results": [
+    {
+      "id": "1.1.6",
+      "labels": true,
+      "exerciseHeadings": 0,
+      "exerciseTOCLinks": 0,
+      "passed": true,
+      "milliseconds": 309
+    },
+    {
+      "id": "1.1.5",
+      "citation": true,
+      "noteNumbers": [
+        "1",
+        "2",
+        "3"
+      ],
+      "localLists": 3,
+      "passed": true,
+      "milliseconds": 124
+    },
+    {
+      "id": "notes",
+      "status": "",
+      "links": 197,
+      "details": 55,
+      "opened": 0,
+      "definitions": 0,
+      "passed": true,
+      "milliseconds": 1842
+    },
+    {
+      "id": "figures",
+      "status": "",
+      "links": 79,
+      "details": 36,
+      "opened": 0,
+      "definitions": 0,
+      "passed": true,
+      "milliseconds": 120
+    },
+    {
+      "id": "exercises",
+      "status": "",
+      "links": 225,
+      "details": 45,
+      "opened": 0,
+      "definitions": 0,
+      "passed": true,
+      "milliseconds": 107
+    },
+    {
+      "id": "examples",
+      "sources": 412,
+      "preview": "# Evaluate the expression in the query field.\n",
+      "details": 58,
+      "passed": true,
+      "milliseconds": 210
+    },
+    {
+      "id": "references",
+      "status": "",
+      "links": 106,
+      "details": 0,
+      "opened": 0,
+      "definitions": 106,
+      "passed": true,
+      "milliseconds": 104
+    }
+  ]
+}

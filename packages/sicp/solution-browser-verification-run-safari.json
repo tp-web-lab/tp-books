@@ -1,0 +1,14 @@
+{
+  "startedAt": "2026-11-23T11:31:16.054Z",
+  "finishedAt": "2026-11-23T13:15:33.173Z",
+  "milliseconds": 6257274,
+  "browser": "Safari",
+  "version": "26.6.2",
+  "base": "http://127.0.0.1:4345/",
+  "requested": 257,
+  "completed": 257,
+  "failed": 0,
+  "passed": 257,
+  "interpreters": 160,
+  "playgrounds": 97
+}

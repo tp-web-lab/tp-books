@@ -4,10 +4,12 @@ math: latexmath
 
 ## Preface
 
+<tp-toc position="end" expand-all></tp-toc>
+
 [Original PDF · page 21](original/sicp.pdf#page=21)
 
 > Is it possible that software is not like anything else, that it is meant to be discarded: that the whole point is to always see it as a soap bubble?
-> — Alan J. Perlis
+> —:tp-ref:{href="!sicp-index-a53cde4c3619d339" silent id="index-occ-0001"} Alan J. Perlis
 
 The material in this book has been the basis of MIT's entry-level computer science subject since 1980. We had been teaching this material for four years when the first edition was published, and twelve more years have elapsed until the appearance of this second edition. We are pleased that our work has been widely adopted and incorporated into other texts. We have seen our students take the ideas and programs in this book and build them in as the core of new computer systems and languages. In literal realization of an ancient Talmudic pun, our students have become our builders. We are lucky to have such capable students and such accomplished builders.
 
@@ -22,6 +24,9 @@ The World Wide Web site of MIT Press provides support for users of this book. Th
 — Harold Abelson and Gerald Jay Sussman
 
 
+
+::: tp-index {ref="sicp-index-a53cde4c3619d339" title="Perlis, Alan J." sort-key="Perlis, Alan J."}
+:::
 
 ## References on this page
 

@@ -1,4 +1,5 @@
 import test from "node:test";
+import { exampleTimeout } from "./example-timeout.mjs";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -23,38 +24,46 @@ for (const id of [
 	"example-110",
 	"example-117",
 ]) {
-	test(`${id}: corrected dependency, state or evaluator behavior`, {
-		timeout: 120000,
-	}, async () => {
-		const item = examples.find((e) => e.id === id);
-		const result = await new Promise((resolve, reject) => {
-			const worker = new Worker(
-				new URL("evaluate-worker.mjs", import.meta.url),
-				{ workerData: item },
+	const item = examples.find((e) => e.id === id);
+	const timeout = exampleTimeout(item);
+	test(
+		`${id}: corrected dependency, state or evaluator behavior`,
+		{
+			timeout: timeout + 5000,
+		},
+		async (t) => {
+			const result = await new Promise((resolve, reject) => {
+				const worker = new Worker(
+					new URL("evaluate-worker.mjs", import.meta.url),
+					{ workerData: item },
+				);
+				t.after(() => worker.terminate());
+				const timer = setTimeout(() => {
+					worker.terminate();
+					reject(Error("Execution timeout"));
+				}, timeout);
+				t.after(() => clearTimeout(timer));
+				worker.once("message", (value) => {
+					clearTimeout(timer);
+					worker.terminate();
+					resolve(value);
+				});
+				worker.once("error", (error) => {
+					clearTimeout(timer);
+					worker.terminate();
+					reject(error);
+				});
+			});
+			assert.ok(
+				accepted.has(compareResult(item, result).status),
+				JSON.stringify(result),
 			);
-			const timer = setTimeout(() => {
-				worker.terminate();
-				reject(Error("Execution timeout"));
-			}, 100000);
-			worker.once("message", (value) => {
-				clearTimeout(timer);
-				worker.terminate();
-				resolve(value);
-			});
-			worker.once("error", (error) => {
-				clearTimeout(timer);
-				worker.terminate();
-				reject(error);
-			});
-		});
-		assert.ok(
-			accepted.has(compareResult(item, result).status),
-			JSON.stringify(result),
-		);
-		if (id === "example-117")
-			assert.match(result.actual, /total-pushes = 31 maximum-depth = 14/);
-		if (id === "example-082") assert.match(result.actual, /\(77 212\)/);
-	});
+			if (id === "example-110") assert.equal(result.actual, item.expected);
+			if (id === "example-117")
+				assert.match(result.actual, /total-pushes = 31 maximum-depth = 14/);
+			if (id === "example-082") assert.match(result.actual, /\(77 212\)/);
+		},
+	);
 }
 test("All 119 cells have current successful worker and real tp-scheme browser records", () => {
 	for (const filename of ["verification.json", "browser-verification.json"]) {
@@ -77,6 +86,13 @@ test("All 119 cells have current successful worker and real tp-scheme browser re
 				assert.equal(r.sourceMatches, true);
 				assert.equal(r.queryMatches, true);
 				assert.equal(r.shadow, false);
+				assert.equal(r.expected, e.expected);
+				assert.ok(
+					Number.isFinite(r.executionMilliseconds) &&
+						r.executionMilliseconds >= 0,
+				);
+				assert.ok(r.milliseconds >= r.executionMilliseconds);
+				assert.ok(Number.isFinite(Date.parse(r.checkedAt)));
 			} else assert.equal(r.expected, e.expected);
 		}
 	}

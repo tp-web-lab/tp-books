@@ -1,0 +1,31 @@
+(load-project "/reference.scm")
+
+(define (find-variable name environment)
+ (let scan-frames ((frames environment) (depth 0))
+  (if (null? frames) 'not-found
+   (let scan-vars ((vars (car frames)) (offset 0))
+    (cond ((null? vars) (scan-frames (cdr frames) (+ depth 1)))
+     ((eq? name (car vars)) (list depth offset)) (else (scan-vars (cdr vars) (+ offset 1))))))))
+(define (address-cell address environment)
+ (list-tail (frame-values (list-ref environment (car address))) (cadr address)))
+(define (lexical-address-lookup address environment)
+ (let ((value (car (address-cell address environment))))
+  (if (eq? value '*unassigned*) (error "Unassigned lexical variable" address) value)))
+(define (lexical-address-set! address value environment)
+ (set-car! (address-cell address environment) value))
+((machine 'install-operations) (list (list 'lexical-address-lookup lexical-address-lookup) (list 'lexical-address-set! lexical-address-set!)))
+(define compile-time-environment '())
+(define environment-trace '())
+(define original-compile-lambda-body compile-lambda-body)
+(define (compile-lambda-body exp entry)
+ (let ((old compile-time-environment))
+  (dynamic-wind
+   (lambda()(set! compile-time-environment (cons (lambda-parameters exp) old)) (set! environment-trace (cons compile-time-environment environment-trace)))
+   (lambda()(original-compile-lambda-body exp entry))
+   (lambda()(set! compile-time-environment old)))))(define (compiled-value expression)
+ (machine-value expression #t #f #f) (get-register-contents machine 'val))
+
+(define (run-exercise)
+  (list (compiled-value '((lambda(x)((lambda(y)(+ x y)) 3)) 4)) (reverse environment-trace)))
+
+(run-exercise)

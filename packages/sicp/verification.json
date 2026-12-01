@@ -19,7 +19,7 @@
   },
   {
     "id": "example-003",
-    "signature": "b21095ee7d65bde57481e1fe1df2311df684d067628277a740ed8a5515bc8066",
+    "signature": "3647e26a3c2f0858238dcefda24819969eca911f5b512d0e8870c05acca077af",
     "page": "07-1-1-the-elements-of-programming.md",
     "line": 227,
     "status": "passed",
@@ -308,9 +308,9 @@
   },
   {
     "id": "example-035",
-    "signature": "e0f2e9889a48952ed435e65c70e0b6bbd89f60720104eb12eb423f2e9bcb1e4e",
+    "signature": "65ff6b8eb3e6872d5fa73e8f1ff73742a973e9784cb49a9cac3cda9b324ee884",
     "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
-    "line": 3194,
+    "line": 3230,
     "status": "passed",
     "expected": "(25 16 9 4 1)",
     "actual": "(25 16 9 4 1)"
@@ -992,9 +992,10 @@
     "id": "example-110",
     "signature": "d51f67ef5ed874f1f73c48ad9da8ad13149e14259fc4d0fb2f8b2e7c315c9624",
     "page": "26-4-4-logic-programming.md",
-    "line": 13962,
+    "line": 15394,
     "status": "passed",
     "expected": ";;; Query results:\n(append-to-form () (a b c d) (a b c d))\n(append-to-form (a) (b c d) (a b c d))\n(append-to-form (a b) (c d) (a b c d))\n(append-to-form (a b c) (d) (a b c d))\n(append-to-form (a b c d) () (a b c d))",
+    "milliseconds": 18713,
     "actual": ";;; Query results:\n(append-to-form () (a b c d) (a b c d))\n(append-to-form (a) (b c d) (a b c d))\n(append-to-form (a b) (c d) (a b c d))\n(append-to-form (a b c) (d) (a b c d))\n(append-to-form (a b c d) () (a b c d))"
   },
   {
@@ -1029,54 +1030,60 @@
     "id": "example-114",
     "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
     "page": "32-5-5-compilation.md",
-    "line": 18129,
+    "line": 19905,
     "status": "passed",
     "expected": ";;; EC-Eval value:\nok",
+    "milliseconds": 7886,
     "actual": ";;; EC-Eval value:\nok"
   },
   {
     "id": "example-115",
     "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
     "page": "32-5-5-compilation.md",
-    "line": 18146,
+    "line": 19922,
     "status": "passed",
     "expected": ";;; EC-Eval value:\n120",
+    "milliseconds": 10190,
     "actual": ";;; EC-Eval value:\n120"
   },
   {
     "id": "example-116",
     "signature": "85ba7903dc328ed2156fe5b1651f30b75fa4f406a3c19b23979582aed1c130f5",
     "page": "32-5-5-compilation.md",
-    "line": 18205,
+    "line": 19981,
     "status": "passed",
     "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+    "milliseconds": 9340,
     "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok"
   },
   {
     "id": "example-117",
     "signature": "d46a3d2dc2b2b26faa4ce6f7f26c1a31a736601aba5322e4cb68c4e37d839125",
     "page": "32-5-5-compilation.md",
-    "line": 18223,
+    "line": 19999,
     "status": "passed",
     "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+    "milliseconds": 10623,
     "actual": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120"
   },
   {
     "id": "example-118",
     "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
     "page": "32-5-5-compilation.md",
-    "line": 18273,
+    "line": 20063,
     "status": "passed",
     "expected": ";;; EC-Eval value:\nok",
+    "milliseconds": 9535,
     "actual": ";;; EC-Eval value:\nok"
   },
   {
     "id": "example-119",
     "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
     "page": "32-5-5-compilation.md",
-    "line": 18290,
+    "line": 20080,
     "status": "passed",
     "expected": ";;; EC-Eval value:\n120",
+    "milliseconds": 8115,
     "actual": ";;; EC-Eval value:\n120"
   }
 ]

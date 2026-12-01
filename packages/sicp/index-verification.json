@@ -1,0 +1,157 @@
+{
+  "pages": [
+    {
+      "page": "03-preface.md",
+      "occurrences": 1
+    },
+    {
+      "page": "04-preface-to-the-first-edition.md",
+      "occurrences": 1
+    },
+    {
+      "page": "06-1-building-abstractions-with-procedures.md",
+      "occurrences": 55
+    },
+    {
+      "page": "07-1-1-the-elements-of-programming.md",
+      "occurrences": 273
+    },
+    {
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md",
+      "occurrences": 185
+    },
+    {
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "occurrences": 162
+    },
+    {
+      "page": "10-2-building-abstractions-with-data.md",
+      "occurrences": 15
+    },
+    {
+      "page": "11-2-1-introduction-to-data-abstraction.md",
+      "occurrences": 132
+    },
+    {
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "occurrences": 249
+    },
+    {
+      "page": "13-2-3-symbolic-data.md",
+      "occurrences": 166
+    },
+    {
+      "page": "14-2-4-multiple-representations-for-abstract-data.md",
+      "occurrences": 108
+    },
+    {
+      "page": "15-2-5-systems-with-generic-operations.md",
+      "occurrences": 174
+    },
+    {
+      "page": "16-3-modularity-objects-and-state.md",
+      "occurrences": 8
+    },
+    {
+      "page": "17-3-1-assignment-and-local-state.md",
+      "occurrences": 103
+    },
+    {
+      "page": "18-3-2-the-environment-model-of-evaluation.md",
+      "occurrences": 58
+    },
+    {
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "occurrences": 248
+    },
+    {
+      "page": "20-3-4-concurrency-time-is-of-the-essence.md",
+      "occurrences": 84
+    },
+    {
+      "page": "21-3-5-streams.md",
+      "occurrences": 249
+    },
+    {
+      "page": "22-4-metalinguistic-abstraction.md",
+      "occurrences": 12
+    },
+    {
+      "page": "23-4-1-the-metacircular-evaluator.md",
+      "occurrences": 209
+    },
+    {
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+      "occurrences": 81
+    },
+    {
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "occurrences": 124
+    },
+    {
+      "page": "26-4-4-logic-programming.md",
+      "occurrences": 265
+    },
+    {
+      "page": "27-5-computing-with-register-machines.md",
+      "occurrences": 3
+    },
+    {
+      "page": "28-5-1-designing-register-machines.md",
+      "occurrences": 96
+    },
+    {
+      "page": "29-5-2-a-register-machine-simulator.md",
+      "occurrences": 111
+    },
+    {
+      "page": "30-5-3-storage-allocation-and-garbage-collection.md",
+      "occurrences": 92
+    },
+    {
+      "page": "31-5-4-the-explicit-control-evaluator.md",
+      "occurrences": 105
+    },
+    {
+      "page": "32-5-5-compilation.md",
+      "occurrences": 182
+    }
+  ],
+  "terms": 3015,
+  "roots": 1625,
+  "letters": [
+    "Symbols",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "occurrences": 3551,
+  "crossrefs": 168,
+  "crossLetterNavigation": true,
+  "originLinks": true,
+  "noteLink": true,
+  "backHistory": true
+}

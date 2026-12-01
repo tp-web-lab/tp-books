@@ -1,0 +1,10 @@
+(define (accumulate combine zero term a next b)
+ (if (> a b) zero (combine (term a) (accumulate combine zero term (next a) next b))))
+(define (accumulate-iter combine zero term a next b)
+ (let loop ((a a) (result zero)) (if (> a b) result (loop (next a) (combine result (term a))))))
+(define (inc x) (+ x 1))
+(define (identity x) x)
+(define (sum term a next b) (accumulate-iter + 0 term a next b))
+
+(define (run-exercise)
+  (sum identity 1 inc 100))

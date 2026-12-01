@@ -1,0 +1,34 @@
+{
+  "run": {
+    "startedAt": "2026-11-23T15:16:04.491Z",
+    "finishedAt": "2026-11-23T15:26:34.495Z",
+    "milliseconds": 630026,
+    "base": "http://127.0.0.1:4346/",
+    "browser": "firefox",
+    "version": "153.0",
+    "requested": 119,
+    "completed": 119,
+    "statuses": {
+      "passed": 107,
+      "equivalent": 7,
+      "exercise-result": 3,
+      "expected-error": 1,
+      "error": 1
+    }
+  },
+  "result": {
+    "id": "example-119",
+    "checkedAt": "2026-11-23T15:26:34.491Z",
+    "runId": "2026-11-23T15:16:04.491Z",
+    "expected": ";;; EC-Eval value:\n120",
+    "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+    "status": "error",
+    "reason": "Browser execution exceeded 180000 ms",
+    "actual": "",
+    "error": "Browser execution exceeded 180000 ms",
+    "sourceMatches": false,
+    "queryMatches": false,
+    "shadow": false,
+    "milliseconds": 180213
+  }
+}

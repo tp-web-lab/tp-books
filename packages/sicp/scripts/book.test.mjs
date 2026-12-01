@@ -1,10 +1,11 @@
+import {expandExerciseSources} from "./exercise-files.mjs";
 import test from 'node:test';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {Worker} from 'node:worker_threads';
 const root=new URL('../',import.meta.url);
-const read=p=>readFileSync(new URL(p,root),'utf8');
+const read=p=>expandExerciseSources(readFileSync(new URL(p,root),'utf8'),root);
 const pages=JSON.parse(read('pages.json')),examples=JSON.parse(read('examples.json'));
 test('Every level-one and level-two section has a page and navigation entry',()=>{
  assert.equal(pages.length,[...read('source/sicp-canonical.md').matchAll(/^#{1,2} .+$/gm)].length);
@@ -32,7 +33,7 @@ for(const id of ['example-001','example-004','example-008','example-013','exampl
 test('Audit covers every interpreter, including failures and differences',()=>{
  const results=JSON.parse(read('verification.json'));
  assert.deepEqual(results.map(r=>r.id),examples.map(e=>e.id));
- const audit=read('public/docs/audit.md');for(const r of results)assert.ok(audit.includes(`[${r.id}]`));
+ const audit=read('reports/audit.md');for(const r of results)assert.ok(audit.includes(`[${r.id}]`));
 });
 
 test('All local book illustrations exist',()=>{
@@ -55,9 +56,9 @@ test('Every original note retains its number and local target',()=>{
  let count=0;
  for(const page of pages){
   const text=read('public/docs/'+page.file);
-  for(const match of text.matchAll(/<sup><a href="#(note-\d+-(\d+))">(\d+)<\/a><\/sup>/g)){
-   assert.equal(match[2],match[3]);
-   assert.ok(text.includes('id="'+match[1]+'"'),match[1]);
+  for(const match of text.matchAll(/:tp-ref:\{href="\^(\d+-(\d+))"\}/g)){
+   assert.ok(text.includes('ref="'+match[1]+'" number="'+match[2]+'" id="note-'+match[1]+'"'),match[1]);
+   assert.match(text, /tp-listof \{selector="tp-note"\}/);
    count++;
   }
  }
@@ -94,4 +95,64 @@ test('Text conformity report covers current source and every section',()=>{
  assert.equal(report.sections.reduce((n,s)=>n+s.unresolved,0),0);
  assert.equal(report.codeCounts.unresolved,0);
  assert.equal(Object.values(report.codeCounts).reduce((a,b)=>a+b,0),1424);
+});
+
+test('Notes appendix collects the original notes without merging their numbering',()=>{
+ assert.match(read('public/docs/notes.md'), /tp-global-listof \{selector="tp-note"\}/);
+ assert.match(read('public/docs/sidebar.md'), /\[Notes\]\(notes.md\)/);
+ const definitions=pages.flatMap(page=>[...read('public/docs/'+page.file).matchAll(/::::: tp-note \{ref="([^"]+)"/g)].map(m=>m[1]));
+ assert.equal(definitions.length,338);
+ assert.equal(new Set(definitions).size,338);
+});
+
+test('The figure appendix preserves all original captions and unique figure anchors',()=>{
+ const texts=pages.map(page=>read('public/docs/'+page.file));
+ const ids=texts.flatMap(text=>[...text.matchAll(/:::::::: figure \{id="([^"]+)" data-sicp-figure\}/g)].map(m=>m[1]));
+ assert.equal(ids.length,95);assert.equal(new Set(ids).size,95);
+ assert.equal(texts.reduce((n,text)=>n+[...text.matchAll(/^::::::: figcaption$/gm)].length,0),95);
+ const original=[...read('source/sicp-canonical.md').matchAll(/^\*\*Figure ([\d.]+)\.\*\*/gm)].map(m=>m[1]);
+ const adapted=texts.flatMap(text=>[...text.matchAll(/^\*\*Figure ([\d.]+)\.\*\*/gm)].map(m=>m[1]));
+ assert.deepEqual(adapted,original);
+ assert.match(read('public/docs/figures.md'),/tp-global-listof \{selector="figure\[data-sicp-figure\]"\}/);
+ assert.match(read('public/docs/sidebar.md'),/\[List of figures\]\(figures.md\)/);
+ assert.ok(texts.every(text=>!text.includes('<!--tp-figure:')));
+});
+
+test('The exercise appendix preserves every exercise number and provides unique anchors',()=>{
+ const original=[...read('source/sicp-canonical.md').matchAll(/^\*\*Exercise (\d+\.\d+)\.\*\*/gm)].map(m=>m[1]);
+ const adapted=pages.flatMap(page=>[...read('public/docs/'+page.file).matchAll(/^:strong:`Exercise (\d+\.\d+)\.`\{id="([^"]+)" title="([^"]+)" data-sicp-exercise\}/gm)]);
+ assert.equal(adapted.length,357);
+ assert.deepEqual(adapted.map(m=>m[1]),original);
+ assert.equal(new Set(adapted.map(m=>m[2])).size,357);
+ for(const match of adapted){assert.equal(match[2],'sicp-exercise-'+match[1].replace('.','-'));assert.equal(match[3],'Exercise '+match[1]);}
+ assert.match(read('public/docs/exercises.md'),/tp-global-listof \{selector="\[data-sicp-exercise\]"\}/);
+ assert.match(read('public/docs/sidebar.md'),/\[List of exercises\]\(exercises.md\)/);
+});
+
+test('Interpreters load the complete verified programs from external Scheme files',()=>{
+ for(const e of examples){
+  const text=read(`public/docs/${e.page}`);
+  assert.ok(text.includes(`src="examples/${e.id}.scm"`),e.id);
+  assert.equal(read(`public/docs/examples/${e.id}.scm`),e.program+'\n',e.id);
+  assert.ok(e.program.trim(),e.id+' source must not be empty');
+  assert.ok(!text.includes(':::: script {type="tp/scheme"}'),e.page);
+ }
+});
+
+test('The examples appendix groups every interpreter and its source by reading section',()=>{
+ const text=read('public/docs/examples.md');
+ const sections=pages.filter(p=>examples.some(e=>e.page===p.file));
+ assert.equal([...text.matchAll(/^::: tp-accordion$/gm)].length,sections.length);
+ assert.ok(!text.includes('open-indexes'));
+ for(const page of sections)assert.ok(text.includes('\n'+page.title+'\n:\n'));
+ for(const e of examples){
+  assert.equal(text.split(`](${e.page}#${e.id})`).length-1,1,e.id);
+  assert.equal(text.split(`](docs/examples/${e.id}.scm)`).length-1,1,e.id);
+  const entry=text.split('\n').find(line=>line.includes(`](${e.page}#${e.id})`));
+  assert.ok(entry.includes('Query: `'+e.query+'`'),e.id);
+  assert.ok(read('public/docs/'+e.page).includes(`id="${e.id}"`));
+  assert.ok(existsSync(new URL('public/docs/examples/'+e.id+'.scm',root)));
+ }
+ assert.match(read('public/docs/sidebar.md'),/\[List of examples\]\(examples.md\)/);
+ assert.match(read('public/docs/cover.md'),/\[List of examples\]\(examples.md\)/);
 });

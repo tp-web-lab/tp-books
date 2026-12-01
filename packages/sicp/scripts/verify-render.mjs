@@ -14,6 +14,7 @@ try {
  for(const entry of pages){
   errors=[];
   await page.goto(base+'#/'+entry.file);
+  await page.waitForFunction(title=>[...document.querySelectorAll('h1,h2')].some(e=>e.textContent.trim()===title),entry.title);
   await page.waitForTimeout(3500);
   const result=await page.evaluate(()=>{
    const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);

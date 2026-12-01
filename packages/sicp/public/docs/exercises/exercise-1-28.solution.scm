@@ -1,0 +1,10 @@
+(define (expmod-checked b e m)
+ (cond ((= e 0) 1)
+ ((even? e) (let* ((x (expmod-checked b (/ e 2) m)) (y (remainder (* x x) m)))
+  (if (and (= y 1) (not (= x 1)) (not (= x (- m 1)))) 0 y)))
+ (else (remainder (* b (expmod-checked b (- e 1) m)) m))))
+(define (miller-rabin-all? n)
+ (and (> n 1) (let loop ((a 1)) (or (= a n) (and (= (expmod-checked a (- n 1) n) 1) (loop (+ a 1)))))))
+
+(define (run-exercise)
+  (map miller-rabin-all? (list 17 561 1105 1729)))

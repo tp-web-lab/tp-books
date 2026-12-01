@@ -1,0 +1,2519 @@
+[
+  {
+    "number": "3.2",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Initially zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Initially zero\"))"
+      },
+      {
+        "name": "Reset then recount",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Reset then recount\"))"
+      }
+    ],
+    "milliseconds": 618
+  },
+  {
+    "number": "3.1",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero increment",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Zero increment\"))"
+      },
+      {
+        "name": "Independent states",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value -2 11 1) (expected-value -2 11 1) (test-name . \"Independent states\"))"
+      }
+    ],
+    "milliseconds": 627
+  },
+  {
+    "number": "3.4",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Exact balance can be withdrawn",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Exact balance can be withdrawn\"))"
+      },
+      {
+        "name": "Overdraft leaves balance unchanged",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value \"Insufficient funds\" 5) (expected-value \"Insufficient funds\" 5) (test-name . \"Overdraft leaves balance unchanged\"))"
+      }
+    ],
+    "milliseconds": 586
+  },
+  {
+    "number": "3.3",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Exact balance can be withdrawn",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Exact balance can be withdrawn\"))"
+      },
+      {
+        "name": "Overdraft leaves balance unchanged",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value \"Insufficient funds\" 5) (expected-value \"Insufficient funds\" 5) (test-name . \"Overdraft leaves balance unchanged\"))"
+      }
+    ],
+    "milliseconds": 607
+  },
+  {
+    "number": "3.6",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero seed first value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Zero seed first value\"))"
+      },
+      {
+        "name": "Reset restores same sequence",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Reset restores same sequence\"))"
+      }
+    ],
+    "milliseconds": 576
+  },
+  {
+    "number": "3.5",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Always true predicate gives rectangle area",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 6) (expected-value . 6) (test-name . \"Always true predicate gives rectangle area\"))"
+      },
+      {
+        "name": "Always false predicate gives zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Always false predicate gives zero\"))"
+      }
+    ],
+    "milliseconds": 1057
+  },
+  {
+    "number": "3.7",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Wrong original password rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Wrong original password rejected\"))"
+      },
+      {
+        "name": "Joint deposit visible through original",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Joint deposit visible through original\"))"
+      }
+    ],
+    "milliseconds": 581
+  },
+  {
+    "number": "3.8",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Fresh closure starts at zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Fresh closure starts at zero\"))"
+      },
+      {
+        "name": "Previous value preserved",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 4 8) (expected-value 0 4 8) (test-name . \"Previous value preserved\"))"
+      }
+    ],
+    "milliseconds": 603
+  },
+  {
+    "number": "3.17",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty structure",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Empty structure\"))"
+      },
+      {
+        "name": "Shared tail counted once",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 2) (expected-value . 2) (test-name . \"Shared tail counted once\"))"
+      }
+    ],
+    "milliseconds": 569
+  },
+  {
+    "number": "3.18",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty and improper lists",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value #f #f) (expected-value #f #f) (test-name . \"Empty and improper lists\"))"
+      },
+      {
+        "name": "Single cell cycle",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Single cell cycle\"))"
+      }
+    ],
+    "milliseconds": 579
+  },
+  {
+    "number": "3.19",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty and improper lists",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value #f #f) (expected-value #f #f) (test-name . \"Empty and improper lists\"))"
+      },
+      {
+        "name": "Single cell cycle",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Single cell cycle\"))"
+      }
+    ],
+    "milliseconds": 562
+  },
+  {
+    "number": "3.21",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty front rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Empty front rejected\"))"
+      },
+      {
+        "name": "Drain and reuse queue",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value #t 2) (expected-value #t 2) (test-name . \"Drain and reuse queue\"))"
+      }
+    ],
+    "milliseconds": 680
+  },
+  {
+    "number": "3.22",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty front rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Empty front rejected\"))"
+      },
+      {
+        "name": "Drain and reuse queue",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value #t 2) (expected-value #t 2) (test-name . \"Drain and reuse queue\"))"
+      }
+    ],
+    "milliseconds": 659
+  },
+  {
+    "number": "3.24",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Missing key",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"Missing key\"))"
+      },
+      {
+        "name": "Overwrite existing key",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 2) (expected-value . 2) (test-name . \"Overwrite existing key\"))"
+      }
+    ],
+    "milliseconds": 582
+  },
+  {
+    "number": "3.23",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty deletion rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Empty deletion rejected\"))"
+      },
+      {
+        "name": "Both ends share singleton, then reuse",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 7 8 8) (expected-value 7 8 8) (test-name . \"Both ends share singleton, then reuse\"))"
+      }
+    ],
+    "milliseconds": 747
+  },
+  {
+    "number": "3.25",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Root key",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Root key\"))"
+      },
+      {
+        "name": "Sibling keys and overwrite",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 3 2 #f) (expected-value 3 2 #f) (test-name . \"Sibling keys and overwrite\"))"
+      }
+    ],
+    "milliseconds": 680
+  },
+  {
+    "number": "3.26",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty tree lookup",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"Empty tree lookup\"))"
+      },
+      {
+        "name": "Overwrite and negative key",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 7 8) (expected-value 7 8) (test-name . \"Overwrite and negative key\"))"
+      }
+    ],
+    "milliseconds": 643
+  },
+  {
+    "number": "3.28",
+    "passed": true,
+    "rows": [
+      {
+        "name": "All input pairs",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 1 1 1) (expected-value 0 1 1 1) (test-name . \"All input pairs\"))"
+      },
+      {
+        "name": "Signal can return to zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Signal can return to zero\"))"
+      }
+    ],
+    "milliseconds": 1339
+  },
+  {
+    "number": "3.29",
+    "passed": true,
+    "rows": [
+      {
+        "name": "All input pairs",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 1 1 1) (expected-value 0 1 1 1) (test-name . \"All input pairs\"))"
+      },
+      {
+        "name": "Signal can return to zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Signal can return to zero\"))"
+      }
+    ],
+    "milliseconds": 2399
+  },
+  {
+    "number": "3.33",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Average zero and negative",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . -2) (expected-value . -2) (test-name . \"Average zero and negative\"))"
+      },
+      {
+        "name": "Forget propagated value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"Forget propagated value\"))"
+      }
+    ],
+    "milliseconds": 1439
+  },
+  {
+    "number": "3.30",
+    "passed": true,
+    "rows": [
+      {
+        "name": "One-bit zero sum",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 0) (expected-value 0 0) (test-name . \"One-bit zero sum\"))"
+      },
+      {
+        "name": "One-bit carry input",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 1) (expected-value 1 1) (test-name . \"One-bit carry input\"))"
+      }
+    ],
+    "milliseconds": 2601
+  },
+  {
+    "number": "3.35",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Square zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Square zero\"))"
+      },
+      {
+        "name": "Negative square rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Negative square rejected\"))"
+      }
+    ],
+    "milliseconds": 775
+  },
+  {
+    "number": "3.47",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero capacity rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Zero capacity rejected\"))"
+      },
+      {
+        "name": "Unmatched release rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Unmatched release rejected\"))"
+      },
+      {
+        "name": "Single permit exhaustion",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value #t #f) (expected-value #t #f) (test-name . \"Single permit exhaustion\"))"
+      }
+    ],
+    "milliseconds": 625
+  },
+  {
+    "number": "3.37",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Freezing point",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 32) (expected-value . 32) (test-name . \"Freezing point\"))"
+      },
+      {
+        "name": "Negative shared point",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . -40) (expected-value . -40) (test-name . \"Negative shared point\"))"
+      }
+    ],
+    "milliseconds": 1755
+  },
+  {
+    "number": "3.48",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Same-account exchange is a no-op",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Same-account exchange is a no-op\"))"
+      },
+      {
+        "name": "Reverse exchange restores balances",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 2) (expected-value 1 2) (test-name . \"Reverse exchange restores balances\"))"
+      }
+    ],
+    "milliseconds": 847
+  },
+  {
+    "number": "3.50",
+    "passed": true,
+    "rows": [
+      {
+        "name": "One input empty",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"One input empty\"))"
+      },
+      {
+        "name": "Shortest input stops map",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 11) (expected-value 11) (test-name . \"Shortest input stops map\"))"
+      }
+    ],
+    "milliseconds": 823
+  },
+  {
+    "number": "3.54",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero requested values",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Zero requested values\"))"
+      },
+      {
+        "name": "Seventh factorial",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 5040) (expected-value . 5040) (test-name . \"Seventh factorial\"))"
+      }
+    ],
+    "milliseconds": 1020
+  },
+  {
+    "number": "3.55",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Singleton sum",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 7) (expected-value 7) (test-name . \"Singleton sum\"))"
+      },
+      {
+        "name": "Negative terms",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 3 -1 1) (expected-value 3 -1 1) (test-name . \"Negative terms\"))"
+      }
+    ],
+    "milliseconds": 893
+  },
+  {
+    "number": "3.59",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Exponential coefficients",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 1 1/2 1/6) (expected-value 1 1 1/2 1/6) (test-name . \"Exponential coefficients\"))"
+      },
+      {
+        "name": "Integrate constant stream",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 1/2 1/3) (expected-value 1 1/2 1/3) (test-name . \"Integrate constant stream\"))"
+      }
+    ],
+    "milliseconds": 1096
+  },
+  {
+    "number": "3.56",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Hamming initial value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Hamming initial value\"))"
+      },
+      {
+        "name": "Next distinct Hamming number",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 25) (expected-value . 25) (test-name . \"Next distinct Hamming number\"))"
+      }
+    ],
+    "milliseconds": 1505
+  },
+  {
+    "number": "3.60",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Geometric series product",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 2 3 4) (expected-value 1 2 3 4) (test-name . \"Geometric series product\"))"
+      },
+      {
+        "name": "Product constant term",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Product constant term\"))"
+      }
+    ],
+    "milliseconds": 1136
+  },
+  {
+    "number": "3.61",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Nonunit inverse rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Nonunit inverse rejected\"))"
+      },
+      {
+        "name": "Inverse geometric series",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 -1 0 0) (expected-value 1 -1 0 0) (test-name . \"Inverse geometric series\"))"
+      }
+    ],
+    "milliseconds": 1036
+  },
+  {
+    "number": "3.64",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Constant sequence limit",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Constant sequence limit\"))"
+      },
+      {
+        "name": "Different square root",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Different square root\"))"
+      }
+    ],
+    "milliseconds": 717
+  },
+  {
+    "number": "3.65",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Constant Euler transform",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 1 1) (expected-value 1 1 1) (test-name . \"Constant Euler transform\"))"
+      },
+      {
+        "name": "Acceleration on a constant",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 1 1) (expected-value 1 1 1) (test-name . \"Acceleration on a constant\"))"
+      }
+    ],
+    "milliseconds": 903
+  },
+  {
+    "number": "3.62",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero denominator constant rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Zero denominator constant rejected\"))"
+      },
+      {
+        "name": "Nonunit denominator normalization",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1/2 0 0 0) (expected-value 1/2 0 0 0) (test-name . \"Nonunit denominator normalization\"))"
+      }
+    ],
+    "milliseconds": 1799
+  },
+  {
+    "number": "3.67",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Different starting indices",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 3 5) (expected-value 3 5) (test-name . \"Different starting indices\"))"
+      },
+      {
+        "name": "Zero prefix length",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Zero prefix length\"))"
+      }
+    ],
+    "milliseconds": 634
+  },
+  {
+    "number": "3.70",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty weighted merge",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 3) (expected-value 1 3) (test-name . \"Empty weighted merge\"))"
+      },
+      {
+        "name": "Equal weights are both retained",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 1 2 3) (expected-value 1 1 2 3) (test-name . \"Equal weights are both retained\"))"
+      }
+    ],
+    "milliseconds": 801
+  },
+  {
+    "number": "3.69",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Triple enumeration first element",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 1 1) (expected-value 1 1 1) (test-name . \"Triple enumeration first element\"))"
+      },
+      {
+        "name": "Shifted triple input",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 2 3 4) (expected-value 2 3 4) (test-name . \"Shifted triple input\"))"
+      }
+    ],
+    "milliseconds": 3778
+  },
+  {
+    "number": "3.71",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty weighted merge",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 3) (expected-value 1 3) (test-name . \"Empty weighted merge\"))"
+      },
+      {
+        "name": "Equal weights are both retained",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 1 2 3) (expected-value 1 1 2 3) (test-name . \"Equal weights are both retained\"))"
+      }
+    ],
+    "milliseconds": 4700
+  },
+  {
+    "number": "3.73",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero current preserves voltage",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 7 7 7) (expected-value 7 7 7) (test-name . \"Zero current preserves voltage\"))"
+      },
+      {
+        "name": "Zero resistance integrates current",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 3/2 2) (expected-value 1 3/2 2) (test-name . \"Zero resistance integrates current\"))"
+      }
+    ],
+    "milliseconds": 1424
+  },
+  {
+    "number": "3.74",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty signal",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty signal\"))"
+      },
+      {
+        "name": "Transitions through zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value -1 1 -1) (expected-value -1 1 -1) (test-name . \"Transitions through zero\"))"
+      }
+    ],
+    "milliseconds": 798
+  },
+  {
+    "number": "3.75",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty smoothing input",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty smoothing input\"))"
+      },
+      {
+        "name": "Constant positive signal",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 0 0) (expected-value 0 0 0) (test-name . \"Constant positive signal\"))"
+      }
+    ],
+    "milliseconds": 691
+  },
+  {
+    "number": "3.76",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty signal",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty signal\"))"
+      },
+      {
+        "name": "Transitions through zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value -1 1 -1) (expected-value -1 1 -1) (test-name . \"Transitions through zero\"))"
+      }
+    ],
+    "milliseconds": 800
+  },
+  {
+    "number": "3.77",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero derivative",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 7 7 7) (expected-value 7 7 7) (test-name . \"Zero derivative\"))"
+      },
+      {
+        "name": "Constant derivative",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 1 2) (expected-value 0 1 2) (test-name . \"Constant derivative\"))"
+      }
+    ],
+    "milliseconds": 905
+  },
+  {
+    "number": "3.78",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero acceleration",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 2 3) (expected-value 1 2 3) (test-name . \"Zero acceleration\"))"
+      },
+      {
+        "name": "Equilibrium",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 0 0) (expected-value 0 0 0) (test-name . \"Equilibrium\"))"
+      }
+    ],
+    "milliseconds": 1022
+  },
+  {
+    "number": "3.79",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero acceleration",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 2 3) (expected-value 1 2 3) (test-name . \"Zero acceleration\"))"
+      },
+      {
+        "name": "Equilibrium",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 0 0) (expected-value 0 0 0) (test-name . \"Equilibrium\"))"
+      }
+    ],
+    "milliseconds": 956
+  },
+  {
+    "number": "3.72",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty weighted merge",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 3) (expected-value 1 3) (test-name . \"Empty weighted merge\"))"
+      },
+      {
+        "name": "Equal weights are both retained",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 1 2 3) (expected-value 1 1 2 3) (test-name . \"Equal weights are both retained\"))"
+      }
+    ],
+    "milliseconds": 9857
+  },
+  {
+    "number": "3.80",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero-energy circuit",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value (0 0 0) (0 0 0)) (expected-value (0 0 0) (0 0 0)) (test-name . \"Zero-energy circuit\"))"
+      },
+      {
+        "name": "Initial conditions retained",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 5 6) (expected-value 5 6) (test-name . \"Initial conditions retained\"))"
+      }
+    ],
+    "milliseconds": 1258
+  },
+  {
+    "number": "3.81",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty request stream",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty request stream\"))"
+      },
+      {
+        "name": "Reset zero then generate",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 1) (expected-value 0 1) (test-name . \"Reset zero then generate\"))"
+      }
+    ],
+    "milliseconds": 733
+  },
+  {
+    "number": "3.82",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Always true integrand",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 6 6 6) (expected-value 6 6 6) (test-name . \"Always true integrand\"))"
+      },
+      {
+        "name": "Always false integrand",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 0 0) (expected-value 0 0 0) (test-name . \"Always false integrand\"))"
+      }
+    ],
+    "milliseconds": 1507
+  },
+  {
+    "number": "4.1",
+    "passed": true,
+    "rows": [
+      {
+        "name": "No operands",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"No operands\"))"
+      },
+      {
+        "name": "Three operands, both directions",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value (1 2 3) (1 2 3)) (expected-value (1 2 3) (1 2 3)) (test-name . \"Three operands, both directions\"))"
+      }
+    ],
+    "milliseconds": 1089
+  },
+  {
+    "number": "4.2",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero-argument call",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Zero-argument call\"))"
+      },
+      {
+        "name": "Nested calls",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 12) (expected-value . 12) (test-name . \"Nested calls\"))"
+      }
+    ],
+    "milliseconds": 909
+  },
+  {
+    "number": "4.3",
+    "passed": true,
+    "rows": [
+      {
+        "name": "False branch",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"False branch\"))"
+      },
+      {
+        "name": "Closure captures local binding",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Closure captures local binding\"))"
+      }
+    ],
+    "milliseconds": 1008
+  },
+  {
+    "number": "4.4",
+    "passed": true,
+    "rows": [
+      {
+        "name": "And short circuits",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"And short circuits\"))"
+      },
+      {
+        "name": "Or keeps first truthy value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Or keeps first truthy value\"))"
+      }
+    ],
+    "milliseconds": 843
+  },
+  {
+    "number": "4.5",
+    "passed": true,
+    "rows": [
+      {
+        "name": "False recipient is not called",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"False recipient is not called\"))"
+      },
+      {
+        "name": "Predicate evaluated once",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 2) (expected-value . 2) (test-name . \"Predicate evaluated once\"))"
+      }
+    ],
+    "milliseconds": 6448
+  },
+  {
+    "number": "4.6",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty bindings",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Empty bindings\"))"
+      },
+      {
+        "name": "Parallel binding scope",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 12) (expected-value . 12) (test-name . \"Parallel binding scope\"))"
+      }
+    ],
+    "milliseconds": 1060
+  },
+  {
+    "number": "4.7",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty bindings",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Empty bindings\"))"
+      },
+      {
+        "name": "Repeated binding shadows",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 5) (expected-value . 5) (test-name . \"Repeated binding shadows\"))"
+      }
+    ],
+    "milliseconds": 1117
+  },
+  {
+    "number": "4.8",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Named let base case",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 8) (expected-value . 8) (test-name . \"Named let base case\"))"
+      },
+      {
+        "name": "Named let recursion",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 6) (expected-value . 6) (test-name . \"Named let recursion\"))"
+      }
+    ],
+    "milliseconds": 1587
+  },
+  {
+    "number": "4.9",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero iterations",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Zero iterations\"))"
+      },
+      {
+        "name": "Multiple loop body expressions",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 6) (expected-value . 6) (test-name . \"Multiple loop body expressions\"))"
+      }
+    ],
+    "milliseconds": 1701
+  },
+  {
+    "number": "4.10",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero-argument function",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 8) (expected-value . 8) (test-name . \"Zero-argument function\"))"
+      },
+      {
+        "name": "Nested function scope",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 5) (expected-value . 5) (test-name . \"Nested function scope\"))"
+      }
+    ],
+    "milliseconds": 1071
+  },
+  {
+    "number": "4.11",
+    "passed": true,
+    "rows": [
+      {
+        "name": "False value is bound",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"False value is bound\"))"
+      },
+      {
+        "name": "Inner definition does not replace outer",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 2) (expected-value . 2) (test-name . \"Inner definition does not replace outer\"))"
+      }
+    ],
+    "milliseconds": 1047
+  },
+  {
+    "number": "4.12",
+    "passed": true,
+    "rows": [
+      {
+        "name": "False value is bound",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"False value is bound\"))"
+      },
+      {
+        "name": "Inner definition does not replace outer",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 2) (expected-value . 2) (test-name . \"Inner definition does not replace outer\"))"
+      }
+    ],
+    "milliseconds": 1007
+  },
+  {
+    "number": "4.13",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Outer binding survives local removal",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Outer binding survives local removal\"))"
+      },
+      {
+        "name": "Missing local binding raises",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Missing local binding raises\"))"
+      }
+    ],
+    "milliseconds": 1000
+  },
+  {
+    "number": "4.17",
+    "passed": true,
+    "rows": [
+      {
+        "name": "No internal definitions",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 5) (expected-value . 5) (test-name . \"No internal definitions\"))"
+      },
+      {
+        "name": "Premature internal reference raises",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Premature internal reference raises\"))"
+      }
+    ],
+    "milliseconds": 1086
+  },
+  {
+    "number": "4.22",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Factorial base case",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Factorial base case\"))"
+      },
+      {
+        "name": "Parity boundary and odd",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value #t #f #t) (expected-value #t #f #t) (test-name . \"Parity boundary and odd\"))"
+      }
+    ],
+    "milliseconds": 708
+  },
+  {
+    "number": "4.21",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty letrec",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Empty letrec\"))"
+      },
+      {
+        "name": "Recursive base and multiple calls",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 6) (expected-value 1 6) (test-name . \"Recursive base and multiple calls\"))"
+      }
+    ],
+    "milliseconds": 1621
+  },
+  {
+    "number": "4.25",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero benchmark executions",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Zero benchmark executions\"))"
+      },
+      {
+        "name": "Analyzed expression on another input",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 12) (expected-value . 12) (test-name . \"Analyzed expression on another input\"))"
+      }
+    ],
+    "milliseconds": 787
+  },
+  {
+    "number": "4.23",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty let bindings",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Empty let bindings\"))"
+      },
+      {
+        "name": "Parallel let scope",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 5) (expected-value . 5) (test-name . \"Parallel let scope\"))"
+      }
+    ],
+    "milliseconds": 1142
+  },
+  {
+    "number": "4.27",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unless true skips usual value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Unless true skips usual value\"))"
+      },
+      {
+        "name": "Unless false returns usual value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Unless false returns usual value\"))"
+      }
+    ],
+    "milliseconds": 1284
+  },
+  {
+    "number": "4.29",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Delayed operator",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 5) (expected-value . 5) (test-name . \"Delayed operator\"))"
+      },
+      {
+        "name": "Unused argument not forced",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 8) (expected-value . 8) (test-name . \"Unused argument not forced\"))"
+      }
+    ],
+    "milliseconds": 1785
+  },
+  {
+    "number": "4.30",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Memoized argument used three times",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Memoized argument used three times\"))"
+      },
+      {
+        "name": "Unused argument has no effect",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Unused argument has no effect\"))"
+      }
+    ],
+    "milliseconds": 1874
+  },
+  {
+    "number": "4.32",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Plain lazy repeats effects",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 2) (expected-value . 2) (test-name . \"Plain lazy repeats effects\"))"
+      },
+      {
+        "name": "Memoized lazy forces once",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Memoized lazy forces once\"))"
+      }
+    ],
+    "milliseconds": 1739
+  },
+  {
+    "number": "4.33",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Head does not force tail",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 4) (expected-value . 4) (test-name . \"Head does not force tail\"))"
+      },
+      {
+        "name": "Tail does not force head",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Tail does not force head\"))"
+      }
+    ],
+    "milliseconds": 1006
+  },
+  {
+    "number": "4.34",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty quoted list",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty quoted list\"))"
+      },
+      {
+        "name": "Nested quoted list",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . a) (expected-value . a) (test-name . \"Nested quoted list\"))"
+      }
+    ],
+    "milliseconds": 917
+  },
+  {
+    "number": "4.35",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero preview limit",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value …) (expected-value …) (test-name . \"Zero preview limit\"))"
+      },
+      {
+        "name": "Finite preview stops at end",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 9) (expected-value 9) (test-name . \"Finite preview stops at end\"))"
+      }
+    ],
+    "milliseconds": 944
+  },
+  {
+    "number": "4.37",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty finite choice",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty finite choice\"))"
+      },
+      {
+        "name": "Two consecutive integers",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 7 8) (expected-value 7 8) (test-name . \"Two consecutive integers\"))"
+      }
+    ],
+    "milliseconds": 1931
+  },
+  {
+    "number": "4.36",
+    "passed": true,
+    "rows": [
+      {
+        "name": "No triple in small interval",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"No triple in small interval\"))"
+      },
+      {
+        "name": "Degenerate interval",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Degenerate interval\"))"
+      }
+    ],
+    "milliseconds": 6961
+  },
+  {
+    "number": "4.40",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unique assignment satisfies all constraints",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Unique assignment satisfies all constraints\"))"
+      },
+      {
+        "name": "Top-floor restriction is enforced",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"Top-floor restriction is enforced\"))"
+      }
+    ],
+    "milliseconds": 860
+  },
+  {
+    "number": "4.41",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unique assignment satisfies all constraints",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Unique assignment satisfies all constraints\"))"
+      },
+      {
+        "name": "Top-floor restriction is enforced",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"Top-floor restriction is enforced\"))"
+      }
+    ],
+    "milliseconds": 784
+  },
+  {
+    "number": "4.42",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unique assignment satisfies all constraints",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Unique assignment satisfies all constraints\"))"
+      },
+      {
+        "name": "Top-floor restriction is enforced",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"Top-floor restriction is enforced\"))"
+      }
+    ],
+    "milliseconds": 791
+  },
+  {
+    "number": "4.39",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unique assignment satisfies all constraints",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Unique assignment satisfies all constraints\"))"
+      },
+      {
+        "name": "Top-floor restriction is enforced",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"Top-floor restriction is enforced\"))"
+      }
+    ],
+    "milliseconds": 20799
+  },
+  {
+    "number": "4.43",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Xor truth table",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value #f #t #t #f) (expected-value #f #t #t #f) (test-name . \"Xor truth table\"))"
+      },
+      {
+        "name": "Distinct people in solution",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Distinct people in solution\"))"
+      }
+    ],
+    "milliseconds": 19983
+  },
+  {
+    "number": "4.44",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Additional condition narrows solutions",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Additional condition narrows solutions\"))"
+      },
+      {
+        "name": "Known constrained assignment",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value meta data functions state machines) (expected-value meta data functions state machines) (test-name . \"Known constrained assignment\"))"
+      }
+    ],
+    "milliseconds": 7671
+  },
+  {
+    "number": "4.45",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty board",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value ()) (expected-value ()) (test-name . \"Empty board\"))"
+      },
+      {
+        "name": "One queen",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value (1)) (expected-value (1)) (test-name . \"One queen\"))"
+      },
+      {
+        "name": "Two queens have no solution",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Two queens have no solution\"))"
+      }
+    ],
+    "milliseconds": 5942
+  },
+  {
+    "number": "4.49",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty sentence rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty sentence rejected\"))"
+      },
+      {
+        "name": "Simple complete sentence",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Simple complete sentence\"))"
+      },
+      {
+        "name": "Trailing word rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Trailing word rejected\"))"
+      }
+    ],
+    "milliseconds": 8348
+  },
+  {
+    "number": "4.51",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty randomized choice",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty randomized choice\"))"
+      },
+      {
+        "name": "Random order retains all choices",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 4 9) (expected-value 1 4 9) (test-name . \"Random order retains all choices\"))"
+      }
+    ],
+    "milliseconds": 1111
+  },
+  {
+    "number": "4.50",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Bounded sentence generation",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Bounded sentence generation\"))"
+      },
+      {
+        "name": "First two generated sentences differ",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"First two generated sentences differ\"))"
+      }
+    ],
+    "milliseconds": 5182
+  },
+  {
+    "number": "4.52",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Ordinary assignment rolls back",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Ordinary assignment rolls back\"))"
+      },
+      {
+        "name": "Permanent assignment survives failure",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 8) (expected-value . 8) (test-name . \"Permanent assignment survives failure\"))"
+      }
+    ],
+    "milliseconds": 1184
+  },
+  {
+    "number": "4.53",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Immediate failure takes fallback",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 9) (expected-value 9) (test-name . \"Immediate failure takes fallback\"))"
+      },
+      {
+        "name": "Success before fallback",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 2 9) (expected-value 2 9) (test-name . \"Success before fallback\"))"
+      }
+    ],
+    "milliseconds": 1172
+  },
+  {
+    "number": "4.55",
+    "passed": true,
+    "rows": [
+      {
+        "name": "False require rejects branch",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"False require rejects branch\"))"
+      },
+      {
+        "name": "True require retains value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 7) (expected-value 7) (test-name . \"True require retains value\"))"
+      }
+    ],
+    "milliseconds": 1049
+  },
+  {
+    "number": "4.56",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unknown supervisor",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Unknown supervisor\"))"
+      },
+      {
+        "name": "One known salary",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"One known salary\"))"
+      }
+    ],
+    "milliseconds": 5266
+  },
+  {
+    "number": "4.57",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Impossible salary filter",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Impossible salary filter\"))"
+      },
+      {
+        "name": "Boundary salary match",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Boundary salary match\"))"
+      }
+    ],
+    "milliseconds": 7987
+  },
+  {
+    "number": "4.59",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Division leader",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Division leader\"))"
+      },
+      {
+        "name": "Subordinate is not leader",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Subordinate is not leader\"))"
+      }
+    ],
+    "milliseconds": 14598
+  },
+  {
+    "number": "4.58",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Self replacement forbidden",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Self replacement forbidden\"))"
+      },
+      {
+        "name": "Peer replacement allowed",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Peer replacement allowed\"))"
+      }
+    ],
+    "milliseconds": 19814
+  },
+  {
+    "number": "4.60",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unknown employee gets company meeting",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Unknown employee gets company meeting\"))"
+      },
+      {
+        "name": "No Sunday meetings",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"No Sunday meetings\"))"
+      }
+    ],
+    "milliseconds": 13559
+  },
+  {
+    "number": "4.63",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Singleton last pair",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value (last-pair (a) (a))) (expected-value (last-pair (a) (a))) (test-name . \"Singleton last pair\"))"
+      },
+      {
+        "name": "Empty list has no last pair",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty list has no last pair\"))"
+      }
+    ],
+    "milliseconds": 12920
+  },
+  {
+    "number": "4.61",
+    "passed": true,
+    "rows": [
+      {
+        "name": "No self neighbors",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"No self neighbors\"))"
+      },
+      {
+        "name": "Different towns cannot be neighbors",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Different towns cannot be neighbors\"))"
+      }
+    ],
+    "milliseconds": 32591
+  },
+  {
+    "number": "4.67",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty aggregation",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Empty aggregation\"))"
+      },
+      {
+        "name": "One employee",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 60000) (expected-value . 60000) (test-name . \"One employee\"))"
+      }
+    ],
+    "milliseconds": 10679
+  },
+  {
+    "number": "4.68",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Loop rejected for another constant",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Loop rejected for another constant\"))"
+      },
+      {
+        "name": "Finite query unaffected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Finite query unaffected\"))"
+      }
+    ],
+    "milliseconds": 11350
+  },
+  {
+    "number": "4.64",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Known second generation",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value (grandson Adam Enoch)) (expected-value (grandson Adam Enoch)) (test-name . \"Known second generation\"))"
+      },
+      {
+        "name": "Unknown ancestor",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Unknown ancestor\"))"
+      }
+    ],
+    "milliseconds": 36046
+  },
+  {
+    "number": "4.69",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty reverse",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value (reverse-list () ())) (expected-value (reverse-list () ())) (test-name . \"Empty reverse\"))"
+      },
+      {
+        "name": "Singleton reverse",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value (reverse-list (a) (a))) (expected-value (reverse-list (a) (a))) (test-name . \"Singleton reverse\"))"
+      }
+    ],
+    "milliseconds": 20416
+  },
+  {
+    "number": "4.75",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty filter result",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Empty filter result\"))"
+      },
+      {
+        "name": "Negation excludes known employee",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Negation excludes known employee\"))"
+      }
+    ],
+    "milliseconds": 18371
+  },
+  {
+    "number": "4.76",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero results is not unique",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Zero results is not unique\"))"
+      },
+      {
+        "name": "Single exact result is unique",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Single exact result is unique\"))"
+      }
+    ],
+    "milliseconds": 16710
+  },
+  {
+    "number": "4.70",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Short relation",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value ((grandson) Adam Enoch)) (expected-value ((grandson) Adam Enoch)) (test-name . \"Short relation\"))"
+      },
+      {
+        "name": "Unknown ancestor",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Unknown ancestor\"))"
+      }
+    ],
+    "milliseconds": 55340
+  },
+  {
+    "number": "4.77",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Incompatible joins",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Incompatible joins\"))"
+      },
+      {
+        "name": "Empty conjunction",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Empty conjunction\"))"
+      }
+    ],
+    "milliseconds": 13077
+  },
+  {
+    "number": "4.78",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Delayed filter yields no result",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Delayed filter yields no result\"))"
+      },
+      {
+        "name": "Delayed filter boundary",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Delayed filter boundary\"))"
+      }
+    ],
+    "milliseconds": 20961
+  },
+  {
+    "number": "4.80",
+    "passed": true,
+    "rows": [
+      {
+        "name": "No matching fact",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"No matching fact\"))"
+      },
+      {
+        "name": "Occurs check rejects cyclic binding",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . failed) (expected-value . failed) (test-name . \"Occurs check rejects cyclic binding\"))"
+      },
+      {
+        "name": "Distinct invocations do not share variables",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"Distinct invocations do not share variables\"))"
+      }
+    ],
+    "milliseconds": 2327
+  },
+  {
+    "number": "5.2",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Factorial zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Factorial zero\"))"
+      },
+      {
+        "name": "Factorial three",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 6) (expected-value . 6) (test-name . \"Factorial three\"))"
+      }
+    ],
+    "milliseconds": 21117
+  },
+  {
+    "number": "5.3",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unit square root",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Unit square root\"))"
+      },
+      {
+        "name": "Another square root",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Another square root\"))"
+      }
+    ],
+    "milliseconds": 25980
+  },
+  {
+    "number": "5.4",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Iterative exponent zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 (0 0 0)) (expected-value 1 (0 0 0)) (test-name . \"Iterative exponent zero\"))"
+      },
+      {
+        "name": "Recursive exponent two",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 4 (4 4 0)) (expected-value 4 (4 4 0)) (test-name . \"Recursive exponent two\"))"
+      }
+    ],
+    "milliseconds": 22136
+  },
+  {
+    "number": "4.79",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unknown fact",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Unknown fact\"))"
+      },
+      {
+        "name": "Exact fact",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Exact fact\"))"
+      }
+    ],
+    "milliseconds": 107733
+  },
+  {
+    "number": "5.6",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Fibonacci zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Fibonacci zero\"))"
+      },
+      {
+        "name": "Fibonacci one",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Fibonacci one\"))"
+      },
+      {
+        "name": "Fibonacci four",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Fibonacci four\"))"
+      }
+    ],
+    "milliseconds": 30597
+  },
+  {
+    "number": "5.7",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Iterative exponent zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 (0 0 0)) (expected-value 1 (0 0 0)) (test-name . \"Iterative exponent zero\"))"
+      },
+      {
+        "name": "Recursive exponent two",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 4 (4 4 0)) (expected-value 4 (4 4 0)) (test-name . \"Recursive exponent two\"))"
+      }
+    ],
+    "milliseconds": 23514
+  },
+  {
+    "number": "5.8",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Adjacent distinct labels accepted",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Adjacent distinct labels accepted\"))"
+      },
+      {
+        "name": "Duplicate adjacent labels rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Duplicate adjacent labels rejected\"))"
+      }
+    ],
+    "milliseconds": 20993
+  },
+  {
+    "number": "5.9",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Register operands accepted",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Register operands accepted\"))"
+      },
+      {
+        "name": "Label operand rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Label operand rejected\"))"
+      }
+    ],
+    "milliseconds": 20953
+  },
+  {
+    "number": "5.10",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty controller",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty controller\"))"
+      },
+      {
+        "name": "All replacement instructions",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value here (assign x (const 1)) (save x) (restore x) (goto (label here))) (expected-value here (assign x (const 1)) (save x) (restore x) (goto (label here))) (test-name . \"All replacement instructions\"))"
+      }
+    ],
+    "milliseconds": 21766
+  },
+  {
+    "number": "5.11",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Balanced checked stack",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Balanced checked stack\"))"
+      },
+      {
+        "name": "Underflow rejected",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Underflow rejected\"))"
+      }
+    ],
+    "milliseconds": 21804
+  },
+  {
+    "number": "5.12",
+    "passed": true,
+    "rows": [
+      {
+        "name": "No stack registers",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"No stack registers\"))"
+      },
+      {
+        "name": "Stack registers deduplicated",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value x) (expected-value x) (test-name . \"Stack registers deduplicated\"))"
+      }
+    ],
+    "milliseconds": 22480
+  },
+  {
+    "number": "5.13",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Auto allocation with second register",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Auto allocation with second register\"))"
+      },
+      {
+        "name": "Unassigned register",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . *unassigned*) (expected-value . *unassigned*) (test-name . \"Unassigned register\"))"
+      }
+    ],
+    "milliseconds": 21948
+  },
+  {
+    "number": "5.14",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Factorial two statistics",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 2 (2 2 0)) (expected-value 2 (2 2 0)) (test-name . \"Factorial two statistics\"))"
+      },
+      {
+        "name": "Factorial four statistics",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 24 (6 6 0)) (expected-value 24 (6 6 0)) (test-name . \"Factorial four statistics\"))"
+      }
+    ],
+    "milliseconds": 25961
+  },
+  {
+    "number": "5.15",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty controller count",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Empty controller count\"))"
+      },
+      {
+        "name": "Single instruction count",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Single instruction count\"))"
+      }
+    ],
+    "milliseconds": 22801
+  },
+  {
+    "number": "5.16",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Trace does not change state",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Trace does not change state\"))"
+      },
+      {
+        "name": "Repeated execution retains final value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Repeated execution retains final value\"))"
+      }
+    ],
+    "milliseconds": 21625
+  },
+  {
+    "number": "5.17",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Trace does not change state",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Trace does not change state\"))"
+      },
+      {
+        "name": "Repeated execution retains final value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Repeated execution retains final value\"))"
+      }
+    ],
+    "milliseconds": 21948
+  },
+  {
+    "number": "5.18",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Trace does not change state",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Trace does not change state\"))"
+      },
+      {
+        "name": "Repeated execution retains final value",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Repeated execution retains final value\"))"
+      }
+    ],
+    "milliseconds": 41480
+  },
+  {
+    "number": "5.19",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Breakpoint on first instruction",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . break) (expected-value . break) (test-name . \"Breakpoint on first instruction\"))"
+      },
+      {
+        "name": "Proceed after breakpoint",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Proceed after breakpoint\"))"
+      }
+    ],
+    "milliseconds": 44140
+  },
+  {
+    "number": "5.21",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty tree",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Empty tree\"))"
+      },
+      {
+        "name": "Atomic leaf",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Atomic leaf\"))"
+      },
+      {
+        "name": "Nested empty branches",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 2) (expected-value . 2) (test-name . \"Nested empty branches\"))"
+      }
+    ],
+    "milliseconds": 79808
+  },
+  {
+    "number": "5.22",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Non-destructive empty prefix",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 3) (expected-value 3) (test-name . \"Non-destructive empty prefix\"))"
+      },
+      {
+        "name": "Destructive empty prefix",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 4) (expected-value 4) (test-name . \"Destructive empty prefix\"))"
+      },
+      {
+        "name": "Empty suffix",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1) (expected-value 1) (test-name . \"Empty suffix\"))"
+      }
+    ],
+    "milliseconds": 71551
+  },
+  {
+    "number": "5.23",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty let",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 8) (expected-value . 8) (test-name . \"Empty let\"))"
+      },
+      {
+        "name": "Cond fallback",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Cond fallback\"))"
+      }
+    ],
+    "milliseconds": 84970
+  },
+  {
+    "number": "5.24",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty cond",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #f) (expected-value . #f) (test-name . \"Empty cond\"))"
+      },
+      {
+        "name": "Else body has multiple expressions",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Else body has multiple expressions\"))"
+      }
+    ],
+    "milliseconds": 87251
+  },
+  {
+    "number": "5.28",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Sequence singleton",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Sequence singleton\"))"
+      },
+      {
+        "name": "Sequence result",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 3) (expected-value . 3) (test-name . \"Sequence result\"))"
+      }
+    ],
+    "milliseconds": 74459
+  },
+  {
+    "number": "5.25",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Unused argument not forced",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 8) (expected-value . 8) (test-name . \"Unused argument not forced\"))"
+      },
+      {
+        "name": "Needed argument forced",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 10) (expected-value . 10) (test-name . \"Needed argument forced\"))"
+      }
+    ],
+    "milliseconds": 57954
+  },
+  {
+    "number": "5.30",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Another missing variable",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . evaluation-error) (expected-value . evaluation-error) (test-name . \"Another missing variable\"))"
+      },
+      {
+        "name": "Recovery after error",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 12) (expected-value . 12) (test-name . \"Recovery after error\"))"
+      }
+    ],
+    "milliseconds": 48071
+  },
+  {
+    "number": "5.32",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Zero-argument operator",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Zero-argument operator\"))"
+      },
+      {
+        "name": "Computed operator",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Computed operator\"))"
+      }
+    ],
+    "milliseconds": 45930
+  },
+  {
+    "number": "5.36",
+    "passed": true,
+    "rows": [
+      {
+        "name": "No operands",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"No operands\"))"
+      },
+      {
+        "name": "Three arguments evaluated left to right",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 1 2 3) (expected-value 1 2 3) (test-name . \"Three arguments evaluated left to right\"))"
+      }
+    ],
+    "milliseconds": 52523
+  },
+  {
+    "number": "5.37",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Nested calls preserve registers",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 26) (expected-value . 26) (test-name . \"Nested calls preserve registers\"))"
+      },
+      {
+        "name": "Literal result",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Literal result\"))"
+      }
+    ],
+    "milliseconds": 32016
+  },
+  {
+    "number": "5.38",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Nested open-coded operations",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Nested open-coded operations\"))"
+      },
+      {
+        "name": "Comparison result",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Comparison result\"))"
+      }
+    ],
+    "milliseconds": 24227
+  },
+  {
+    "number": "5.39",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Outer lexical frame",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 8) (expected-value . 8) (test-name . \"Outer lexical frame\"))"
+      },
+      {
+        "name": "Unassigned lexical cell raises",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Unassigned lexical cell raises\"))"
+      }
+    ],
+    "milliseconds": 21963
+  },
+  {
+    "number": "5.40",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Nested shadowing",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 8) (expected-value . 8) (test-name . \"Nested shadowing\"))"
+      },
+      {
+        "name": "Compile environment restored",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Compile environment restored\"))"
+      }
+    ],
+    "milliseconds": 28548
+  },
+  {
+    "number": "5.41",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty compile environment",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . not-found) (expected-value . not-found) (test-name . \"Empty compile environment\"))"
+      },
+      {
+        "name": "Nonzero offset",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 2) (expected-value 0 2) (test-name . \"Nonzero offset\"))"
+      }
+    ],
+    "milliseconds": 22041
+  },
+  {
+    "number": "5.42",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Lexical shadowing assignment",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Lexical shadowing assignment\"))"
+      },
+      {
+        "name": "Outer lexical assignment",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 7) (expected-value . 7) (test-name . \"Outer lexical assignment\"))"
+      }
+    ],
+    "milliseconds": 24924
+  },
+  {
+    "number": "5.43",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Internal recursion base",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 1) (expected-value . 1) (test-name . \"Internal recursion base\"))"
+      },
+      {
+        "name": "Internal recursion on different input",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 6) (expected-value . 6) (test-name . \"Internal recursion on different input\"))"
+      }
+    ],
+    "milliseconds": 41550
+  },
+  {
+    "number": "5.44",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Shadowed multiply",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Shadowed multiply\"))"
+      },
+      {
+        "name": "Unshadowed arithmetic",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Unshadowed arithmetic\"))"
+      }
+    ],
+    "milliseconds": 22375
+  },
+  {
+    "number": "5.47",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Compiled calls interpreted, new input",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 2) (expected-value . 2) (test-name . \"Compiled calls interpreted, new input\"))"
+      },
+      {
+        "name": "Interpreted calls compiled, new input",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 12) (expected-value . 12) (test-name . \"Interpreted calls compiled, new input\"))"
+      }
+    ],
+    "milliseconds": 33298
+  },
+  {
+    "number": "5.48",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Define then invoke with zero",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 0) (expected-value . 0) (test-name . \"Define then invoke with zero\"))"
+      },
+      {
+        "name": "Redefine persistent binding",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . 9) (expected-value . 9) (test-name . \"Redefine persistent binding\"))"
+      }
+    ],
+    "milliseconds": 18946
+  },
+  {
+    "number": "5.49",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Empty session",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value) (expected-value) (test-name . \"Empty session\"))"
+      },
+      {
+        "name": "Several expression results",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value 0 3 12) (expected-value 0 3 12) (test-name . \"Several expression results\"))"
+      }
+    ],
+    "milliseconds": 15370
+  },
+  {
+    "number": "5.52",
+    "passed": true,
+    "rows": [
+      {
+        "name": "Literal C program includes entry point",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Literal C program includes entry point\"))"
+      },
+      {
+        "name": "Different expressions generate different C",
+        "status": "pass",
+        "detail": "((result-kind . pass) (actual-value . #t) (expected-value . #t) (test-name . \"Different expressions generate different C\"))"
+      }
+    ],
+    "milliseconds": 62307
+  }
+]

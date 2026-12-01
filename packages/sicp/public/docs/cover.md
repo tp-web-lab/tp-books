@@ -1,21 +1,30 @@
 # Structure and Interpretation of Computer Programs
 
+<tp-toc position="end" expand-all></tp-toc>
+
 Harold Abelson and Gerald Jay Sussman, with Julie Sussman.
 
-## The original Scheme text
+## Read and experiment
 
-This interactive edition follows the **Scheme Edition PDF supplied for this project**. Its 33 reading pages cover the foreword, prefaces, acknowledgments, five chapters and references, split at level-one and level-two headings. Deeper headings remain within their section.
+This book explores procedural and data abstraction, state, interpreters and compilation using Scheme. Start with [The Elements of Programming](07-1-1-the-elements-of-programming.md), or use the navigation menu to choose a chapter.
 
-The initially supplied Markdown was incomplete: its exporter discarded Scheme-specific prose and programs. It is retained unchanged for provenance, but is **not the text used by this edition**. The reading text is regenerated from the original XML sources, retaining Scheme and PDF-only content, the original exercises, notes, formulas and figures. The upstream revision is recorded in source/upstream.json. Each section links to its corresponding PDF page. Unresolved references printed as “??” in the PDF are retained as such; they are not silently rewritten.
+Interactive examples let you edit the program and try a query. Press **Return** in the query field to execute; **Shift+Return** is equivalent. If you changed the program, it is reloaded before the query. Nothing runs automatically. The printed result from the book remains available for comparison.
 
-[Open the complete original PDF](original/sicp.pdf), including the title pages and the original printed index. [Open the original index](original/sicp.pdf#page=583).
+Where available, use **Trace execution** next to the query to inspect the program step by step. The drawer shows the source, variables, calls and shared objects; close it to return to the book. Next follows the highlighted expressions and groups consecutive steps with no visible change.
 
-## Interactive additions
+## Find your way
 
-Examples with printed results use **tp-scheme in simple mode**, powered by LIPS. Press **Return** in the query field to execute; **Shift+Return** is equivalent. Edited source is reloaded before the query and displays **> Program reloaded.**. Consecutive queries share one interpreter. Dependencies are included in the editable source so that a section can be opened directly. Nothing runs automatically.
+- [List of examples](examples.md): queries, editable examples and their Scheme source files.
+- [List of exercises](exercises.md): exercises grouped by section.
+- [List of figures](figures.md): figures, captions and links to the text.
+- [Notes](notes.md), [References](33-references.md) and [Index](index.md).
 
-The book’s printed result is retained beneath each example. The editable program may include support definitions or a run-example procedure to execute several queries in order; these are TP presentation adaptations, not changes to the authors’ prose. Some interactive exercises include editable TP reference implementations, clearly identified next to the cell. Advanced transcripts include their evaluator or register-machine support; the [execution audit](audit.md) records results, numerical equivalences, intentional errors, adaptations and any unresolved cases. Text fidelity and execution compatibility are separate checks. See the [text conformity audit](text-conformity.md) for the comparison of all reading sections and the documented corrections to defects in the PDF.
+[Read the original PDF](original/sicp.pdf).
 
 ## Attribution
 
 The original text is by Harold Abelson and Gerald Jay Sussman, with Julie Sussman. The source archive is maintained by Source Academy. Figures credit Andres Raba, Martin Henz and Tobias Wrigstad. The supplied PDF’s copyright page (page 4) specifies CC BY-NC-SA 4.0 for the publication, CC BY-SA 4.0 for the underlying text and figures, and GPLv3 for Scheme programs. Those notices apply to the retained material; TP adaptations are identified separately. See NOTICE.md in the repository for links and attribution.
+
+## Programming exercises
+
+257 programming exercises let you write and test Scheme code. Read the statement, edit the program and enter a query to try your answer. Submit runs the exercise’s test file on your current code. Larger projects provide several files. Proposed solutions are identified separately; you can copy them into the editor and run their demonstration query.

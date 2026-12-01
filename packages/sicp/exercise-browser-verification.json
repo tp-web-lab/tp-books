@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-22T17:51:42.429Z",
+  "definitions": 257,
+  "includedSolutions": 257,
+  "engine": "Chromium / tp-scheme",
+  "playgroundExecution": {
+    "exercise": "4.1",
+    "expected": "((1 2) (2 1))",
+    "output": "((1 2) (2 1))"
+  },
+  "execution": {
+    "exercise": "1.3",
+    "query": "(run-exercise)",
+    "expected": "(13 5 8)",
+    "output": "> (run-exercise)\n(13 5 8)\n"
+  },
+  "limits": [
+    "This report checks definition loading; solution-browser-verification.json records the separate execution checks.",
+    "Unfinished learner programs intentionally raise an error until completed."
+  ]
+}

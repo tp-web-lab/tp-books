@@ -1,0 +1,2609 @@
+{
+  "checkedAt": "2026-11-26T17:49:46.283Z",
+  "browser": "firefox",
+  "version": "153.0",
+  "kind": "exercise",
+  "execution": "fresh page and real component per case",
+  "results": [
+    {
+      "id": "1.2",
+      "checkedAt": "2026-11-26T17:42:27.831Z",
+      "method": "fresh-page component UI",
+      "testHash": "8431586f427847f9b2baae10adf63976ee5251d45199f931b59a7bd1024afabc",
+      "sourceHash": "e22413789b1051ca54192c147b78147ab2c8f70b23fcd4e55978351ebd7d9220",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.2reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '-0.24666666666666667'\n@blob:http://127.0.0.1:54677/8907ef03-632d-4a25-b2db-d4ea9a7fca49:5:52\n@about:srcdoc:407:13\n\nExpected: -0.24666666666666667\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.2reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 191
+      },
+      "milliseconds": 1024
+    },
+    {
+      "id": "1.3",
+      "checkedAt": "2026-11-26T17:42:28.855Z",
+      "method": "fresh-page component UI",
+      "testHash": "76ac0588a7f6299ab5528738c7a74cc96f1d509aad6d9494628cde4f603be69d",
+      "sourceHash": "0907557a8fa87cfc7e80e0b91902eb729bb2432780cee7483e9071fe517a1ea2",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.3reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '65'\n@blob:http://127.0.0.1:54677/94378ba5-2742-47cf-93cf-bb6458a855fc:5:52\n@about:srcdoc:407:13\n\nExpected: 65\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.3reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 499
+      },
+      "milliseconds": 464
+    },
+    {
+      "id": "1.8",
+      "checkedAt": "2026-11-26T17:42:29.319Z",
+      "method": "fresh-page component UI",
+      "testHash": "44cb0c6f540a099c0ee433944b4c0880811f3d9663c545d8a9bcd83569400d73",
+      "sourceHash": "e7e7e1e151f7822da619c70dbe5cac240486f4e188cee8da82f99312f7ef6220",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.8reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '3'\n@blob:http://127.0.0.1:54677/c506d18f-49ec-4504-b81e-439e39d621c1:5:52\n@about:srcdoc:407:13\n\nExpected: 3\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.8reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 907
+      },
+      "milliseconds": 448
+    },
+    {
+      "id": "1.11",
+      "checkedAt": "2026-11-26T17:42:29.768Z",
+      "method": "fresh-page component UI",
+      "testHash": "6ae86c4b325bcade7d2eafea34976c404ce8e742c9d82d222a50500c45eea590",
+      "sourceHash": "bf86b961c9bfc78805d6c5f4f761fa7264725b7c2af5ea869d92327d005321a7",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.11reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '25'\n@blob:http://127.0.0.1:54677/ef27acb9-c6ab-40ed-8dbf-5f63a95835ea:5:52\n@about:srcdoc:407:13\n\nExpected: 25\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.11reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 733
+      },
+      "milliseconds": 440
+    },
+    {
+      "id": "1.12",
+      "checkedAt": "2026-11-26T17:42:30.208Z",
+      "method": "fresh-page component UI",
+      "testHash": "bb7fe7be8d28fc9556c2d3f5d0e461f0c25998e4360d255f1ddc505186b89ec7",
+      "sourceHash": "779300d5681de0440e80fee77334d436efe7790d129855675371607f727958d8",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.12reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '4'\n@blob:http://127.0.0.1:54677/bcc34106-d404-43f5-9636-44a865a03dc8:5:52\n@about:srcdoc:407:13\n\nExpected: 4\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.12reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 835
+      },
+      "milliseconds": 476
+    },
+    {
+      "id": "1.16",
+      "checkedAt": "2026-11-26T17:42:30.684Z",
+      "method": "fresh-page component UI",
+      "testHash": "ce8d7cdae27550b3377bb46af95beb3a77aef819fed0ce02b3ad24e6e02f3e90",
+      "sourceHash": "95defe9ce41d16cc5633f886c61224d26778aad32c11cb4fe66006951c4c467f",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.16reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '8'\n@blob:http://127.0.0.1:54677/dc2f16a5-f3d6-4f96-b68d-74f16b4c9462:5:52\n@about:srcdoc:407:13\n\nExpected: 8\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.16reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 659
+      },
+      "milliseconds": 431
+    },
+    {
+      "id": "1.17",
+      "checkedAt": "2026-11-26T17:42:31.115Z",
+      "method": "fresh-page component UI",
+      "testHash": "7b96a7f9f11d090fe5fe7d0d262a635f4aa0c9de7a2e6ddb86bd68ccdf82ad25",
+      "sourceHash": "4e127c73b264995c9c22a0f3c14d33cfc10f75aa19d082700a07c2aaaa645973",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.17reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '12'\n@blob:http://127.0.0.1:54677/c83ce3b6-4f1b-43a4-869c-c63cd048a01e:5:52\n@about:srcdoc:407:13\n\nExpected: 12\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.17reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 782
+      },
+      "milliseconds": 508
+    },
+    {
+      "id": "1.18",
+      "checkedAt": "2026-11-26T17:42:31.624Z",
+      "method": "fresh-page component UI",
+      "testHash": "2f1183193ca445b34bc4729dd3fec416ddb3bb28ee399682905a823ced0b4886",
+      "sourceHash": "e0048da4ee44c216be743a091bc1d9efe0b28976c00102d312bbba6c4ff14b9f",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.18reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '12'\n@blob:http://127.0.0.1:54677/4a4ae628-6421-4778-9761-bcc488723020:5:52\n@about:srcdoc:407:13\n\nExpected: 12\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.18reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 985
+      },
+      "milliseconds": 538
+    },
+    {
+      "id": "1.19",
+      "checkedAt": "2026-11-26T17:42:32.162Z",
+      "method": "fresh-page component UI",
+      "testHash": "41f673ff9e0b0ecb761a9634ec1e8d8940fc23638b1c157d6862b2004e88a4bd",
+      "sourceHash": "54713b1024e21df9bcf49cf2b43e0bb9dba90ddadbd66e731143b0101baf3be2",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.19reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '5'\n@blob:http://127.0.0.1:54677/9ec63304-f5b2-452d-aba6-a0bda64769fa:5:52\n@about:srcdoc:407:13\n\nExpected: 5\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.19reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1152
+      },
+      "milliseconds": 537
+    },
+    {
+      "id": "1.21",
+      "checkedAt": "2026-11-26T17:42:32.700Z",
+      "method": "fresh-page component UI",
+      "testHash": "fa60f22d3b142726d8e558c7dcacd2d48ced67078c04ff1505d1e5c4c75df444",
+      "sourceHash": "0d26485d5229363c5e0237823d1543129d50ba780ff5463319aaaf3e9bd3ed44",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.21reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '199'\n@blob:http://127.0.0.1:54677/b31d30ce-e64d-4689-a898-e260c206acdf:5:52\n@about:srcdoc:407:13\n\nExpected: 199\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.21reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 565
+      },
+      "milliseconds": 447
+    },
+    {
+      "id": "1.22",
+      "checkedAt": "2026-11-26T17:42:33.147Z",
+      "method": "fresh-page component UI",
+      "testHash": "577776f78eb5e457c95e82681c23ab41b37d141b9e73b4591ab60944f3896a9c",
+      "sourceHash": "96a5bbf9a50246f457bc4643bd679df37ba60cfa0a21367ca9210e7197324257",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.22reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54677/ddd51bad-2fdb-4fd1-995b-ce405c56c202:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.22reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1972
+      },
+      "milliseconds": 448
+    },
+    {
+      "id": "1.27",
+      "checkedAt": "2026-11-26T17:42:33.595Z",
+      "method": "fresh-page component UI",
+      "testHash": "c424c2460b891e01535bcf820e9d751e91a9009ce2e29516b90e417aa305006e",
+      "sourceHash": "f87ccf55518b4f853f635bf81838564c2f03c1a741cd554fe2224f23d9dba242",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.27reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54677/def6b890-64c0-4c45-b8bf-5ed7c5744137:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.27reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1273
+      },
+      "milliseconds": 456
+    },
+    {
+      "id": "1.28",
+      "checkedAt": "2026-11-26T17:42:34.050Z",
+      "method": "fresh-page component UI",
+      "testHash": "c1681ba6f2bf5cbf6e22e3b400a62948f508168e0e2642dea5687bb83e5de490",
+      "sourceHash": "9be0f68cfc7949fdc3c2eff0c4e2bec912e45a292f8b4478b671e7cd3a5188f4",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.28reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54677/f078ce1e-812d-4557-bf08-ec67b0ce7236:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.28reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2372
+      },
+      "milliseconds": 443
+    },
+    {
+      "id": "1.29",
+      "checkedAt": "2026-11-26T17:42:34.494Z",
+      "method": "fresh-page component UI",
+      "testHash": "8cc2f4c762224be289370ac99bf24b64250194f148c434795a03de6e18d8ba51",
+      "sourceHash": "9b047633b02e9e7de1d928a3f7335d5db8b3e019591d6225b137fd4aa03849db",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.29reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '0.24999999999999992'\n@blob:http://127.0.0.1:54677/57b206c1-f102-468e-852f-0163872a20e2:5:52\n@about:srcdoc:407:13\n\nExpected: 0.24999999999999992\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.29reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1246
+      },
+      "milliseconds": 432
+    },
+    {
+      "id": "1.30",
+      "checkedAt": "2026-11-26T17:42:34.926Z",
+      "method": "fresh-page component UI",
+      "testHash": "d80539fd8c5cf83f9e745d59d2094fdeacf3ebe0efc5b2174eae528ae7898318",
+      "sourceHash": "00b0f14b2d1d9c5b0188727e4e25318ca597efaff8171d125a7fda33c92a4e2e",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.30reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '3025'\n@blob:http://127.0.0.1:54677/3bdebf4c-7f83-4a5b-8117-b379f1e2ef9b:5:52\n@about:srcdoc:407:13\n\nExpected: 3025\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.30reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 648
+      },
+      "milliseconds": 434
+    },
+    {
+      "id": "1.31",
+      "checkedAt": "2026-11-26T17:42:35.361Z",
+      "method": "fresh-page component UI",
+      "testHash": "053e8589de0b19a1d493cfd3c038076e7bac12f22159d8038058330f0ca6904e",
+      "sourceHash": "7759d9f19c46f90afe664450eaf54e6bb7be6277a96ea09722aefef8abf9aaed",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.31reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '120'\n@blob:http://127.0.0.1:54677/76a22393-35e7-4702-84b7-28db0649253a:5:52\n@about:srcdoc:407:13\n\nExpected: 120\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.31reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1382
+      },
+      "milliseconds": 450
+    },
+    {
+      "id": "1.32",
+      "checkedAt": "2026-11-26T17:42:35.810Z",
+      "method": "fresh-page component UI",
+      "testHash": "15e8deb85791c61d45dc3a0d03535a5439b59a39a2b458e026e2a5d2f5fc0344",
+      "sourceHash": "40030c8f21f8ea9470c635d57834c261e034b39688b3399958b83640d8824a45",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.32reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '120'\n@blob:http://127.0.0.1:54677/9a0d1254-0f80-4545-b248-36039b96697c:5:52\n@about:srcdoc:407:13\n\nExpected: 120\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.32reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3016
+      },
+      "milliseconds": 786
+    },
+    {
+      "id": "1.33",
+      "checkedAt": "2026-11-26T17:42:36.597Z",
+      "method": "fresh-page component UI",
+      "testHash": "829dc8b7143fa892374fc2d0e309f4daf421d6d6de7d88ee1a6bd79789758a0b",
+      "sourceHash": "798227401ce34fce9ec8a40030732c669a79210491c8306a5da771055d9b3bdd",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.33reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '74'\n@blob:http://127.0.0.1:54677/0ba01585-75ff-4ea0-8c33-42de027cabbf:5:52\n@about:srcdoc:407:13\n\nExpected: 74\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.33reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3508
+      },
+      "milliseconds": 537
+    },
+    {
+      "id": "1.35",
+      "checkedAt": "2026-11-26T17:42:37.135Z",
+      "method": "fresh-page component UI",
+      "testHash": "88440827b85acdbd78e893f98b4728074dafcd968a58d883c36d68d59f9bec4e",
+      "sourceHash": "4e891f0ad5e7fb72ff7bb5d1836b35285c76375954385412ce91755701060907",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.35reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '1.6180327868852458'\n@blob:http://127.0.0.1:54677/97b774bd-5716-4bb5-a0cb-e314201e185c:5:52\n@about:srcdoc:407:13\n\nExpected: 1.6180327868852458\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.35reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 736
+      },
+      "milliseconds": 440
+    },
+    {
+      "id": "1.36",
+      "checkedAt": "2026-11-26T17:42:37.576Z",
+      "method": "fresh-page component UI",
+      "testHash": "8c44779a19bdc3a9f31e08d2b6627a1f7c98ea96c171772aed6a4f9313472e6c",
+      "sourceHash": "0f04be18cc03f7fbd3e3089907c7469be9458743407c6fa58c114c965aca9561",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.36reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '4.555532270803653'\n@blob:http://127.0.0.1:54677/eb65b75f-bbbc-4bbb-a652-a78845fd5068:5:52\n@about:srcdoc:407:13\n\nExpected: 4.555532270803653\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.36reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1580
+      },
+      "milliseconds": 450
+    },
+    {
+      "id": "1.37",
+      "checkedAt": "2026-11-26T17:42:38.026Z",
+      "method": "fresh-page component UI",
+      "testHash": "4e89af479a580e06d28d63c50dd63a16220323d16c0eae49a59299532cd78fc5",
+      "sourceHash": "c58438e211492a1215f8b21ba49a1038cf54188d7c2b5c9f6bc15f385748b993",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.37reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '0.6180339850173578'\n@blob:http://127.0.0.1:54677/af457fb2-47c2-4669-b327-d5cefb808295:5:52\n@about:srcdoc:407:13\n\nExpected: 0.6180339850173578\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.37reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 835
+      },
+      "milliseconds": 443
+    },
+    {
+      "id": "1.38",
+      "checkedAt": "2026-11-26T17:42:38.469Z",
+      "method": "fresh-page component UI",
+      "testHash": "ce6a4c22ed2a7ab82177446f696ebfe631d05b8f2b51a9c2a129b22f2a820af2",
+      "sourceHash": "5f67ce29b95c8daf8310fc3c932fb4f875dc707883b64a54a8f14403170a7012",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.38reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '2.718281828459045'\n@blob:http://127.0.0.1:54677/0ce027ad-43ef-42fa-bd88-16c3b426103f:5:52\n@about:srcdoc:407:13\n\nExpected: 2.718281828459045\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.38reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 515
+      },
+      "milliseconds": 441
+    },
+    {
+      "id": "1.39",
+      "checkedAt": "2026-11-26T17:42:38.910Z",
+      "method": "fresh-page component UI",
+      "testHash": "0c06fde248ef9d3ce5fbc22e373034b5b95d925cd958998162eeca6732812868",
+      "sourceHash": "16c1a541be2ecc008b3e4e5753f3838dbc42e77f6cfe2100f9fb76f02c667cf0",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.39reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '-2.8271597168564594e-16'\n@blob:http://127.0.0.1:54677/fd64b640-4074-44ab-8dbf-b3f9f1814593:5:52\n@about:srcdoc:407:13\n\nExpected: -2.8271597168564594e-16\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.39reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 725
+      },
+      "milliseconds": 439
+    },
+    {
+      "id": "1.40",
+      "checkedAt": "2026-11-26T17:42:39.349Z",
+      "method": "fresh-page component UI",
+      "testHash": "4512a253c0d6db5524a3a7f654ecaaf65461b09ebcf698fb46f258a4c8654eb3",
+      "sourceHash": "00e48c2962e8d4d913a1b22efa746352d65eb686c14d07a98d06b2423c0af652",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.40reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '1.5615528128102987'\n@blob:http://127.0.0.1:54677/21646967-75e1-468d-b969-8b4a9f0104a4:5:52\n@about:srcdoc:407:13\n\nExpected: 1.5615528128102987\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.40reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1138
+      },
+      "milliseconds": 469
+    },
+    {
+      "id": "1.41",
+      "checkedAt": "2026-11-26T17:42:39.818Z",
+      "method": "fresh-page component UI",
+      "testHash": "6041ca6d2d1e2c63603e0a36b138eb1931b226321214e5d5c66d86a7d8e5958d",
+      "sourceHash": "4078cfc4d76c3494fb934d5d50ffb554e77f3193cbdea47d0fa789040d026b41",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.41reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '21'\n@blob:http://127.0.0.1:54677/715f6a07-8322-44ef-b23e-377f59873077:5:52\n@about:srcdoc:407:13\n\nExpected: 21\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.41reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 248
+      },
+      "milliseconds": 435
+    },
+    {
+      "id": "1.42",
+      "checkedAt": "2026-11-26T17:42:40.254Z",
+      "method": "fresh-page component UI",
+      "testHash": "da91086adb89bdedf6d0fe3dee68102720e6ac1561651f618d485bc6691398a7",
+      "sourceHash": "a1232a013af3782498df978317feb58bcea46e1bd66488cc5c7b426c03726f37",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.42reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '49'\n@blob:http://127.0.0.1:54677/073eab4a-7280-4b0e-ad59-c0ec7c9b7b20:5:52\n@about:srcdoc:407:13\n\nExpected: 49\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.42reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 299
+      },
+      "milliseconds": 437
+    },
+    {
+      "id": "1.43",
+      "checkedAt": "2026-11-26T17:42:40.691Z",
+      "method": "fresh-page component UI",
+      "testHash": "07c0aa24d09cb1578c1be52f9e27f3b8af8abf028055820b5ad49b7fa494e9f7",
+      "sourceHash": "5e1cafdf8d908c5f83e40fb82e3fb86da2b87d7113e12ceabc90c649a59cf407",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.43reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '625'\n@blob:http://127.0.0.1:54677/6e37f22c-56be-4025-a3ee-bfa5661a33d4:5:52\n@about:srcdoc:407:13\n\nExpected: 625\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.43reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 436
+      },
+      "milliseconds": 445
+    },
+    {
+      "id": "1.44",
+      "checkedAt": "2026-11-26T17:42:41.136Z",
+      "method": "fresh-page component UI",
+      "testHash": "4b37c58971bffc0badd6ad7df0943191fcb1e84533121cc1ea43d468b8a6739c",
+      "sourceHash": "5add2e554f2faff70200ed839a6d76eb06224f86142f93d79a219e9c1740f957",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.44reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '64.00000000399997'\n@blob:http://127.0.0.1:54677/5c656f74-ede7-43d8-9200-9f4833824003:5:52\n@about:srcdoc:407:13\n\nExpected: 64.00000000399997\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.44reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 672
+      },
+      "milliseconds": 525
+    },
+    {
+      "id": "1.45",
+      "checkedAt": "2026-11-26T17:42:41.661Z",
+      "method": "fresh-page component UI",
+      "testHash": "ad196bfa1e97d9d3d4ea3ed5002e2e2b3e54f383b65dc36f6bd4622a3d8d3dbc",
+      "sourceHash": "63d039758e14a0de38fa4ab47ad76698b471190431a3653150fa34270e0cae16",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.45reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '2.000001512995761'\n@blob:http://127.0.0.1:54677/b5dbef46-5801-4397-9dd6-d8ebe9e0271c:5:52\n@about:srcdoc:407:13\n\nExpected: 2.000001512995761\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.45reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1706
+      },
+      "milliseconds": 445
+    },
+    {
+      "id": "1.46",
+      "checkedAt": "2026-11-26T17:42:42.106Z",
+      "method": "fresh-page component UI",
+      "testHash": "dafd62cede7380515df98079c7528efc327620cbe04b977ac91ab81916c5bbf8",
+      "sourceHash": "35cebd0e2d5860defd3108e66d47af5568459e7238f141795ac53425d2e3a6ea",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 1.46reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '7.000000141269659'\n@blob:http://127.0.0.1:54677/3421602e-f250-46bc-a532-22fe438bd1ae:5:52\n@about:srcdoc:407:13\n\nExpected: 7.000000141269659\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 1.46reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 999
+      },
+      "milliseconds": 438
+    },
+    {
+      "id": "2.1",
+      "checkedAt": "2026-11-26T17:42:42.545Z",
+      "method": "fresh-page component UI",
+      "testHash": "b78f10904f148a064293714a55884b4ab411880aeff157b7a22b39351f9ad083",
+      "sourceHash": "660bf5c4b4483b00da26e919b797bf3bb9523d8ecc6e241f78fbe4c010f3a846",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.1reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[-3,4]'\n@blob:http://127.0.0.1:54677/0d7ba0e5-9afa-49b7-9f74-9faa037d8f2f:5:52\n@about:srcdoc:407:13\n\nExpected: [-3,4]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.1reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 788
+      },
+      "milliseconds": 445
+    },
+    {
+      "id": "2.2",
+      "checkedAt": "2026-11-26T17:42:42.990Z",
+      "method": "fresh-page component UI",
+      "testHash": "4e60972457dccd0f58f247f8b091dd4b494e3a89a720f2c5577ab77e3519740e",
+      "sourceHash": "3ba15f4d13f27d913ef252ff96407080b6161aa9150313809bf04ea7bcff2326",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.2reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '\"(0.5, 0.5)\"'\n@blob:http://127.0.0.1:54677/222867fd-510c-4bf4-b603-fbab2f186f26:5:52\n@about:srcdoc:407:13\n\nExpected: \"(0.5, 0.5)\"\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.2reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2443
+      },
+      "milliseconds": 446
+    },
+    {
+      "id": "2.3",
+      "checkedAt": "2026-11-26T17:42:43.437Z",
+      "method": "fresh-page component UI",
+      "testHash": "133fd7617d67b7d888e0f703c4388c58040ee579447578bba81f3f12e0fde9f0",
+      "sourceHash": "27c563f3d5ec60458345580893654a7aa2879ca735dc444160eac320e2e64936",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.3reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '8'\n@blob:http://127.0.0.1:54677/8316bdba-dd63-43a0-a0ff-dded836b3b29:5:52\n@about:srcdoc:407:13\n\nExpected: 8\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.3reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2697
+      },
+      "milliseconds": 448
+    },
+    {
+      "id": "2.4",
+      "checkedAt": "2026-11-26T17:42:43.885Z",
+      "method": "fresh-page component UI",
+      "testHash": "f5e4f3a88aa44e6f8e38fd94335e4d9b55b849a6cacdf5c23f6fd4ba342fe7eb",
+      "sourceHash": "2896048d4757cf5af9b3b4bcf27b92ba774952d222cba37e2da36eabcccaa6b9",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.4reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '2'\n@blob:http://127.0.0.1:54677/ae89efb3-a076-4f8e-a262-ed8c1cb2fe70:5:52\n@about:srcdoc:407:13\n\nExpected: 2\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.4reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 317
+      },
+      "milliseconds": 443
+    },
+    {
+      "id": "2.5",
+      "checkedAt": "2026-11-26T17:42:44.328Z",
+      "method": "fresh-page component UI",
+      "testHash": "0a03be6f867488347689dad163787a41acdb3c649345045d475c2138c293683c",
+      "sourceHash": "706ebef3b1c6bfba40c0d7d8cdf414b2c99ad8763c57e6ebc0ab6587d2713f90",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.5reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '4'\n@blob:http://127.0.0.1:54677/b9be163a-637d-43c5-bfde-a9177edfd11d:5:52\n@about:srcdoc:407:13\n\nExpected: 4\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.5reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 899
+      },
+      "milliseconds": 450
+    },
+    {
+      "id": "2.6",
+      "checkedAt": "2026-11-26T17:42:44.778Z",
+      "method": "fresh-page component UI",
+      "testHash": "60f6b7a7c877564ae8d2bea5d305cfaea9b7d1c51d23f2b022815fa74a637d48",
+      "sourceHash": "b64720e6b2c131a377e3e53682647e924212778bb67f643d946f601f2949b74c",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.6reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '3'\n@blob:http://127.0.0.1:54677/54553982-1e6f-4d42-8b0d-3be80024083a:5:52\n@about:srcdoc:407:13\n\nExpected: 3\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.6reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 597
+      },
+      "milliseconds": 460
+    },
+    {
+      "id": "2.8",
+      "checkedAt": "2026-11-26T17:42:45.238Z",
+      "method": "fresh-page component UI",
+      "testHash": "6f4c27de4bc9c4ff3df974efb5e8f9cb9adaa7176a36df78669b2ef7906e86d2",
+      "sourceHash": "1f272f91456caac6ec5a7e9889246e9103f2aa6ecae4bcf8686ef8153b3c3353",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.8reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '\"[ -1.5 , 0.4 ]\"'\n@blob:http://127.0.0.1:54677/b26c2d70-ff60-458d-aee0-2712b392506f:5:52\n@about:srcdoc:407:13\n\nExpected: \"[ -1.5 , 0.4 ]\"\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.8reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1662
+      },
+      "milliseconds": 514
+    },
+    {
+      "id": "2.11",
+      "checkedAt": "2026-11-26T17:42:45.753Z",
+      "method": "fresh-page component UI",
+      "testHash": "c441bd8261585d2d03e263eb41dbc8d83cb9ccdb409e65bfb585eab33fdd14e1",
+      "sourceHash": "0b51eef3b6b959170956cbc9493879d6bebe1f26a96e7bd81e7210cecf4b9625",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.11reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '\"[ 3 , 10 ]\"'\n@blob:http://127.0.0.1:54677/9fae0e68-96b4-4f1d-8acd-127c147339b4:5:52\n@about:srcdoc:407:13\n\nExpected: \"[ 3 , 10 ]\"\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.11reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 4289
+      },
+      "milliseconds": 498
+    },
+    {
+      "id": "2.12",
+      "checkedAt": "2026-11-26T17:42:46.252Z",
+      "method": "fresh-page component UI",
+      "testHash": "581cebf3b55f4a9689ffb942f209101374b5d7e9580282132bc97a9c9976eb30",
+      "sourceHash": "f3f09da4294c2869e6d64bf5e399a003cd720352c8429a1fb1f752d3d21cfdcd",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.12reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '9.999999999999993'\n@blob:http://127.0.0.1:54677/3e23d956-5f8e-46e9-b4c0-e439a3b110b1:5:52\n@about:srcdoc:407:13\n\nExpected: 9.999999999999993\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.12reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1566
+      },
+      "milliseconds": 524
+    },
+    {
+      "id": "2.17",
+      "checkedAt": "2026-11-26T17:42:46.776Z",
+      "method": "fresh-page component UI",
+      "testHash": "68446a82e61e7491c6854683dd57230736ab811b30cd019e4410fc8e82da7741",
+      "sourceHash": "43bd504a849f83c45caa11182314667fbc719c08a8d17dc926687aff0ee96a38",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.17reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[34,null]'\n@blob:http://127.0.0.1:54677/42e038ca-22ee-49e6-8598-90f36cccdbd0:5:52\n@about:srcdoc:407:13\n\nExpected: [34,null]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.17reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 950
+      },
+      "milliseconds": 435
+    },
+    {
+      "id": "2.18",
+      "checkedAt": "2026-11-26T17:42:47.212Z",
+      "method": "fresh-page component UI",
+      "testHash": "b7c6c2fff709e9eeb6aec734c87d8e7cdae4b95c7e46074201b9d98968574e71",
+      "sourceHash": "b7412791c825098862f3757a4c624339367ba181d9fc0af7431c1731127a0a80",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.18reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[25,[16,[9,[5,[4,[1,null]]]]]]'\n@blob:http://127.0.0.1:54677/64481346-e8f9-4626-b69a-43a186473144:5:52\n@about:srcdoc:407:13\n\nExpected: [25,[16,[9,[5,[4,[1,null]]]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.18reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1516
+      },
+      "milliseconds": 496
+    },
+    {
+      "id": "2.19",
+      "checkedAt": "2026-11-26T17:42:47.708Z",
+      "method": "fresh-page component UI",
+      "testHash": "f86890169fd40eaef9dd433b056ac79619f9a595c058052c21d6be50f044c207",
+      "sourceHash": "911d91487af74b330dd779840ef7416a19841a5aaf97afa9a8e1afc5c9b20ec3",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.19reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '292'\n@blob:http://127.0.0.1:54677/cea1bf4d-b3f1-4206-970e-818900aa128c:5:52\n@about:srcdoc:407:13\n\nExpected: 292\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.19reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1880
+      },
+      "milliseconds": 453
+    },
+    {
+      "id": "2.20",
+      "checkedAt": "2026-11-26T17:42:48.161Z",
+      "method": "fresh-page component UI",
+      "testHash": "f2d03afb728b371d365aee855673b35bfd6f4164c62e9fe006a38862732fd0f8",
+      "sourceHash": "067e005f1e195d52b886d1e0ac2d6c88973779d462023d140bc8d54489e4ca56",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.20reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '7'\n@blob:http://127.0.0.1:54677/13719e30-0830-410d-8b5c-f8da149b16ed:5:52\n@about:srcdoc:407:13\n\nExpected: 7\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.20reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1628
+      },
+      "milliseconds": 449
+    },
+    {
+      "id": "2.21",
+      "checkedAt": "2026-11-26T17:42:48.611Z",
+      "method": "fresh-page component UI",
+      "testHash": "a7a7439559821ce82452d1a18355e6b1626fd8ee0e8969a782ae8ee3275f1dca",
+      "sourceHash": "6e81353a57ad1191c431c2ed481762ea7cd19c471317385d58e3b39527ef0efb",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.21reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[1,[4,[9,[16,null]]]]'\n@blob:http://127.0.0.1:54677/6c7ad3b6-0926-4e42-90dc-665192f4b78e:5:52\n@about:srcdoc:407:13\n\nExpected: [1,[4,[9,[16,null]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.21reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1546
+      },
+      "milliseconds": 449
+    },
+    {
+      "id": "2.26",
+      "checkedAt": "2026-11-26T17:42:49.060Z",
+      "method": "fresh-page component UI",
+      "testHash": "2ce4181022e4835565a04169bd8a94a3f313ed00ba711b9998b5ea8906f1ac5b",
+      "sourceHash": "c27213a30e4037165fbfd902f6e3ccb1db42a03acc2698280431bece1dd46864",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.26reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[[1,[2,[3,null]]],[[4,[5,[6,null]]],n…'\n@blob:http://127.0.0.1:54677/5a3579dc-ee47-47e3-9344-a26243d92a3c:5:52\n@about:srcdoc:407:13\n\nExpected: [[1,[2,[3,null]]],[[4,[5,[6,null]]],null]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.26reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 471
+      },
+      "milliseconds": 452
+    },
+    {
+      "id": "2.27",
+      "checkedAt": "2026-11-26T17:42:49.513Z",
+      "method": "fresh-page component UI",
+      "testHash": "dd94c8b797f03e010d32099a2ffd63970202ab19f148114d0483079f3537d267",
+      "sourceHash": "55616281dc259d18988d90f63c444957f4887e32b5cdb39a412020f0ef334b15",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.27reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[[4,[3,null]],[[2,[1,null]],null]]'\n@blob:http://127.0.0.1:54677/4b076fbb-f39d-4367-b774-5eefad0103bd:5:52\n@about:srcdoc:407:13\n\nExpected: [[4,[3,null]],[[2,[1,null]],null]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.27reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1601
+      },
+      "milliseconds": 447
+    },
+    {
+      "id": "2.28",
+      "checkedAt": "2026-11-26T17:42:49.960Z",
+      "method": "fresh-page component UI",
+      "testHash": "d3b47e5605743975745c866cc848cf264fe38a4a8cc1127743b6e2ee68735b9b",
+      "sourceHash": "48aa7335c1948be869aac7766bdc52240f45e8b591878f3552947d5256a64ce8",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.28reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[1,[2,[3,[4,[1,[2,[3,[4,null]]]]]]]]'\n@blob:http://127.0.0.1:54677/1c9fa226-ac4f-4a44-ad15-12e3d13a40ce:5:52\n@about:srcdoc:407:13\n\nExpected: [1,[2,[3,[4,[1,[2,[3,[4,null]]]]]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.28reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1406
+      },
+      "milliseconds": 435
+    },
+    {
+      "id": "2.29",
+      "checkedAt": "2026-11-26T17:42:50.395Z",
+      "method": "fresh-page component UI",
+      "testHash": "2942246ad8fc54fba83a58e45cdbb795111ce2f959aa01e2ea6a57a21d128311",
+      "sourceHash": "8a1e542d5abc3b0d05d31b8f4afe9ae72413a5cd7beef5d195d490e4a987b914",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.29reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54677/9b40d39e-1b37-4a62-96b7-0fbbe7c8d9a0:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.29reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3654
+      },
+      "milliseconds": 457
+    },
+    {
+      "id": "2.30",
+      "checkedAt": "2026-11-26T17:42:50.853Z",
+      "method": "fresh-page component UI",
+      "testHash": "af9dfc0863fedca7149ff287d9d888c0e5f841ec216b1157962f4b1c77285387",
+      "sourceHash": "31b47c96e650028a922bd744b99ea8669c47e3a782d3fb722f8d640d165c81b7",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.30reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[1,[[4,[[9,[16,null]],[25,null]]],[[3…'\n@blob:http://127.0.0.1:54677/a7670451-98ab-4d1e-a30f-c2bea063df12:5:52\n@about:srcdoc:407:13\n\nExpected: [1,[[4,[[9,[16,null]],[25,null]]],[[36,[49,null]],null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.30reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2163
+      },
+      "milliseconds": 465
+    },
+    {
+      "id": "2.31",
+      "checkedAt": "2026-11-26T17:42:51.318Z",
+      "method": "fresh-page component UI",
+      "testHash": "8dea0c25fb7940b3a872ac65b4651f3031e3e4921764f109d3b750af4080bbe3",
+      "sourceHash": "7de58a50086b962f53f9b8937e4d69bfc587029729abe50644ce7a8d0f8f21df",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.31reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[1,[[4,[[9,[16,null]],[25,null]]],[[3…'\n@blob:http://127.0.0.1:54677/c3f0fc81-3b73-4c1d-9477-51d95d1c99fe:5:52\n@about:srcdoc:407:13\n\nExpected: [1,[[4,[[9,[16,null]],[25,null]]],[[36,[49,null]],null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.31reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2104
+      },
+      "milliseconds": 490
+    },
+    {
+      "id": "2.32",
+      "checkedAt": "2026-11-26T17:42:51.808Z",
+      "method": "fresh-page component UI",
+      "testHash": "3fb407d8e50f2b2575f70f5c0abc47e22ef0dcaab0ad0aa2b236fa0e6d7f3a2d",
+      "sourceHash": "6df3c5791419df51c0ab8d3d60d22860331cb22fa6b382e8b74914c859e3870e",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.32reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[null,[[3,null],[[2,null],[[2,[3,null…'\n@blob:http://127.0.0.1:54677/8c377c21-6bca-4834-ae00-92de68bc5422:5:52\n@about:srcdoc:407:13\n\nExpected: [null,[[3,null],[[2,null],[[2,[3,null]],[[1,null],[[1,[3,null]],[[1,[2,null]],[[1,[2,[3,null]]],null]]]]]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.32reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2547
+      },
+      "milliseconds": 445
+    },
+    {
+      "id": "2.33",
+      "checkedAt": "2026-11-26T17:42:52.253Z",
+      "method": "fresh-page component UI",
+      "testHash": "22157d0140f1395d93566739a55a3ef17701bca31eb385e350a255f62f718c5e",
+      "sourceHash": "10c48aeb8e937b4fdf2c4cdfebfd53b69e0be15f54c84695ad5264f0ada2e1c2",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.33reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[1,[1.4142135623730951,[1.73205080756…'\n@blob:http://127.0.0.1:54677/4eebad59-9592-4115-b7eb-97e8f6a9612f:5:52\n@about:srcdoc:407:13\n\nExpected: [1,[1.4142135623730951,[1.7320508075688772,[2,null]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.33reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1623
+      },
+      "milliseconds": 436
+    },
+    {
+      "id": "2.34",
+      "checkedAt": "2026-11-26T17:42:52.689Z",
+      "method": "fresh-page component UI",
+      "testHash": "6fe5e46c8b8d7ad78fa0994a3b5b8fa62dc62c674bcdb60ab6a778953f6463a1",
+      "sourceHash": "b3e451e529a9081c98fdba25fe120ecb997b2519edccc80416bcb80156a6c301",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.34reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '79'\n@blob:http://127.0.0.1:54677/af5b0ec1-9a42-400d-8533-fc5810bfde16:5:52\n@about:srcdoc:407:13\n\nExpected: 79\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.34reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1511
+      },
+      "milliseconds": 435
+    },
+    {
+      "id": "2.35",
+      "checkedAt": "2026-11-26T17:42:53.124Z",
+      "method": "fresh-page component UI",
+      "testHash": "2b553a5f6b97be378b96fc3f707d820a18f4310f5bd8fa329bcde01d7aa94cf0",
+      "sourceHash": "3a557c0bfe3b2b03cc12cf7e344f7f3568b15a7fdc8fffaa99a6fb304919a529",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.35reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '4'\n@blob:http://127.0.0.1:54677/548294ea-deb7-43c3-94ab-21becd9f18a2:5:52\n@about:srcdoc:407:13\n\nExpected: 4\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.35reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2030
+      },
+      "milliseconds": 439
+    },
+    {
+      "id": "2.36",
+      "checkedAt": "2026-11-26T17:42:53.564Z",
+      "method": "fresh-page component UI",
+      "testHash": "adb25e29e6715aee7d528a16752d9e1b5750b113eb1d004efc918be16d2d0256",
+      "sourceHash": "a133e6452ccfa20fe685c388def341f26c68fc670a339f925a7d78ad4b350a9a",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.36reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[22,[26,[30,null]]]'\n@blob:http://127.0.0.1:54677/5906088b-3714-4a85-ba49-618a219517cb:5:52\n@about:srcdoc:407:13\n\nExpected: [22,[26,[30,null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.36reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2115
+      },
+      "milliseconds": 432
+    },
+    {
+      "id": "2.37",
+      "checkedAt": "2026-11-26T17:42:53.997Z",
+      "method": "fresh-page component UI",
+      "testHash": "d5ad14ea067a89f43531ba66387a53f63b5727ae2e61c85f8a07dab20bf60fa8",
+      "sourceHash": "9cee0784a81087165951e64f5c531d193268f91536e869dad1ff442e83133a76",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.37reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[140,[160,[60,null]]]'\n@blob:http://127.0.0.1:54677/e5d5b4d9-182f-4bc0-b888-f0735f7c632b:5:52\n@about:srcdoc:407:13\n\nExpected: [140,[160,[60,null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.37reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2687
+      },
+      "milliseconds": 443
+    },
+    {
+      "id": "2.38",
+      "checkedAt": "2026-11-26T17:42:54.440Z",
+      "method": "fresh-page component UI",
+      "testHash": "f8ee21ccaa7a04a6c554a8327bf250254a4753de1ad7ac9bf1311e55054cd773",
+      "sourceHash": "da1c74103f3896bf588db857cb40f8044da792453fa51bd46493aefe51bc9bd2",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.38reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '6'\n@blob:http://127.0.0.1:54677/76c72863-6a23-4849-a8c3-d0dbf907c317:5:52\n@about:srcdoc:407:13\n\nExpected: 6\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.38reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1579
+      },
+      "milliseconds": 438
+    },
+    {
+      "id": "2.39",
+      "checkedAt": "2026-11-26T17:42:54.878Z",
+      "method": "fresh-page component UI",
+      "testHash": "d54010aabcc886f36203a63eda7a16a7a4c77b82c0688a4c15d86ae9551f1a70",
+      "sourceHash": "8a00095c75256484cff70cca2d0c82a4e71abb9705d864ad6d32742193bd0de7",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.39reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[25,[16,[9,[5,[4,[1,null]]]]]]'\n@blob:http://127.0.0.1:54677/8604c08b-a1d1-4c59-9a1d-a82a58c21789:5:52\n@about:srcdoc:407:13\n\nExpected: [25,[16,[9,[5,[4,[1,null]]]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.39reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1388
+      },
+      "milliseconds": 436
+    },
+    {
+      "id": "2.40",
+      "checkedAt": "2026-11-26T17:42:55.316Z",
+      "method": "fresh-page component UI",
+      "testHash": "0e6ea4020a3ad67c000fdfcb701c46c9ac76c5e4ff2ce2bb163c81e1a1f44fde",
+      "sourceHash": "4e5c1584e49fefcccca2bf715c158fda83e36d9d9fac03dfe1fdcaea49c48305",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.40reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[[2,[1,[3,null]]],[[3,[2,[5,null]]],[…'\n@blob:http://127.0.0.1:54677/4e0a5934-8963-4bea-b0e8-5f9b5f8b1339:5:52\n@about:srcdoc:407:13\n\nExpected: [[2,[1,[3,null]]],[[3,[2,[5,null]]],[[4,[1,[5,null]]],[[4,[3,[7,null]]],[[5,[2,[7,null]]],[[6,[1,[7,null]]],[[6,[5,[11,null]]],null]]]]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.40reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3621
+      },
+      "milliseconds": 511
+    },
+    {
+      "id": "2.41",
+      "checkedAt": "2026-11-26T17:42:55.827Z",
+      "method": "fresh-page component UI",
+      "testHash": "3c2316d61833221ef5c1c75aa65a2a6526de678b97c111b3e1ad5d2819144720",
+      "sourceHash": "e6d86f532dc0342fd3d24d78bf0a51633b549d07eccf1d594d8c3b2ace6d30f1",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.41reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[[5,[3,[2,null]]],[[5,[4,[1,null]]],[…'\n@blob:http://127.0.0.1:54677/7ca4b797-3bf6-4da4-b47b-a2f76c17b474:5:52\n@about:srcdoc:407:13\n\nExpected: [[5,[3,[2,null]]],[[5,[4,[1,null]]],[[6,[3,[1,null]]],null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.41reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3193
+      },
+      "milliseconds": 467
+    },
+    {
+      "id": "2.42",
+      "checkedAt": "2026-11-26T17:42:56.295Z",
+      "method": "fresh-page component UI",
+      "testHash": "f16fe7d2af8ab5f27f9ea2bbe4f54772049121f865b4594132976b38a0aefd80",
+      "sourceHash": "740a57cb894f6078a8843c82f5310edf5be6fd27d365a31f325cbea298c502f4",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.42reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'null'\n@blob:http://127.0.0.1:54677/d6be841b-6b6c-4867-952e-9135b4208855:5:52\n@about:srcdoc:407:13\n\nExpected: null\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.42reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 939
+      },
+      "milliseconds": 521
+    },
+    {
+      "id": "2.46",
+      "checkedAt": "2026-11-26T17:42:56.816Z",
+      "method": "fresh-page component UI",
+      "testHash": "018b7d653bcb97152e5228933681bebcb46a1585057971facb0557a5f1f88f04",
+      "sourceHash": "162e0e2efceb0c1475f53c2686e8b8749e6701ad4871088543dae433ae43b2e0",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.46reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[4,6]'\n@blob:http://127.0.0.1:54677/22e7b1b5-a042-4941-9ad8-a1be80b9937e:5:52\n@about:srcdoc:407:13\n\nExpected: [4,6]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.46reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2270
+      },
+      "milliseconds": 434
+    },
+    {
+      "id": "2.47",
+      "checkedAt": "2026-11-26T17:42:57.251Z",
+      "method": "fresh-page component UI",
+      "testHash": "e9ea5fb1b4d6ca675860e3cc270801bd3c17e80ec5e11fc3db79c4df605adfd6",
+      "sourceHash": "04c14093136ea1e0485fa7f1d86e37dab361adcc49963f463dbc6651baac4378",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.47reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[5,6]'\n@blob:http://127.0.0.1:54677/0ef22e68-97ad-45f9-bdb7-d29bd0909768:5:52\n@about:srcdoc:407:13\n\nExpected: [5,6]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.47reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2483
+      },
+      "milliseconds": 442
+    },
+    {
+      "id": "2.48",
+      "checkedAt": "2026-11-26T17:42:57.693Z",
+      "method": "fresh-page component UI",
+      "testHash": "19005013eefd545a62a8d6a9f77a97f5cbb19166a54fdbce22f9eec0d4fda33f",
+      "sourceHash": "fca2d4f100b4f4e1fd51ef4351569666becc92ff212a631f678881a9f69ff5b5",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.48reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[[0,1],[1,1]]'\n@blob:http://127.0.0.1:54677/b7f24b45-dc81-4476-82dc-6e3902b5fd3b:5:52\n@about:srcdoc:407:13\n\nExpected: [[0,1],[1,1]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.48reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1930
+      },
+      "milliseconds": 440
+    },
+    {
+      "id": "2.49",
+      "checkedAt": "2026-11-26T17:42:58.134Z",
+      "method": "fresh-page component UI",
+      "testHash": "ed4fbc5b9433955b429ecd41b70aea891710c56ee9c0da99b61e30150ad67117",
+      "sourceHash": "acfb0827656c51a20954ae967fb4218caed15dc788033dacdb667a990241058f",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.49reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54677/9f81b2d5-5cc8-4b88-a7d4-f88d34c75c9b:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.49reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 7524
+      },
+      "milliseconds": 504
+    },
+    {
+      "id": "2.50",
+      "checkedAt": "2026-11-26T17:42:58.638Z",
+      "method": "fresh-page component UI",
+      "testHash": "0d30c0339017f52db05292aa47485dbfe4d4650f99f91cc7350af810909e1c51",
+      "sourceHash": "aa2bd90652363c4d80d5c13df580565ff69127eea0f8ab43c710e33911c8b3d9",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.50reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54677/a5a03269-ad33-4043-b8ec-bec6d71bf920:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.50reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 5665
+      },
+      "milliseconds": 499
+    },
+    {
+      "id": "2.53",
+      "checkedAt": "2026-11-26T17:42:59.137Z",
+      "method": "fresh-page component UI",
+      "testHash": "e494ddc4342abfbd0b8728958dbd37467eab0dd2e772f354426f47b154eecc07",
+      "sourceHash": "6419f20a1b75971e48a4cc90736e36333eb6ec72273473a88316457f1d39232b",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.53reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[\"shoes\",[\"blue\",[\"socks\",null]]]'\n@blob:http://127.0.0.1:54677/45a86221-0eb3-4de4-a0e3-0b9cdc1d9f3e:5:52\n@about:srcdoc:407:13\n\nExpected: [\"shoes\",[\"blue\",[\"socks\",null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.53reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1099
+      },
+      "milliseconds": 447
+    },
+    {
+      "id": "2.54",
+      "checkedAt": "2026-11-26T17:42:59.584Z",
+      "method": "fresh-page component UI",
+      "testHash": "33de5c51d3b0a1ed8cb6dd12b92697541c6b4cc3bedb296ed112bb7f35e2aa42",
+      "sourceHash": "fffb8160c2cb7d71a262c5afd668732ff31349f52d9c51b42d1bb14c491eed39",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.54reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54677/c8907e03-69c4-46d7-b719-85f7c4eb1164:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.54reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2444
+      },
+      "milliseconds": 449
+    },
+    {
+      "id": "2.56",
+      "checkedAt": "2026-11-26T17:43:00.034Z",
+      "method": "fresh-page component UI",
+      "testHash": "043d006093680924c0b859653ae772353b3b0c8e37354cfd66b371cfe8e126d4",
+      "sourceHash": "cbf770af3b39b68d75f0dbf5e54f891075cbb06a4aad0953c36663a7dac84404",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.56reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[\"*\",[[\"*\",[4,[[\"**\",[\"x\",[3,null]]],…'\n@blob:http://127.0.0.1:54677/418c3f35-f059-4522-8f00-a1b87c69b100:5:52\n@about:srcdoc:407:13\n\nExpected: [\"*\",[[\"*\",[4,[[\"**\",[\"x\",[3,null]]],null]]],[1,null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.56reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 4639
+      },
+      "milliseconds": 437
+    },
+    {
+      "id": "2.57",
+      "checkedAt": "2026-11-26T17:43:00.471Z",
+      "method": "fresh-page component UI",
+      "testHash": "f1142963c86559739775dae882a22932539d42f751cd1705c25ce9bdcf5c196e",
+      "sourceHash": "311d10fb5694723a5115e22727a3b190f633d2e00e233a5c705696dc107a2312",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.57reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[\"+\",[[\"*\",[\"x\",[\"y\",null]]],[[\"*\",[\"…'\n@blob:http://127.0.0.1:54677/5b79c0eb-e6cb-40e3-ba5d-4c1ed264db42:5:52\n@about:srcdoc:407:13\n\nExpected: [\"+\",[[\"*\",[\"x\",[\"y\",null]]],[[\"*\",[\"y\",[[\"+\",[\"x\",[3,null]]],null]]],null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.57reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3635
+      },
+      "milliseconds": 444
+    },
+    {
+      "id": "2.58",
+      "checkedAt": "2026-11-26T17:43:00.916Z",
+      "method": "fresh-page component UI",
+      "testHash": "aa0a838f50bb8e5c9cd502dd9afedd10d41d8403db2dba8bb563770803aa9a26",
+      "sourceHash": "66dfc31fece4342849fe2f5e16775d7beed40c997db4486434d0fdf0f4989da3",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.58reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '4'\n@blob:http://127.0.0.1:54677/1f28dbbf-8a2e-40ea-8c96-e538e0cb114e:5:52\n@about:srcdoc:407:13\n\nExpected: 4\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.58reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 8247
+      },
+      "milliseconds": 478
+    },
+    {
+      "id": "2.59",
+      "checkedAt": "2026-11-26T17:43:01.395Z",
+      "method": "fresh-page component UI",
+      "testHash": "ad019936e55b7fb23ae2da1dd89bab3c34f4a8de0e58afac671c84207445058c",
+      "sourceHash": "8a0e58ff19b1820cb5b9cb544ea3541d9320cc096f464b9cc139359819a4f887",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.59reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[30,[10,[15,[20,null]]]]'\n@blob:http://127.0.0.1:54677/12063571-8fc5-4b92-9041-99449c3f55e8:5:52\n@about:srcdoc:407:13\n\nExpected: [30,[10,[15,[20,null]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.59reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2358
+      },
+      "milliseconds": 602
+    },
+    {
+      "id": "2.60",
+      "checkedAt": "2026-11-26T17:43:01.998Z",
+      "method": "fresh-page component UI",
+      "testHash": "ffd252b1c3df9dd940a4eddf93e68beea16f6dc2fe29922be38e48b80e454d7a",
+      "sourceHash": "b306c13c33b5a9c489f763cf52da025c685ff2069a7b5437b3451ed1a7559002",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.60reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[10,[20,[30,[10,[15,[20,null]]]]]]'\n@blob:http://127.0.0.1:54677/cf7edb79-330d-4f5f-b0ca-e2f9e3898606:5:52\n@about:srcdoc:407:13\n\nExpected: [10,[20,[30,[10,[15,[20,null]]]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.60reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3630
+      },
+      "milliseconds": 444
+    },
+    {
+      "id": "2.61",
+      "checkedAt": "2026-11-26T17:43:02.443Z",
+      "method": "fresh-page component UI",
+      "testHash": "afec62ec0559bafbe66efcafdbff4f0e7f32956165aa361e41c3e7d7db6505ac",
+      "sourceHash": "f5af923a7aeeedc2864af6748f0424b594da85a32bb4d9c9f344c8683f117c7b",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.61reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[10,[15,[20,null]]]'\n@blob:http://127.0.0.1:54677/95b55efb-694e-41b3-a7d9-d4c8f609f2e8:5:52\n@about:srcdoc:407:13\n\nExpected: [10,[15,[20,null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.61reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1303
+      },
+      "milliseconds": 436
+    },
+    {
+      "id": "2.62",
+      "checkedAt": "2026-11-26T17:43:02.880Z",
+      "method": "fresh-page component UI",
+      "testHash": "f992d23e70efe456274d7e3382c102d043683470ad3a1cc224bae69369d02ef6",
+      "sourceHash": "8770c24138fc96e88ad8754986189e2f2271ce4083b125aa3de514078581d1b5",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.62reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[10,[15,[20,[30,null]]]]'\n@blob:http://127.0.0.1:54677/38cac0ac-5d68-4dd4-9722-96c66318860c:5:52\n@about:srcdoc:407:13\n\nExpected: [10,[15,[20,[30,null]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.62reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2202
+      },
+      "milliseconds": 478
+    },
+    {
+      "id": "2.65",
+      "checkedAt": "2026-11-26T17:49:45.269Z",
+      "method": "fresh-page component UI",
+      "testHash": "4bdc2461b97ea34611becd155584eaff06d53533f9b37c1841dc623901aaca2e",
+      "sourceHash": "d028d2f83836ac53da9c65d060d9775343ea36ba20e293742a07eee3c7b8edf6",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.65reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[3,[8,null]]'\n@blob:http://127.0.0.1:55066/098a0f17-96ab-4be9-8a75-bf9d41361d70:5:52\n@about:srcdoc:407:13\n\nExpected: [3,[8,null]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.65reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3446
+      },
+      "milliseconds": 1014
+    },
+    {
+      "id": "2.66",
+      "checkedAt": "2026-11-26T17:43:03.811Z",
+      "method": "fresh-page component UI",
+      "testHash": "031fb0d13df80225e52dacc04ea7930a2e48a975d54f6e47b8ee852052c5f95d",
+      "sourceHash": "6c200a97d298b7b763e4ec0529791432b26e0a7e151a3cd05fd565403799847a",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.66reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[3,\"Earth\"]'\n@blob:http://127.0.0.1:54677/7f7e0b35-cd2a-4bfc-8508-aa86734f073f:5:52\n@about:srcdoc:407:13\n\nExpected: [3,\"Earth\"]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.66reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2713
+      },
+      "milliseconds": 441
+    },
+    {
+      "id": "2.67",
+      "checkedAt": "2026-11-26T17:43:04.252Z",
+      "method": "fresh-page component UI",
+      "testHash": "c861473ca1839a32888f18ac3995cc7d0dc78be8d4401f66614994ae44b3fb9b",
+      "sourceHash": "4dd8d60110893369c8ffcb4b76c42cf34498abf4a8ec9d9dafe4cab484d116b4",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.67reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[\"A\",[\"D\",[\"A\",[\"B\",[\"B\",[\"C\",[\"A\",nu…'\n@blob:http://127.0.0.1:54677/ec4e7b0b-9418-4887-950f-dfb6636c9801:5:52\n@about:srcdoc:407:13\n\nExpected: [\"A\",[\"D\",[\"A\",[\"B\",[\"B\",[\"C\",[\"A\",null]]]]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.67reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3352
+      },
+      "milliseconds": 443
+    },
+    {
+      "id": "2.68",
+      "checkedAt": "2026-11-26T17:43:04.696Z",
+      "method": "fresh-page component UI",
+      "testHash": "d0eb38510eb6f6f845b62f13de66ac3a92f6addb91edaea5db8af02d310101a8",
+      "sourceHash": "c35802b2c4f3148b472e65f920764eecb8dd6040be4f71812d3ab8fbafc198ab",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.68reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54677/93bb70c1-8176-40cd-aaf3-0cf9b561d09e:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.68reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 5830
+      },
+      "milliseconds": 456
+    },
+    {
+      "id": "2.69",
+      "checkedAt": "2026-11-26T17:43:05.152Z",
+      "method": "fresh-page component UI",
+      "testHash": "c1960c46c22d6480f5a77997ed23f9a8b9681eee055cf5ef099f0bdf1d0037d0",
+      "sourceHash": "c0167210d36560c58558371604e35e0b7dd573ab2ac120d363af58cbeef263bc",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.69reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54677/9a05b885-a937-4a0e-a4c3-ff5de4688993:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.69reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 4692
+      },
+      "milliseconds": 448
+    },
+    {
+      "id": "2.70",
+      "checkedAt": "2026-11-26T17:43:05.601Z",
+      "method": "fresh-page component UI",
+      "testHash": "a09019e1dfb43efe680f333f0ee6d082c2d39ebaab2914936f32ef8a384789fc",
+      "sourceHash": "62349252dcbcd3c1d800ab681f578f78ba11a502c0a4f1ea0f64242d8d1eaf1a",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.70reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '84'\n@blob:http://127.0.0.1:54677/318ed5c4-a9b0-45fc-b466-6d4670f3e51a:5:52\n@about:srcdoc:407:13\n\nExpected: 84\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.70reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 5589
+      },
+      "milliseconds": 465
+    },
+    {
+      "id": "2.73",
+      "checkedAt": "2026-11-26T17:43:06.067Z",
+      "method": "fresh-page component UI",
+      "testHash": "288881bf082f0e418f4a96178cc782e4affd5c9bed9070e1df08cfe2a239d6ad",
+      "sourceHash": "e010ce1ddaa907d6c61fde6c0f31f5b3257d70994e7f31b7b0f87f21c6adff85",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.73reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[\"*\",[4,[[\"*\",[[\"**\",[\"x\",[[\"+\",[4,[-…'\n@blob:http://127.0.0.1:54677/fcab4abf-e193-45a7-8869-543c4ff26510:5:52\n@about:srcdoc:407:13\n\nExpected: [\"*\",[4,[[\"*\",[[\"**\",[\"x\",[[\"+\",[4,[-1,null]]],null]]],[1,null]]],null]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.73reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 7648
+      },
+      "milliseconds": 503
+    },
+    {
+      "id": "2.75",
+      "checkedAt": "2026-11-26T17:43:06.570Z",
+      "method": "fresh-page component UI",
+      "testHash": "72531a8afcdee7fe020993472d9f713ece34e836156c67b7aeda829d6f6cb579",
+      "sourceHash": "a0395fe64bf912855c1ffdb7cc06238ba277e4f67c062cffc66173ed04228704",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.75reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '4.589053123706931'\n@blob:http://127.0.0.1:54677/4ae872c4-01bd-4cfb-8f4d-b608be5454f9:5:52\n@about:srcdoc:407:13\n\nExpected: 4.589053123706931\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.75reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 8835
+      },
+      "milliseconds": 477
+    },
+    {
+      "id": "2.81",
+      "checkedAt": "2026-11-26T17:43:07.047Z",
+      "method": "fresh-page component UI",
+      "testHash": "2940005bc94dae63394b52bb03b72c5ed217dcb94eac309d7bd55f3888c0622c",
+      "sourceHash": "57f99128f33f27868a3210ee274c95bd20ed1bca86156ee96107e9c3b72c2510",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.81reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[\"javascript_number\",54.5981500331442…'\n@blob:http://127.0.0.1:54677/06b501e3-4a3b-4879-a3bd-8773cc9e84ed:5:52\n@about:srcdoc:407:13\n\nExpected: [\"javascript_number\",54.598150033144236]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.81reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 15516
+      },
+      "milliseconds": 630
+    },
+    {
+      "id": "2.82",
+      "checkedAt": "2026-11-26T17:43:07.678Z",
+      "method": "fresh-page component UI",
+      "testHash": "c1da384de712d5ca6e2c552338ce7bbdbc96cbb53d59c2e574c676781b9258aa",
+      "sourceHash": "199a8b0daadc664b448178fe3c14536d3058bc9fe229a993883546e96b467c51",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.82reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[\"complex\",[\"complex\",[\"rectangular\",…'\n@blob:http://127.0.0.1:54677/87a9b7b9-1e44-4aec-baf2-ece7fd73e94c:5:52\n@about:srcdoc:407:13\n\nExpected: [\"complex\",[\"complex\",[\"rectangular\",[15,6]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.82reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 17081
+      },
+      "milliseconds": 499
+    },
+    {
+      "id": "2.83",
+      "checkedAt": "2026-11-26T17:43:08.177Z",
+      "method": "fresh-page component UI",
+      "testHash": "5aed7ac8262b2b0392daecbe1bd7a2c19d95f349e3133e6277731ec7501899e3",
+      "sourceHash": "2832e0b9e7c8276968462d54caed05a26de807a67bd7543096c04814001e14bc",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 2.83reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[\"rational\",[2,1]]'\n@blob:http://127.0.0.1:54677/95ee8135-7133-407d-8788-931d1d1b9622:5:52\n@about:srcdoc:407:13\n\nExpected: [\"rational\",[2,1]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 2.83reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 16073
+      },
+      "milliseconds": 578
+    },
+    {
+      "id": "3.1",
+      "checkedAt": "2026-11-26T17:43:08.756Z",
+      "method": "fresh-page component UI",
+      "testHash": "6848893096c17c3702c8c16816979b62abef4151c6795168dec4f50864ef09b2",
+      "sourceHash": "23d0da0cbc9e683dd8bfb8eee13117f6361edf09c888c655f5ffde904d357cf0",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.1reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '25'\n@blob:http://127.0.0.1:54677/7ed7f25f-9b0b-446e-8e50-22cac5c6b4d8:5:52\n@about:srcdoc:407:13\n\nExpected: 25\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.1reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 417
+      },
+      "milliseconds": 566
+    },
+    {
+      "id": "3.2",
+      "checkedAt": "2026-11-26T17:43:09.322Z",
+      "method": "fresh-page component UI",
+      "testHash": "a90a386a7069075df5693d2bd8ec2d5341a35ea65c673d8725d25a55c7dcfdcd",
+      "sourceHash": "1f7e37082782ead20e1330355c59145292285952e52b9697997d148375f87759",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.2reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '2'\n@blob:http://127.0.0.1:54677/2ebfa5b5-b38d-4e9a-8744-4a5a708a609e:5:52\n@about:srcdoc:407:13\n\nExpected: 2\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.2reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1229
+      },
+      "milliseconds": 520
+    },
+    {
+      "id": "3.3",
+      "checkedAt": "2026-11-26T17:43:09.843Z",
+      "method": "fresh-page component UI",
+      "testHash": "1f2ccccbe05ee3a8e4568c3112a47b2aba781cd85707bc8617cbd72452663db7",
+      "sourceHash": "4527b0093ad4dd2d0c7dfaefc49ec068a37a1af5de61f10fcf97279b0a4d5f75",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.3reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '\"Incorrect Password\"'\n@blob:http://127.0.0.1:54677/7242a4fb-d2e9-4b67-8e9d-b0f44cd652b1:5:52\n@about:srcdoc:407:13\n\nExpected: \"Incorrect Password\"\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.3reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1716
+      },
+      "milliseconds": 512
+    },
+    {
+      "id": "3.4",
+      "checkedAt": "2026-11-26T17:43:10.356Z",
+      "method": "fresh-page component UI",
+      "testHash": "9426aea2c561692b1dce6894d1c54c0116fa327275675ad442a5fe8ee6aa5291",
+      "sourceHash": "73ac7de7bebba7cf8957856828bb9b7fbca3436dd93152dd8c56197cf7dcd47d",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.4reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '\"calling the cops because you have ex…'\n@blob:http://127.0.0.1:54677/062d333a-7163-4303-ad87-d6f9274758d1:5:52\n@about:srcdoc:407:13\n\nExpected: \"calling the cops because you have exceeded the max no of failed attempts\"\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.4reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 3068
+      },
+      "milliseconds": 454
+    },
+    {
+      "id": "3.6",
+      "checkedAt": "2026-11-26T17:43:10.812Z",
+      "method": "fresh-page component UI",
+      "testHash": "f89ff3229e051728087568961c4e5cd4baef275774faa8ff372d466107de6a42",
+      "sourceHash": "07011044689371fd9467c6ca1ae5ef68e9199f5337fddbae400b725e0126e309",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.6reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '127'\n@blob:http://127.0.0.1:54677/b28e18a7-0253-46cd-b6c1-67356e521aa3:5:52\n@about:srcdoc:407:13\n\nExpected: 127\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.6reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1036
+      },
+      "milliseconds": 462
+    },
+    {
+      "id": "3.7",
+      "checkedAt": "2026-11-26T17:43:11.274Z",
+      "method": "fresh-page component UI",
+      "testHash": "59456c87e33496a8ae6208b5d52e0eb2673fd2c6f211863a0e3870de9e440b98",
+      "sourceHash": "d6e8bbf5e1a4ee17a2cd2fe6598fa6b418d34806ea9d0833b6858cc32a4a62c5",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.7reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '40'\n@blob:http://127.0.0.1:54677/7611ea15-f284-447a-9b61-571337d47dae:5:52\n@about:srcdoc:407:13\n\nExpected: 40\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.7reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2941
+      },
+      "milliseconds": 577
+    },
+    {
+      "id": "3.8",
+      "checkedAt": "2026-11-26T17:43:11.852Z",
+      "method": "fresh-page component UI",
+      "testHash": "368b398fbce7950ff7ded7852c9d83d014f461dc2e422a0d2e305cb984b03274",
+      "sourceHash": "50c85fd90b673d98722c8d0ca5f1d9c00d1ff8efbc3c523024512bcb2e6803aa",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.8reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '3'\n@blob:http://127.0.0.1:54677/a93ffb4e-6646-4523-9d10-1a76c837c073:5:52\n@about:srcdoc:407:13\n\nExpected: 3\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.8reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 412
+      },
+      "milliseconds": 937
+    },
+    {
+      "id": "3.17",
+      "checkedAt": "2026-11-26T17:44:26.100Z",
+      "method": "fresh-page component UI",
+      "testHash": "9a34774bb008b4b2e1b61111809b5d53d23e080edf57662c2d0e034a1e9ee6ec",
+      "sourceHash": "ff559de89401fd0aa37d6d72a5cb7357f8672ef38805b2d1a26a849e2d3b8ca8",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.17reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '3'\n@blob:http://127.0.0.1:54786/01cafaff-f67b-4ec5-a95b-ec29c7051b22:5:52\n@about:srcdoc:407:13\n\nExpected: 3\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.17reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2684
+      },
+      "milliseconds": 1281
+    },
+    {
+      "id": "3.18",
+      "checkedAt": "2026-11-26T17:44:27.382Z",
+      "method": "fresh-page component UI",
+      "testHash": "ddfec318b9e27056b5c15cf67c0722a290c768411a18ef8c671114b8ee4d8143",
+      "sourceHash": "09bee575450d522e6c2335b693591b0a61e25a4b0c7d9cfbd647f629abaa6b44",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.18reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54786/4c42df35-a4f2-41d5-9736-0a7f7582652f:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.18reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2430
+      },
+      "milliseconds": 600
+    },
+    {
+      "id": "3.19",
+      "checkedAt": "2026-11-26T17:44:27.984Z",
+      "method": "fresh-page component UI",
+      "testHash": "314a3522a99620973139d9ce02aed93dbd9acb57f875f7cbe04ab8faadb6943f",
+      "sourceHash": "87c2a2c8b6c58d6f33c196816ac9acd71924682beee8d5f0181be2fb3ed39b8d",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.19reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal 'true'\n@blob:http://127.0.0.1:54786/52e447c9-0037-4073-bb48-f942460dcf66:5:52\n@about:srcdoc:407:13\n\nExpected: true\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.19reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2178
+      },
+      "milliseconds": 609
+    },
+    {
+      "id": "3.21",
+      "checkedAt": "2026-11-26T17:44:28.593Z",
+      "method": "fresh-page component UI",
+      "testHash": "f747c56f6fcae3a082032d145761084f79cadf3ea7a579f2ea6a6bfff59d71c3",
+      "sourceHash": "04528c8e3923549548e18ccdb53dc4f2f2bc3ed5b4fd0d0cded25a6cce9487e3",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.21reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[\"b\",null]'\n@blob:http://127.0.0.1:54786/78dc21a9-a56d-4eff-ac82-9a8ea6770655:5:52\n@about:srcdoc:407:13\n\nExpected: [\"b\",null]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.21reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2270
+      },
+      "milliseconds": 701
+    },
+    {
+      "id": "3.25",
+      "checkedAt": "2026-11-26T17:44:29.295Z",
+      "method": "fresh-page component UI",
+      "testHash": "99a95bfe7c099b5f1d0f16602eee8882c76e91ea3a4a7bbc75058a35a5e44b77",
+      "sourceHash": "b5c6b5000387ab8608f7d8a3be397dc285ecec6f783403a269aff1cf73edf00a",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.25reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '1'\n@blob:http://127.0.0.1:54786/d946819c-225b-4b53-b742-8f0dba3d39c2:5:52\n@about:srcdoc:407:13\n\nExpected: 1\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.25reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 7407
+      },
+      "milliseconds": 815
+    },
+    {
+      "id": "3.26",
+      "checkedAt": "2026-11-26T17:44:30.111Z",
+      "method": "fresh-page component UI",
+      "testHash": "609543a47d9b7d47f7cfa7fc7eee69fbe14d404c33313dc0db3dc67eb7e278d6",
+      "sourceHash": "7f73ad99b8edf356e4fa49ebb8330fdbd0de11ae96f3c4fd85ae4aa5f0af2734",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.26reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '\"c\"'\n@blob:http://127.0.0.1:54786/5d059010-f770-40d8-ac10-2276bb3b96e6:5:52\n@about:srcdoc:407:13\n\nExpected: \"c\"\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.26reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 5358
+      },
+      "milliseconds": 841
+    },
+    {
+      "id": "3.33",
+      "checkedAt": "2026-11-26T17:44:30.953Z",
+      "method": "fresh-page component UI",
+      "testHash": "821d35d78303db042b2b222c40799ae87473861d03ba6c7a131d3920abdbaa5f",
+      "sourceHash": "f2d72a89920fe31c74f5390636ae9d06798ee6d8c91c16fe2ec7110058378e9b",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.33reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '\"done\"'\n@blob:http://127.0.0.1:54786/0834edaa-4450-4312-856e-404cd9725089:5:52\n@about:srcdoc:407:13\n\nExpected: \"done\"\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.33reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 7785
+      },
+      "milliseconds": 802
+    },
+    {
+      "id": "3.35",
+      "checkedAt": "2026-11-26T17:44:31.756Z",
+      "method": "fresh-page component UI",
+      "testHash": "3466c06411179c65c727220a9b0da3772fdc56f55afb8a417a4254481ee5664a",
+      "sourceHash": "a1b29e235371f243a286b29010380404b1f11a9f2a2ade6837df10e16ccdd631",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.35reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '\"done\"'\n@blob:http://127.0.0.1:54786/67d277e3-b4d6-40e8-bb61-3a3c267032c4:5:52\n@about:srcdoc:407:13\n\nExpected: \"done\"\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.35reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 6775
+      },
+      "milliseconds": 727
+    },
+    {
+      "id": "3.50",
+      "checkedAt": "2026-11-26T17:44:32.485Z",
+      "method": "fresh-page component UI",
+      "testHash": "06bc7478c554ac188722901149eb9e491d2bcc1bf620fa76c43f3d3f51cdaf94",
+      "sourceHash": "f54cdf875431702500a4264f8100303c625c03d488668b9536935c4cf9aae08a",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.50reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[1,[3,[5,[7,[9,null]]]]]'\n@blob:http://127.0.0.1:54786/f2900348-73e8-4399-8099-6a923e343a2d:5:52\n@about:srcdoc:407:13\n\nExpected: [1,[3,[5,[7,[9,null]]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.50reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2695
+      },
+      "milliseconds": 608
+    },
+    {
+      "id": "3.56",
+      "checkedAt": "2026-11-26T17:44:33.094Z",
+      "method": "fresh-page component UI",
+      "testHash": "2ded46b3b71f311c1709395958a5b894efa70b0f7aaf923c664c0a25dd8bd9e8",
+      "sourceHash": "17f245b4c479c869d17bd953b92625560ad918649c7c76f322a22f5f987cfa3d",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.56reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[1,[2,[3,[4,[5,[6,[8,[9,[10,[12,[15,[…'\n@blob:http://127.0.0.1:54786/84f3e0ff-8810-4fc2-8153-02f7746cbf31:5:52\n@about:srcdoc:407:13\n\nExpected: [1,[2,[3,[4,[5,[6,[8,[9,[10,[12,[15,[16,[18,[20,[24,[25,[27,[30,[32,[36,[40,[45,[48,[50,[54,[60,[64,[72,[75,[80,[81,[90,[96,[100,[108,[120,[125,[128,[135,[144,[150,[160,[162,[180,[192,[200,[216,[225,[240,[243,null]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.56reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2293
+      },
+      "milliseconds": 480
+    },
+    {
+      "id": "3.59",
+      "checkedAt": "2026-11-26T17:44:33.574Z",
+      "method": "fresh-page component UI",
+      "testHash": "a29754092313e8a931c8ebd356a285f5fc40ef98f1e5e867f983879bcc0acb9b",
+      "sourceHash": "cd583f30bcc4319f29549ba1d0b387cea58c24051affe31dff1e2c01780dc5f5",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "Exercise 3.59reproduces the supplied solution scenariofailedAssertionError: expected '\"wrong answer\"' to equal '[0,null]'\n@blob:http://127.0.0.1:54786/78752e77-eab7-4821-9a03-265ba3d0061d:5:52\n@about:srcdoc:407:13\n\nExpected: [0,null]\nActual: \"wrong answer\""
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "Exercise 3.59reproduces the supplied solution scenariopassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 2021
+      },
+      "milliseconds": 571
+    }
+  ]
+}

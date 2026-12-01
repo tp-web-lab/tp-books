@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-23T09:40:37.814278+00:00",
+  "id": "example-110",
+  "signature": "d51f67ef5ed874f1f73c48ad9da8ad13149e14259fc4d0fb2f8b2e7c315c9624",
+  "programChanged": false,
+  "query": "(query-run '(append-to-form ?x ?y (a b c d)))",
+  "expected": ";;; Query results:\n(append-to-form () (a b c d) (a b c d))\n(append-to-form (a) (b c d) (a b c d))\n(append-to-form (a b) (c d) (a b c d))\n(append-to-form (a b c) (d) (a b c d))\n(append-to-form (a b c d) () (a b c d))",
+  "actual": ";;; Query results:\n(append-to-form () (a b c d) (a b c d))\n(append-to-form (a) (b c d) (a b c d))\n(append-to-form (a b) (c d) (a b c d))\n(append-to-form (a b c) (d) (a b c d))\n(append-to-form (a b c d) () (a b c d))",
+  "previousIsolatedMilliseconds": 17950.415,
+  "workerMilliseconds": 18713,
+  "browserMilliseconds": 15488,
+  "exampleBudgetMilliseconds": 120000,
+  "suite": {
+    "tests": 52,
+    "passed": 52,
+    "failed": 0,
+    "milliseconds": 29239.225084,
+    "fileConcurrency": 2
+  },
+  "sourceMatches": true,
+  "queryMatches": true,
+  "shadow": false
+}

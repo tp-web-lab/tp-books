@@ -1,0 +1,459 @@
+{
+  "startedAt": "2026-11-23T15:27:14.440Z",
+  "finishedAt": "2026-11-23T15:28:34.450Z",
+  "browser": "Firefox",
+  "version": "153.0",
+  "environment": {
+    "wakeLock": {
+      "method": "caffeinate -i",
+      "active": true
+    },
+    "timingReliable": true,
+    "interruptions": []
+  },
+  "results": [
+    {
+      "id": "example-113",
+      "round": 1,
+      "actual": "(1 2)\n(2 0)\nnot-found",
+      "executionMilliseconds": 765,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 1,
+      "status": "passed",
+      "expected": "(1 2)\n(2 0)\nnot-found",
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "milliseconds": 7859
+    },
+    {
+      "id": "example-114",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 9200,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 2,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "milliseconds": 9382
+    },
+    {
+      "id": "example-115",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 9903,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 3,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "milliseconds": 10023
+    },
+    {
+      "id": "example-116",
+      "round": 1,
+      "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "executionMilliseconds": 8820,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 4,
+      "status": "passed",
+      "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "signature": "85ba7903dc328ed2156fe5b1651f30b75fa4f406a3c19b23979582aed1c130f5",
+      "milliseconds": 8923
+    },
+    {
+      "id": "example-117",
+      "round": 1,
+      "actual": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "executionMilliseconds": 10045,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 5,
+      "status": "passed",
+      "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "signature": "d46a3d2dc2b2b26faa4ce6f7f26c1a31a736601aba5322e4cb68c4e37d839125",
+      "milliseconds": 10122
+    },
+    {
+      "id": "example-118",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 9414,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 6,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "milliseconds": 9437
+    },
+    {
+      "id": "example-119",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 11834,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "milliseconds": 11949
+    },
+    {
+      "id": "example-113",
+      "round": 2,
+      "actual": "(1 2)\n(2 0)\nnot-found",
+      "executionMilliseconds": 172,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": "(1 2)\n(2 0)\nnot-found",
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "milliseconds": 195
+    },
+    {
+      "id": "example-114",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 2949,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "milliseconds": 2984
+    },
+    {
+      "id": "example-115",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 1469,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "milliseconds": 1491
+    },
+    {
+      "id": "example-116",
+      "round": 2,
+      "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "executionMilliseconds": 2667,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "signature": "85ba7903dc328ed2156fe5b1651f30b75fa4f406a3c19b23979582aed1c130f5",
+      "milliseconds": 2689
+    },
+    {
+      "id": "example-117",
+      "round": 2,
+      "actual": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "executionMilliseconds": 1100,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "signature": "d46a3d2dc2b2b26faa4ce6f7f26c1a31a736601aba5322e4cb68c4e37d839125",
+      "milliseconds": 1146
+    },
+    {
+      "id": "example-118",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 2275,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "7ab9873819128566a3b5504b0b97d59a6a064a358eb9bd81ecb1f97b56ef3b41",
+      "milliseconds": 2307
+    },
+    {
+      "id": "example-119",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 1112,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "379d3d7f3bd054b015c1d7888ba2f7eafefd5b9b123d90e92773b5ef0f0d3485",
+      "milliseconds": 1132
+    }
+  ],
+  "phases": [
+    {
+      "id": "example-113",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:27:21.850Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "program loading",
+      "at": "2026-11-23T15:27:22.495Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:27:22.515Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query",
+      "at": "2026-11-23T15:27:22.533Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query completed",
+      "at": "2026-11-23T15:27:22.563Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:27:22.796Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "program loading",
+      "at": "2026-11-23T15:27:23.257Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:27:29.197Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query",
+      "at": "2026-11-23T15:27:29.219Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query completed",
+      "at": "2026-11-23T15:27:31.942Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:27:32.118Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "program loading",
+      "at": "2026-11-23T15:27:32.657Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:27:40.900Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query",
+      "at": "2026-11-23T15:27:40.919Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query completed",
+      "at": "2026-11-23T15:27:41.969Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:27:42.124Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "program loading",
+      "at": "2026-11-23T15:27:42.600Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:27:48.584Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query",
+      "at": "2026-11-23T15:27:48.601Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query completed",
+      "at": "2026-11-23T15:27:50.892Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:27:51.022Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "program loading",
+      "at": "2026-11-23T15:27:51.370Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:27:59.901Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query",
+      "at": "2026-11-23T15:27:59.919Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:01.014Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:28:01.090Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "program loading",
+      "at": "2026-11-23T15:28:01.436Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:28:07.919Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query",
+      "at": "2026-11-23T15:28:07.937Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:10.452Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "engine startup",
+      "at": "2026-11-23T15:28:10.618Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "program loading",
+      "at": "2026-11-23T15:28:10.894Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "program loading completed",
+      "at": "2026-11-23T15:28:20.951Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query",
+      "at": "2026-11-23T15:28:20.970Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:22.402Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query",
+      "at": "2026-11-23T15:28:22.495Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:22.598Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query",
+      "at": "2026-11-23T15:28:22.702Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:25.583Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query",
+      "at": "2026-11-23T15:28:25.671Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:27.074Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query",
+      "at": "2026-11-23T15:28:27.162Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:29.813Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query",
+      "at": "2026-11-23T15:28:29.927Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:30.961Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query",
+      "at": "2026-11-23T15:28:31.060Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:33.266Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query",
+      "at": "2026-11-23T15:28:33.356Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query completed",
+      "at": "2026-11-23T15:28:34.400Z"
+    }
+  ]
+}

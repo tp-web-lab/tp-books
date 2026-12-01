@@ -1,0 +1,13 @@
+(define (make-sum a b) (cond ((equal? a 0) b) ((equal? b 0) a) ((and (number? a) (number? b)) (+ a b)) (else (list '+ a b))))
+(define (make-product a b) (cond ((or (equal? a 0) (equal? b 0)) 0) ((equal? a 1) b) ((equal? b 1) a) ((and (number? a) (number? b)) (* a b)) (else (list '* a b))))
+(define (make-power a n) (cond ((= n 0) 1) ((= n 1) a) (else (list '** a n))))
+(define (remaining operator operands) (if (null? (cdr operands)) (car operands) (cons operator operands)))
+(define (deriv exp var)
+ (cond ((number? exp) 0) ((symbol? exp) (if (eq? exp var) 1 0))
+ ((eq? (car exp) '+) (make-sum (deriv (cadr exp) var) (deriv (remaining '+ (cddr exp)) var)))
+ ((eq? (car exp) '*) (let ((a (cadr exp)) (b (remaining '* (cddr exp)))) (make-sum (make-product a (deriv b var)) (make-product (deriv a var) b))))
+ ((eq? (car exp) '**) (let ((u (cadr exp)) (n (caddr exp))) (make-product n (make-product (make-power u (- n 1)) (deriv u var)))))
+ (else (error "Unknown expression" exp))))
+
+(define (run-exercise)
+  (deriv '(** x 3) 'x))

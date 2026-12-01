@@ -1,0 +1,237 @@
+{
+  "checkedAt": "2026-11-26T07:47:54.016Z",
+  "browser": "firefox",
+  "version": "153.0",
+  "kind": "exercise",
+  "execution": "tp-python public run; fresh Python namespace per case, reused engine",
+  "results": [
+    {
+      "id": "3.71",
+      "checkedAt": "2026-11-26T07:47:48.285Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "86c232f1e2f6f841e2df739143cd4ab2e06cf48559f768092153abe9b1ef68d1",
+      "sourceHash": "e7710ea98cf6300b737f76708817f61e046794080442ff2a77e7654e326834ff",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.003s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.014s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 5269
+    },
+    {
+      "id": "3.72",
+      "checkedAt": "2026-11-26T07:47:53.554Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "0b6b56ea76a90764e4d2285c4031dccf459eee5a33898539d09d1e2d8d88c6fb",
+      "sourceHash": "cc2e668f4c9f394d79a4bdc5e373bbb7c10a3bc5c0763987eb8f50419d5016ca",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.006s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 32
+    },
+    {
+      "id": "3.73",
+      "checkedAt": "2026-11-26T07:47:53.586Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "69f74ae8da13f31edf9dc28fa18cdb0a5d1ca7096bf40e118684d47a33b926ac",
+      "sourceHash": "97b2abfcd38935be0d2be51bbdcc4ea97b72f8d851cb8b8e4c1b2671226421ca",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 22
+    },
+    {
+      "id": "3.74",
+      "checkedAt": "2026-11-26T07:47:53.609Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "7fdc665649f30031a9185936b642c9265c11128914767580404b14299b6033a6",
+      "sourceHash": "231522fca84b85f239c7ee366c4152a1c256c27dd89967ab5c543caa6418c4ed",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 22
+    },
+    {
+      "id": "3.75",
+      "checkedAt": "2026-11-26T07:47:53.631Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "e48eddbaf1bd9a9ba45630ef7125c2d04a4c755b65fb51d89728b2b395f305cd",
+      "sourceHash": "19c2dab8138fdc470d86a3488e33c3f9e95729b52e83bb8102ccefa75fb7fb06",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 22
+    },
+    {
+      "id": "3.76",
+      "checkedAt": "2026-11-26T07:47:53.655Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "e48eddbaf1bd9a9ba45630ef7125c2d04a4c755b65fb51d89728b2b395f305cd",
+      "sourceHash": "b070ef2b46230887024f0dcde587b5bb1707d192b0e1f06c7372f37e5f87b8af",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 22
+    },
+    {
+      "id": "3.77",
+      "checkedAt": "2026-11-26T07:47:53.678Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "d2a09888dab5644bc388e6665a0baa5ccce30683cf2eab099f627d4172ef4510",
+      "sourceHash": "d676f0932b40d19f4433e2188b04cd329a6c99cffd078c0eb8c9a7ab0c499ddb",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.046s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 68
+    },
+    {
+      "id": "3.78",
+      "checkedAt": "2026-11-26T07:47:53.746Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "1fbc4ca59957a66d8757f93b9dbc0e91712426945a36515e16fa125353d1ddae",
+      "sourceHash": "5cd2457ac5602c49802b157f33b7bc973d0db945487f8ccc82308989a398901b",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 22
+    },
+    {
+      "id": "3.79",
+      "checkedAt": "2026-11-26T07:47:53.769Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "d70d9740cdef6593b26e8f42fdbe60b98e6b215376fb0bdbdd5e00db160b3ee9",
+      "sourceHash": "348113c87404ff400e5241136d206084b422b5eb5840f6083346eb3d7ea8b618",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 23
+    },
+    {
+      "id": "3.80",
+      "checkedAt": "2026-11-26T07:47:53.793Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "22ddd7116838f030373541eaca258ddbb15b3ce8899e0c79a9e3968ce0a59f43",
+      "sourceHash": "3cce051f3d31d7415586f6d3ba8cd37525f22faf7cf72f585d67999554b87cd8",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 26
+    },
+    {
+      "id": "3.81",
+      "checkedAt": "2026-11-26T07:47:53.819Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "8cae768c56f220a831bd40bcaedbf90e41e9903e890032521f8a826890ffe271",
+      "sourceHash": "a3cf95fe3a85dedb6207e28f3d44b5052d0cbdc3ce26fba524f8ec39df0c785a",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 25
+    },
+    {
+      "id": "3.82",
+      "checkedAt": "2026-11-26T07:47:53.845Z",
+      "method": "tp-python run, reused engine and fresh namespace",
+      "testHash": "65a14cf4747540efc0938fe8b8cd6a1dcedfb8674fd920129649a7d37fbde02c",
+      "sourceHash": "5963e31250a759c4296dbb7698ac30c92bb5f7dc3e03356a51dd3efecf552abd",
+      "mutant": {
+        "passed": false,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... FAIL\n\n======================================================================\nFAIL: test_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"exercise.test.py\", line 31, in test_demonstration_result\n  File \"exercise.test.py\", line 23, in check_value\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n\n----------------------------------------------------------------------\nRan 2 tests in 0.002s\n\nFAILED (failures=1)\n"
+      },
+      "solution": {
+        "passed": true,
+        "tests": 2,
+        "output": "test_demonstration_output (exercise_tests.ExerciseTests.test_demonstration_output) ... ok\ntest_demonstration_result (exercise_tests.ExerciseTests.test_demonstration_result) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.149s\n\nOK\n"
+      },
+      "passed": true,
+      "milliseconds": 172
+    }
+  ]
+}

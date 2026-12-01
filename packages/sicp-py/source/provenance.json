@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/source-academy/sicp",
+  "commit": "fb2c363abda45e26e174e6a22c771efde20962f0",
+  "chapters": [
+    1,
+    2,
+    3
+  ],
+  "commands": [
+    "SICP_EDITION=py SICP_PUBLISHED_CHAPTERS=3 tsx javascript/index.ts md",
+    "SICP_EDITION=py SICP_PUBLISHED_CHAPTERS=3 tsx javascript/index.ts json",
+    "SICP_EDITION=py SICP_PUBLISHED_CHAPTERS=3 tsx javascript/index.ts programs"
+  ],
+  "runtime": "sourceacademy-sicp==0.3.0"
+}

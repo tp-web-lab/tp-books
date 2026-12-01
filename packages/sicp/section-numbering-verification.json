@@ -1,0 +1,921 @@
+{
+  "date": "2026-11-22T23:42:35.475Z",
+  "base": "http://127.0.0.1:4344/",
+  "results": [
+    {
+      "page": "06-1-building-abstractions-with-procedures.md",
+      "headings": [
+        {
+          "id": "1-building-abstractions-with-procedures",
+          "title": "1 Building Abstractions with Procedures",
+          "number": "1",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "07-1-1-the-elements-of-programming.md",
+      "headings": [
+        {
+          "id": "1.1-the-elements-of-programming",
+          "title": "1.1 The Elements of Programming",
+          "number": "1.1",
+          "toc": true
+        },
+        {
+          "id": "1.1.1-expressions",
+          "title": "1.1.1 Expressions",
+          "number": "1.1.1",
+          "toc": true
+        },
+        {
+          "id": "1.1.2-naming-and-the-environment",
+          "title": "1.1.2 Naming and the Environment",
+          "number": "1.1.2",
+          "toc": true
+        },
+        {
+          "id": "1.1.3-evaluating-combinations",
+          "title": "1.1.3 Evaluating Combinations",
+          "number": "1.1.3",
+          "toc": true
+        },
+        {
+          "id": "1.1.4-compound-procedures",
+          "title": "1.1.4 Compound Procedures",
+          "number": "1.1.4",
+          "toc": true
+        },
+        {
+          "id": "1.1.5-the-substitution-model-for-procedure-application",
+          "title": "1.1.5 The Substitution Model for Procedure Application",
+          "number": "1.1.5",
+          "toc": true
+        },
+        {
+          "id": "1.1.6-conditional-expressions-and-predicates",
+          "title": "1.1.6 Conditional Expressions and Predicates",
+          "number": "1.1.6",
+          "toc": true
+        },
+        {
+          "id": "1.1.7-example%3A-square-roots-by-newton%E2%80%99s-method",
+          "title": "1.1.7 Example: Square Roots by Newton’s Method",
+          "number": "1.1.7",
+          "toc": true
+        },
+        {
+          "id": "1.1.8-procedures-as-black-box-abstractions",
+          "title": "1.1.8 Procedures as Black-Box Abstractions",
+          "number": "1.1.8",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md",
+      "headings": [
+        {
+          "id": "1.2-procedures-and-the-processes-they-generate",
+          "title": "1.2 Procedures and the Processes They Generate",
+          "number": "1.2",
+          "toc": true
+        },
+        {
+          "id": "1.2.1-linear-recursion-and-iteration",
+          "title": "1.2.1 Linear Recursion and Iteration",
+          "number": "1.2.1",
+          "toc": true
+        },
+        {
+          "id": "1.2.2-tree-recursion",
+          "title": "1.2.2 Tree Recursion",
+          "number": "1.2.2",
+          "toc": true
+        },
+        {
+          "id": "1.2.3-orders-of-growth",
+          "title": "1.2.3 Orders of Growth",
+          "number": "1.2.3",
+          "toc": true
+        },
+        {
+          "id": "1.2.4-exponentiation",
+          "title": "1.2.4 Exponentiation",
+          "number": "1.2.4",
+          "toc": true
+        },
+        {
+          "id": "1.2.5-greatest-common-divisors",
+          "title": "1.2.5 Greatest Common Divisors",
+          "number": "1.2.5",
+          "toc": true
+        },
+        {
+          "id": "1.2.6-example%3A-testing-for-primality",
+          "title": "1.2.6 Example: Testing for Primality",
+          "number": "1.2.6",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+      "headings": [
+        {
+          "id": "1.3-formulating-abstractions-with-higher-order-procedures",
+          "title": "1.3 Formulating Abstractions with Higher-Order Procedures",
+          "number": "1.3",
+          "toc": true
+        },
+        {
+          "id": "1.3.1-procedures-as-arguments",
+          "title": "1.3.1 Procedures as Arguments",
+          "number": "1.3.1",
+          "toc": true
+        },
+        {
+          "id": "1.3.2-constructing-procedures-using-lambda",
+          "title": "1.3.2 Constructing Procedures using Lambda",
+          "number": "1.3.2",
+          "toc": true
+        },
+        {
+          "id": "1.3.3-procedures-as-general-methods",
+          "title": "1.3.3 Procedures as General Methods",
+          "number": "1.3.3",
+          "toc": true
+        },
+        {
+          "id": "1.3.4-procedures-as-returned-values",
+          "title": "1.3.4 Procedures as Returned Values",
+          "number": "1.3.4",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "10-2-building-abstractions-with-data.md",
+      "headings": [
+        {
+          "id": "2-building-abstractions-with-data",
+          "title": "2 Building Abstractions with Data",
+          "number": "2",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "11-2-1-introduction-to-data-abstraction.md",
+      "headings": [
+        {
+          "id": "2.1-introduction-to-data-abstraction",
+          "title": "2.1 Introduction to Data Abstraction",
+          "number": "2.1",
+          "toc": true
+        },
+        {
+          "id": "2.1.1-example%3A-arithmetic-operations-for-rational-numbers",
+          "title": "2.1.1 Example: Arithmetic Operations for Rational Numbers",
+          "number": "2.1.1",
+          "toc": true
+        },
+        {
+          "id": "2.1.2-abstraction-barriers",
+          "title": "2.1.2 Abstraction Barriers",
+          "number": "2.1.2",
+          "toc": true
+        },
+        {
+          "id": "2.1.3-what-is-meant-by-data%3F",
+          "title": "2.1.3 What Is Meant by Data?",
+          "number": "2.1.3",
+          "toc": true
+        },
+        {
+          "id": "2.1.4-extended-exercise%3A-interval-arithmetic",
+          "title": "2.1.4 Extended Exercise: Interval Arithmetic",
+          "number": "2.1.4",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+      "headings": [
+        {
+          "id": "2.2-hierarchical-data-and-the-closure-property",
+          "title": "2.2 Hierarchical Data and the Closure Property",
+          "number": "2.2",
+          "toc": true
+        },
+        {
+          "id": "2.2.1-representing-sequences",
+          "title": "2.2.1 Representing Sequences",
+          "number": "2.2.1",
+          "toc": true
+        },
+        {
+          "id": "2.2.2-hierarchical-structures",
+          "title": "2.2.2 Hierarchical Structures",
+          "number": "2.2.2",
+          "toc": true
+        },
+        {
+          "id": "2.2.3-sequences-as-conventional-interfaces",
+          "title": "2.2.3 Sequences as Conventional Interfaces",
+          "number": "2.2.3",
+          "toc": true
+        },
+        {
+          "id": "2.2.4-example%3A-a-picture-language",
+          "title": "2.2.4 Example: A Picture Language",
+          "number": "2.2.4",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "13-2-3-symbolic-data.md",
+      "headings": [
+        {
+          "id": "2.3-symbolic-data",
+          "title": "2.3 Symbolic Data",
+          "number": "2.3",
+          "toc": true
+        },
+        {
+          "id": "2.3.1-quotation",
+          "title": "2.3.1 Quotation",
+          "number": "2.3.1",
+          "toc": true
+        },
+        {
+          "id": "2.3.2-example%3A-symbolic-differentiation",
+          "title": "2.3.2 Example: Symbolic Differentiation",
+          "number": "2.3.2",
+          "toc": true
+        },
+        {
+          "id": "2.3.3-example%3A-representing-sets",
+          "title": "2.3.3 Example: Representing Sets",
+          "number": "2.3.3",
+          "toc": true
+        },
+        {
+          "id": "2.3.4-example%3A-huffman-encoding-trees",
+          "title": "2.3.4 Example: Huffman Encoding Trees",
+          "number": "2.3.4",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "14-2-4-multiple-representations-for-abstract-data.md",
+      "headings": [
+        {
+          "id": "2.4-multiple-representations-for-abstract-data",
+          "title": "2.4 Multiple Representations for Abstract Data",
+          "number": "2.4",
+          "toc": true
+        },
+        {
+          "id": "2.4.1-representations-for-complex-numbers",
+          "title": "2.4.1 Representations for Complex Numbers",
+          "number": "2.4.1",
+          "toc": true
+        },
+        {
+          "id": "2.4.2-tagged-data",
+          "title": "2.4.2 Tagged data",
+          "number": "2.4.2",
+          "toc": true
+        },
+        {
+          "id": "2.4.3-data-directed-programming-and-additivity",
+          "title": "2.4.3 Data-Directed Programming and Additivity",
+          "number": "2.4.3",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "15-2-5-systems-with-generic-operations.md",
+      "headings": [
+        {
+          "id": "2.5-systems-with-generic-operations",
+          "title": "2.5 Systems with Generic Operations",
+          "number": "2.5",
+          "toc": true
+        },
+        {
+          "id": "2.5.1-generic-arithmetic-operations",
+          "title": "2.5.1 Generic Arithmetic Operations",
+          "number": "2.5.1",
+          "toc": true
+        },
+        {
+          "id": "2.5.2-combining-data-of-different-types",
+          "title": "2.5.2 Combining Data of Different Types",
+          "number": "2.5.2",
+          "toc": true
+        },
+        {
+          "id": "2.5.3-example%3A-symbolic-algebra",
+          "title": "2.5.3 Example: Symbolic Algebra",
+          "number": "2.5.3",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "16-3-modularity-objects-and-state.md",
+      "headings": [
+        {
+          "id": "3-modularity%2C-objects%2C-and-state",
+          "title": "3 Modularity, Objects, and State",
+          "number": "3",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "17-3-1-assignment-and-local-state.md",
+      "headings": [
+        {
+          "id": "3.1-assignment-and-local-state",
+          "title": "3.1 Assignment and Local State",
+          "number": "3.1",
+          "toc": true
+        },
+        {
+          "id": "3.1.1-local-state-variables",
+          "title": "3.1.1 Local State Variables",
+          "number": "3.1.1",
+          "toc": true
+        },
+        {
+          "id": "3.1.2-the-benefits-of-introducing-assignment",
+          "title": "3.1.2 The Benefits of Introducing Assignment",
+          "number": "3.1.2",
+          "toc": true
+        },
+        {
+          "id": "3.1.3-the-costs-of-introducing-assignment",
+          "title": "3.1.3 The Costs of Introducing Assignment",
+          "number": "3.1.3",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "18-3-2-the-environment-model-of-evaluation.md",
+      "headings": [
+        {
+          "id": "3.2-the-environment-model-of-evaluation",
+          "title": "3.2 The Environment Model of Evaluation",
+          "number": "3.2",
+          "toc": true
+        },
+        {
+          "id": "3.2.1-the-rules-for-evaluation",
+          "title": "3.2.1 The Rules for Evaluation",
+          "number": "3.2.1",
+          "toc": true
+        },
+        {
+          "id": "3.2.2-applying-simple-procedures",
+          "title": "3.2.2 Applying Simple Procedures",
+          "number": "3.2.2",
+          "toc": true
+        },
+        {
+          "id": "3.2.3-frames-as-the-repository-of-local-state",
+          "title": "3.2.3 Frames as the Repository of Local State",
+          "number": "3.2.3",
+          "toc": true
+        },
+        {
+          "id": "3.2.4-internal-definitions",
+          "title": "3.2.4 Internal Definitions",
+          "number": "3.2.4",
+          "toc": true
+        },
+        {
+          "id": "3.2.5-cse-machine",
+          "title": "3.2.5 CSE Machine",
+          "number": "3.2.5",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "19-3-3-modeling-with-mutable-data.md",
+      "headings": [
+        {
+          "id": "3.3-modeling-with-mutable-data",
+          "title": "3.3 Modeling with Mutable Data",
+          "number": "3.3",
+          "toc": true
+        },
+        {
+          "id": "3.3.1-mutable-list-structure",
+          "title": "3.3.1 Mutable List Structure",
+          "number": "3.3.1",
+          "toc": true
+        },
+        {
+          "id": "3.3.2-representing-queues",
+          "title": "3.3.2 Representing Queues",
+          "number": "3.3.2",
+          "toc": true
+        },
+        {
+          "id": "3.3.3-representing-tables",
+          "title": "3.3.3 Representing Tables",
+          "number": "3.3.3",
+          "toc": true
+        },
+        {
+          "id": "3.3.4-a-simulator-for-digital-circuits",
+          "title": "3.3.4 A Simulator for Digital Circuits",
+          "number": "3.3.4",
+          "toc": true
+        },
+        {
+          "id": "3.3.5-propagation-of-constraints",
+          "title": "3.3.5 Propagation of Constraints",
+          "number": "3.3.5",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "20-3-4-concurrency-time-is-of-the-essence.md",
+      "headings": [
+        {
+          "id": "3.4-concurrency%3A-time-is-of-the-essence",
+          "title": "3.4 Concurrency: Time Is of the Essence",
+          "number": "3.4",
+          "toc": true
+        },
+        {
+          "id": "3.4.1-the-nature-of-time-in-concurrent-systems",
+          "title": "3.4.1 The Nature of Time in Concurrent Systems",
+          "number": "3.4.1",
+          "toc": true
+        },
+        {
+          "id": "3.4.2-mechanisms-for-controlling-concurrency",
+          "title": "3.4.2 Mechanisms for Controlling Concurrency",
+          "number": "3.4.2",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "21-3-5-streams.md",
+      "headings": [
+        {
+          "id": "3.5-streams",
+          "title": "3.5 Streams",
+          "number": "3.5",
+          "toc": true
+        },
+        {
+          "id": "3.5.1-streams-are-delayed-lists",
+          "title": "3.5.1 Streams Are Delayed Lists",
+          "number": "3.5.1",
+          "toc": true
+        },
+        {
+          "id": "3.5.2-infinite-streams",
+          "title": "3.5.2 Infinite Streams",
+          "number": "3.5.2",
+          "toc": true
+        },
+        {
+          "id": "3.5.3-exploiting-the-stream-paradigm",
+          "title": "3.5.3 Exploiting the Stream Paradigm",
+          "number": "3.5.3",
+          "toc": true
+        },
+        {
+          "id": "3.5.4-streams-and-delayed-evaluation",
+          "title": "3.5.4 Streams and Delayed Evaluation",
+          "number": "3.5.4",
+          "toc": true
+        },
+        {
+          "id": "3.5.5-modularity-of-functional-programs-and-modularity-of-objects",
+          "title": "3.5.5 Modularity of Functional Programs and Modularity of Objects",
+          "number": "3.5.5",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "22-4-metalinguistic-abstraction.md",
+      "headings": [
+        {
+          "id": "4-metalinguistic-abstraction",
+          "title": "4 Metalinguistic Abstraction",
+          "number": "4",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "23-4-1-the-metacircular-evaluator.md",
+      "headings": [
+        {
+          "id": "4.1-the-metacircular-evaluator",
+          "title": "4.1 The Metacircular Evaluator",
+          "number": "4.1",
+          "toc": true
+        },
+        {
+          "id": "4.1.1-the-core-of-the-evaluator",
+          "title": "4.1.1 The Core of the Evaluator",
+          "number": "4.1.1",
+          "toc": true
+        },
+        {
+          "id": "4.1.2-representing-expressions",
+          "title": "4.1.2 Representing Expressions",
+          "number": "4.1.2",
+          "toc": true
+        },
+        {
+          "id": "4.1.3-evaluator-data-structures",
+          "title": "4.1.3 Evaluator Data Structures",
+          "number": "4.1.3",
+          "toc": true
+        },
+        {
+          "id": "4.1.4-running-the-evaluator-as-a-program",
+          "title": "4.1.4 Running the Evaluator as a Program",
+          "number": "4.1.4",
+          "toc": true
+        },
+        {
+          "id": "4.1.5-data-as-programs",
+          "title": "4.1.5 Data as Programs",
+          "number": "4.1.5",
+          "toc": true
+        },
+        {
+          "id": "4.1.6-internal-definitions",
+          "title": "4.1.6 Internal Definitions",
+          "number": "4.1.6",
+          "toc": true
+        },
+        {
+          "id": "4.1.7-separating-syntactic-analysis-from-execution",
+          "title": "4.1.7 Separating Syntactic Analysis from Execution",
+          "number": "4.1.7",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+      "headings": [
+        {
+          "id": "4.2-variations-on-a-scheme%3A-lazy-evaluation",
+          "title": "4.2 Variations on a Scheme: Lazy Evaluation",
+          "number": "4.2",
+          "toc": true
+        },
+        {
+          "id": "4.2.1-normal-order-and-applicative-order",
+          "title": "4.2.1 Normal Order and Applicative Order",
+          "number": "4.2.1",
+          "toc": true
+        },
+        {
+          "id": "4.2.2-an-interpreter-with-lazy-evaluation",
+          "title": "4.2.2 An Interpreter with Lazy Evaluation",
+          "number": "4.2.2",
+          "toc": true
+        },
+        {
+          "id": "4.2.3-streams-as-lazy-lists",
+          "title": "4.2.3 Streams as Lazy Lists",
+          "number": "4.2.3",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+      "headings": [
+        {
+          "id": "4.3-variations-on-a-scheme%3A-nondeterministic-computing",
+          "title": "4.3 Variations on a Scheme: Nondeterministic Computing",
+          "number": "4.3",
+          "toc": true
+        },
+        {
+          "id": "4.3.1-amb-and-search",
+          "title": "4.3.1 Amb and Search",
+          "number": "4.3.1",
+          "toc": true
+        },
+        {
+          "id": "4.3.2-examples-of-nondeterministic-programs",
+          "title": "4.3.2 Examples of Nondeterministic Programs",
+          "number": "4.3.2",
+          "toc": true
+        },
+        {
+          "id": "4.3.3-implementing-the-amb-evaluator",
+          "title": "4.3.3 Implementing the Amb Evaluator",
+          "number": "4.3.3",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "26-4-4-logic-programming.md",
+      "headings": [
+        {
+          "id": "4.4-logic-programming",
+          "title": "4.4 Logic Programming",
+          "number": "4.4",
+          "toc": true
+        },
+        {
+          "id": "4.4.1-deductive-information-retrieval",
+          "title": "4.4.1 Deductive Information Retrieval",
+          "number": "4.4.1",
+          "toc": true
+        },
+        {
+          "id": "4.4.2-how-the-query-system-works",
+          "title": "4.4.2 How the Query System Works",
+          "number": "4.4.2",
+          "toc": true
+        },
+        {
+          "id": "4.4.3-is-logic-programming-mathematical-logic%3F",
+          "title": "4.4.3 Is Logic Programming Mathematical Logic?",
+          "number": "4.4.3",
+          "toc": true
+        },
+        {
+          "id": "4.4.4-implementing-the-query-system",
+          "title": "4.4.4 Implementing the Query System",
+          "number": "4.4.4",
+          "toc": true
+        },
+        {
+          "id": "4.4.4.1-the-driver-loop-and-instantiation",
+          "title": "4.4.4.1 The Driver Loop and Instantiation",
+          "number": "4.4.4.1",
+          "toc": true
+        },
+        {
+          "id": "4.4.4.2-the-evaluator",
+          "title": "4.4.4.2 The Evaluator",
+          "number": "4.4.4.2",
+          "toc": true
+        },
+        {
+          "id": "4.4.4.3-finding-assertions-by-pattern-matching",
+          "title": "4.4.4.3 Finding Assertions by Pattern Matching",
+          "number": "4.4.4.3",
+          "toc": true
+        },
+        {
+          "id": "4.4.4.4-rules-and-unification",
+          "title": "4.4.4.4 Rules and Unification",
+          "number": "4.4.4.4",
+          "toc": true
+        },
+        {
+          "id": "4.4.4.5-maintaining-the-data-base",
+          "title": "4.4.4.5 Maintaining the Data Base",
+          "number": "4.4.4.5",
+          "toc": true
+        },
+        {
+          "id": "4.4.4.6-stream-operations",
+          "title": "4.4.4.6 Stream Operations",
+          "number": "4.4.4.6",
+          "toc": true
+        },
+        {
+          "id": "4.4.4.7-query-syntax-procedures",
+          "title": "4.4.4.7 Query Syntax Procedures",
+          "number": "4.4.4.7",
+          "toc": true
+        },
+        {
+          "id": "4.4.4.8-frames-and-bindings",
+          "title": "4.4.4.8 Frames and Bindings",
+          "number": "4.4.4.8",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "27-5-computing-with-register-machines.md",
+      "headings": [
+        {
+          "id": "5-computing-with-register-machines",
+          "title": "5 Computing with Register Machines",
+          "number": "5",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "28-5-1-designing-register-machines.md",
+      "headings": [
+        {
+          "id": "5.1-designing-register-machines",
+          "title": "5.1 Designing Register Machines",
+          "number": "5.1",
+          "toc": true
+        },
+        {
+          "id": "5.1.1-a-language-for-describing-register-machines",
+          "title": "5.1.1 A Language for Describing Register Machines",
+          "number": "5.1.1",
+          "toc": true
+        },
+        {
+          "id": "5.1.2-abstraction-in-machine-design",
+          "title": "5.1.2 Abstraction in Machine Design",
+          "number": "5.1.2",
+          "toc": true
+        },
+        {
+          "id": "5.1.3-subroutines",
+          "title": "5.1.3 Subroutines",
+          "number": "5.1.3",
+          "toc": true
+        },
+        {
+          "id": "5.1.4-using-a-stack-to-implement-recursion",
+          "title": "5.1.4 Using a Stack to Implement Recursion",
+          "number": "5.1.4",
+          "toc": true
+        },
+        {
+          "id": "5.1.5-instruction-summary",
+          "title": "5.1.5 Instruction Summary",
+          "number": "5.1.5",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "29-5-2-a-register-machine-simulator.md",
+      "headings": [
+        {
+          "id": "5.2-a-register-machine-simulator",
+          "title": "5.2 A Register-Machine Simulator",
+          "number": "5.2",
+          "toc": true
+        },
+        {
+          "id": "5.2.1-the-machine-model",
+          "title": "5.2.1 The Machine Model",
+          "number": "5.2.1",
+          "toc": true
+        },
+        {
+          "id": "5.2.2-the-assembler",
+          "title": "5.2.2 The Assembler",
+          "number": "5.2.2",
+          "toc": true
+        },
+        {
+          "id": "5.2.3-generating-execution-procedures-for-instructions",
+          "title": "5.2.3 Generating Execution Procedures for Instructions",
+          "number": "5.2.3",
+          "toc": true
+        },
+        {
+          "id": "5.2.4-monitoring-machine-performance",
+          "title": "5.2.4 Monitoring Machine Performance",
+          "number": "5.2.4",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "30-5-3-storage-allocation-and-garbage-collection.md",
+      "headings": [
+        {
+          "id": "5.3-storage-allocation-and-garbage-collection",
+          "title": "5.3 Storage Allocation and Garbage Collection",
+          "number": "5.3",
+          "toc": true
+        },
+        {
+          "id": "5.3.1-memory-as-vectors",
+          "title": "5.3.1 Memory as Vectors",
+          "number": "5.3.1",
+          "toc": true
+        },
+        {
+          "id": "5.3.2-maintaining-the-illusion-of-infinite-memory",
+          "title": "5.3.2 Maintaining the Illusion of Infinite Memory",
+          "number": "5.3.2",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "31-5-4-the-explicit-control-evaluator.md",
+      "headings": [
+        {
+          "id": "5.4-the-explicit-control-evaluator",
+          "title": "5.4 The Explicit-Control Evaluator",
+          "number": "5.4",
+          "toc": true
+        },
+        {
+          "id": "5.4.1-the-core-of-the-explicit-control-evaluator",
+          "title": "5.4.1 The Core of the Explicit-Control Evaluator",
+          "number": "5.4.1",
+          "toc": true
+        },
+        {
+          "id": "5.4.2-sequence-evaluation-and-tail-recursion",
+          "title": "5.4.2 Sequence Evaluation and Tail Recursion",
+          "number": "5.4.2",
+          "toc": true
+        },
+        {
+          "id": "5.4.3-conditionals%2C-assignments-and-definitions",
+          "title": "5.4.3 Conditionals, Assignments and Definitions",
+          "number": "5.4.3",
+          "toc": true
+        },
+        {
+          "id": "5.4.4-running-the-evaluator",
+          "title": "5.4.4 Running the Evaluator",
+          "number": "5.4.4",
+          "toc": true
+        }
+      ]
+    },
+    {
+      "page": "32-5-5-compilation.md",
+      "headings": [
+        {
+          "id": "5.5-compilation",
+          "title": "5.5 Compilation",
+          "number": "5.5",
+          "toc": true
+        },
+        {
+          "id": "5.5.1-structure-of-the-compiler",
+          "title": "5.5.1 Structure of the Compiler",
+          "number": "5.5.1",
+          "toc": true
+        },
+        {
+          "id": "5.5.2-compiling-expressions",
+          "title": "5.5.2 Compiling Expressions",
+          "number": "5.5.2",
+          "toc": true
+        },
+        {
+          "id": "5.5.3-compiling-combinations",
+          "title": "5.5.3 Compiling Combinations",
+          "number": "5.5.3",
+          "toc": true
+        },
+        {
+          "id": "5.5.4-combining-instruction-sequences",
+          "title": "5.5.4 Combining Instruction Sequences",
+          "number": "5.5.4",
+          "toc": true
+        },
+        {
+          "id": "5.5.5-an-example-of-compiled-code",
+          "title": "5.5.5 An Example of Compiled Code",
+          "number": "5.5.5",
+          "toc": true
+        },
+        {
+          "id": "5.5.6-lexical-addressing",
+          "title": "5.5.6 Lexical Addressing",
+          "number": "5.5.6",
+          "toc": true
+        },
+        {
+          "id": "5.5.7-interfacing-compiled-code-to-the-evaluator",
+          "title": "5.5.7 Interfacing Compiled Code to the Evaluator",
+          "number": "5.5.7",
+          "toc": true
+        }
+      ]
+    }
+  ]
+}

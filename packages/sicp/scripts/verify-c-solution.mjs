@@ -1,0 +1,16 @@
+import lips from 'lips';
+import {createHash} from 'node:crypto';
+import {createRequire} from 'node:module';import {dirname,join} from 'node:path';import {mkdtempSync,writeFileSync,readFileSync} from 'node:fs';import {tmpdir} from 'node:os';import {execFileSync} from 'node:child_process';
+import {executableSolutions} from './exercises/solutions/index.mjs';
+const require=createRequire(import.meta.url);await lips.bootstrap(join(dirname(require.resolve('lips')),'std.xcb'));
+const interpreter=new lips.Interpreter('sicp-c');await interpreter.exec(executableSolutions['5.52'].code);
+const source=String((await interpreter.exec('(scheme->c meta-program)')).at(-1).valueOf());
+const dir=mkdtempSync(join(tmpdir(),'sicp-c-'));writeFileSync(join(dir,'evaluator.c'),source);
+execFileSync('cc',['-std=c11','-O1',join(dir,'evaluator.c'),'-lm','-o',join(dir,'evaluator')]);
+const actual=execFileSync(join(dir,'evaluator'),{encoding:'utf8',timeout:30000}).trim();
+if(actual!=='(120 7)')throw Error('Unexpected C result: '+actual);
+const interactive=source.replace(/V\*result=expression_\d+\(env\);print_value\(result,1\);/,match=>match+'call(lookup(env,"meta-driver"),nil);');
+writeFileSync(join(dir,'interactive.c'),interactive);execFileSync('cc',['-std=c11','-O1',join(dir,'interactive.c'),'-lm','-o',join(dir,'interactive')]);
+const session=execFileSync(join(dir,'interactive'),{input:'(+ 20 22)\n(define (square x) (* x x))\n(square 9)\n',encoding:'utf8',timeout:30000}).trim();
+if(!session.includes('42\nok\n81'))throw Error('Unexpected interactive result: '+session);
+writeFileSync(new URL('../solution-c-verification.json',import.meta.url),JSON.stringify({date:new Date().toISOString(),exercise:'5.52',signature:createHash('sha256').update(executableSolutions['5.52'].code+'\n'+executableSolutions['5.52'].query).digest('hex'),compiler:'cc -std=c11 -O1',passed:true,actual,interactive:session,limits:['C runtime uses double-precision numbers.','Allocated objects are reclaimed when the process exits; no garbage collector.','C calls use the native stack; proper tail recursion is not implemented.']},null,2)+'\n');console.log('C evaluator PASS',actual,'interactive PASS',session);

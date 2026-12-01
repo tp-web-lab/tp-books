@@ -1,0 +1,188 @@
+[
+  {
+    "id": "1.3.1-14",
+    "changes": [
+      "Iterative summation avoids an unbounded Python call stack; same integration interval and step."
+    ]
+  },
+  {
+    "id": "2.2.4-1",
+    "changes": [
+      "Replace upstream JavaScript Rune imports with local Python SVG painter combinators; verify SVG output in the browser."
+    ]
+  },
+  {
+    "id": "2.2.4-2",
+    "changes": [
+      "Replace upstream JavaScript Rune imports with local Python SVG painter combinators; verify SVG output in the browser."
+    ]
+  },
+  {
+    "id": "2.2.4-3",
+    "changes": [
+      "Replace upstream JavaScript Rune imports with local Python SVG painter combinators; verify SVG output in the browser."
+    ]
+  },
+  {
+    "id": "2.2.4-4",
+    "changes": [
+      "Replace upstream JavaScript Rune imports with local Python SVG painter combinators; verify SVG output in the browser."
+    ]
+  },
+  {
+    "id": "2.2.4-5",
+    "changes": [
+      "Replace upstream JavaScript Rune imports with local Python SVG painter combinators; verify SVG output in the browser."
+    ]
+  },
+  {
+    "id": "2.2.4-6",
+    "changes": [
+      "Replace upstream JavaScript Rune imports with local Python SVG painter combinators; verify SVG output in the browser."
+    ]
+  },
+  {
+    "id": "2.2.4-8",
+    "changes": [
+      "Replace upstream JavaScript Rune imports with local Python SVG painter combinators; verify SVG output in the browser."
+    ]
+  },
+  {
+    "id": "2.2.4-9",
+    "changes": [
+      "Replace upstream JavaScript Rune imports with local Python SVG painter combinators; verify SVG output in the browser."
+    ]
+  },
+  {
+    "id": "2.2.4-10",
+    "changes": [
+      "Replace upstream JavaScript Rune imports with local Python SVG painter combinators; verify SVG output in the browser."
+    ]
+  },
+  {
+    "id": "2.2.4-21",
+    "changes": [
+      "Continue the painter lambda expression across the newline (missing continuation in upstream Python source)."
+    ]
+  },
+  {
+    "id": "2.2.4-26",
+    "changes": [
+      "Continue a painter assignment across its newline.",
+      "Continue the painter lambda expression across the newline (missing continuation in upstream Python source)."
+    ]
+  },
+  {
+    "id": "2.2.4-27",
+    "changes": [
+      "Continue a painter assignment across its newline.",
+      "Continue the painter lambda expression across the newline (missing continuation in upstream Python source)."
+    ]
+  },
+  {
+    "id": "2.2.4-28",
+    "changes": [
+      "Continue a painter assignment across its newline.",
+      "Continue the painter lambda expression across the newline (missing continuation in upstream Python source)."
+    ]
+  },
+  {
+    "id": "2.2.4-29",
+    "changes": [
+      "Continue a painter assignment across its newline.",
+      "Continue the painter lambda expression across the newline (missing continuation in upstream Python source)."
+    ]
+  },
+  {
+    "id": "2.2.4-30",
+    "changes": [
+      "Continue a painter assignment across its newline.",
+      "Continue the painter lambda expression across the newline (missing continuation in upstream Python source)."
+    ]
+  },
+  {
+    "id": "2.2.4-31",
+    "changes": [
+      "Continue the painter lambda expression across the newline (missing continuation in upstream Python source)."
+    ]
+  },
+  {
+    "id": "2.5.3-1",
+    "changes": [
+      "Expose the term constructor used by the demonstration outside the polynomial package."
+    ]
+  },
+  {
+    "id": "2.5.3-2",
+    "changes": [
+      "Expose the term constructor used by the demonstration outside the polynomial package."
+    ]
+  },
+  {
+    "id": "2.5.3-3",
+    "changes": [
+      "Expose the term constructor used by the demonstration outside the polynomial package."
+    ]
+  },
+  {
+    "id": "2.5.3-4",
+    "changes": [
+      "Expose the term constructor used by the demonstration outside the polynomial package."
+    ]
+  },
+  {
+    "id": "2.5.3-5",
+    "changes": [
+      "Expose the term constructor used by the demonstration outside the polynomial package."
+    ]
+  },
+  {
+    "id": "3.1.2-2",
+    "changes": [
+      "Iterative Monte Carlo trial loop, preserving all 10000 trials."
+    ]
+  },
+  {
+    "id": "3.1.2-3",
+    "changes": [
+      "Iterative Monte Carlo trial loop, preserving all 10000 trials.",
+      "Iterative state-passing Monte Carlo loop, retaining the original generator."
+    ]
+  },
+  {
+    "id": "3.4.2-11",
+    "changes": [
+      "Forward serializer arguments and provide the missing single-threaded test_and_set primitive; this example does not start concurrent tasks."
+    ]
+  },
+  {
+    "id": "3.5.3-20",
+    "changes": [
+      "Iterative stream traversal; delayed stream construction is unchanged."
+    ]
+  },
+  {
+    "id": "3.5.4-3",
+    "changes": [
+      "Iterative stream traversal; delayed stream construction is unchanged."
+    ]
+  },
+  {
+    "id": "3.5.4-4",
+    "changes": [
+      "Iterative stream traversal; delayed stream construction is unchanged."
+    ]
+  },
+  {
+    "id": "3.5.4-5",
+    "changes": [
+      "Iterative stream traversal; delayed stream construction is unchanged."
+    ]
+  },
+  {
+    "id": "3.5.5-6",
+    "changes": [
+      "The last stream tail is a thunk, as required by stream_tail."
+    ]
+  }
+]

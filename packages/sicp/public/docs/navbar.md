@@ -1,1 +1,1 @@
-- [TP Books](cover.md)
+- [TP Books](/){target=_top data-books-home}

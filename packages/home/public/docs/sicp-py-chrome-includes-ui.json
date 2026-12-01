@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-11-26T08:26:48.744Z",
+  "browser": "chrome",
+  "version": "158.0.8127.38",
+  "kind": "exercise",
+  "execution": "fresh page and real component per case",
+  "results": [
+    {
+      "id": "1.2",
+      "checkedAt": "2026-11-26T08:26:45.929Z",
+      "method": "fresh-page component UI",
+      "testHash": "d141a099a86d4d00459a7fd5e1c04dcc4bbbdad3042a4099ff4f769ea0aa4f99",
+      "sourceHash": "604812104245bd02677b5f58a81a262a90609a859e2cd6da5e9bc5bdbd36f702",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "ExerciseTeststest_demonstration_outputpassed",
+          "ExerciseTeststest_demonstration_resultfailedTraceback (most recent call last):\n  File \"/lib/python313.zip/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/lib/python313.zip/unittest/case.py\", line 651, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/lib/python313.zip/unittest/case.py\", line 606, in _callTestMethod\n    if method() is not None:\n       ~~~~~~^^\n  File \"/project/exercise-1-2.test.py\", line 31, in test_demonstration_result\n    self.check_value(value, EXPECTED)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/project/exercise-1-2.test.py\", line 20, in check_value\n    self.assertIsInstance(actual, (int, float))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'wrong answer' is not an instance of (<class 'int'>, <class 'float'>)\n"
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "ExerciseTeststest_demonstration_outputpassed",
+          "ExerciseTeststest_demonstration_resultpassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 118
+      },
+      "milliseconds": 1504
+    },
+    {
+      "id": "3.73",
+      "checkedAt": "2026-11-26T08:26:47.434Z",
+      "method": "fresh-page component UI",
+      "testHash": "69f74ae8da13f31edf9dc28fa18cdb0a5d1ca7096bf40e118684d47a33b926ac",
+      "sourceHash": "97b2abfcd38935be0d2be51bbdcc4ea97b72f8d851cb8b8e4c1b2671226421ca",
+      "mutant": {
+        "status": "failed",
+        "rows": [
+          "ExerciseTeststest_demonstration_outputpassed",
+          "ExerciseTeststest_demonstration_resultfailedTraceback (most recent call last):\n  File \"/lib/python313.zip/unittest/case.py\", line 58, in testPartExecutor\n    yield\n  File \"/lib/python313.zip/unittest/case.py\", line 651, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/lib/python313.zip/unittest/case.py\", line 606, in _callTestMethod\n    if method() is not None:\n       ~~~~~~^^\n  File \"/project/exercise-3-73.test.py\", line 31, in test_demonstration_result\n    self.check_value(value, EXPECTED)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/project/exercise-3-73.test.py\", line 23, in check_value\n    self.assertIsInstance(actual, type(expected))\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'wrong answer' is not an instance of <class 'list'>\n"
+        ]
+      },
+      "solution": {
+        "status": "passed",
+        "rows": [
+          "ExerciseTeststest_demonstration_outputpassed",
+          "ExerciseTeststest_demonstration_resultpassed"
+        ]
+      },
+      "passed": true,
+      "solutionPanel": {
+        "expanded": true,
+        "characters": 1638
+      },
+      "milliseconds": 1309
+    }
+  ]
+}

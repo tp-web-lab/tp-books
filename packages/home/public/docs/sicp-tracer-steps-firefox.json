@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-24T18:31:56.459Z",
+  "browser": "firefox",
+  "version": "153.0",
+  "results": [
+    {
+      "id": "example-003",
+      "status": "passed",
+      "checks": 6,
+      "steps": 4,
+      "rawSteps": 4,
+      "milliseconds": 15259,
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "id": "example-005",
+      "status": "passed",
+      "checks": 11,
+      "steps": 9,
+      "rawSteps": 10,
+      "milliseconds": 4335,
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "id": "example-008",
+      "status": "passed",
+      "checks": 34,
+      "steps": 32,
+      "rawSteps": 32,
+      "milliseconds": 2871,
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "id": "example-013",
+      "status": "passed",
+      "checks": 85,
+      "steps": 160,
+      "rawSteps": 160,
+      "milliseconds": 12510,
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "id": "example-069",
+      "status": "passed",
+      "checks": 30,
+      "steps": 31,
+      "rawSteps": 31,
+      "milliseconds": 2165,
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "id": "example-074",
+      "status": "passed",
+      "checks": 16,
+      "steps": 14,
+      "rawSteps": 15,
+      "milliseconds": 14233,
+      "comparison": {
+        "status": "passed"
+      }
+    },
+    {
+      "id": "example-081",
+      "status": "passed",
+      "checks": 444,
+      "steps": 989,
+      "rawSteps": 989,
+      "milliseconds": 8374,
+      "comparison": {
+        "status": "passed"
+      }
+    }
+  ]
+}

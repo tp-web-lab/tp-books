@@ -1,0 +1,15 @@
+{
+  "sections": 19,
+  "examples": 119,
+  "sourceFiles": 119,
+  "queries": 119,
+  "hoverPreview": true,
+  "schemeHighlighting": true,
+  "hoverPersistence": true,
+  "scrollablePreview": true,
+  "clickableContent": true,
+  "keyboardPreview": true,
+  "closedAccordions": true,
+  "originLink": true,
+  "backHistory": true
+}

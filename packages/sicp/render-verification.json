@@ -1,7 +1,7 @@
 [
   {
     "page": "01-foreword.md",
-    "sourceHash": "30b3d6d46ba0e5add0350330e4462393e3e8854cf09d54b9f8a5245faf881d10",
+    "sourceHash": "423f2d477957082809b491cf059527ab6ad847256e0cc954e1adc87eb7c308db",
     "raw": [],
     "mathCount": 1,
     "alerts": [],
@@ -11,7 +11,7 @@
   },
   {
     "page": "02-prefaces.md",
-    "sourceHash": "12dcac50b4ba8b8b18bc30e513f0205437b53a9f0396726d5a2169dc4753e896",
+    "sourceHash": "36446879cf4364f770ae1efbd98acf677ecbb321e1c6908b6431fc15354c3bbf",
     "raw": [],
     "mathCount": 0,
     "alerts": [],
@@ -21,7 +21,7 @@
   },
   {
     "page": "03-preface.md",
-    "sourceHash": "43b0c67798b9e68d875df5118be3d2b35f2fa156246a884a4f751b1125ef2fed",
+    "sourceHash": "17c1e7bed0a14e3a3444111f75c0b1250f094ed8f70bbe93db1849c00324a74c",
     "raw": [],
     "mathCount": 0,
     "alerts": [],
@@ -31,7 +31,7 @@
   },
   {
     "page": "04-preface-to-the-first-edition.md",
-    "sourceHash": "89eea9354586118113edcc7805aaee25e0310b2f2c13612bb3f084a59ed1f4a1",
+    "sourceHash": "bf59b50b4ea3541f47e93bc0a97aa419270daf1d49164639551e5d7a4b82f2de",
     "raw": [],
     "mathCount": 0,
     "alerts": [],
@@ -41,7 +41,7 @@
   },
   {
     "page": "05-acknowledgments.md",
-    "sourceHash": "9abec37a31ab36191334a40d17bfedd922d5bda70b53aa9761e22cbfaa246ea8",
+    "sourceHash": "a396ac7207da5c9af6fd9b31a0eaf70147bbc56476a46fa72ace754f78e1ba3c",
     "raw": [],
     "mathCount": 1,
     "alerts": [],
@@ -51,7 +51,7 @@
   },
   {
     "page": "06-1-building-abstractions-with-procedures.md",
-    "sourceHash": "26c0e4030309a8dcbb4ba22b447d075fe9dd4c033bcfffe6242dfe97ae6d1060",
+    "sourceHash": "fd9783400c7734b65e596fb91d1639129a2c8de84aacf3a087005d6b78a6a314",
     "raw": [],
     "mathCount": 0,
     "alerts": [],
@@ -61,9 +61,9 @@
   },
   {
     "page": "07-1-1-the-elements-of-programming.md",
-    "sourceHash": "e091e03e67df70a7254dc11596b6ec5447414bb1b69a25b4f35d278c4e98f2b7",
+    "sourceHash": "a41b660430bc1d44e9db70fe0545df92a961b6c50716f0d6f6c3403ea91f7992",
     "raw": [],
-    "mathCount": 68,
+    "mathCount": 78,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -71,9 +71,9 @@
   },
   {
     "page": "08-1-2-procedures-and-the-processes-they-generate.md",
-    "sourceHash": "fc844aceda471c3b925a9b3ebdc86e4b3b6f9d4b1050be544d2f34e1caa65d17",
+    "sourceHash": "6f8dfd8973af4b535b565d2d188273d9142a4c424466349605ba51771cc30e69",
     "raw": [],
-    "mathCount": 360,
+    "mathCount": 421,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -81,9 +81,9 @@
   },
   {
     "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
-    "sourceHash": "b47fe3bb9e306c0361406ce11fec706078e9825029234bbd1b29d68e8c79be97",
+    "sourceHash": "163d3b57e1993f2b99e56aa0d05da27fc5906dc80d7837fdb4b933623d5d1642",
     "raw": [],
-    "mathCount": 220,
+    "mathCount": 150,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -91,7 +91,7 @@
   },
   {
     "page": "10-2-building-abstractions-with-data.md",
-    "sourceHash": "a7ddf9cb2e9fb2b2301507fcd53a54c992e2c6057697c2c67a0365c659cf80fd",
+    "sourceHash": "62e2930de8fc3cae125ee857b6f1b334b2465df5299594d7fcf2755ddfd269ba",
     "raw": [],
     "mathCount": 6,
     "alerts": [],
@@ -101,7 +101,7 @@
   },
   {
     "page": "11-2-1-introduction-to-data-abstraction.md",
-    "sourceHash": "fefd85c48834d062d12b42427ad98a61176316a3bccb6d9182cbcb505273236d",
+    "sourceHash": "7a1658f24d23a5d88d0830ce98bf5303f3e71107dee883f7ec75ffc888d577a3",
     "raw": [],
     "mathCount": 26,
     "alerts": [],
@@ -111,9 +111,9 @@
   },
   {
     "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
-    "sourceHash": "ece483884e479915508463dbf8c5a74d15f2b97c13f35b65582ab7ffdb5b10a6",
+    "sourceHash": "dbd1b75a991d225c349dc69db167a7ad720f7bb2b77db087b9ee2fefd26fd49d",
     "raw": [],
-    "mathCount": 133,
+    "mathCount": 95,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -121,7 +121,7 @@
   },
   {
     "page": "13-2-3-symbolic-data.md",
-    "sourceHash": "f26c4bde0511034462cd10e37eb1f9a9f3fcf31eba7951d28494576be85c47c8",
+    "sourceHash": "82d9fabcade3fb89e3bc35b44d8cc0613e994b81fbd260a3844fbd8ca72bb293",
     "raw": [],
     "mathCount": 95,
     "alerts": [],
@@ -131,9 +131,9 @@
   },
   {
     "page": "14-2-4-multiple-representations-for-abstract-data.md",
-    "sourceHash": "21f20d57a0bb1f64fa2c1f7b562703c6b1af631a0422e7cb15f4d2c805245796",
+    "sourceHash": "59e0ae235d701b9bc0713fe7c5b3b5d5ce0d854f73d6291a08cf04e8931e6d88",
     "raw": [],
-    "mathCount": 24,
+    "mathCount": 30,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -141,9 +141,9 @@
   },
   {
     "page": "15-2-5-systems-with-generic-operations.md",
-    "sourceHash": "5a9d4ab6d3b1a34ed0de2bbdc79db230299316601d10a75996caaacab09f4f7d",
+    "sourceHash": "598c9807f027d489a1a36b2772959b6923cf0241f445cfdc4e97646102d9444f",
     "raw": [],
-    "mathCount": 105,
+    "mathCount": 143,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -151,7 +151,7 @@
   },
   {
     "page": "16-3-modularity-objects-and-state.md",
-    "sourceHash": "7d130c7c2623bd3c653fe3c40560c0cc18c178d9b732eeccc31f799b7cbc5bcc",
+    "sourceHash": "e8e17f6245a691aea3e14d8c689af7b81a192757e3f06bfc8dff81f3cae835c1",
     "raw": [],
     "mathCount": 0,
     "alerts": [],
@@ -161,9 +161,9 @@
   },
   {
     "page": "17-3-1-assignment-and-local-state.md",
-    "sourceHash": "a71527c7094a09ca19e9cd42ee4b9184e016f6c270d16afcc7e0208b6d498a54",
+    "sourceHash": "7b3d63e42fe50899e9ce119b51816953cd4abfa52bfce2f2f1660014f2b678af",
     "raw": [],
-    "mathCount": 39,
+    "mathCount": 51,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -171,7 +171,7 @@
   },
   {
     "page": "18-3-2-the-environment-model-of-evaluation.md",
-    "sourceHash": "f030fcdf669f1d30ef28de5f3dddae94ec0d2bbbb4be09c31f083d1f2046df11",
+    "sourceHash": "293d3adc8b1226a1b0318341a12f9c5cb1d5ac023f3654bc4d236ff88a5c7878",
     "raw": [],
     "mathCount": 0,
     "alerts": [],
@@ -181,9 +181,9 @@
   },
   {
     "page": "19-3-3-modeling-with-mutable-data.md",
-    "sourceHash": "4d5cb2e27a274a987da2dfd7eef13c338c46c8963ded3299f69f45ac743b6b76",
+    "sourceHash": "0ccf2c2b74c34e58c2a2e2986a12529271fb2e2957fcb08912ba936d75b2f771",
     "raw": [],
-    "mathCount": 104,
+    "mathCount": 83,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -191,9 +191,9 @@
   },
   {
     "page": "20-3-4-concurrency-time-is-of-the-essence.md",
-    "sourceHash": "c39e71e1c5b642d102ba04d50606b7958c17ff2a7c10f082a7fd9c42eb1ad04f",
+    "sourceHash": "641b3b9e94bc63f0fd48ef96b58764f679c1ed8f7f1faf996bca31e1d09c240e",
     "raw": [],
-    "mathCount": 57,
+    "mathCount": 59,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -201,9 +201,9 @@
   },
   {
     "page": "21-3-5-streams.md",
-    "sourceHash": "157740d87b306085182fba96c7ad7dc4661dbf6eb9b65a860eac0e898db16ca1",
+    "sourceHash": "3439512c2f3e4f30dc22fc725048f283c4e8a331b8f6d91ad7f9b00686a9b2a0",
     "raw": [],
-    "mathCount": 197,
+    "mathCount": 98,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -211,7 +211,7 @@
   },
   {
     "page": "22-4-metalinguistic-abstraction.md",
-    "sourceHash": "f3dcda13dec970fcfa36f89aec8c4d2c4fdf42ba46a1957c6f66f5c323058a15",
+    "sourceHash": "5af1c4f3d2bfa39440e1fba3209f45d9c63c5cdb15e7b4517b61608e892fb04c",
     "raw": [],
     "mathCount": 0,
     "alerts": [],
@@ -221,9 +221,9 @@
   },
   {
     "page": "23-4-1-the-metacircular-evaluator.md",
-    "sourceHash": "804db0d84f8b2661ed830709cf0d2f22f40fba19b8079a8a8abbf582cb9cdf7b",
+    "sourceHash": "520d34bf45c1c959fb5e55471859bfcfa43706cee838e190388faf35b115c2b5",
     "raw": [],
-    "mathCount": 7,
+    "mathCount": 9,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -231,7 +231,7 @@
   },
   {
     "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
-    "sourceHash": "fe884dd39efdb2eacb94c2aa3818b2a6d61cc6b38a36c52c7676245eba6f4638",
+    "sourceHash": "0a65f52eeb49012b8c68b3229c42459f30571f6cbd04b6de014c50ece5cbdfef",
     "raw": [],
     "mathCount": 1,
     "alerts": [],
@@ -241,7 +241,7 @@
   },
   {
     "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
-    "sourceHash": "73aee1f1fdb62f2068de1213fc2d6f351db0f2f56a9483c3abf54195748a77a2",
+    "sourceHash": "ee4815f09da3046b5dc9ae357879ea2102ecd806d4bdf460d3f08fbd77ef53ab",
     "raw": [],
     "mathCount": 11,
     "alerts": [],
@@ -251,9 +251,9 @@
   },
   {
     "page": "26-4-4-logic-programming.md",
-    "sourceHash": "f2e8cf693d9ef65b1f893fb16416cabc95086f5c95479f82d174a8ab74a36f80",
+    "sourceHash": "b66d057d723d66e13f7ad118207c4519eb3093318629ab78c8444e77609dd58e",
     "raw": [],
-    "mathCount": 69,
+    "mathCount": 91,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -261,7 +261,7 @@
   },
   {
     "page": "27-5-computing-with-register-machines.md",
-    "sourceHash": "1d872c2a264d83f3f91445660003630a0796fa7f9bc8c5e4d8052c68cba68c7c",
+    "sourceHash": "3d0a5b56cbcdc9ebc388069a1ca2175a4a43f6e4e7b4ff8c49cc2717b1bf7e76",
     "raw": [],
     "mathCount": 0,
     "alerts": [],
@@ -271,7 +271,7 @@
   },
   {
     "page": "28-5-1-designing-register-machines.md",
-    "sourceHash": "3fe8940163f887a148139676e6b270fd87af187005056a8d79634c80056b9bba",
+    "sourceHash": "b525bad046a8d7654da5210d757308e48911359e2355be0c83550b9e980a061f",
     "raw": [],
     "mathCount": 65,
     "alerts": [],
@@ -281,7 +281,7 @@
   },
   {
     "page": "29-5-2-a-register-machine-simulator.md",
-    "sourceHash": "332d8a74f98899324c6659e30a9bab66960eed801c411b9e855073726bca669b",
+    "sourceHash": "530b2a418c9cf33b00ad40f51fbea97097fa4079fe8b82f445b6a2f96706fae2",
     "raw": [],
     "mathCount": 16,
     "alerts": [],
@@ -291,9 +291,9 @@
   },
   {
     "page": "30-5-3-storage-allocation-and-garbage-collection.md",
-    "sourceHash": "c00d15c750bebf1470cf1373cedcb3d26527b846b82a0c69f59402ee7e8bdf25",
+    "sourceHash": "8bc3c6fc43ed6d416824ed60263552791717327fd0b178f06d6eb7e5629eabc9",
     "raw": [],
-    "mathCount": 30,
+    "mathCount": 38,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -301,9 +301,9 @@
   },
   {
     "page": "31-5-4-the-explicit-control-evaluator.md",
-    "sourceHash": "e406125d3e0d1595227761eefc3f5f46013e8ef36a5fb515fec4e8dc3de1af98",
+    "sourceHash": "fd4ee8f41bc58327f8fdf8aba3a38fd22a1fc0d802d1bb0c08787e3608788e0e",
     "raw": [],
-    "mathCount": 18,
+    "mathCount": 24,
     "alerts": [],
     "mathErrors": [],
     "badImages": [],
@@ -311,7 +311,7 @@
   },
   {
     "page": "32-5-5-compilation.md",
-    "sourceHash": "5a051add9414e2ef27987ac9f6a863be583f56938094bab3c399d892b17ccb1b",
+    "sourceHash": "f19df40b87c083184084316f2a34b4626b0d36be596f2bb303ee2a873dd895e6",
     "raw": [],
     "mathCount": 81,
     "alerts": [],
@@ -321,7 +321,7 @@
   },
   {
     "page": "33-references.md",
-    "sourceHash": "2372a8d10f493cab82994976d98ccccfb0a10ef95a88d904970050f4a917603b",
+    "sourceHash": "a28ece04207dbd963a534f19e62c92ba2f68cf78774ebb610bbaaa99087e295b",
     "raw": [],
     "mathCount": 2,
     "alerts": [],

@@ -4,9 +4,11 @@ math: latexmath
 
 # References
 
+<tp-toc position="end" expand-all></tp-toc>
+
 [Original PDF · page 577](original/sicp.pdf#page=577)
 
-This bibliography collects the entries from every page and links back to their citations. **TP correction:** eight notices cited in the supplied PDF but omitted from its bibliography are restored from the original XML or the original SICP bibliography. The [adaptation audit](audit.md#bibliography-and-citations) lists these additions and their provenance.
+This bibliography collects the entries from every page and links back to their citations.
 
 ::: tp-biblio {ref="SICP-BIB-16" label="Cormen 1990" id="bib-sicp-bib-16"}
 Cormen, Thomas, Charles Leiserson, and Ronald Rivest. 1990. *Introduction to Algorithms.* Cambridge, MA: MIT Press.

@@ -1,0 +1,2412 @@
+[
+  {
+    "number": "1.2",
+    "query": "(/ (+ 5 4 (- 2 (- 3 (+ 6 (/ 4 5))))) (* 3 (- 6 2) (- 2 7)))",
+    "expected": "37/-150",
+    "label": "TP proposed solution",
+    "signature": "4c68f49d0475a3169a5dfd6c185471990c6c805f8a60df8f6de10f390de32c76",
+    "passed": true,
+    "actual": "37/-150"
+  },
+  {
+    "number": "1.3",
+    "query": "(list (sum-two-largest 1 2 3) (sum-two-largest -3 -2 -1) (sum-two-largest 2 2 1))",
+    "expected": "(13 5 8)",
+    "label": "TP proposed solution",
+    "signature": "d30f7dcafc5f75d7f8d5dda100eebe190b4283f5f07b8e9dbdb088b6bb98faa3",
+    "passed": true,
+    "actual": "(13 5 8)"
+  },
+  {
+    "number": "1.7",
+    "query": "(list (< (abs (- (new-sqrt 1e-20) 1e-10)) 1e-20) (< (abs (- (new-sqrt 1e20) 1e10)) 1))",
+    "expected": "(#t #t)",
+    "label": "TP proposed solution",
+    "signature": "e33626f17a32647b2e128d26b9f65eefa250298170cf9a27bb6befc0d87cbba7",
+    "passed": true,
+    "actual": "(#t #t)"
+  },
+  {
+    "number": "1.8",
+    "query": "(list (< (abs (- (cube-root 27) 3)) 1e-9) (< (abs (+ (cube-root -8) 2)) 1e-9))",
+    "expected": "(#t #t)",
+    "label": "TP proposed solution",
+    "signature": "4464f6025c18527b3e266a976d69dbb8254434994cc57bc9413cfe9bf305fadd",
+    "passed": true,
+    "actual": "(#t #t)"
+  },
+  {
+    "number": "1.11",
+    "query": "(list (f-rec 8) (f-iter 8))",
+    "expected": "(335 335)",
+    "label": "TP proposed solution",
+    "signature": "28abb66e2f1d7119c359e7a0dabe5923702ea48ae07c90f49b19d9624c3b329a",
+    "passed": true,
+    "actual": "(335 335)"
+  },
+  {
+    "number": "1.12",
+    "query": "(map (lambda (c) (pascal 4 c)) (list 0 1 2 3 4))",
+    "expected": "(1 4 6 4 1)",
+    "label": "TP proposed solution",
+    "signature": "a3fe6674233c9da67855a4ebe24fefa5ffc3ffe1cdcbfb2fc50634114b11c727",
+    "passed": true,
+    "actual": "(1 4 6 4 1)"
+  },
+  {
+    "number": "1.16",
+    "query": "(list (fast-expt 2 10) (fast-expt 7 0))",
+    "expected": "(1024 1)",
+    "label": "TP proposed solution",
+    "signature": "37a19db8beb476ec6b09789beca29bd4b57e5cbbbce16dacd3834319deccacce",
+    "passed": true,
+    "actual": "(1024 1)"
+  },
+  {
+    "number": "1.17",
+    "query": "(list (fast-mul 13 17) (fast-mul 5 -6))",
+    "expected": "(221 -30)",
+    "label": "TP proposed solution",
+    "signature": "cf651468ab8ab1906789d1c7654cac13308f1fad90fd73757f671bd97fbccb89",
+    "passed": true,
+    "actual": "(221 -30)"
+  },
+  {
+    "number": "1.18",
+    "query": "(list (fast-mul 13 17) (fast-mul 5 -6))",
+    "expected": "(221 -30)",
+    "label": "TP proposed solution",
+    "signature": "40d97df3b567999939ccac1c798520212da2f7b70c8732e868a4ef021e4e1e40",
+    "passed": true,
+    "actual": "(221 -30)"
+  },
+  {
+    "number": "1.19",
+    "query": "(list (fib 0) (fib 10) (fib 20))",
+    "expected": "(0 55 6765)",
+    "label": "TP proposed solution",
+    "signature": "3133454b63468257596b7b20808e55d64dc618a5917b7632c502730f68863c5b",
+    "passed": true,
+    "actual": "(0 55 6765)"
+  },
+  {
+    "number": "1.22",
+    "query": "(first-primes 1000 3)",
+    "expected": "(1009 1013 1019)",
+    "label": "TP proposed solution",
+    "signature": "b47b4764545d3572df60f7fb385d89b675e549922e29c73d3b5ecd4ad423d4f3",
+    "passed": true,
+    "actual": "(1009 1013 1019)"
+  },
+  {
+    "number": "1.23",
+    "query": "(first-primes 1000 3)",
+    "expected": "(1009 1013 1019)",
+    "label": "TP proposed solution",
+    "signature": "8e6a8ab04ea469199dfc1e1c7383778199658de5acc4393d4170a9ab55ba14b8",
+    "passed": true,
+    "actual": "(1009 1013 1019)"
+  },
+  {
+    "number": "1.24",
+    "query": "(list (fermat-prime? 1009 20) (fermat-prime? 1013 20))",
+    "expected": "(#t #t)",
+    "label": "TP proposed solution",
+    "signature": "ea821e330879d7fba5881686d68a88e37da8bd3ec5c78cd682952c2b8d82e946",
+    "passed": true,
+    "actual": "(#t #t)"
+  },
+  {
+    "number": "1.27",
+    "query": "(map passes-fermat-for-all? (list 17 561))",
+    "expected": "(#t #t)",
+    "label": "TP proposed solution",
+    "signature": "9efbfb06ff91be0396c99031e3355f3f4f4da1bd58a4b834b4c49aaa4fa03e47",
+    "passed": true,
+    "actual": "(#t #t)"
+  },
+  {
+    "number": "1.28",
+    "query": "(map miller-rabin-all? (list 17 561 1105 1729))",
+    "expected": "(#t #f #f #f)",
+    "label": "TP proposed solution",
+    "signature": "61a6b8c5757b5ae537f100810d2b7ba366e96e9f6cef8d0a727cbb0f24119fc0",
+    "passed": true,
+    "actual": "(#t #f #f #f)"
+  },
+  {
+    "number": "1.29",
+    "query": "(simpson (lambda (x) (* x x x)) 0 1 100)",
+    "expected": "1/4",
+    "label": "TP proposed solution",
+    "signature": "481331dd48ed165e13f8ce0c6888aa0003aed27335ffb851a02da68861d8c947",
+    "passed": true,
+    "actual": "1/4"
+  },
+  {
+    "number": "1.30",
+    "query": "(sum identity 1 inc 100)",
+    "expected": "5050",
+    "label": "TP proposed solution",
+    "signature": "003f82480e55334613ea34b6aca2cc40a232717b1f8220106f838a9bd371c23e",
+    "passed": true,
+    "actual": "5050"
+  },
+  {
+    "number": "1.31",
+    "query": "(list (product identity 1 inc 6) (product-iter identity 1 inc 6) (< (abs (- (pi-product 1000) 3.14159265)) 0.01))",
+    "expected": "(720 720 #t)",
+    "label": "TP proposed solution",
+    "signature": "c8b5442dab782a7a15e1622c3eecf2f98cc112750fd105e7c7cbea8f5db6ad27",
+    "passed": true,
+    "actual": "(720 720 #t)"
+  },
+  {
+    "number": "1.32",
+    "query": "(list (accumulate + 0 identity 1 inc 10) (accumulate-iter * 1 identity 1 inc 5))",
+    "expected": "(55 120)",
+    "label": "TP proposed solution",
+    "signature": "5e3497581dc5d3498ce19599f0b3f82163038d924982c1b110682534c51c5a26",
+    "passed": true,
+    "actual": "(55 120)"
+  },
+  {
+    "number": "1.33",
+    "query": "(list (filtered-accumulate prime? + 0 (lambda (x) (* x x)) 2 (lambda(x)(+ x 1)) 10) (filtered-accumulate (lambda(x)(= (gcd x 10) 1)) * 1 (lambda(x)x) 1 (lambda(x)(+ x 1)) 9))",
+    "expected": "(87 189)",
+    "label": "TP proposed solution",
+    "signature": "186c776ae368fb47c989bf9f451e6381a34f90cdb3042bc50da74318c66ec60d",
+    "passed": true,
+    "actual": "(87 189)"
+  },
+  {
+    "number": "1.35",
+    "query": "(< (abs (- (fixed-point (lambda (x) (+ 1 (/ 1 x))) 1.0) (/ (+ 1 (sqrt 5)) 2))) 1e-9)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "01eae3119070d34646365bbc7abf345610c954af21ad5c372cd6b01934583e6a",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "1.36",
+    "query": "(< (abs (- (fixed-point (lambda (x) (/ (+ x (/ (log 1000) (log x))) 2)) 2.0) 4.555535705195128)) 1e-8)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "27488f5942250b469859d8fe0728e6be7f13648ca9f72e7e914228df634f75c8",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "1.37",
+    "query": "(list (< (abs (- (cont-frac (lambda(i)1.0) (lambda(i)1.0) 20) (/ 2 (+ 1 (sqrt 5))))) 1e-8) (= (cont-frac (lambda(i)1) (lambda(i)1) 10) (cont-frac-rec (lambda(i)1) (lambda(i)1) 10)))",
+    "expected": "(#t #t)",
+    "label": "TP proposed solution",
+    "signature": "d2b1bf5f5fa5eea1b962a4aeb7a6f7c9218ae7db19ee25fba96d9f6714fee32c",
+    "passed": true,
+    "actual": "(#t #t)"
+  },
+  {
+    "number": "1.38",
+    "query": "(< (abs (- (e-approx 20) (exp 1))) 1e-10)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "dfcadeb0b5f60229249c7232f7095323e5e06d1235d41b8b5d87009f593ffb47",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "1.39",
+    "query": "(< (abs (- (tan-cf 0.7 20) (tan 0.7))) 1e-10)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "a074c828376d86e65c763cbbf4733939a64efcc578df9365642798928d628412",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "1.40",
+    "query": "(< (abs (newtons-method (cubic 0 0 -8) 1.0)) 2.000001)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "f49e1bd40469eb873d16cd36cc48b8533656a4a8d289c973aeaf2fc10c274d5c",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "1.41",
+    "query": "(((double (double double)) inc) 5)",
+    "expected": "21",
+    "label": "TP proposed solution",
+    "signature": "74be87e84db5668cf97db8b1d92586f97e4a6eed4acd6d6e4a062650d23c8633",
+    "passed": true,
+    "actual": "21"
+  },
+  {
+    "number": "1.42",
+    "query": "((compose (lambda(x)(* x x)) (lambda(x)(+ x 1))) 6)",
+    "expected": "49",
+    "label": "TP proposed solution",
+    "signature": "c3fd52eb0631b6dd38d838a79bd9765ca32c3ba9bc02693b3ec560469dca13ea",
+    "passed": true,
+    "actual": "49"
+  },
+  {
+    "number": "1.43",
+    "query": "((repeated (lambda(x)(* x x)) 2) 5)",
+    "expected": "625",
+    "label": "TP proposed solution",
+    "signature": "ccd09c9942baf0c2d00b23313eb2a72fbe9b373aef5558af0e729286d602ac4a",
+    "passed": true,
+    "actual": "625"
+  },
+  {
+    "number": "1.44",
+    "query": "(< (abs (- ((n-fold-smooth (lambda(x)(* x x)) 4) 2) 4)) 1e-8)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "39b0153c7b3ca2f725a6a68196850a72ffdbb7df78dbcdd856f165ca5324d50c",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "1.45",
+    "query": "(list (< (abs (- (nth-root 32 5) 2)) 1e-8) (< (abs (- (nth-root 256 8) 2)) 1e-8))",
+    "expected": "(#t #t)",
+    "label": "TP proposed solution",
+    "signature": "9309708f7a3a2986bdde3be28aef0b5e1ab12cb55145306bac5db68cda1839d3",
+    "passed": true,
+    "actual": "(#t #t)"
+  },
+  {
+    "number": "1.46",
+    "query": "(list (< (abs (- (sqrt-improved 9) 3)) 1e-9) (< (abs (- (fixed-point cos 1.0) 0.739085133215)) 1e-9))",
+    "expected": "(#t #t)",
+    "label": "TP proposed solution",
+    "signature": "188727c69a215525e5b92dd1b4def360c4b2c8a1d2a0aa1ed14847abfb763f06",
+    "passed": true,
+    "actual": "(#t #t)"
+  },
+  {
+    "number": "2.1",
+    "query": "(list (make-rat 2 -4) (make-rat -2 -4) (make-rat 0 -5))",
+    "expected": "((-1 . 2) (1 . 2) (0 . 1))",
+    "label": "TP proposed solution",
+    "signature": "15e57bf8234dcff33d0e74e0001ee175cfbf24bb6358cbbf0e967a12bc8df25e",
+    "passed": true,
+    "actual": "((-1 . 2) (1 . 2) (0 . 1))"
+  },
+  {
+    "number": "2.2",
+    "query": "(midpoint-segment (make-segment (make-point 0 2) (make-point 4 6)))",
+    "expected": "(2 . 4)",
+    "label": "TP proposed solution",
+    "signature": "1c50c07cbedfec68b59be89dc55a061d87cd21ef6d740ffd243d625ae0ebcb3f",
+    "passed": true,
+    "actual": "(2 . 4)"
+  },
+  {
+    "number": "2.3",
+    "query": "(let ((r (rectangle-from-corners (make-point 0 0) (make-point 3 4)))) (list (area r) (perimeter r)))",
+    "expected": "(12 14)",
+    "label": "TP proposed solution",
+    "signature": "8ecfb5f500075f1e8b583dbc5aee00730e8c9fd89ea88de38743616ffdcbaa09",
+    "passed": true,
+    "actual": "(12 14)"
+  },
+  {
+    "number": "2.4",
+    "query": "(list (procedural-car (procedural-cons 'a 'b)) (procedural-cdr (procedural-cons 'a 'b)))",
+    "expected": "(a b)",
+    "label": "TP proposed solution",
+    "signature": "1ac73855a4052a7790e9c047e3453660fc2797ce08d0f884a7998d97cb4038e0",
+    "passed": true,
+    "actual": "(a b)"
+  },
+  {
+    "number": "2.5",
+    "query": "(let ((p (arithmetic-cons 5 7))) (list (arithmetic-car p) (arithmetic-cdr p)))",
+    "expected": "(5 7)",
+    "label": "TP proposed solution",
+    "signature": "3ca954589259029561a30399765e928ecb58763dfdda7bbbcc54787d780bf86b",
+    "passed": true,
+    "actual": "(5 7)"
+  },
+  {
+    "number": "2.6",
+    "query": "(church->integer (church-add one two))",
+    "expected": "3",
+    "label": "TP proposed solution",
+    "signature": "39c2314e08a4bfc39cd962fc44641f4775f1dc41556d6c6e96774de25e0ac627",
+    "passed": true,
+    "actual": "3"
+  },
+  {
+    "number": "2.7",
+    "query": "(list (lower-bound (make-interval 4 2)) (upper-bound (make-interval 4 2)))",
+    "expected": "(2 4)",
+    "label": "TP proposed solution",
+    "signature": "e98f101cb280d02d1e8e2033b20fd5b1de3274c2c516c6b34efa41c934b817d0",
+    "passed": true,
+    "actual": "(2 4)"
+  },
+  {
+    "number": "2.8",
+    "query": "(sub-interval (make-interval 2 4) (make-interval 1 3))",
+    "expected": "(-1 . 3)",
+    "label": "TP proposed solution",
+    "signature": "3af209eaf120a75f97317677265c3dd33922f91f479cdd8a907454c0a9a156f0",
+    "passed": true,
+    "actual": "(-1 . 3)"
+  },
+  {
+    "number": "2.10",
+    "query": "(div-interval (make-interval 2 4) (make-interval 1 2))",
+    "expected": "(1 . 4)",
+    "label": "TP proposed solution",
+    "signature": "5731c740c78967d91ca77d89948548b21b54e1d9413156c875a47991d40052d1",
+    "passed": true,
+    "actual": "(1 . 4)"
+  },
+  {
+    "number": "2.11",
+    "query": "(let ((cases (list (cons 1 3) (cons -3 -1) (cons -2 4)))) (every (lambda(x)(every (lambda(y)(equal? (mul-fast x y) (mul-interval x y))) cases)) cases))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "9676412f3f1a7142deccede2f3b5912700c294a669fa42a6f755c1f0c6642ba6",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.12",
+    "query": "(let ((i (make-center-percent 100 5))) (list i (center i) (percent i)))",
+    "expected": "((95 . 105) 100 5)",
+    "label": "TP proposed solution",
+    "signature": "958ee4788d43e832b45f682cfeabc1d588c43bc2b402cf4ed679739b3e0e4c74",
+    "passed": true,
+    "actual": "((95 . 105) 100 5)"
+  },
+  {
+    "number": "2.14",
+    "query": "(let* ((a (make-interval 9 11)) (b (make-interval 19 21)) (x (par1 a b)) (y (par2 a b))) (> (- (cdr x) (car x)) (- (cdr y) (car y))))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "da5327660ce06d33f5331202304503835132d98e7955e36da8b6db3a01ed992c",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.17",
+    "query": "(last-pair '(23 72 149 34))",
+    "expected": "(34)",
+    "label": "TP proposed solution",
+    "signature": "cc653213a84e85c2f7e48768731d97b83483a34d90d040f28388fb65d05896b5",
+    "passed": true,
+    "actual": "(34)"
+  },
+  {
+    "number": "2.18",
+    "query": "(reverse-list '(1 4 9 16 25))",
+    "expected": "(25 16 9 4 1)",
+    "label": "TP proposed solution",
+    "signature": "a7cbb0bb36886bfd49c905ada56117be41e1af20732db7a70b93b1053d7e1797",
+    "passed": true,
+    "actual": "(25 16 9 4 1)"
+  },
+  {
+    "number": "2.19",
+    "query": "(list (cc 10 '(5 2 1)) (cc 10 '(1 2 5)))",
+    "expected": "(10 10)",
+    "label": "TP proposed solution",
+    "signature": "c6f50a823a16721c897c84d87c368569dcb5a41f756276a2ef79e6db0a17c762",
+    "passed": true,
+    "actual": "(10 10)"
+  },
+  {
+    "number": "2.20",
+    "query": "(list (same-parity 1 2 3 4 5 6 7) (same-parity 2 3 4 5 6 7))",
+    "expected": "((1 3 5 7) (2 4 6))",
+    "label": "TP proposed solution",
+    "signature": "0f534a6e35f529b3315cbf706763f55718376cf20ce6165d98862c45c0e4f3a5",
+    "passed": true,
+    "actual": "((1 3 5 7) (2 4 6))"
+  },
+  {
+    "number": "2.21",
+    "query": "(list (square-list '(1 2 3)) (square-list-map '(1 2 3)))",
+    "expected": "((1 4 9) (1 4 9))",
+    "label": "TP proposed solution",
+    "signature": "2fd709ecc3f53007c906622edceb7aea36be933e36c46ae0d3234f6e322f32f2",
+    "passed": true,
+    "actual": "((1 4 9) (1 4 9))"
+  },
+  {
+    "number": "2.23",
+    "query": "(let ((total 0)) (my-for-each (lambda(x)(set! total (+ total x))) '(1 2 3)) total)",
+    "expected": "6",
+    "label": "TP proposed solution",
+    "signature": "2f5bfe1ff8fc0660b302c1e8e00950d03d3755265403c846a950aec5bb7b4f41",
+    "passed": true,
+    "actual": "6"
+  },
+  {
+    "number": "2.25",
+    "query": "(list (car (cdr (car (cdr (cdr first))))) (car (car second)) (cadr (cadr (cadr (cadr (cadr (cadr third)))))))",
+    "expected": "(7 7 7)",
+    "label": "TP proposed solution",
+    "signature": "5dd6fe0fa4fe731c8206a7802ad1c89c7f5911328b243f8ad51cbb60fc4e1805",
+    "passed": true,
+    "actual": "(7 7 7)"
+  },
+  {
+    "number": "2.27",
+    "query": "(deep-reverse '((1 2) (3 4)))",
+    "expected": "((4 3) (2 1))",
+    "label": "TP proposed solution",
+    "signature": "53c6d713eb45d50416a71fdc047388b278c79689685977bdcb96a7c9bce9bddc",
+    "passed": true,
+    "actual": "((4 3) (2 1))"
+  },
+  {
+    "number": "2.28",
+    "query": "(fringe '((1 2) (3 4)))",
+    "expected": "(1 2 3 4)",
+    "label": "TP proposed solution",
+    "signature": "59761f98334ec5cb4b84a34c8956bf3832694a6ebd5f083c54bcf01b5f6e1b95",
+    "passed": true,
+    "actual": "(1 2 3 4)"
+  },
+  {
+    "number": "2.29",
+    "query": "(let ((m (make-mobile (make-branch 2 3) (make-branch 3 2)))) (list (weight m) (balanced? m)))",
+    "expected": "(5 #t)",
+    "label": "TP proposed solution",
+    "signature": "d6987a1fb0938288a51340e57140d2479f6ffd5d2a1a4a680486365de98947ae",
+    "passed": true,
+    "actual": "(5 #t)"
+  },
+  {
+    "number": "2.30",
+    "query": "(square-tree '(1 (2 (3 4) 5) (6 7)))",
+    "expected": "(1 (4 (9 16) 25) (36 49))",
+    "label": "TP proposed solution",
+    "signature": "23eb14d01dc6d1fa0182560420463e1863dc571e80d9a5606125d0614fd7cc30",
+    "passed": true,
+    "actual": "(1 (4 (9 16) 25) (36 49))"
+  },
+  {
+    "number": "2.31",
+    "query": "(square-tree '(1 (2 (3 4) 5) (6 7)))",
+    "expected": "(1 (4 (9 16) 25) (36 49))",
+    "label": "TP proposed solution",
+    "signature": "23eb14d01dc6d1fa0182560420463e1863dc571e80d9a5606125d0614fd7cc30",
+    "passed": true,
+    "actual": "(1 (4 (9 16) 25) (36 49))"
+  },
+  {
+    "number": "2.32",
+    "query": "(subsets '(1 2 3))",
+    "expected": "(() (3) (2) (2 3) (1) (1 3) (1 2) (1 2 3))",
+    "label": "TP proposed solution",
+    "signature": "a159f0c1ed6458d15ce2e82d202d77d2e4136d2d41363bc0a5fa57c29a1fab9e",
+    "passed": true,
+    "actual": "(() (3) (2) (2 3) (1) (1 3) (1 2) (1 2 3))"
+  },
+  {
+    "number": "2.33",
+    "query": "(list (map-acc (lambda(x)(* x x)) '(1 2 3)) (append-acc '(a b) '(c)) (length-acc '(a b c)))",
+    "expected": "((1 4 9) (a b c) 3)",
+    "label": "TP proposed solution",
+    "signature": "f3625ce8642d308d3b8cd0e9aa3b6fb24136000d2b44e38cb10fc848dc154d57",
+    "passed": true,
+    "actual": "((1 4 9) (a b c) 3)"
+  },
+  {
+    "number": "2.34",
+    "query": "(horner-eval 2 '(1 3 0 5 0 1))",
+    "expected": "79",
+    "label": "TP proposed solution",
+    "signature": "93c31bdc84ec69f76dc07ac1f730cbf6ec0a3dda9db3a0f44d1e8b8332332af1",
+    "passed": true,
+    "actual": "79"
+  },
+  {
+    "number": "2.35",
+    "query": "(count-leaves '((1 2) (3 4) ()))",
+    "expected": "4",
+    "label": "TP proposed solution",
+    "signature": "281a7691fb80e149469081bc54b5b3d6176261507d7a567be683901c266929ad",
+    "passed": true,
+    "actual": "4"
+  },
+  {
+    "number": "2.36",
+    "query": "(accumulate-n + 0 '((1 2 3) (4 5 6) (7 8 9) (10 11 12)))",
+    "expected": "(22 26 30)",
+    "label": "TP proposed solution",
+    "signature": "46f7042954cb27739d56f0a416467c1a9f675e2cfd9098df1dd9500c2744c45d",
+    "passed": true,
+    "actual": "(22 26 30)"
+  },
+  {
+    "number": "2.37",
+    "query": "(matrix-*-matrix '((1 2) (3 4)) '((5 6) (7 8)))",
+    "expected": "((19 22) (43 50))",
+    "label": "TP proposed solution",
+    "signature": "6ab9fb4785c7848254216351644324ce2b95197d154ac420d80d2d0be276a7b4",
+    "passed": true,
+    "actual": "((19 22) (43 50))"
+  },
+  {
+    "number": "2.39",
+    "query": "(list (reverse-right '(1 2 3)) (reverse-left '(1 2 3)))",
+    "expected": "((3 2 1) (3 2 1))",
+    "label": "TP proposed solution",
+    "signature": "8e445541e3570c2d31f06051493be4eeef2011f7f2739ba23f2a9e63a8281866",
+    "passed": true,
+    "actual": "((3 2 1) (3 2 1))"
+  },
+  {
+    "number": "2.40",
+    "query": "(prime-sum-pairs 4)",
+    "expected": "((2 1 3) (3 2 5) (4 1 5) (4 3 7))",
+    "label": "TP proposed solution",
+    "signature": "b2f33d0cdd8b613b8ad2593798157f90f8fdbe335ffa7c2f082ddab6f070604a",
+    "passed": true,
+    "actual": "((2 1 3) (3 2 5) (4 1 5) (4 3 7))"
+  },
+  {
+    "number": "2.41",
+    "query": "(triples 6 10)",
+    "expected": "((5 3 2) (5 4 1) (6 3 1))",
+    "label": "TP proposed solution",
+    "signature": "065fcec6e8a47e849fc953f1f6b4724d89a55029813d874adc2f821e8e6342e3",
+    "passed": true,
+    "actual": "((5 3 2) (5 4 1) (6 3 1))"
+  },
+  {
+    "number": "2.42",
+    "query": "(length (queens 8))",
+    "expected": "92",
+    "label": "TP proposed solution",
+    "signature": "48eeea41108810e0316ab065a6be0daf110b557dda920d53105dea582ba7d03b",
+    "passed": true,
+    "actual": "92"
+  },
+  {
+    "number": "2.44",
+    "query": "(length ((up-split outline 2) unit-frame))",
+    "expected": "28",
+    "label": "TP proposed solution",
+    "signature": "6963d6f85ebe89b7f089abf04c34fcd4a3282c6a13d56ed64c816276cc2d1a5f",
+    "passed": true,
+    "actual": "28"
+  },
+  {
+    "number": "2.45",
+    "query": "(length ((up-split outline 2) unit-frame))",
+    "expected": "28",
+    "label": "TP proposed solution",
+    "signature": "6963d6f85ebe89b7f089abf04c34fcd4a3282c6a13d56ed64c816276cc2d1a5f",
+    "passed": true,
+    "actual": "28"
+  },
+  {
+    "number": "2.46",
+    "query": "(list (add-vect '(1 . 2) '(3 . 4)) (sub-vect '(3 . 4) '(1 . 2)) (scale-vect 3 '(1 . 2)))",
+    "expected": "((4 . 6) (2 . 2) (3 . 6))",
+    "label": "TP proposed solution",
+    "signature": "e38e8c2c0a1acf44fdc5cc0fe2e441e4c7b45c54b1e16210e2f90f1db9dcd78d",
+    "passed": true,
+    "actual": "((4 . 6) (2 . 2) (3 . 6))"
+  },
+  {
+    "number": "2.47",
+    "query": "(list (edge2-frame (make-frame '(0 . 0) '(1 . 0) '(0 . 1))) (edge2-pair (make-frame-pair '(0 . 0) '(1 . 0) '(0 . 1))))",
+    "expected": "((0 . 1) (0 . 1))",
+    "label": "TP proposed solution",
+    "signature": "db7cf25931825352a44803cbb14f8ab88650c7dfc1a7021edf47bcc35f9dc222",
+    "passed": true,
+    "actual": "((0 . 1) (0 . 1))"
+  },
+  {
+    "number": "2.48",
+    "query": "(start-segment (make-segment '(1 . 2) '(3 . 4)))",
+    "expected": "(1 . 2)",
+    "label": "TP proposed solution",
+    "signature": "6dbec8b0f0db3651cd8a0f0ee34f2d5239e898a8cb6ccdbcbb8977f6ec68d8ad",
+    "passed": true,
+    "actual": "(1 . 2)"
+  },
+  {
+    "number": "2.49",
+    "query": "(map (lambda(p)(length (p unit-frame))) (list outline x-painter diamond))",
+    "expected": "(4 2 4)",
+    "label": "TP proposed solution",
+    "signature": "9c738780c77770a75377a009666835d49c9d244a5d2b26b04e0e0ce2fbc6cd0e",
+    "passed": true,
+    "actual": "(4 2 4)"
+  },
+  {
+    "number": "2.50",
+    "query": "(equal? ((rotate180 (rotate180 outline)) unit-frame) (outline unit-frame))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "9d448fa80f7c88ea66e16d891a7d22411722423cc7aab742e47d53a654d6e4ad",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.51",
+    "query": "(equal? ((below outline x-painter) unit-frame) ((below-rotated outline x-painter) unit-frame))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "b2aa3850af435c6dc6cf24fda49ccb5883e8ab361b1810eb916895309e20f5ef",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.52",
+    "query": "(> (length ((square-limit smiling-wave 1) unit-frame)) (length (wave unit-frame)))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "c8f6fe4b023e1cd2d75a28a3c304a1bc2fefdf609c0651679b27d9aa02c8e309",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.54",
+    "query": "(list (symbol-list-equal? '(this is (a list)) '(this is (a list))) (symbol-list-equal? '(this is a list) '(this (is a) list)))",
+    "expected": "(#t #f)",
+    "label": "TP proposed solution",
+    "signature": "5bcd4f1a7c3fdbd6d6ec98f7dc7de0cd91cb75c46459cb723e4f3f78a0ea51c4",
+    "passed": true,
+    "actual": "(#t #f)"
+  },
+  {
+    "number": "2.56",
+    "query": "(deriv '(** x 3) 'x)",
+    "expected": "(* 3 (** x 2))",
+    "label": "TP proposed solution",
+    "signature": "a94d3c3cf9f7d5fc456d7e824e002a87c9d77958db2039b2f310371d9206b937",
+    "passed": true,
+    "actual": "(* 3 (** x 2))"
+  },
+  {
+    "number": "2.57",
+    "query": "(deriv '(* x y (+ x 3)) 'x)",
+    "expected": "(+ (* x y) (* y (+ x 3)))",
+    "label": "TP proposed solution",
+    "signature": "0bdaf744d835a35585fd91783a75c49629ded15f94e93c68eff02e8399de20c9",
+    "passed": true,
+    "actual": "(+ (* x y) (* y (+ x 3)))"
+  },
+  {
+    "number": "2.58",
+    "query": "(deriv (infix->prefix '(x + 3 * (x + y + 2))) 'x)",
+    "expected": "4",
+    "label": "TP proposed solution",
+    "signature": "92b5add46ae30e024cdf75d0ba7471a4f620521fb84fbefba67a2d799f9d3ea1",
+    "passed": true,
+    "actual": "4"
+  },
+  {
+    "number": "2.59",
+    "query": "(sort (union-set '(1 2 3) '(2 3 4)) <)",
+    "expected": "(1 2 3 4)",
+    "label": "TP proposed solution",
+    "signature": "d85d279ea8ead70e067f9bb4e037d9471de67a774a549cfcbf82bcecf829339a",
+    "passed": true,
+    "actual": "(1 2 3 4)"
+  },
+  {
+    "number": "2.60",
+    "query": "(list (adjoin-set 1 '(1 2)) (union-set '(1 2) '(2 3)) (intersection-set '(1 2 2) '(2 3)))",
+    "expected": "((1 1 2) (1 2 2 3) (2 2))",
+    "label": "TP proposed solution",
+    "signature": "7bd167c2887deb89ee0c96542875cb811b11bb57b2e82a84879d246903ef039b",
+    "passed": true,
+    "actual": "((1 1 2) (1 2 2 3) (2 2))"
+  },
+  {
+    "number": "2.61",
+    "query": "(adjoin-ordered 3 '(1 2 4 5))",
+    "expected": "(1 2 3 4 5)",
+    "label": "TP proposed solution",
+    "signature": "992e2a8e99c7e4dca5c1fa21055c54e02a72b4512b233005308b1157a88432ec",
+    "passed": true,
+    "actual": "(1 2 3 4 5)"
+  },
+  {
+    "number": "2.62",
+    "query": "(union-ordered '(1 3 5) '(2 3 4))",
+    "expected": "(1 2 3 4 5)",
+    "label": "TP proposed solution",
+    "signature": "51b7e921064bf485934065734d37067345b567bc2fe62ea1fa5b10ff47300374",
+    "passed": true,
+    "actual": "(1 2 3 4 5)"
+  },
+  {
+    "number": "2.65",
+    "query": "(tree->list (union-tree (list->tree '(1 3 5)) (list->tree '(2 3 4))))",
+    "expected": "(1 2 3 4 5)",
+    "label": "TP proposed solution",
+    "signature": "e1d33334d0ecb7ae35f1d3d397680a4e740c84a79e68c12b9ac9636acadd1aa1",
+    "passed": true,
+    "actual": "(1 2 3 4 5)"
+  },
+  {
+    "number": "2.66",
+    "query": "(lookup 3 '((2 . b) ((1 . a) () ()) ((3 . c) () ())))",
+    "expected": "(3 . c)",
+    "label": "TP proposed solution",
+    "signature": "5796a315c8b7ba630a276202e007f601b6a31cbf1b007e77fa09c160f23163b7",
+    "passed": true,
+    "actual": "(3 . c)"
+  },
+  {
+    "number": "2.68",
+    "query": "(let ((tree (generate-huffman-tree '((A 4) (B 2) (C 1) (D 1))))) (decode (encode '(A D A B B C A) tree) tree))",
+    "expected": "(A D A B B C A)",
+    "label": "TP proposed solution",
+    "signature": "b02f22d01da4610dd8afa606caa4d959a58e80d0bf6158df0475c15bc5949e66",
+    "passed": true,
+    "actual": "(A D A B B C A)"
+  },
+  {
+    "number": "2.69",
+    "query": "(let ((tree (generate-huffman-tree '((A 4) (B 2) (C 1) (D 1))))) (decode (encode '(A D A B B C A) tree) tree))",
+    "expected": "(A D A B B C A)",
+    "label": "TP proposed solution",
+    "signature": "b02f22d01da4610dd8afa606caa4d959a58e80d0bf6158df0475c15bc5949e66",
+    "passed": true,
+    "actual": "(A D A B B C A)"
+  },
+  {
+    "number": "2.73",
+    "query": "(deriv '(** (+ x 1) 3) 'x)",
+    "expected": "(* 3 (** (+ x 1) 2))",
+    "label": "TP proposed solution",
+    "signature": "082cd235d01b6ea80bd88bbc263c2b8a190f33599817e182511bbac982a53af6",
+    "passed": true,
+    "actual": "(* 3 (** (+ x 1) 2))"
+  },
+  {
+    "number": "2.74",
+    "query": "(get-salary (find-employee-record 'Ben (list '(east (Alyssa 500)) (cons 'west (list (vector 600 'Ben))))))",
+    "expected": "600",
+    "label": "TP proposed solution",
+    "signature": "22929a641be6825f4e4b0c46685269d7e6dbb4ff89be233bf7a0377287614df1",
+    "passed": true,
+    "actual": "600"
+  },
+  {
+    "number": "2.75",
+    "query": "(let ((z (make-from-mag-ang 2 0))) (list (z 'real-part) (z 'imag-part) (z 'magnitude)))",
+    "expected": "(2.0 0.0 2)",
+    "label": "TP proposed solution",
+    "signature": "9104b597bbc38272dddd8a39f4c747a9929500eaf17b88d5cc95a6ce01e078f1",
+    "passed": true,
+    "actual": "(2.0 0.0 2)"
+  },
+  {
+    "number": "2.78",
+    "query": "(list (type-tag 42) (contents 42) (attach-tag 'scheme-number 42))",
+    "expected": "(scheme-number 42 42)",
+    "label": "TP proposed solution",
+    "signature": "c8e5968c96a7672562247bead0eeadde5dad6cef0c431b067cae8377acfed389",
+    "passed": true,
+    "actual": "(scheme-number 42 42)"
+  },
+  {
+    "number": "2.79",
+    "query": "(equ? (rational-number 2 4) (real-number 1/2))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "7bbd7f9b85e3a646136a3c5270fde21f7626f6ed446cf7cccba81ce6d2444e5d",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.80",
+    "query": "(list (=zero? (complex-number (rational-number 0 3) (integer-number 0))) (=zero? (integer-number 1)))",
+    "expected": "(#t #f)",
+    "label": "TP proposed solution",
+    "signature": "3eca8332ee457b12b4dea617f6f906c1e666dd719bd7997f41b97e87df181182",
+    "passed": true,
+    "actual": "(#t #f)"
+  },
+  {
+    "number": "2.81",
+    "query": "(try (apply-generic 'missing (integer-number 1) (integer-number 2)) (catch (e) 'no-method))",
+    "expected": "no-method",
+    "label": "TP proposed solution",
+    "signature": "747178738c8cb5e4d062cef3a994a0cbbbfbb243684b2ed16831d11807f86949",
+    "passed": true,
+    "actual": "no-method"
+  },
+  {
+    "number": "2.82",
+    "query": "(equ? (apply-generic 'sum-three (integer-number 1) (rational-number 3 2) (integer-number 2)) (real-number 9/2))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "5af9733ab82df23c3d93415132f383cf151cd767b8f7e4acb935938122c7d4fa",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.83",
+    "query": "(list (raise-number (integer-number 2)) (raise-number (rational-number 1 2)))",
+    "expected": "((rational 2 1) (real 1/2))",
+    "label": "TP proposed solution",
+    "signature": "3942cd6f5e8533927c12de58cae6935f652ed31cc8f3c9ab224b9a8fcac1c917",
+    "passed": true,
+    "actual": "((rational 2 1) (real 1/2))"
+  },
+  {
+    "number": "2.84",
+    "query": "(apply-generic 'add (integer-number 2) (rational-number 1 2))",
+    "expected": "(rational 5 2)",
+    "label": "TP proposed solution",
+    "signature": "d2dd912f07dfb570ca75e796a534831eee3988bf783857e96d5aff72131b6d3b",
+    "passed": true,
+    "actual": "(rational 5 2)"
+  },
+  {
+    "number": "2.85",
+    "query": "(list (drop-number (complex-number (real-number 2) (real-number 0))) (drop-number (rational-number 3 2)))",
+    "expected": "((integer 2) (rational 3 2))",
+    "label": "TP proposed solution",
+    "signature": "c4ca1c4084c120ca1b94a5fd6561f65dc1bf89e0d83b257c402b2408dd9c3616",
+    "passed": true,
+    "actual": "((integer 2) (rational 3 2))"
+  },
+  {
+    "number": "2.86",
+    "query": "(equ? (complex-magnitude (complex-number (rational-number 3 1) (integer-number 4))) (integer-number 5))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "59336e10249ea127535446d48ece58b16cb48e4e4d84f3a7f127c1696b3e258b",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.87",
+    "query": "(pzero? (make-polynomial 'x (list (list 2 (make-polynomial 'y '((1 0)))) (list 0 0))))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "6a7bfeec128dfe4e841629a3602970cc39657e1d8c1eef26c14fd8f8868f1501",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.88",
+    "query": "(univariate-terms (p- (make-polynomial 'x '((2 3) (0 2))) (make-polynomial 'x '((2 1) (1 4)))) 'x)",
+    "expected": "((2 2) (1 -4) (0 2))",
+    "label": "TP proposed solution",
+    "signature": "36d29d4f3b476181a7cab688ebfd2d240476ce6260d81a4249f851e460286931",
+    "passed": true,
+    "actual": "((2 2) (1 -4) (0 2))"
+  },
+  {
+    "number": "2.89",
+    "query": "(dense-adjoin '(4 3) '(2 1))",
+    "expected": "(3 0 0 2 1)",
+    "label": "TP proposed solution",
+    "signature": "beb840023b031c0ab3804c32b532e23bf83fc6478cf8c46492b9e37a9405316f",
+    "passed": true,
+    "actual": "(3 0 0 2 1)"
+  },
+  {
+    "number": "2.90",
+    "query": "(add-term-lists '(dense 1 0 2) '(sparse (2 2) (1 3)))",
+    "expected": "(sparse (2 3) (1 3) (0 2))",
+    "label": "TP proposed solution",
+    "signature": "a1270c668b6f5ccf33f19e582c7b8cb7d9fa6e2e1c405f0854242f1f5d58fc9f",
+    "passed": true,
+    "actual": "(sparse (2 3) (1 3) (0 2))"
+  },
+  {
+    "number": "2.91",
+    "query": "(map (lambda(p)(univariate-terms p 'x)) (poly-divide (make-polynomial 'x '((5 1) (0 -1))) (make-polynomial 'x '((2 1) (0 -1))) 'x))",
+    "expected": "(((3 1) (1 1)) ((1 1) (0 -1)))",
+    "label": "TP proposed solution",
+    "signature": "787c8b64b593c51f97987e1b1fead73dc6502e9ba25cedf52712f178a305c662",
+    "passed": true,
+    "actual": "(((3 1) (1 1)) ((1 1) (0 -1)))"
+  },
+  {
+    "number": "2.92",
+    "query": "(let* ((x (make-polynomial 'x '((1 1)))) (y (make-polynomial 'y '((1 1)))) (p (p* (p+ x y) (p- x y)))) (list (p= p (p- (p* x x) (p* y y))) (poly-evaluate p '((x . 3) (y . 2)))))",
+    "expected": "(#t 5)",
+    "label": "TP proposed solution",
+    "signature": "3450e5175ed056d4a8e783c5195c40be2344aa118d40cb6abc69890a0398bb86",
+    "passed": true,
+    "actual": "(#t 5)"
+  },
+  {
+    "number": "2.93",
+    "query": "(let* ((n (make-polynomial 'x '((2 1) (0 1)))) (d (make-polynomial 'x '((1 1) (0 1)))) (r (make-rational-function n d))) (rf-evaluate (rf+ r r) '((x . 2))))",
+    "expected": "10/3",
+    "label": "TP proposed solution",
+    "signature": "6c55f8b4602f7e8c8431c54ab9953af8f1ad5551fe4a349350fda592f8c2ee18",
+    "passed": true,
+    "actual": "10/3"
+  },
+  {
+    "number": "2.94",
+    "query": "(univariate-terms (poly-gcd (make-polynomial 'x '((4 1) (3 -1) (2 -2) (1 2))) (make-polynomial 'x '((3 1) (1 -1))) 'x) 'x)",
+    "expected": "((2 1) (1 -1))",
+    "label": "TP proposed solution",
+    "signature": "873fca4f8b6b4795d7046ae204247895d083fd51bddc31d4aacab8f63e84a69e",
+    "passed": true,
+    "actual": "((2 1) (1 -1))"
+  },
+  {
+    "number": "2.95",
+    "query": "(p= (poly-gcd q1 q2 'x) p1)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "4a0618283f39d597f8dbd36164bf71d34de3802938eae172d788c068f38cc059",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.96",
+    "query": "(p= (integer-poly-gcd q1 q2 'x) p1)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "b485c1556faefe95e3938fbd9448a14c9fad2516d696b2f5ca674ada468eefbe",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "2.97",
+    "query": "(let ((reduced (reduce-polynomials q1 q2 'x))) (list (p= (car reduced) p2) (p= (cadr reduced) p3)))",
+    "expected": "(#t #t)",
+    "label": "TP proposed solution",
+    "signature": "0b629c30caee7ee4a965f6671fd8ac0d80355d8ae586ce25240eb1eda9f6c105",
+    "passed": true,
+    "actual": "(#t #t)"
+  },
+  {
+    "number": "3.1",
+    "query": "(let ((a (make-accumulator 5))) (list (a 10) (a 10)))",
+    "expected": "(15 25)",
+    "label": "TP proposed solution",
+    "signature": "407613ba1a42062f98626dbcf11300793d6f1354e2dff36a22ea33a3a5a25a83",
+    "passed": true,
+    "actual": "(15 25)"
+  },
+  {
+    "number": "3.2",
+    "query": "(let ((f (make-monitored sqrt))) (f 100) (f 25) (f 'how-many-calls?))",
+    "expected": "2",
+    "label": "TP proposed solution",
+    "signature": "2cd2f2c92da605b5b36c326271bc0f3841c9a9b4c9bade735affe4d27cc84ed9",
+    "passed": true,
+    "actual": "2"
+  },
+  {
+    "number": "3.3",
+    "query": "(let ((a (make-account 100 'secret))) (list ((a 'wrong 'withdraw) 10) ((a 'secret 'withdraw) 40)))",
+    "expected": "(\"Incorrect password\" 60)",
+    "label": "TP proposed solution",
+    "signature": "b7744309331d65bec6282c9739aa94ec2ed4b69f6df187431358e65b32441573",
+    "passed": true,
+    "actual": "(\"Incorrect password\" 60)"
+  },
+  {
+    "number": "3.4",
+    "query": "(let ((a (make-account 100 'secret))) (let loop ((n 8)) (let ((message ((a 'wrong 'withdraw) 1))) (if (= n 1) message (loop (- n 1))))))",
+    "expected": "\"Call the cops\"",
+    "label": "TP proposed solution",
+    "signature": "2d2e28ca9bb0561bfc2eba67a1e412cdc137ac1407687277cd688c01f144a263",
+    "passed": true,
+    "actual": "\"Call the cops\""
+  },
+  {
+    "number": "3.5",
+    "query": "(let ((estimate (estimate-integral (lambda(x y)(<= (+ (* x x) (* y y)) 1)) -1 1 -1 1 200))) (< (abs (- estimate 3.14159)) 0.4))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "e737c9d9aa95f87907c127a4fdf6c726ad6e1002e806adb737da7083bdb080d7",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "3.6",
+    "query": "(let ((r (make-random 1))) (let ((first (r 'generate))) (r 'generate) (r 'reset 1) (= first (r 'generate))))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "07c976bfe58dcd8788059c895ff400a44b2f8f9538dfedc6217fca9d9e27a862",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "3.7",
+    "query": "(let* ((original (make-account 100 'rosebud)) (joint (make-joint original 'rosebud 'new))) (list ((joint 'new 'withdraw) 20) ((original 'rosebud 'deposit) 5)))",
+    "expected": "(80 85)",
+    "label": "TP proposed solution",
+    "signature": "a22aaf8d5e73629f154c0469d262b805e85810c10f791cfdd480c42641060497",
+    "passed": true,
+    "actual": "(80 85)"
+  },
+  {
+    "number": "3.8",
+    "query": "(let ((left (make-f)) (right (make-f))) (list (+ (left 0) (left 1)) (+ (right 1) (right 0))))",
+    "expected": "(0 1)",
+    "label": "TP proposed solution",
+    "signature": "1f75cef5c2faaf002544e78712f73b41b25943a1ec06eb9e1eec93e910881fed",
+    "passed": true,
+    "actual": "(0 1)"
+  },
+  {
+    "number": "3.17",
+    "query": "(let* ((a (cons 'a '())) (b (cons a a))) (set-cdr! a b) (count-pairs b))",
+    "expected": "2",
+    "label": "TP proposed solution",
+    "signature": "01a51d5a4765a02fc1c441e07207d7fe6c2531e782909dff73f2a435ec9fac32",
+    "passed": true,
+    "actual": "2"
+  },
+  {
+    "number": "3.18",
+    "query": "(let ((x (list 1 2 3))) (list (cycle? x) (begin (set-cdr! (cddr x) x) (cycle? x))))",
+    "expected": "(#f #t)",
+    "label": "TP proposed solution",
+    "signature": "1d277b5c821b13d0a4fe4e8143a122711065dfe2419b1fda93093e6c98f4fd56",
+    "passed": true,
+    "actual": "(#f #t)"
+  },
+  {
+    "number": "3.19",
+    "query": "(let ((x (list 1 2 3))) (list (cycle? x) (begin (set-cdr! (cddr x) x) (cycle? x))))",
+    "expected": "(#f #t)",
+    "label": "TP proposed solution",
+    "signature": "1b771698fc6636cb5b38ecc8d009dbb15a0ff1004650248113f73a5fc7a46eec",
+    "passed": true,
+    "actual": "(#f #t)"
+  },
+  {
+    "number": "3.21",
+    "query": "(let ((q (make-queue))) (q 'insert! 'a) (q 'insert! 'b) (q 'delete!) (list (q 'front) (q 'contents)))",
+    "expected": "(b (b))",
+    "label": "TP proposed solution",
+    "signature": "8417616c22bd0e3ae393d53a10933f8bdfade042532d85a471199258e49a524a",
+    "passed": true,
+    "actual": "(b (b))"
+  },
+  {
+    "number": "3.22",
+    "query": "(let ((q (make-queue))) (q 'insert! 'a) (q 'insert! 'b) (q 'delete!) (list (q 'front) (q 'contents)))",
+    "expected": "(b (b))",
+    "label": "TP proposed solution",
+    "signature": "8417616c22bd0e3ae393d53a10933f8bdfade042532d85a471199258e49a524a",
+    "passed": true,
+    "actual": "(b (b))"
+  },
+  {
+    "number": "3.23",
+    "query": "(let ((d (make-deque))) (d 'rear-insert! 2) (d 'front-insert! 1) (d 'rear-insert! 3) (list (d 'front-delete!) (d 'rear-delete!) (d 'front)))",
+    "expected": "(1 3 2)",
+    "label": "TP proposed solution",
+    "signature": "74a5f688ef8edd7ac6faa713a66c314c2528cc9e467c523b951e348036a0f1f6",
+    "passed": true,
+    "actual": "(1 3 2)"
+  },
+  {
+    "number": "3.24",
+    "query": "(let ((t (make-table (lambda(a b)(< (abs (- a b)) 0.1))))) (t 'insert! 1.0 'near) (t 'lookup 1.05))",
+    "expected": "near",
+    "label": "TP proposed solution",
+    "signature": "9e97ff7bad7a005101a6ccee0adf94e8c78c6b1ab2dabe8a2d12e774ebcf5c44",
+    "passed": true,
+    "actual": "near"
+  },
+  {
+    "number": "3.25",
+    "query": "(let ((t (make-table))) (t 'insert! '(a) 1) (t 'insert! '(a b) 2) (list (t 'lookup '(a)) (t 'lookup '(a b))))",
+    "expected": "(1 2)",
+    "label": "TP proposed solution",
+    "signature": "51e8634eec12099f036454b158f214b7e952493038b7416e329eaaa512049968",
+    "passed": true,
+    "actual": "(1 2)"
+  },
+  {
+    "number": "3.26",
+    "query": "(let ((t (make-tree-table <))) (t 'insert! 4 'd) (t 'insert! 2 'b) (t 'insert! 6 'f) (list (t 'lookup 2) (t 'lookup 9)))",
+    "expected": "(b #f)",
+    "label": "TP proposed solution",
+    "signature": "b44f5301d8c302338761078301991bacb9f49e19734306442b9b4d02af7ee9a9",
+    "passed": true,
+    "actual": "(b #f)"
+  },
+  {
+    "number": "3.28",
+    "query": "(let ((a (make-wire)) (b (make-wire)) (out (make-wire))) (or-gate a b out) (propagate) (let ((first (out 'get))) (b 'set! 1) (propagate) (list first (out 'get))))",
+    "expected": "(0 1)",
+    "label": "TP proposed solution",
+    "signature": "c6164da40a93f32b62d91332ef3a08f7e80f2f4563a5a45acfc25be2c04d8fbf",
+    "passed": true,
+    "actual": "(0 1)"
+  },
+  {
+    "number": "3.29",
+    "query": "(let ((a (make-wire)) (b (make-wire)) (o (make-wire))) (or-gate a b o) (propagate) (a 'set! 1) (propagate) (o 'get))",
+    "expected": "1",
+    "label": "TP proposed solution",
+    "signature": "4036c889addbd6576e234b5e22d1cdbbb7b0be8fc409879c0b86cf451445ce83",
+    "passed": true,
+    "actual": "1"
+  },
+  {
+    "number": "3.30",
+    "query": "(let ((a (list (make-wire) (make-wire))) (b (list (make-wire) (make-wire))) (s (list (make-wire) (make-wire))) (cin (make-wire)) (cout (make-wire))) (ripple-carry-adder a b s cin cout) ((car a) 'set! 1) ((cadr a) 'set! 1) ((car b) 'set! 1) (propagate) (list ((car s) 'get) ((cadr s) 'get) (cout 'get)))",
+    "expected": "(0 0 1)",
+    "label": "TP proposed solution",
+    "signature": "e4b14443665d0ad2afd530e89175ab1fa73b79372cd43daf23965c3d2bbb0301",
+    "passed": true,
+    "actual": "(0 0 1)"
+  },
+  {
+    "number": "3.33",
+    "query": "(let ((a (make-connector)) (b (make-connector)) (c (make-connector))) (averager a b c) (a 'set! 10 'user) (c 'set! 15 'user) (b 'value))",
+    "expected": "20",
+    "label": "TP proposed solution",
+    "signature": "4b25e0376bd00ec7bc36e1f2e51ecf0ed710f8e9a4d09f5bf078848fa054416c",
+    "passed": true,
+    "actual": "20"
+  },
+  {
+    "number": "3.35",
+    "query": "(let ((a (make-connector)) (b (make-connector))) (squarer a b) (b 'set! 49 'user) (a 'value))",
+    "expected": "7",
+    "label": "TP proposed solution",
+    "signature": "97e144078870969d410aeaa7997367b8ec6025cb18e20ac37c92671451d4b061",
+    "passed": true,
+    "actual": "7"
+  },
+  {
+    "number": "3.37",
+    "query": "(let* ((c (make-connector)) (f (celsius->fahrenheit c))) (f 'set! 212 'user) (c 'value))",
+    "expected": "100",
+    "label": "TP proposed solution",
+    "signature": "2e6be80bc52952d4339bec817ed57c414c79aec6126aeb21eda70a52de2f857d",
+    "passed": true,
+    "actual": "100"
+  },
+  {
+    "number": "3.47",
+    "query": "(let ((s (make-semaphore 2))) (list (s 'try-acquire) (s 'try-acquire) (s 'try-acquire) (begin (s 'release) (s 'try-acquire))))",
+    "expected": "(#t #t #f #t)",
+    "label": "TP proposed solution",
+    "signature": "e8348d3a57da142ef298f64174716126e29bd2ea9f800a0f2e934c0065e5e0cf",
+    "passed": true,
+    "actual": "(#t #t #f #t)"
+  },
+  {
+    "number": "3.48",
+    "query": "(let ((a (make-serialized-account 10)) (b (make-serialized-account 20))) (serialized-exchange b a) (list (a 'balance) (b 'balance)))",
+    "expected": "(20 10)",
+    "label": "TP proposed solution",
+    "signature": "d87471e3040f646489cfe172dc8e5a49b75676a6d9649f39e72b3a048f5b55d5",
+    "passed": true,
+    "actual": "(20 10)"
+  },
+  {
+    "number": "3.50",
+    "query": "(stream-take (stream-map + integers integers integers) 5)",
+    "expected": "(3 6 9 12 15)",
+    "label": "TP proposed solution",
+    "signature": "0c3b8135d4616d1188f0cf6104e0a960ee66ab2501ecd538fb9e6d9e8dd4a684",
+    "passed": true,
+    "actual": "(3 6 9 12 15)"
+  },
+  {
+    "number": "3.54",
+    "query": "(stream-take factorials 6)",
+    "expected": "(1 2 6 24 120 720)",
+    "label": "TP proposed solution",
+    "signature": "ffe90c3c1d4fe594102a23dbd6b2dc1db6d55d35c1006dc8615dd58808e8cf87",
+    "passed": true,
+    "actual": "(1 2 6 24 120 720)"
+  },
+  {
+    "number": "3.55",
+    "query": "(stream-take (partial-sums integers) 5)",
+    "expected": "(1 3 6 10 15)",
+    "label": "TP proposed solution",
+    "signature": "05ad929ed14165d37147eefe617cd7186ebb896e4eb7ea7843cf3e1d5bd37338",
+    "passed": true,
+    "actual": "(1 3 6 10 15)"
+  },
+  {
+    "number": "3.56",
+    "query": "(stream-take hamming 15)",
+    "expected": "(1 2 3 4 5 6 8 9 10 12 15 16 18 20 24)",
+    "label": "TP proposed solution",
+    "signature": "8a56570409fae272661592d6c87926b0b8ca56a2898cba498adc7aa05e6c57e3",
+    "passed": true,
+    "actual": "(1 2 3 4 5 6 8 9 10 12 15 16 18 20 24)"
+  },
+  {
+    "number": "3.59",
+    "query": "(list (stream-take sine-series 5) (stream-take cosine-series 5))",
+    "expected": "((0 1 0 -1/6 0) (1 0 -1/2 0 1/24))",
+    "label": "TP proposed solution",
+    "signature": "52f1e3f40bb2b02d460d67733c635c1ea5ffd59fd4ce77289db68fc81cdd8f19",
+    "passed": true,
+    "actual": "((0 1 0 -1/6 0) (1 0 -1/2 0 1/24))"
+  },
+  {
+    "number": "3.60",
+    "query": "(stream-take (add-streams (mul-series sine-series sine-series) (mul-series cosine-series cosine-series)) 6)",
+    "expected": "(1 0 0 0 0 0)",
+    "label": "TP proposed solution",
+    "signature": "0457d6c2640dd279caa3388e8a897d4f51a6d172f16e6397cf6230085c9b5f1a",
+    "passed": true,
+    "actual": "(1 0 0 0 0 0)"
+  },
+  {
+    "number": "3.61",
+    "query": "(stream-take (mul-series exp-series (invert-unit-series exp-series)) 5)",
+    "expected": "(1 0 0 0 0)",
+    "label": "TP proposed solution",
+    "signature": "1cb8cfc9835562eb52e5607589c640c1161fb5058fa2713e23e0f775831b8dfc",
+    "passed": true,
+    "actual": "(1 0 0 0 0)"
+  },
+  {
+    "number": "3.62",
+    "query": "(stream-take (div-series sine-series cosine-series) 6)",
+    "expected": "(0 1 0 1/3 0 2/15)",
+    "label": "TP proposed solution",
+    "signature": "f4fcbf843908272da0a455824918f9f9a91d0bbffc8100f14e4335952e398482",
+    "passed": true,
+    "actual": "(0 1 0 1/3 0 2/15)"
+  },
+  {
+    "number": "3.64",
+    "query": "(< (abs (- (stream-limit (sqrt-stream 2) 1e-10) (sqrt 2))) 1e-9)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "26aecbc6d4f6bc1faaddc0c9e38054891a640b23ef5ff2e47bc3d6fc54bd3e08",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "3.65",
+    "query": "(< (abs (- (stream-ref (accelerated-sequence euler-transform ln2-stream) 5) (log 2))) 1e-8)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "27c0eca6ca27910e932cea0afe76731e755736983ff391fba5220dc1e5ca6cc9",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "3.67",
+    "query": "(let ((xs (stream-take (all-pairs integers integers) 20))) (and (member (list 1 2) xs) (member (list 2 1) xs) #t))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "f52d1f42d42f96de3e3dab4946615b0dda8b2ae7d6480f5643226f26690ce573",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "3.69",
+    "query": "(stream-take pythagorean 1)",
+    "expected": "((3 4 5))",
+    "label": "TP proposed solution",
+    "signature": "95128e8f3e9f9d1f54a6089acb0cbfe0a35ea2d19ac79b7cea4249abac3e2cf1",
+    "passed": true,
+    "actual": "((3 4 5))"
+  },
+  {
+    "number": "3.70",
+    "query": "(stream-take (weighted-pairs special-integers special-integers special-weight) 3)",
+    "expected": "((1 1) (1 7) (1 11))",
+    "label": "TP proposed solution",
+    "signature": "e2bc616a919a0cb3566bcbac003ffcb755060aef366ff1173f75ce806d152ea4",
+    "passed": true,
+    "actual": "((1 1) (1 7) (1 11))"
+  },
+  {
+    "number": "3.71",
+    "query": "(car (stream-car ramanujan))",
+    "expected": "1729",
+    "label": "TP proposed solution",
+    "signature": "7472122f5697c7c0446e3d39e63d8cbe74b8f4600b02e22e7ba2490d077f30ea",
+    "passed": true,
+    "actual": "1729"
+  },
+  {
+    "number": "3.72",
+    "query": "(car (stream-car three-squares))",
+    "expected": "325",
+    "label": "TP proposed solution",
+    "signature": "80e80e86739f0f2dbf679e339022bd7a35fb13931dffb7263987a88b3a0dabf9",
+    "passed": true,
+    "actual": "325"
+  },
+  {
+    "number": "3.73",
+    "query": "(stream-take ((RC 5 1 1/2) ones 0) 3)",
+    "expected": "(5 11/2 6)",
+    "label": "TP proposed solution",
+    "signature": "36160724f2bb71fe95fd416d52046906ec264c069d5de285ca091c3fb8513997",
+    "passed": true,
+    "actual": "(5 11/2 6)"
+  },
+  {
+    "number": "3.74",
+    "query": "(stream-take (zero-crossings (list->stream (list 1 2 -1 -2 3))) 5)",
+    "expected": "(0 0 -1 0 1)",
+    "label": "TP proposed solution",
+    "signature": "5455fde395cf266cae88141318f748af129092f38479cb32c17eadf810be7737",
+    "passed": true,
+    "actual": "(0 0 -1 0 1)"
+  },
+  {
+    "number": "3.75",
+    "query": "(stream-take (smoothed-zero-crossings (list->stream (list 1 2 -1 -2 3)) 0 0) 5)",
+    "expected": "(0 0 0 -1 1)",
+    "label": "TP proposed solution",
+    "signature": "966fd5fe955e01c9740b188643b29e5e04a1921a291501d0f96d16e3221c9f44",
+    "passed": true,
+    "actual": "(0 0 0 -1 1)"
+  },
+  {
+    "number": "3.76",
+    "query": "(stream-take (zero-crossings (smooth (list->stream (list 1 2 -1 -2 3)))) 5)",
+    "expected": "(0 0 0 -1 1)",
+    "label": "TP proposed solution",
+    "signature": "bc8456c7c54f3f3a348ea43c5d833978406e2a1067fdc586e75cb61c417cc6c7",
+    "passed": true,
+    "actual": "(0 0 0 -1 1)"
+  },
+  {
+    "number": "3.77",
+    "query": "(stream-take (solve (lambda(y)y) 1 1/10) 4)",
+    "expected": "(1 11/10 121/100 1331/1000)",
+    "label": "TP proposed solution",
+    "signature": "4607cc4504e48dd8ad4ad7d35a1e3a7c640c776c93ef3d716bd6c9baf472884a",
+    "passed": true,
+    "actual": "(1 11/10 121/100 1331/1000)"
+  },
+  {
+    "number": "3.78",
+    "query": "(stream-take (solve-2nd 0 -1 1 0 1/10) 4)",
+    "expected": "(1 1 99/100 97/100)",
+    "label": "TP proposed solution",
+    "signature": "b505d6601eefa45ff89d263654e35d9b75d087e17b63b6604cb13e21bbef42c7",
+    "passed": true,
+    "actual": "(1 1 99/100 97/100)"
+  },
+  {
+    "number": "3.79",
+    "query": "(stream-take (solve-2nd (lambda(dy y)(- y)) 1 0 1/10) 4)",
+    "expected": "(1 1 99/100 97/100)",
+    "label": "TP proposed solution",
+    "signature": "734b583573b1f99fec1179db6e84972b3ad5efe75ffe7ec022aa9d240168b9a7",
+    "passed": true,
+    "actual": "(1 1 99/100 97/100)"
+  },
+  {
+    "number": "3.80",
+    "query": "(let ((r ((RLC 1 1 1 1/10) 10 0))) (list (stream-take (car r) 3) (stream-take (cdr r) 3)))",
+    "expected": "((10 10 99/10) (0 1 19/10))",
+    "label": "TP proposed solution",
+    "signature": "de0fc11cb8c108a55301222eea9aa22a99d16d9cf6b5ff67ef400ecce34802b9",
+    "passed": true,
+    "actual": "((10 10 99/10) (0 1 19/10))"
+  },
+  {
+    "number": "3.81",
+    "query": "(let ((values (stream-take (random-stream (list->stream '(generate (reset 1) generate)) 1) 3))) (= (car values) (caddr values)))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "81e206854a7e9eb34bd303d8a151e28a6f53c7ba50edcde226581150339fcea5",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "3.82",
+    "query": "(let ((estimate (stream-ref (estimate-integral-stream (lambda(x y)(<= (+ (* x x) (* y y)) 1)) -1 1 -1 1) 199))) (< (abs (- estimate 3.14159)) 0.4))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "signature": "c002f980fd8cfdcae75bc539919bfb21ab031d775f0045fbc0e69becc2da1d34",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "4.1",
+    "query": "(list (check-order values-left) (check-order values-right))",
+    "expected": "((1 2) (2 1))",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "9819ef5f0925a68ed05bb9975ec52e30499f019ec07d06169a37f7626a0dc5db",
+    "passed": true,
+    "actual": "((1 2) (2 1))"
+  },
+  {
+    "number": "4.2",
+    "query": "(eval '(begin (define x 3) (call + x 4)) the-global-environment)",
+    "expected": "7",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "6203f65c465ed4059c464271594a2387bd265f387971d5ce122a4045e374a0cb",
+    "passed": true,
+    "actual": "7"
+  },
+  {
+    "number": "4.3",
+    "query": "(eval '(begin (define (square x) (* x x)) (square 7)) the-global-environment)",
+    "expected": "49",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "baceaa71eec50412afeea41de5486e6786f2160de3a820cc8b33584fb0b485ff",
+    "passed": true,
+    "actual": "49"
+  },
+  {
+    "number": "4.4",
+    "query": "(eval '(list (and) (or) (and 1 2) (or false 7 (/ 1 0))) the-global-environment)",
+    "expected": "(#t #f 2 7)",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "7f3fed8890b6d45b7a18c1f56e3ed4923240f2ac79539cd0ca701c65d702b1a8",
+    "passed": true,
+    "actual": "(#t #f 2 7)"
+  },
+  {
+    "number": "4.5",
+    "query": "(eval '(cond ((+ 2 3) => (lambda(x)(* x x))) (else 0)) the-global-environment)",
+    "expected": "25",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "54742d8dc0d4e92c0cc09910ee1cba56beb3b06f93c48219274c4ce76955e7a1",
+    "passed": true,
+    "actual": "25"
+  },
+  {
+    "number": "4.6",
+    "query": "(eval '(let ((x 3) (y 4)) (+ x y)) the-global-environment)",
+    "expected": "7",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "f85c9269b236308b5248ae6feb07caa06dbe511d7d63052bfa85070de9e14639",
+    "passed": true,
+    "actual": "7"
+  },
+  {
+    "number": "4.7",
+    "query": "(eval '(let* ((x 3) (y (+ x 2))) (* x y)) the-global-environment)",
+    "expected": "15",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "29863ce891eb80de1d2da1634617668c5ca7e3ba3ff84252f897b3238c5e9be5",
+    "passed": true,
+    "actual": "15"
+  },
+  {
+    "number": "4.8",
+    "query": "(eval '(let loop ((n 5) (p 1)) (if (= n 0) p (loop (- n 1) (* n p)))) the-global-environment)",
+    "expected": "120",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "c5ac47e21d8a3b232a41e25ecb0fc19df5a5e8b5f0c9c2aba873cda395e25a38",
+    "passed": true,
+    "actual": "120"
+  },
+  {
+    "number": "4.9",
+    "query": "(eval '(begin (define n 0) (while (< n 5) (set! n (+ n 1))) n) the-global-environment)",
+    "expected": "5",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "c31451d1305b05bc756e4f34e5ee1a49e5c3a2075970933cfd1b67454f12c2da",
+    "passed": true,
+    "actual": "5"
+  },
+  {
+    "number": "4.10",
+    "query": "(eval '(call (function (x) (call * x x)) 7) the-global-environment)",
+    "expected": "49",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "6d7e2c8938497b6c9f1ecf096f831d9bf2c6b8ba2dd2408bb9b37be2b0d74a5d",
+    "passed": true,
+    "actual": "49"
+  },
+  {
+    "number": "4.11",
+    "query": "(eval '(begin (define x 5) (set! x 9) ((lambda(y)(+ x y)) 3)) the-global-environment)",
+    "expected": "12",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "40c226d492ed0352e3e5c235cf350cc413538daffdd1c2cbbcf2bf153d7a789f",
+    "passed": true,
+    "actual": "12"
+  },
+  {
+    "number": "4.12",
+    "query": "(eval '(begin (define x false) (set! x 10) x) the-global-environment)",
+    "expected": "10",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "7a809dcbff00bab10e455c2bbbbf7a1c3b80624364ca062709c41ee962a2d69a",
+    "passed": true,
+    "actual": "10"
+  },
+  {
+    "number": "4.13",
+    "query": "(eval '(begin (define x 7) ((lambda(x)(make-unbound! x) x) 3)) the-global-environment)",
+    "expected": "7",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "5d91e28fc5d7e652256f5a4ebc0cb37957e6cdd97cd0d90dc3f8f688417f0cb9",
+    "passed": true,
+    "actual": "7"
+  },
+  {
+    "number": "4.17",
+    "query": "(eval '((lambda(n) (define (even n) (if (= n 0) true (odd (- n 1)))) (define (odd n) (if (= n 0) false (even (- n 1)))) (even n)) 10) the-global-environment)",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "3225431cfdba6d29f48bf8d5d37f6f5b9ae418310a1e2d7dc0de6fa711c08446",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "4.21",
+    "query": "(eval '(letrec ((fact (lambda(n)(if (= n 0) 1 (* n (fact (- n 1))))))) (fact 5)) the-global-environment)",
+    "expected": "120",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "1c4577720859221c9f0113db0a9127c601525c52d8bf650fe3e6bf2e990b32dd",
+    "passed": true,
+    "actual": "120"
+  },
+  {
+    "number": "4.22",
+    "query": "(list (factorial-without-define 6) (even-without-define 12) (even-without-define 7))",
+    "expected": "(720 #t #f)",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "eca9cf902296f3d4694325325bba2cf3e73f850fc58711288556a424c247a09e",
+    "passed": true,
+    "actual": "(720 #t #f)"
+  },
+  {
+    "number": "4.23",
+    "query": "((analyze '(let ((x 6)) (* x x))) the-global-environment)",
+    "expected": "36",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "322b27f8f312c00d544433f01c376e5dbfeaf9edfaa7b8de1e72b963925e9eae",
+    "passed": true,
+    "actual": "36"
+  },
+  {
+    "number": "4.25",
+    "query": "(let ((times (benchmark '(* (+ 1 2) (+ 3 4)) 100))) (and (= (length times) 2) (>= (car times) 0) (>= (cadr times) 0)))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "reference": "strict",
+    "signature": "b922f0dc26d55301edbcb5cf81656bcc4bed60480ece259541d2f6f41bdeda39",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "4.27",
+    "query": "(actual-value '(unless false 42 (/ 1 0)) the-global-environment)",
+    "expected": "42",
+    "label": "TP proposed solution",
+    "reference": "lazy",
+    "signature": "030f62156cf3672f1878e0b765306aef2df4e7a4e3ddf93e4ab4a89351bcc6c3",
+    "passed": true,
+    "actual": "42"
+  },
+  {
+    "number": "4.29",
+    "query": "(actual-value expression the-global-environment)",
+    "expected": "49",
+    "label": "TP proposed solution",
+    "reference": "lazy",
+    "signature": "7ffbfdd1e78ef3289424824f2c8fd40a63f8221f6d4b2f04a573ec94dd0ca8f6",
+    "passed": true,
+    "actual": "49"
+  },
+  {
+    "number": "4.30",
+    "query": "(memoization-example)",
+    "expected": "1",
+    "label": "TP proposed solution",
+    "reference": "lazy",
+    "signature": "42820c59ac6d54c49d151836e5961232ca81bafc4631f0665de75e8ecc5cbc77",
+    "passed": true,
+    "actual": "1"
+  },
+  {
+    "number": "4.32",
+    "query": "(actual-value '((lambda(x (y lazy) (z lazy-memo)) (+ x z z)) 1 (/ 1 0) 3) the-global-environment)",
+    "expected": "7",
+    "label": "TP proposed solution",
+    "reference": "lazy",
+    "signature": "e887509aabd49ea778e563b88f40ce3d0cec2e2eadc8c8e37c993de86be446ae",
+    "passed": true,
+    "actual": "7"
+  },
+  {
+    "number": "4.33",
+    "query": "(lazy-car (lazy-cdr example))",
+    "expected": "7",
+    "label": "TP proposed solution",
+    "reference": "lazy",
+    "signature": "b14c15bbe3338401336eadfeb045517c80b18aaa85b6b7f613b46e542743700e",
+    "passed": true,
+    "actual": "7"
+  },
+  {
+    "number": "4.34",
+    "query": "(lazy-car (lazy-cdr (lazy-quote '(a b c))))",
+    "expected": "b",
+    "label": "TP proposed solution",
+    "reference": "lazy",
+    "signature": "dd71f035130585ef27b7991f0ebb4e10140c886dbce672fd87673a3d378cb0f5",
+    "passed": true,
+    "actual": "b"
+  },
+  {
+    "number": "4.35",
+    "query": "(lazy-preview (integers-from 1) 4)",
+    "expected": "(1 2 3 4 …)",
+    "label": "TP proposed solution",
+    "reference": "lazy",
+    "signature": "0fcad60a6493de44040a2c1221cbfdb1ecec9aab142fb794773d84e012b9a3e5",
+    "passed": true,
+    "actual": "(1 2 3 4 …)"
+  },
+  {
+    "number": "4.36",
+    "query": "(amb-values '(triple 1 5) 10)",
+    "expected": "((3 4 5))",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "a1763ebba604071fe772cb0d016e29dcce6439a9739773b496c3251e617626d5",
+    "passed": true,
+    "actual": "((3 4 5))"
+  },
+  {
+    "number": "4.37",
+    "query": "(amb-values '(triples) 1)",
+    "expected": "((3 4 5))",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "9e8f61654c4c99d9599fae6abe5a230e1696779842488c7153ff51e8a330d6df",
+    "passed": true,
+    "actual": "((3 4 5))"
+  },
+  {
+    "number": "4.39",
+    "query": "(length (amb-values '(an-element-of assignments) 100))",
+    "expected": "5",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "e024e116136221f3e46ed31baec3c458bbf8356aaf829b90fc2610378b27be43",
+    "passed": true,
+    "actual": "5"
+  },
+  {
+    "number": "4.40",
+    "query": "(let ((r (office-pruned))) (list (car r) (< (cadr r) 325)))",
+    "expected": "(((3 2 4 5 1)) #t)",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "9563e0de97a7badca99fa307f8c9ff6db9a03754c328383bc361fa61ab1222c4",
+    "passed": true,
+    "actual": "(((3 2 4 5 1)) #t)"
+  },
+  {
+    "number": "4.41",
+    "query": "(let ((r (office-pruned))) (list (car r) (< (cadr r) 325)))",
+    "expected": "(((3 2 4 5 1)) #t)",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "9563e0de97a7badca99fa307f8c9ff6db9a03754c328383bc361fa61ab1222c4",
+    "passed": true,
+    "actual": "(((3 2 4 5 1)) #t)"
+  },
+  {
+    "number": "4.42",
+    "query": "(office-solutions #f)",
+    "expected": "((3 2 4 5 1))",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "86ca6d3e5211580b231cff2b26741df5f437e1d51ffe74af771c730efa3569d7",
+    "passed": true,
+    "actual": "((3 2 4 5 1))"
+  },
+  {
+    "number": "4.43",
+    "query": "(lunch-order)",
+    "expected": "((3 5 2 1 4))",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "e5d676ce9f700cf655793a090cc05fa20e339d0165cab01b2702a526c1d017a4",
+    "passed": true,
+    "actual": "((3 5 2 1 4))"
+  },
+  {
+    "number": "4.44",
+    "query": "(list (amb-values '(an-element-of choices) 10) (length (checking-solutions #f)))",
+    "expected": "(((meta data functions state machines)) 2)",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "6cab4ca7d5106b272a89b1e8bedf42ff406bf9d00ba0cdf5e29872f0f6d93de0",
+    "passed": true,
+    "actual": "(((meta data functions state machines)) 2)"
+  },
+  {
+    "number": "4.45",
+    "query": "(amb-values '(queens 4) 10)",
+    "expected": "((3 1 4 2) (2 4 1 3))",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "c17f011cd3273792f90a04d91022b562cd2c09344a741a11bf5a3e18c22ac89b",
+    "passed": true,
+    "actual": "((3 1 4 2) (2 4 1 3))"
+  },
+  {
+    "number": "4.49",
+    "query": "(length (amb-values '(parse '(the clever student studies quietly)) 10))",
+    "expected": "1",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "bcf90eea2a50b82e79a4b3bbd4b642ad3d5edbbbe93b2498bcf1e313bda7504f",
+    "passed": true,
+    "actual": "1"
+  },
+  {
+    "number": "4.50",
+    "query": "(length (amb-values '(sentence) 6))",
+    "expected": "6",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "7a333ccc5d2ac997c9c8d6de4f23f6ddf0340c7de307d21c48e8b4093a3f9313",
+    "passed": true,
+    "actual": "6"
+  },
+  {
+    "number": "4.51",
+    "query": "(let ((values (amb-values '(ramb 1 2 3) 10))) (and (= (length values) 3) (equal? (sort values <) '(1 2 3))))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "8cc05d6b5a70aa805f180879ae4345a8d562f1a309d184779eaeeb70c426a65b",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "4.52",
+    "query": "(list (amb-values '(let ((x (amb 1 2 3))) (permanent-set! count (+ count 1)) (require (= x 3)) count) 10) (lookup-variable-value 'count the-global-environment))",
+    "expected": "((3) 3)",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "75687fda84c8ee37a6d698ad2e3a5d7690bf209d3aa772da4c26bf42e057aa61",
+    "passed": true,
+    "actual": "((3) 3)"
+  },
+  {
+    "number": "4.53",
+    "query": "(amb-values '(if-fail (amb 1 2) 'done) 10)",
+    "expected": "(1 2 done)",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "218a72915c7dcf96611c9b69d716bfc81f379271203b862df2503021e6b2ebe1",
+    "passed": true,
+    "actual": "(1 2 done)"
+  },
+  {
+    "number": "4.55",
+    "query": "(amb-values '(let ((x (amb 1 2 3))) (require (> x 1)) x) 10)",
+    "expected": "(2 3)",
+    "label": "TP proposed solution",
+    "reference": "amb",
+    "signature": "78a0a3f0e25a882d53bb7ceb6bfedd2a1934e593b16b46f94b885b7212a8f651",
+    "passed": true,
+    "actual": "(2 3)"
+  },
+  {
+    "number": "4.56",
+    "query": "(map (lambda(q)(length (answers q))) queries)",
+    "expected": "(3 2 3)",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "6e3d1a1064fb76159fcde0b9c693f1847e8a9788c2d07a6de9ace4a2bc315735",
+    "passed": true,
+    "actual": "(3 2 3)"
+  },
+  {
+    "number": "4.57",
+    "query": "(map (lambda(q)(length (answers q))) queries)",
+    "expected": "(3 6 4)",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "81beb2bd564715a94ce516d7850f8d0bc46dc6da524499964be0137953e62c1d",
+    "passed": true,
+    "actual": "(3 6 4)"
+  },
+  {
+    "number": "4.58",
+    "query": "(list (length (answers replacement-query))\n (length (answers '(and (can-replace (Fect Cy D) (Hacker Alyssa P)) (salary (Fect Cy D) ?a) (salary (Hacker Alyssa P) ?b) (lisp-value < ?a ?b))))\n (length (answers '(and (can-replace (Aull DeWitt) (Warbucks Oliver)) (salary (Aull DeWitt) ?a) (salary (Warbucks Oliver) ?b) (lisp-value < ?a ?b)))))",
+    "expected": "(2 1 1)",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "1f8ce634494c480ceef42ae08ffd9a188230ed6847d4d05253252427be448d18",
+    "passed": true,
+    "actual": "(2 1 1)"
+  },
+  {
+    "number": "4.59",
+    "query": "(length (answers '(big-shot ?person ?division)))",
+    "expected": "3",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "82a83fa71c0f265476494c15d9685341b7c4992ca72d768442b561271801e6c3",
+    "passed": true,
+    "actual": "3"
+  },
+  {
+    "number": "4.60",
+    "query": "(list (length (answers '(meeting ?division (Wednesday ?time)))) (length (answers '(meeting-time (Hacker Alyssa P) ?when))))",
+    "expected": "(2 2)",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "523f69e3b08d61cb23c5474fb30175394e6ee1044ab1811ffc0a1d5c94762fa4",
+    "passed": true,
+    "actual": "(2 2)"
+  },
+  {
+    "number": "4.61",
+    "query": "(length (answers '(neighbors-once ?a ?b)))",
+    "expected": "4",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "c40806eea54da3b8f8e666e5189b3e8ef4b593f9af7d75294f75117d08101806",
+    "passed": true,
+    "actual": "4"
+  },
+  {
+    "number": "4.63",
+    "query": "(answers '(last-pair (1 2 3) ?last))",
+    "expected": "((last-pair (1 2 3) (3)))",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "a07444ddad9e64d4ac142ce72a69c21017e9b0c3d198136a4df0f67b0aad956e",
+    "passed": true,
+    "actual": "((last-pair (1 2 3) (3)))"
+  },
+  {
+    "number": "4.64",
+    "query": "(answers '(grandson Cain ?who))",
+    "expected": "((grandson Cain Irad))",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "e1e7209cd60175bfc2243a7589f6a4cee3269ae09b0b51666e329710828573c1",
+    "passed": true,
+    "actual": "((grandson Cain Irad))"
+  },
+  {
+    "number": "4.67",
+    "query": "(salary-total '(salary ?person ?amount))",
+    "expected": "458000",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "6ca78aca3bec6428c9d3fb7c348e6a125391d33f0e7e7db0915848fb4cf0f00f",
+    "passed": true,
+    "actual": "458000"
+  },
+  {
+    "number": "4.68",
+    "query": "(answers '(loop a))",
+    "expected": "()",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "f8770e7976c45250525e9ff187143d6ee8d41602a1c5a50212cb012535a5c9c5",
+    "passed": true,
+    "actual": "()"
+  },
+  {
+    "number": "4.69",
+    "query": "(answers '(reverse-list (a b c) ?answer))",
+    "expected": "((reverse-list (a b c) (c b a)))",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "5832f9c7a8ccd4eb28e90176a603d70ba3b0b95d20dcc980cd95715e896fa365",
+    "passed": true,
+    "actual": "((reverse-list (a b c) (c b a)))"
+  },
+  {
+    "number": "4.70",
+    "query": "(answers '((great grandson) Adam ?who))",
+    "expected": "(((great grandson) Adam Irad))",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "37078bc770a3bb60d1c40272b0519d477a68153815750e361943b14c1e37a1ce",
+    "passed": true,
+    "actual": "(((great grandson) Adam Irad))"
+  },
+  {
+    "number": "4.75",
+    "query": "(length (answers '(and (salary ?person ?salary) (lisp-value > ?salary 100000))))",
+    "expected": "1",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "1d74a61c32ba1f04c6481c1da0f3abe6fab803a5a321b407bde45aba6586423c",
+    "passed": true,
+    "actual": "1"
+  },
+  {
+    "number": "4.76",
+    "query": "(list (length (answers '(unique (job ?who (computer wizard))))) (length (answers '(unique (job ?who (computer programmer))))))",
+    "expected": "(1 0)",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "e5d1a652d0de3c87a19ac1e23b43fce329a442b5d4adaedecdc9d127f8de76f2",
+    "passed": true,
+    "actual": "(1 0)"
+  },
+  {
+    "number": "4.77",
+    "query": "(length (answers '(and (supervisor ?person (Bitdiddle Ben)) (address ?person ?address))))",
+    "expected": "3",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "35dbc1e8a3672db724a571a46b992ab07b1b8d2d0f496d7b241d7b9b7a8f6734",
+    "passed": true,
+    "actual": "3"
+  },
+  {
+    "number": "4.78",
+    "query": "(length (answers '(and (lisp-value > ?salary 100000) (salary ?person ?salary))))",
+    "expected": "1",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "9325069807dbce05b05c64ef5dff435b09cf65061dca0112bb23c2f008fa48ea",
+    "passed": true,
+    "actual": "1"
+  },
+  {
+    "number": "4.79",
+    "query": "(length (amb-query '(supervisor ?person (Bitdiddle Ben))))",
+    "expected": "3",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "5cf731cbb20b2223d60ae946191aba6842aef262833eefc3efdd8da8a8465498",
+    "passed": true,
+    "actual": "3"
+  },
+  {
+    "number": "4.80",
+    "query": "(list (scoped-query '(ancestor alice ?x) family)\n (length (scoped-query '(assuming ((parent carol dora)) (ancestor alice dora)) family))\n (scoped-query '(ancestor alice dora) family))",
+    "expected": "(((ancestor alice bob) (ancestor alice carol)) 1 ())",
+    "label": "TP proposed solution",
+    "reference": "query",
+    "signature": "20bad3f195498af13526b3bf3f9dc1507e8919ff99cc7f43a7b2577ea6897aa9",
+    "passed": true,
+    "actual": "(((ancestor alice bob) (ancestor alice carol)) 1 ())"
+  },
+  {
+    "number": "5.2",
+    "query": "(begin (m 'set 'n 5) (m 'start) (m 'get 'product))",
+    "expected": "120",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "1a7f568a85b7a7eb6369959e026ccccb45fe744bf05dc43fff0428017f50f92f",
+    "passed": true,
+    "actual": "120"
+  },
+  {
+    "number": "5.3",
+    "query": "(begin (m 'set 'x 9) (m 'start) (< (abs (- (m 'get 'guess) 3)) 1e-6))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "773f738ca966c898bb995146c46e819623f2f6422233a9b59e0ad74a3dfcd22a",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "5.4",
+    "query": "(list (test-expt recursive-expt 5) (test-expt iterative-expt 5) (test-expt recursive-expt 0))",
+    "expected": "((32 (10 10 0)) (32 (0 0 0)) (1 (0 0 0)))",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "b19d2791746a9aa4e56947523892fa07f9ed02d13f44229877d7e740bd384bbe",
+    "passed": true,
+    "actual": "((32 (10 10 0)) (32 (0 0 0)) (1 (0 0 0)))"
+  },
+  {
+    "number": "5.6",
+    "query": "(begin (m 'set 'n 8) (m 'start) (m 'get 'val))",
+    "expected": "21",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "e419a364a7e3c5c7dd9c563990ba214fa2c1e4146844e008a52544a6c5cb46a0",
+    "passed": true,
+    "actual": "21"
+  },
+  {
+    "number": "5.7",
+    "query": "(list (test-expt recursive-expt 5) (test-expt iterative-expt 5) (test-expt recursive-expt 0))",
+    "expected": "((32 (10 10 0)) (32 (0 0 0)) (1 (0 0 0)))",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "b19d2791746a9aa4e56947523892fa07f9ed02d13f44229877d7e740bd384bbe",
+    "passed": true,
+    "actual": "((32 (10 10 0)) (32 (0 0 0)) (1 (0 0 0)))"
+  },
+  {
+    "number": "5.8",
+    "query": "(try (make-instrumented-machine arithmetic-operations '(same (assign x (const 1)) same (assign x (const 2)))) (catch (e) #t))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "9dd28093c17d3552e30766b37eb944ed09dd905c560862e1234ebaa6a0d6f792",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "5.9",
+    "query": "(try (let ((m (make-instrumented-machine arithmetic-operations '(start (assign x (op +) (label start) (const 1)))))) (m 'start)) (catch (e) #t))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "148b83a4870623aeebbd0d38b7d8756fe66ba9e8c71885d0a08f6eb31933c417",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "5.10",
+    "query": "(let ((m (make-instrumented-machine arithmetic-operations (translate-controller '((set x (const 3)) (push x) (set x (const 9)) (pop x) (jump (label done)) done))))) (m 'start) (m 'get 'x))",
+    "expected": "3",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "2ea4fc9dee6ea0f2be7cb9fe6de5f0faaa111c0b3a7082005d0e7e8097507237",
+    "passed": true,
+    "actual": "3"
+  },
+  {
+    "number": "5.11",
+    "query": "(let ((m (make-instrumented-machine arithmetic-operations controller 'per-register))) (m 'start) (list (m 'get 'x) (m 'get 'y) (try ((make-instrumented-machine arithmetic-operations controller 'checked) 'start) (catch (e) 'mismatch))))",
+    "expected": "(1 2 mismatch)",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "49793f0f3a6939097848a1957d512af38c5a67032cf5184aa9f9a6bc5cf26400",
+    "passed": true,
+    "actual": "(1 2 mismatch)"
+  },
+  {
+    "number": "5.12",
+    "query": "(list (cdr (assq 'entry-registers (m 'analysis))) (cdr (assq 'stack-registers (m 'analysis))))",
+    "expected": "((continue) (x))",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "9805abf721525d0aaa79d9b5a55db298bb9e5a66d7c040ddd001dcae05c0a43d",
+    "passed": true,
+    "actual": "((continue) (x))"
+  },
+  {
+    "number": "5.13",
+    "query": "(let ((m (make-instrumented-machine arithmetic-operations '((assign new-register (const 42)))))) (m 'start) (m 'get 'new-register))",
+    "expected": "42",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "2073bb4678fb7ab1c093ac1d78e3b592991b0f834f629f46c5814667b46a0328",
+    "passed": true,
+    "actual": "42"
+  },
+  {
+    "number": "5.14",
+    "query": "(map factorial-statistics (list 1 3 5))",
+    "expected": "((1 (0 0 0)) (6 (4 4 0)) (120 (8 8 0)))",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "5a860bc525c91715314a99acb6327e41bd8e9dbc8f2b0dd916d23108793032f7",
+    "passed": true,
+    "actual": "((1 (0 0 0)) (6 (4 4 0)) (120 (8 8 0)))"
+  },
+  {
+    "number": "5.15",
+    "query": "(begin (m 'set 'n 3) (m 'start) (let ((n (m 'instruction-count))) (m 'reset-count) (list n (m 'instruction-count))))",
+    "expected": "(19 0)",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "8b7660b557b0ec4904a340da932e454e329b34067f17ebae61d0ea33d4b7ae72",
+    "passed": true,
+    "actual": "(19 0)"
+  },
+  {
+    "number": "5.16",
+    "query": "(begin (m 'start) (m 'get 'x))",
+    "expected": "first\nsecond\n(assign x (const 1))\n(assign x (op +) (reg x) (const 2))\n3",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "a44b5b370c886d95f2e228d8e81c2081d580a948d861bbad4155504a960af5a9",
+    "passed": true,
+    "actual": "first\nsecond\n(assign x (const 1))\n(assign x (op +) (reg x) (const 2))\n3"
+  },
+  {
+    "number": "5.17",
+    "query": "(begin (m 'start) (m 'get 'x))",
+    "expected": "first\nsecond\n(assign x (const 1))\n(assign x (op +) (reg x) (const 2))\n3",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "a44b5b370c886d95f2e228d8e81c2081d580a948d861bbad4155504a960af5a9",
+    "passed": true,
+    "actual": "first\nsecond\n(assign x (const 1))\n(assign x (op +) (reg x) (const 2))\n3"
+  },
+  {
+    "number": "5.18",
+    "query": "(begin (m 'start) (m 'get 'x))",
+    "expected": "(x *unassigned* -> 1)\n(x 1 -> 3)\n3",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "c42626e53aca6b66a28c3c34fbbd02222f2a592f269bcc48024a9b36732484f1",
+    "passed": true,
+    "actual": "(x *unassigned* -> 1)\n(x 1 -> 3)\n3"
+  },
+  {
+    "number": "5.19",
+    "query": "(begin (m 'breakpoint 'start 2) (let ((state (m 'start))) (list state (m 'get 'x) (m 'proceed) (m 'get 'x))))",
+    "expected": "(break 1 done 2)",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "a243b5df80054f82fda867d71e9a83ad8abbd2502d81ca44153b235ab4e76819",
+    "passed": true,
+    "actual": "(break 1 done 2)"
+  },
+  {
+    "number": "5.21",
+    "query": "(begin (m 'set 'tree '((1 2) (3 (4)))) (m 'start) (m 'get 'val))",
+    "expected": "4",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "205076ad6ee5ce5c88b0ee00b5d014fe57c86ddbceaa311eb57af942b3c5afd1",
+    "passed": true,
+    "actual": "4"
+  },
+  {
+    "number": "5.22",
+    "query": "(list (try-append append-controller) (try-append append!-controller))",
+    "expected": "((1 2 3 4) (1 2 3 4))",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "b1a43a7d88985efae4b02a14e8e0ac9873d79eee7ab60ec33d0a103ff40f6553",
+    "passed": true,
+    "actual": "((1 2 3 4) (1 2 3 4))"
+  },
+  {
+    "number": "5.23",
+    "query": "(interpreted-value '(let ((x 3)) (cond ((> x 2) (* x x)) (else 0))))",
+    "expected": "9",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "9ab3f1c9f627b01a8e9bb1dffb681dba8e500710ab5d79aba2579e7ae6bf3a4a",
+    "passed": true,
+    "actual": "9"
+  },
+  {
+    "number": "5.24",
+    "query": "(interpreted-value '(cond ((= 1 2) 9) ((= 3 3) 42) (else 0)))",
+    "expected": "42",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "10f4359c98e450d563c7e649a5a98faeae22cb812695e924612b0aa1be34603b",
+    "passed": true,
+    "actual": "42"
+  },
+  {
+    "number": "5.25",
+    "query": "(interpreted-value '(begin (define (try a b) (if (= a 0) 1 b)) (try 0 (/ 1 0))))",
+    "expected": "1",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "e6fb955a457b5f6aad3eda218451aad13027a10d0370f52b2729339a41606af4",
+    "passed": true,
+    "actual": "1"
+  },
+  {
+    "number": "5.28",
+    "query": "(interpreted-value '(begin (define (iter n p) (if (= n 0) p (iter (- n 1) (* n p)))) (iter 5 1)))",
+    "expected": "120",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "11242ab4dfca1c09ef4af0a2a195adfdcfc253826692e195ed33b3830bd80982",
+    "passed": true,
+    "actual": "120"
+  },
+  {
+    "number": "5.30",
+    "query": "(list (car (interpreted-value 'missing-variable)) (interpreted-value '(+ 2 3)))",
+    "expected": "(evaluation-error 5)",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "a6d5d85d459f5baf9d9f03fbb7dfdac2b54eebdb31ed903592d7107ffcb4c310",
+    "passed": true,
+    "actual": "(evaluation-error 5)"
+  },
+  {
+    "number": "5.32",
+    "query": "(interpreted-value '(+ 20 22))",
+    "expected": "42",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "f2b91b59d10a1136cb76ce169c6015a29baebd199545861b8f27134bd3ab5b65",
+    "passed": true,
+    "actual": "42"
+  },
+  {
+    "number": "5.36",
+    "query": "(compiled-value '(begin (define counter 0) (list (begin (set! counter (+ counter 1)) counter) (begin (set! counter (+ counter 1)) counter))))",
+    "expected": "(1 2)",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "183996cd7afdf11a3f0644fe2ea854468cc763751e7194ad733ab4a3593b0a4e",
+    "passed": true,
+    "actual": "(1 2)"
+  },
+  {
+    "number": "5.37",
+    "query": "(compiled-value '((lambda(x)(* x x)) 7))",
+    "expected": "49",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "3a9526be050f2b8680d23058ba73601719fcd71821d7a931055ce6f5c66632bd",
+    "passed": true,
+    "actual": "49"
+  },
+  {
+    "number": "5.38",
+    "query": "(compiled-value '(* (+ 2 3) (- 9 2)))",
+    "expected": "35",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "3ea6ffec706b4957f23bb20e01aa7028421f9ead3d8f3add2d1307ad65a40040",
+    "passed": true,
+    "actual": "35"
+  },
+  {
+    "number": "5.39",
+    "query": "(let ((env (extend-environment '(x y) '(1 2) the-global-environment))) (lexical-address-set! '(0 1) 7 env) (lexical-address-lookup '(0 1) env))",
+    "expected": "7",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "3c55df2c8042145aacef901ecb3171e90c41e984046f9309b65f5b1c3363a79c",
+    "passed": true,
+    "actual": "7"
+  },
+  {
+    "number": "5.40",
+    "query": "(list (compiled-value '((lambda(x)((lambda(y)(+ x y)) 3)) 4)) (reverse environment-trace))",
+    "expected": "(7 (((x)) ((y) (x))))",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "f827364f901de4332b579750bdd4268220df200b220aaffdd0ce4c13699149a9",
+    "passed": true,
+    "actual": "(7 (((x)) ((y) (x))))"
+  },
+  {
+    "number": "5.41",
+    "query": "(list (find-variable 'x '((a b) (x y))) (find-variable 'x '((x) (x y))) (find-variable 'z '((x))))",
+    "expected": "((1 0) (0 0) not-found)",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "f8abe17db6ae14e2e5fefa7de6088ca99ecd7ab3467e3e2e64e43ed9df971e62",
+    "passed": true,
+    "actual": "((1 0) (0 0) not-found)"
+  },
+  {
+    "number": "5.42",
+    "query": "(compiled-value '((lambda(x)((lambda(y)(set! x (+ x y)) x) 3)) 4))",
+    "expected": "7",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "53169cfc5567d6c68f9c80263d686b63eb60bf86548aedc567476b5f8311b95a",
+    "passed": true,
+    "actual": "7"
+  },
+  {
+    "number": "5.43",
+    "query": "(compiled-value '((lambda(n)(define (even n)(if (= n 0) true (odd (- n 1)))) (define (odd n)(if (= n 0) false (even (- n 1)))) (even n)) 8))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "2230d55bda6fb8473fa3e884f75a5acb9768726cd36f2dadeb0557056deb8b70",
+    "passed": true,
+    "actual": "#t"
+  },
+  {
+    "number": "5.44",
+    "query": "(compiled-value '((lambda(+)(+ 7 2)) (lambda(a b)(- a b))))",
+    "expected": "5",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "9832146337124d650f4e610a63645cd6e9c28df30dcabd3d7cc0da5fcd009105",
+    "passed": true,
+    "actual": "5"
+  },
+  {
+    "number": "5.47",
+    "query": "(begin (interpreted-value '(define (f x) (* x x))) (compiled-value '(define (g x) (+ (f x) 1))) (list (compiled-value '(g 6)) (interpreted-value '(g 7))))",
+    "expected": "(37 50)",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "e784beae20c315a4fd821cd63ed1e6d0ef0d200e6f154f857607b83bfe313fb1",
+    "passed": true,
+    "actual": "(37 50)"
+  },
+  {
+    "number": "5.48",
+    "query": "(begin (compile-and-run '(define (square x)(* x x))) (compile-and-run '(square 9)))",
+    "expected": "81",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "eb51abe55555bf5ef3ff0b554e1a41c202ccad42832a4d5725eae5e14bd2817f",
+    "passed": true,
+    "actual": "81"
+  },
+  {
+    "number": "5.49",
+    "query": "(compile-session '((define (double x)(+ x x)) (double 21) (double 3)))",
+    "expected": "(ok 42 6)",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "4bb0c54799d588e2bd2dc3370ee7f74e54789281379b4b2554d9b2ebe3c9cf66",
+    "passed": true,
+    "actual": "(ok 42 6)"
+  },
+  {
+    "number": "5.50",
+    "query": "(begin (load-compiled-evaluator)\n (compiled-meta-eval '(define (factorial n) (if (= n 0) 1 (* n (factorial (- n 1))))))\n (list (compiled-meta-eval '(factorial 5)) (compiled-meta-eval '((lambda(x) (set! x (+ x 1)) x) 6))))",
+    "expected": "(120 7)",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "88254f5563b80fbdb3bf4e02601166ec06cc5425012f35c18fed2be9e1abbc9d",
+    "passed": true,
+    "actual": "(120 7)"
+  },
+  {
+    "number": "5.52",
+    "query": "(let ((source (scheme->c meta-program))) (> (string-length source) 10000))",
+    "expected": "#t",
+    "label": "TP proposed solution",
+    "reference": "machine",
+    "signature": "e0d24dee2693b2ca62620e5b04d33b5cfc5781bb1b31c4f0b903421dc1db2205",
+    "passed": true,
+    "actual": "#t"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "startedAt": "2026-11-23T09:52:25.522Z",
+  "finishedAt": "2026-11-23T10:09:45.335Z",
+  "milliseconds": 1039847,
+  "base": "http://127.0.0.1:4344/",
+  "browser": "Chromium",
+  "version": "151.0.7922.34",
+  "requested": 257,
+  "completed": 257,
+  "passed": 257,
+  "failed": 0,
+  "interpreters": 160,
+  "playgrounds": 97
+}

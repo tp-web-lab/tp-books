@@ -1,0 +1,664 @@
+<SUBSECTION>
+  <LABEL NAME="sec:compound-procedures"></LABEL>
+  <NAME>
+    Compound <SPLITINLINE><SCHEME>Procedures</SCHEME>
+    <PYTHON>Functions</PYTHON></SPLITINLINE>
+  </NAME>
+
+  <TEXT>
+    We have identified in 
+    <SPLITINLINE>
+      <SCHEME>Lisp</SCHEME>
+      <PYTHON>Python</PYTHON>
+    </SPLITINLINE>
+    some of the elements that must appear in any powerful programming language:
+    <UL>
+      <LI>
+        Numbers and arithmetic operations are primitive data and 
+        <SPLITINLINE>
+	  <SCHEME>procedures.</SCHEME>
+	  <PYTHON>functions.</PYTHON>
+	</SPLITINLINE>
+      </LI>
+      <LI>
+        Nesting of combinations provides a means of combining operations.
+      </LI>
+      <LI>
+        Declaration assignments that associate names with values provide a
+        limited means of abstraction.
+      </LI>
+    </UL>
+    Now we will learn about
+    <SPLITINLINE>
+      <SCHEME>
+	<INDEX>procedure<SUBINDEX>definition of</SUBINDEX></INDEX>
+      </SCHEME>
+      <PYTHON>
+	<INDEX><PYTHONINLINE>def</PYTHONINLINE><SUBINDEX>function definition</SUBINDEX><OPEN/></INDEX>
+      </PYTHON>
+    </SPLITINLINE>
+    <SPLITINLINE>
+      <SCHEME>
+        <EM>procedure definitions</EM>,
+      </SCHEME>
+      <PYTHON>
+	<EM>function definitions</EM>, 
+      </PYTHON>
+    </SPLITINLINE>
+    a much more powerful abstraction technique by which a compound
+    operation can be given a name and then referred to as a unit.
+  </TEXT>
+  <TEXT>
+    We begin by examining how to express the idea of
+    <QUOTE>squaring.</QUOTE>
+    We might say,
+    <SPLITINLINE>
+      <SCHEME>
+	<QUOTE>To square something, multiply it by itself.</QUOTE>
+      </SCHEME>
+      <PYTHON>
+	<QUOTE>To square something, take it times itself.</QUOTE>
+      </PYTHON>
+    </SPLITINLINE>
+    <COMMENT>
+      The Scheme and Python phrases differ a bit here, in order to better
+      match infix notation in Python.
+    </COMMENT>
+    This is expressed in our language as 
+    <SNIPPET>
+      <INDEX><DECLARATION>square</DECLARATION></INDEX>
+      <INDEX><USE>def</USE> (keyword)</INDEX>
+      <INDEX>keywords<SUBINDEX><ORDER>def</ORDER><USE>def</USE></SUBINDEX></INDEX>
+      <NAME>square_definition</NAME>
+      <EXAMPLE>square_example</EXAMPLE>
+      <SCHEME>
+(define (square x) (* x x))
+      </SCHEME>
+      <PYTHON>
+def square(x): return x * x
+      </PYTHON>
+    </SNIPPET>
+    <SNIPPET HIDE="yes">
+      <NAME>square_example</NAME>
+      <SCHEME>
+(square 14)
+      </SCHEME>
+      <PYTHON>
+print(square(14))
+      </PYTHON>
+    </SNIPPET>
+  </TEXT>
+  <TEXT>
+    We can understand this in the following way:
+    <WEB_ONLY>
+      <SNIPPET EVAL="no">
+	<SCHEME>
+(define (square x)          (*          x      x))
+;;  ^      ^    ^            ^          ^      ^
+;;  To   square something,   multiply   it  by itself.
+	</SCHEME>
+	<PYTHON>
+def  square( x ):       return x  *     x
+# ^  ^       ^          ^      ^  ^     ^
+# To square  something, take   it times itself.
+	</PYTHON>
+      </SNIPPET>
+    </WEB_ONLY>
+
+    <PDF_ONLY>
+    <LATEX>
+      \begin{flushleft}\normalcodesize
+      \begin{tabular}{@{}c@{~}c@{~}c@{~}c@{~}c@{~}c@{~}c@{~}c@{~}c@{~}c}
+      \tt\textbf{def} &amp; \tt square(        &amp; \tt x                  &amp;  \tt ) \verb+:+ &amp; \tt\textbf{return} &amp; \tt x          &amp;  \tt *            &amp;   \tt x &amp;  \\
+      $\Big\uparrow$       &amp; $\Big\uparrow$     &amp; $\Big\uparrow$         &amp;                 &amp;                    &amp; $\Big\uparrow$ &amp; $\Big\uparrow$    &amp; $\Big\uparrow$ \\[4pt]
+      \normalsize To       &amp; \normalsize square &amp; \normalsize something, &amp;                 &amp; \normalsize take   &amp;\normalsize it  &amp; \normalsize times &amp; \normalsize itself. \\
+      \end{tabular}
+      \end{flushleft}
+      </LATEX>
+    </PDF_ONLY>
+    We have here a
+    <SPLITINLINE>
+      <SCHEME>
+	<INDEX>compound procedure</INDEX>
+	<INDEX>procedure<SUBINDEX>compound</SUBINDEX></INDEX>
+	<EM>compound procedure</EM>,
+      </SCHEME>
+      <PYTHON>
+	<INDEX>compound function</INDEX>
+	<INDEX><FUNCTION/><SUBINDEX>compound</SUBINDEX></INDEX>
+	<EM>compound function</EM>,
+      </PYTHON>
+    </SPLITINLINE>
+    which has been given the name <SCHEMEINLINE>square</SCHEMEINLINE>. The
+    <SPLITINLINE>
+      <SCHEME>procedure</SCHEME>
+      <PYTHON>function</PYTHON>
+    </SPLITINLINE>
+    represents the operation of multiplying something by itself. The thing to
+    be multiplied is given a local name, <SCHEMEINLINE>x</SCHEMEINLINE>, 
+    which plays the same role that a pronoun plays in natural language.
+    <SPLITINLINE>
+      <SCHEME>
+	<INDEX>naming<SUBINDEX>of procedures</SUBINDEX></INDEX>
+	<INDEX>procedure<SUBINDEX>naming (with <TT>define</TT>)</SUBINDEX></INDEX>
+	<INDEX>procedure<SUBINDEX>creating with <TT>define</TT></SUBINDEX></INDEX>
+      </SCHEME>
+      <PYTHON>
+	<INDEX>naming<SUBINDEX>of functions</SUBINDEX></INDEX>
+	<INDEX>function<SUBINDEX>naming (with <PYTHONINLINE>def</PYTHONINLINE>)</SUBINDEX></INDEX>
+	<INDEX>function<SUBINDEX>creating with <PYTHONINLINE>def</PYTHONINLINE></SUBINDEX></INDEX>
+	<INDEX>function definition</INDEX>
+	<INDEX>definition<SUBINDEX><ORDER>function</ORDER>of function</SUBINDEX></INDEX>
+      </PYTHON>
+    </SPLITINLINE>
+    Evaluating the
+    <SPLITINLINE>
+      <SCHEME>
+	definition
+      </SCHEME>
+      <PYTHON>
+	definition
+      </PYTHON>
+    </SPLITINLINE>
+    creates this compound
+    <SPLITINLINE>
+      <SCHEME>
+	procedure
+      </SCHEME>
+      <PYTHON>
+	function
+      </PYTHON>
+    </SPLITINLINE>
+    and associates it with the name
+    <INDEX>syntactic forms<SUBINDEX>function definition</SUBINDEX></INDEX>
+    <INDEX><USE>def</USE></INDEX>
+    <INDEX>function definition</INDEX>
+    <INDEX>declaration<SUBINDEX><ORDER>function</ORDER>of function (<PYTHONINLINE>def</PYTHONINLINE>)</SUBINDEX></INDEX>
+    <SCHEMEINLINE>square</SCHEMEINLINE>.<FOOTNOTE>Observe that there are two
+    different operations being combined here: we are creating the
+    <SPLITINLINE>
+      <SCHEME>
+	procedure,
+      </SCHEME>
+      <PYTHON>
+	function,
+      </PYTHON>
+    </SPLITINLINE>
+    and we are giving
+    it the name <SCHEMEINLINE>square</SCHEMEINLINE>. It is possible, indeed
+    important, to be able to separate these two notions<EMDASH/>to create
+    <SPLITINLINE>
+      <SCHEME>
+	procedures
+      </SCHEME>
+      <PYTHON>
+	functions
+      </PYTHON>
+    </SPLITINLINE>
+    without naming them, and to give names to
+    <SPLITINLINE>
+      <SCHEME>
+	procedures
+      </SCHEME>
+      <PYTHON>
+	functions
+      </PYTHON>
+    </SPLITINLINE>
+    that have already been created. We will see how to do this in
+    section<SPACE/><REF NAME="sec:lambda"/>.</FOOTNOTE>
+  </TEXT>
+  <TEXT>
+    <SPLITINLINE>
+      <SCHEME>
+        The general form of a procedure definition
+      </SCHEME>
+      <PYTHON>
+        The simplest form of a function definition
+      </PYTHON>
+    </SPLITINLINE>
+    is
+    <SNIPPET EVAL="no" LATEX="yes">
+      <SCHEME>
+(define ($\langle \textit{name} \rangle$ $\langle\textit{formal parameters}\rangle$) $\langle \textit{body} \rangle$)
+      </SCHEME>
+      <PYTHON>
+def <META>name</META>(<META>parameters</META>): return <META>expression</META>
+      </PYTHON>
+    </SNIPPET>
+    The
+    <SPLITINLINE>
+      <SCHEME>
+	<INDEX>name<SUBINDEX><ORDER>procedure</ORDER>of a procedure</SUBINDEX></INDEX>
+	<INDEX>procedure<SUBINDEX>name of</SUBINDEX></INDEX>
+	<LATEXINLINE>$\langle \textit{name}\rangle$</LATEXINLINE>
+      </SCHEME>
+      <PYTHON>
+	<INDEX>name<SUBINDEX><ORDER>function</ORDER>of a function</SUBINDEX></INDEX>
+	<INDEX><FUNCTION/><SUBINDEX>name of</SUBINDEX></INDEX>
+	<META>name</META>
+      </PYTHON>
+    </SPLITINLINE>
+    is a symbol to be associated with the
+    <SPLITINLINE>
+      <SCHEME>
+	procedure
+      </SCHEME>
+      <PYTHON>
+	function
+      </PYTHON>
+    </SPLITINLINE>
+    definition in the environment.<FOOTNOTE>Throughout this book, we will
+    <INDEX>notation in this book<SUBINDEX>italic symbols in expression syntax</SUBINDEX></INDEX>
+    <INDEX>syntax<SUBINDEX><ORDER>expressions</ORDER>of expressions, describing</SUBINDEX></INDEX>
+    describe the general syntax of expressions by using italic
+    symbols<SPLITINLINE><SCHEME> delimited by angle
+    brackets</SCHEME></SPLITINLINE><EMDASH/>e.g.,
+    <SPLITINLINE>
+      <SCHEME>
+	<LATEXINLINE>$\langle \textit{name}\rangle$</LATEXINLINE><EMDASH/>to
+      </SCHEME>
+      <PYTHON>
+	<META>name</META><EMDASH/>to
+      </PYTHON>
+    </SPLITINLINE>
+    denote the <QUOTE>slots</QUOTE> in the expression to be filled in 
+    when such an expression is actually used.</FOOTNOTE>
+    The
+    <SPLITINLINE>
+      <SCHEME>
+	<INDEX>procedure<SUBINDEX>formal parameters of</SUBINDEX></INDEX>
+	<INDEX>formal parameters</INDEX>
+      </SCHEME>
+      <PYTHON>
+	<INDEX><FUNCTION/><SUBINDEX>parameters of</SUBINDEX></INDEX>
+	<INDEX>parameters</INDEX>
+      </PYTHON>
+    </SPLITINLINE>
+    <SPLITINLINE>
+      <SCHEME>
+	<LATEXINLINE>$\langle \textit{formal parameters}\rangle$</LATEXINLINE>
+      </SCHEME>
+      <PYTHON>
+        <META>parameters</META>
+      </PYTHON>
+    </SPLITINLINE>
+    are the names used within the body of the
+    <SPLITINLINE>
+      <SCHEME>
+	procedure
+      </SCHEME>
+      <PYTHON>
+	function
+      </PYTHON>
+    </SPLITINLINE>
+    to refer to the
+    corresponding arguments of the
+    <SPLITINLINE>
+      <SCHEME>
+	procedure.
+      </SCHEME>
+      <PYTHON>
+	function.
+      </PYTHON>
+    </SPLITINLINE>
+    <SPLIT>
+      <SCHEME>
+	The
+        <INDEX>procedure<SUBINDEX>body of</SUBINDEX></INDEX>
+        <INDEX>body of a procedure</INDEX>
+	<LATEXINLINE>$\langle \textit{body} \rangle$</LATEXINLINE>
+        is an expression
+	that will yield the value of
+        the procedure
+	application when the formal parameters are replaced by
+        the actual arguments to which the
+	procedure
+	is applied.<FOOTNOTE>More
+        <INDEX>sequence of expressions<SUBINDEX><ORDER>procedures</ORDER>in procedure body</SUBINDEX></INDEX>
+        generally, the body of the procedure can be a sequence of expressions.
+        In this case, the interpreter evaluates each expression in the
+        sequence in turn and returns the value of the final expression as the
+        value of the procedure application.</FOOTNOTE>
+	The <LATEXINLINE>$\langle \textit{name} \rangle$</LATEXINLINE>
+	and the
+	<LATEXINLINE>$\langle \textit{formal parameters} \rangle$</LATEXINLINE> 
+	are grouped within
+	<INDEX>parentheses<SUBINDEX><ORDER>procedure</ORDER>in procedure definition</SUBINDEX></INDEX>
+	<INDEX>procedure<SUBINDEX>definition of</SUBINDEX></INDEX>
+	parentheses, just as they would be in an actual call to the procedure
+	being defined.
+      </SCHEME>
+      <PYTHON>
+	The word <PYTHONINLINE>def</PYTHONINLINE> is a <EM>keyword</EM> in Python. Keywords carry a particular meaning, and
+	thus cannot be used as names. A keyword in a program component instructs the Python 
+	interpreter to treat the component as a syntactic form
+	with its own evaluation rule.
+	The <META>parameters</META>
+	are grouped within
+	<INDEX>parentheses<SUBINDEX><ORDER>function</ORDER>in function definition</SUBINDEX></INDEX>
+	<INDEX>parentheses<SUBINDEX><ORDER>function</ORDER>in function definition</SUBINDEX></INDEX>
+	parentheses and separated by commas, as they will be in an application
+	of the function	being defined.
+	<INDEX>return statement</INDEX>
+	<INDEX>return value</INDEX>
+	<INDEX><USE>return</USE> (keyword)</INDEX>
+	<INDEX>syntactic forms<SUBINDEX>return statement</SUBINDEX></INDEX>
+	<INDEX>keywords<SUBINDEX><ORDER>return</ORDER><USE>return</USE></SUBINDEX></INDEX>
+	In the simplest form, the 
+        <INDEX><FUNCTION/><SUBINDEX>body of</SUBINDEX></INDEX>
+        <INDEX>body of a function</INDEX>
+	<EM>body</EM> of a function definition is a single
+	<EM>return statement</EM>,<FOOTNOTE>More
+        <INDEX>sequence of statements<SUBINDEX><ORDER>functions</ORDER>in function body</SUBINDEX></INDEX>
+        generally, the body of the function can be a sequence of statements.
+	In this case, the interpreter evaluates each statement in the sequence
+	in turn until a return statement determines the value of the
+	function application.</FOOTNOTE>
+	which consists of the keyword
+	<PYTHONINLINE>return</PYTHONINLINE>
+	followed by the <EM>return expression</EM>
+	that will yield the value of the function application, when the
+	<SPLITINLINE>
+	  <SCHEME>formal</SCHEME>
+	</SPLITINLINE>
+	parameters are replaced by the actual arguments to which the function
+	is applied. 
+	<INDEX><PYTHONINLINE>def</PYTHONINLINE><SUBINDEX>function definition</SUBINDEX><CLOSE/></INDEX>
+      </PYTHON>
+    </SPLIT>
+  </TEXT>
+  <TEXT>
+    <SPLIT>
+      <SCHEME>
+        Having defined <SCHEMEINLINE>square</SCHEMEINLINE>, 
+        we can now use it:
+      </SCHEME>
+      <PYTHON>
+	Having defined <PYTHONINLINE>square</PYTHONINLINE>,
+	we can now use it in a
+	<EM>function application</EM> expression:
+      </PYTHON>
+    </SPLIT>
+    <SNIPPET>
+      <REQUIRES>square_definition</REQUIRES>
+      <SCHEME>
+(square 21)
+      </SCHEME>
+      <SCHEMEOUTPUT>
+441		
+      </SCHEMEOUTPUT>
+      <PYTHON>
+square(21)
+      </PYTHON>
+    </SNIPPET>
+
+    <SPLIT>
+      <SCHEME>
+      </SCHEME>
+      <PYTHON>
+	<COMMENT>
+	  Since operator combinations are syntactically distinct from function
+	  applications, the Python version needs to explicitly spell out
+	  the evaluation rules for function application here. This prepares
+	  the ground for the substitution model in the next sub-section.
+	</COMMENT>
+	Function applications are<EMDASH/>after operator
+	combinations<EMDASH/>the second kind of combination of
+	expressions into larger expressions that we encounter.
+	The general form of a function application is
+        <SNIPPET EVAL="no" LATEX="yes">
+          <PYTHON>
+<META>function-expression</META>(<META>argument-expressions</META>)
+          </PYTHON>
+        </SNIPPET>
+	where the
+	<INDEX>function expression</INDEX>
+	<META>function-expression</META>
+	of the application specifies
+	the function to be applied to the comma-separated
+        <INDEX>argument(s)</INDEX>
+	<META>argument-expressions</META>.
+	To evaluate a function application, the interpreter follows
+	<INDEX>evaluation<SUBINDEX>of function application</SUBINDEX></INDEX>
+	<INDEX>function application<SUBINDEX>evaluation of</SUBINDEX></INDEX>
+	a procedure
+	quite similar to the procedure for operator combinations described in
+	section<SPACE/><REF NAME="sec:evaluating-combinations"/>.
+	<UL>
+	  <LI>To evaluate a function application, do the following:
+	  <OL>
+            <LI>
+	      Evaluate the subexpressions of the application, namely
+	      the function expression and the argument expressions.
+	    </LI>
+            <LI>
+	      Apply the function that is the value of the function expression
+              to the values of the argument expressions.
+	    </LI>
+	  </OL>
+	  </LI>
+	</UL>
+	The same procedure applies to applications of the built-in function
+	<PYTHONINLINE>print</PYTHONINLINE> that we encountered already in
+	section<SPACE/><REF NAME="sec:expressions"/>.
+      </PYTHON>
+    </SPLIT>
+    <SNIPPET>
+      <REQUIRES>square_definition</REQUIRES>
+      <SCHEME>
+(square (+ 2 5))
+      </SCHEME>
+      <SCHEMEOUTPUT>
+49
+      </SCHEMEOUTPUT>
+      <PYTHON>
+print(square(2 + 5))
+      </PYTHON>
+      <PYTHON_OUTPUT>
+49		  
+      </PYTHON_OUTPUT>
+    </SNIPPET>
+    <SPLIT>
+      <PYTHON>
+	Here, the argument expression of <PYTHONINLINE>print</PYTHONINLINE>
+	is a compound expression, the application expression
+	<PYTHONINLINE>square(2 + 5)</PYTHONINLINE>, whose argument expression
+	is itself a compound expression,
+	the operator combination <PYTHONINLINE>2 + 5</PYTHONINLINE>.
+      </PYTHON>
+    </SPLIT>
+    <SNIPPET>
+      <NAME>square_square</NAME>
+      <EXPECTED>81</EXPECTED>
+      <REQUIRES>square_definition</REQUIRES>
+      <SCHEME>
+(square (square 3))
+      </SCHEME>
+      <SCHEMEOUTPUT>
+81
+      </SCHEMEOUTPUT>
+      <PYTHON>
+print(square(square(3)))
+      </PYTHON>
+      <PYTHON_OUTPUT>
+81
+      </PYTHON_OUTPUT>
+    </SNIPPET>
+    <SPLIT>
+    <PYTHON>
+      Of course function application expressions can be further nested.
+    </PYTHON>
+    </SPLIT>
+  </TEXT>
+  
+  <TEXT>
+    We can also use <SCHEMEINLINE>square</SCHEMEINLINE>
+    as a building block in defining other
+    <SPLITINLINE>
+      <SCHEME>
+        procedures.
+      </SCHEME>
+      <PYTHON>
+	functions.
+      </PYTHON>
+    </SPLITINLINE>
+    For example, <LATEXINLINE>$x^2 +y^2$</LATEXINLINE> can be expressed as
+    <SNIPPET EVAL="no">
+      <SCHEME>
+(+ (square x) (square y))
+      </SCHEME>
+      <PYTHON>
+square(x) + square(y)
+      </PYTHON>
+    </SNIPPET>
+    We can easily
+    <SPLITINLINE>
+      <SCHEME>define</SCHEME>
+      <PYTHON>define</PYTHON>
+    </SPLITINLINE>
+    a
+    <SPLITINLINE>
+      <SCHEME>
+	procedure
+        <SCHEMEINLINE>sum-of-squares</SCHEMEINLINE>
+      </SCHEME>
+      <PYTHON>
+	function
+	<PYTHONINLINE>sum_of_squares</PYTHONINLINE>
+      </PYTHON>
+    </SPLITINLINE>
+    that, given any two numbers as arguments, produces the
+    sum of their squares:
+    <SNIPPET>
+      <INDEX><DECLARATION>sum_of_squares</DECLARATION></INDEX>
+      <NAME>sum_of_squares</NAME>
+      <EXPECTED>25</EXPECTED>
+      <EXAMPLE>sum_of_squares_example</EXAMPLE>
+      <REQUIRES>square_definition</REQUIRES>
+      <SCHEME>
+(define (sum-of-squares x y)
+  (+ (square x) (square y)))
+
+(sum-of-squares 3 4)
+      </SCHEME>
+      <PYTHON>
+def sum_of_squares(x, y):
+    return square(x) + square(y)
+      </PYTHON>
+    </SNIPPET>
+    <SPLIT>
+      <PYTHON>
+	For readability, we can start a new line after the colon,
+	in which case the function body needs to be indented.<FOOTNOTE>The
+	number of characters used in the indentation is flexible but needs
+	to be consistent throughout the function body. In this book, we mostly
+	use indentation by four characters.</FOOTNOTE>
+      </PYTHON>
+    </SPLIT>
+    <SNIPPET>
+      <NAME>sum_of_squares_example</NAME>
+      <EXPECTED>25</EXPECTED>
+      <REQUIRES>sum_of_squares</REQUIRES>
+      <SCHEME>
+(sum-of-squares 3 4)
+      </SCHEME>
+      <SCHEMEOUTPUT>
+25
+      </SCHEMEOUTPUT>
+      <PYTHON>
+print(sum_of_squares(3, 4))
+      </PYTHON>
+      <PYTHON_OUTPUT>
+25
+      </PYTHON_OUTPUT>
+    </SNIPPET>
+    Now we can use
+    <SPLITINLINE>
+      <SCHEME>
+        <SCHEMEINLINE>sum-of-squares</SCHEMEINLINE>
+      </SCHEME>
+      <PYTHON>
+	<PYTHONINLINE>sum_of_squares</PYTHONINLINE>
+      </PYTHON>
+    </SPLITINLINE>
+    as a building block in constructing further
+    <SPLITINLINE>
+      <SCHEME>
+	procedures:
+      </SCHEME>
+      <PYTHON>
+	functions:
+      </PYTHON>
+    </SPLITINLINE>
+    <SNIPPET>
+      <NAME>f</NAME>
+      <EXAMPLE>f_example</EXAMPLE>
+      <EXPECTED>136</EXPECTED>
+      <REQUIRES>sum_of_squares</REQUIRES>
+      <SCHEME>
+(define (f a)
+  (sum-of-squares (+ a 1) (* a 2)))
+      </SCHEME>
+      <PYTHON>
+def f(a):
+    return sum_of_squares(a + 1, a * 2)
+      </PYTHON>
+    </SNIPPET>
+    <SNIPPET>
+      <NAME>f_example</NAME>
+      <REQUIRES>f</REQUIRES>
+      <SCHEME>
+(f 5)
+      </SCHEME>
+      <SCHEMEOUTPUT>
+136
+      </SCHEMEOUTPUT>
+      <PYTHON>
+print(f(5))
+      </PYTHON>
+      <PYTHON_OUTPUT>
+136		  
+      </PYTHON_OUTPUT>
+    </SNIPPET>
+  </TEXT>
+  <TEXT>
+    <SPLIT>
+      <SCHEME>
+        Compound
+        <INDEX>compound procedure<SUBINDEX>used like primitive procedure</SUBINDEX></INDEX>
+	procedures are used in exactly the same way as primitive
+        procedures. Indeed, one could not tell by looking at the definition
+        of <SCHEMEINLINE>sum-of-squares</SCHEMEINLINE> given above whether 
+        <SCHEMEINLINE>square</SCHEMEINLINE> was built into
+        the interpreter, like <SCHEMEINLINE>+</SCHEMEINLINE> and 
+        <SCHEMEINLINE>*</SCHEMEINLINE>, 
+        or defined as a compound procedure.
+      </SCHEME>
+      <PYTHON>
+	In addition to compound functions, any Python environment provides
+	<INDEX><FUNCTION/><SUBINDEX>built-in</SUBINDEX></INDEX>
+	<INDEX>built-in function</INDEX>
+	built-in functions that come with the interpreter or are loaded
+	from libraries.
+	<INDEX>Python environment used in this book</INDEX>
+	Besides the built-in functions provided by the operators
+	and the built-in function <PYTHONINLINE>print</PYTHONINLINE>,
+	the Python environment used in this book includes
+	additional built-in functions
+	such as the function
+	<INDEX><USE>math_log</USE> (built-in function)</INDEX>
+	<INDEX><PRIMITIVE/><SUBINDEX><USE>math_log</USE><PLR>math.log</PLR></SUBINDEX></INDEX>
+	<PYTHONINLINE>math_log</PYTHONINLINE>,
+	which computes the natural logarithm of its argument.
+	These additional built-in functions are used in exactly the same way as
+	<INDEX>compound function<SUBINDEX>used like built-in function</SUBINDEX></INDEX>
+	compound functions; evaluating the application
+	<PYTHONINLINE>print(math_log(1))</PYTHONINLINE> results in the display of the number 0.0.
+	Indeed, one could not tell by looking at the definition of
+	<PYTHONINLINE>sum_of_squares</PYTHONINLINE> given above whether
+	<PYTHONINLINE>square</PYTHONINLINE> was built into the
+	interpreter, loaded from a library, or defined as a compound function.
+      </PYTHON>
+    </SPLIT>
+  </TEXT>
+</SUBSECTION>

@@ -1,0 +1,16 @@
+{
+  "pdfSha256": "f80ed2d39a69235ba7bc8ee7779a0533af78198b4b4e0bfb3a7d52748682b3da",
+  "pdfPages": [
+    583,
+    618
+  ],
+  "labels": 2569,
+  "matched": 2568,
+  "exceptions": [
+    {
+      "label": "naming (with define)",
+      "reason": "The supplied PDF index intermixes this label with a broken font declaration; the XML wording is retained."
+    }
+  ],
+  "unreviewed": []
+}

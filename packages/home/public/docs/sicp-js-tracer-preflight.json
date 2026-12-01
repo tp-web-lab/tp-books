@@ -1,0 +1,4676 @@
+{
+  "checkedAt": "2026-11-26T18:30:17.494Z",
+  "results": [
+    {
+      "id": "1.1.1-1",
+      "query": "486",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": false,
+      "reason": "A literal value alone has no useful evaluation steps"
+    },
+    {
+      "id": "1.1.1-2",
+      "query": "137 + 349",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 3,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 133
+    },
+    {
+      "id": "1.1.1-3",
+      "query": "1000 - 334",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 3,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-4",
+      "query": "5 * 99",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 3,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-5",
+      "query": "10 / 4",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 3,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-6",
+      "query": "2.7 + 10",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 3,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-7",
+      "query": "(3 * 5) + (10 - 6)",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 5,
+      "expressions": 3,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-8",
+      "query": "3 * 5 + 10 / 2",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 5,
+      "expressions": 3,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-9",
+      "query": "(3 * 5) + (10 / 2)",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 5,
+      "expressions": 3,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-10",
+      "query": "1 - 5 / 2 * 4 + 3",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 6,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-11",
+      "query": "(1 - ((5 / 2) * 4)) + 3",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 6,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-12",
+      "query": "3 * 2 * (3 - 5 + 4) + 27 / 6 * 10",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 9,
+      "expressions": 7,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.1-13",
+      "query": "3 * 2 * (3 - 5 + 4) \n+ \n27 / 6 * 10",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 9,
+      "expressions": 7,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.2-1",
+      "query": "size",
+      "sourceHash": "0313be3e38bfcc44d2c3eea491d202fa81f0fcd8d1cf0ad2a07f6a188b19cb66",
+      "passed": true,
+      "steps": 3,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 17,
+      "ms": 1
+    },
+    {
+      "id": "1.1.2-2",
+      "query": "size",
+      "sourceHash": "0313be3e38bfcc44d2c3eea491d202fa81f0fcd8d1cf0ad2a07f6a188b19cb66",
+      "passed": true,
+      "steps": 3,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 17,
+      "ms": 0
+    },
+    {
+      "id": "1.1.2-3",
+      "query": "5 * size",
+      "sourceHash": "0313be3e38bfcc44d2c3eea491d202fa81f0fcd8d1cf0ad2a07f6a188b19cb66",
+      "passed": true,
+      "steps": 4,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 17,
+      "ms": 0
+    },
+    {
+      "id": "1.1.2-4",
+      "query": "5 * size",
+      "sourceHash": "0313be3e38bfcc44d2c3eea491d202fa81f0fcd8d1cf0ad2a07f6a188b19cb66",
+      "passed": true,
+      "steps": 4,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 17,
+      "ms": 0
+    },
+    {
+      "id": "1.1.2-5",
+      "query": "5 * size",
+      "sourceHash": "0313be3e38bfcc44d2c3eea491d202fa81f0fcd8d1cf0ad2a07f6a188b19cb66",
+      "passed": true,
+      "steps": 4,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 17,
+      "ms": 0
+    },
+    {
+      "id": "1.1.2-6",
+      "query": "pi",
+      "sourceHash": "c1772003e1272a9e6371a2821178f579d7647634ed9633e1c6ae3ea7702b3577",
+      "passed": true,
+      "steps": 3,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 21,
+      "ms": 0
+    },
+    {
+      "id": "1.1.2-7",
+      "query": "radius",
+      "sourceHash": "bbb1cba906d63b6e27e019a8f9a2c33e02da8962d44eec861c9597e62d4f10cc",
+      "passed": true,
+      "steps": 3,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 20,
+      "ms": 0
+    },
+    {
+      "id": "1.1.2-8",
+      "query": "pi * radius * radius",
+      "sourceHash": "33d6e3fb02345e73369534434590757aaa1c10607514575ee8e9ff51faeae6d1",
+      "passed": true,
+      "steps": 6,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 41,
+      "ms": 0
+    },
+    {
+      "id": "1.1.2-9",
+      "query": "circumference",
+      "sourceHash": "87b75361db8bf0b32f32c0f967039c96c0601a4dca7c1662a2916c335758a49b",
+      "passed": true,
+      "steps": 7,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 81,
+      "ms": 0
+    },
+    {
+      "id": "1.1.2-10",
+      "query": "circumference",
+      "sourceHash": "87b75361db8bf0b32f32c0f967039c96c0601a4dca7c1662a2916c335758a49b",
+      "passed": true,
+      "steps": 7,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 81,
+      "ms": 0
+    },
+    {
+      "id": "1.1.3-1",
+      "query": "(2 + 4 * 6) * (3 + 12)",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 6,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "1.1.4-1",
+      "query": "square(14)",
+      "sourceHash": "3fcaafa9fee6b596204af77016a5215fb0a991142fcfaffecc724f460aa9510b",
+      "passed": true,
+      "steps": 7,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 42,
+      "ms": 1
+    },
+    {
+      "id": "1.1.4-3",
+      "query": "square(21)",
+      "sourceHash": "3fcaafa9fee6b596204af77016a5215fb0a991142fcfaffecc724f460aa9510b",
+      "passed": true,
+      "steps": 7,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 42,
+      "ms": 0
+    },
+    {
+      "id": "1.1.4-4",
+      "query": "square(2 + 5)",
+      "sourceHash": "3fcaafa9fee6b596204af77016a5215fb0a991142fcfaffecc724f460aa9510b",
+      "passed": true,
+      "steps": 8,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 42,
+      "ms": 0
+    },
+    {
+      "id": "1.1.4-5",
+      "query": "square(square(3))",
+      "sourceHash": "3fcaafa9fee6b596204af77016a5215fb0a991142fcfaffecc724f460aa9510b",
+      "passed": true,
+      "steps": 12,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 42,
+      "ms": 0
+    },
+    {
+      "id": "1.1.4-7",
+      "query": "sum_of_squares(3, 4)",
+      "sourceHash": "713b668de7ee39feab959b8c617010202759502753ddc5cc4ea775128f4debe3",
+      "passed": true,
+      "steps": 17,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 111,
+      "ms": 0
+    },
+    {
+      "id": "1.1.4-8",
+      "query": "sum_of_squares(3, 4)",
+      "sourceHash": "713b668de7ee39feab959b8c617010202759502753ddc5cc4ea775128f4debe3",
+      "passed": true,
+      "steps": 17,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 111,
+      "ms": 0
+    },
+    {
+      "id": "1.1.4-9",
+      "query": "f(5)",
+      "sourceHash": "2fba0dfd600f3445c14057f1cab47f2b45a9478cb4776bf00e5a42d515e0958a",
+      "passed": true,
+      "steps": 23,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 171,
+      "ms": 1
+    },
+    {
+      "id": "1.1.4-10",
+      "query": "f(5)",
+      "sourceHash": "2fba0dfd600f3445c14057f1cab47f2b45a9478cb4776bf00e5a42d515e0958a",
+      "passed": true,
+      "steps": 23,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 171,
+      "ms": 0
+    },
+    {
+      "id": "1.1.5-1",
+      "query": "f(5)",
+      "sourceHash": "2fba0dfd600f3445c14057f1cab47f2b45a9478cb4776bf00e5a42d515e0958a",
+      "passed": true,
+      "steps": 23,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 171,
+      "ms": 0
+    },
+    {
+      "id": "1.1.6-1",
+      "query": "abs(-5)",
+      "sourceHash": "f72766f854d642054fa342fe44623ceefb2b981acedc8194d6702cb3f48c0d4f",
+      "passed": true,
+      "steps": 10,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 50,
+      "ms": 0
+    },
+    {
+      "id": "1.1.6-2",
+      "query": "abs(-5)",
+      "sourceHash": "93924a631e51c751eb47a751755ec12ec8e61b80ec1a90558db509e1378a31e5",
+      "passed": true,
+      "steps": 12,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 107,
+      "ms": 0
+    },
+    {
+      "id": "1.1.6-4",
+      "query": "greater_or_equal(7, 4)",
+      "sourceHash": "ee8a640f3e2c4965e69dbd7d187c168b8b7716742a064db30e647a89ba19547b",
+      "passed": true,
+      "steps": 8,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 66,
+      "ms": 0
+    },
+    {
+      "id": "1.1.6-5",
+      "query": "greater_or_equal(7, 4)",
+      "sourceHash": "64e74ad4626066bd50b0986722db4ddd59f932aebb4bcb7a9e2813d9e635ac52",
+      "passed": true,
+      "steps": 8,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 59,
+      "ms": 0
+    },
+    {
+      "id": "1.1.7-1",
+      "query": "sqrt_iter(3, 25)",
+      "sourceHash": "b7e5d9c925fc87c4729c47ac716ebcb3a17c9e9aac8b0ade8d68672574103006",
+      "passed": true,
+      "steps": 157,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 431,
+      "ms": 2
+    },
+    {
+      "id": "1.1.7-2",
+      "query": "improve(3, 25)",
+      "sourceHash": "4e51b9ae4197cd62de85ff9ceea28364346697acbf8e3542529660c03f37c6c8",
+      "passed": true,
+      "steps": 13,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 122,
+      "ms": 0
+    },
+    {
+      "id": "1.1.7-3",
+      "query": "average(3, 6)",
+      "sourceHash": "92c56e6cf8b31231a2d96a2a966a1a7cc0845870748e58cbb13807317cb7d1de",
+      "passed": true,
+      "steps": 8,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 52,
+      "ms": 0
+    },
+    {
+      "id": "1.1.7-4",
+      "query": "is_good_enough(1.41, 2)",
+      "sourceHash": "3930722c4f81c3f188871fc33262e91fed5878c3ac8284de5f9780124be207c0",
+      "passed": true,
+      "steps": 20,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 174,
+      "ms": 0
+    },
+    {
+      "id": "1.1.7-5",
+      "query": "sqrt(5)",
+      "sourceHash": "a1f0adb49157f593d9c0b3e8dbafb120bd233fa7ff40a92771e5c9fdcf7c1ddb",
+      "passed": true,
+      "steps": 161,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 481,
+      "ms": 3
+    },
+    {
+      "id": "1.1.7-6",
+      "query": "sqrt(9)",
+      "sourceHash": "a1f0adb49157f593d9c0b3e8dbafb120bd233fa7ff40a92771e5c9fdcf7c1ddb",
+      "passed": true,
+      "steps": 161,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 481,
+      "ms": 2
+    },
+    {
+      "id": "1.1.7-7",
+      "query": "sqrt(100 + 37)",
+      "sourceHash": "a1f0adb49157f593d9c0b3e8dbafb120bd233fa7ff40a92771e5c9fdcf7c1ddb",
+      "passed": true,
+      "steps": 261,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 481,
+      "ms": 4
+    },
+    {
+      "id": "1.1.7-8",
+      "query": "sqrt(sqrt(2) + sqrt(3))",
+      "sourceHash": "a1f0adb49157f593d9c0b3e8dbafb120bd233fa7ff40a92771e5c9fdcf7c1ddb",
+      "passed": true,
+      "steps": 381,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 481,
+      "ms": 5
+    },
+    {
+      "id": "1.1.7-9",
+      "query": "square(sqrt(1000))",
+      "sourceHash": "a1f0adb49157f593d9c0b3e8dbafb120bd233fa7ff40a92771e5c9fdcf7c1ddb",
+      "passed": true,
+      "steps": 298,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 481,
+      "ms": 4
+    },
+    {
+      "id": "1.1.8-1",
+      "query": "square(14)",
+      "sourceHash": "3fcaafa9fee6b596204af77016a5215fb0a991142fcfaffecc724f460aa9510b",
+      "passed": true,
+      "steps": 7,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 42,
+      "ms": 0
+    },
+    {
+      "id": "1.1.8-2",
+      "query": "square(14)",
+      "sourceHash": "27453e654efd290fae26d241d4f38b7bf30a484e3a3fb556f8279bcf583656e6",
+      "passed": true,
+      "steps": 15,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 231,
+      "ms": 3
+    },
+    {
+      "id": "1.1.8-3",
+      "query": "square(14)",
+      "sourceHash": "3fcaafa9fee6b596204af77016a5215fb0a991142fcfaffecc724f460aa9510b",
+      "passed": true,
+      "steps": 7,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 42,
+      "ms": 0
+    },
+    {
+      "id": "1.1.8-4",
+      "query": "square(14)",
+      "sourceHash": "7d645096ef84a4f33d23eed14fd89e63db123f5e1614727dfb5fe176048a1664",
+      "passed": true,
+      "steps": 7,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 42,
+      "ms": 0
+    },
+    {
+      "id": "1.1.8-5",
+      "query": "is_good_enough(1.41, 2)",
+      "sourceHash": "3930722c4f81c3f188871fc33262e91fed5878c3ac8284de5f9780124be207c0",
+      "passed": true,
+      "steps": 20,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 174,
+      "ms": 0
+    },
+    {
+      "id": "1.1.8-6",
+      "query": "sqrt(5)",
+      "sourceHash": "cb37df13f0041e0471487f32a3dab385151eb7c6f460ea553cfb5c6ac87c6494",
+      "passed": true,
+      "steps": 161,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 478,
+      "ms": 3
+    },
+    {
+      "id": "1.1.8-7",
+      "query": "sqrt(5)",
+      "sourceHash": "94c9249b71e6559c759bcdc50c87057f39969cf3c852b15fc666493b779b2cd9",
+      "passed": true,
+      "steps": 161,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 523,
+      "ms": 3
+    },
+    {
+      "id": "1.1.8-8",
+      "query": "sqrt(5)",
+      "sourceHash": "bc10ffe6603382654c998f3e076582200649d60f851a34b1379150edefb33456",
+      "passed": true,
+      "steps": 161,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 501,
+      "ms": 3
+    },
+    {
+      "id": "1.2.1-1",
+      "query": "factorial(5)",
+      "sourceHash": "a78fbe2636b098127e69ff0b4930a836da7dcea4e6d67b29a5a0210b6211ea6c",
+      "passed": true,
+      "steps": 40,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 97,
+      "ms": 0
+    },
+    {
+      "id": "1.2.1-2",
+      "query": "factorial(5)",
+      "sourceHash": "5c542e851deff11c3a2117af2793bd552858be4198270770bb5005fab2e21cea",
+      "passed": true,
+      "steps": 52,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 275,
+      "ms": 1
+    },
+    {
+      "id": "1.2.2-1",
+      "query": "fib(6)",
+      "sourceHash": "a604433934045944a5a05101b3f9768647e8453cdfe2380458eb36d1723f2a13",
+      "passed": true,
+      "steps": 228,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 129,
+      "ms": 2
+    },
+    {
+      "id": "1.2.2-2",
+      "query": "fib(6)",
+      "sourceHash": "71080a0c1d977d0da4b9443fdf4aefdb8e83d3744f08fbe14b087bec8a15b681",
+      "passed": true,
+      "steps": 60,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 168,
+      "ms": 1
+    },
+    {
+      "id": "1.2.2-3",
+      "query": "count_change(100)",
+      "sourceHash": "5fb5780615427f8aa55fe667eb04251757674b83bc23f42b6005f57a612f88c2",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 33
+    },
+    {
+      "id": "1.2.2-4",
+      "query": "count_change(100)",
+      "sourceHash": "5fb5780615427f8aa55fe667eb04251757674b83bc23f42b6005f57a612f88c2",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 27
+    },
+    {
+      "id": "1.2.4-1",
+      "query": "expt(3, 4)",
+      "sourceHash": "98b00cb446de3d1b8bfa9231d7a301f58a6c22b05a1ec6069e7213b1776b0db1",
+      "passed": true,
+      "steps": 40,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 92,
+      "ms": 1
+    },
+    {
+      "id": "1.2.4-2",
+      "query": "expt(3, 4)",
+      "sourceHash": "523e62e91181a8d11d57473d84a93046460835949e469c2fb5c2153d07b15af8",
+      "passed": true,
+      "steps": 44,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 199,
+      "ms": 1
+    },
+    {
+      "id": "1.2.4-3",
+      "query": "fast_expt(3, 4)",
+      "sourceHash": "64c42136f478d10c37441da5ec394dc19c939c32ab62b7983449d88379fa2070",
+      "passed": true,
+      "steps": 61,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 258,
+      "ms": 1
+    },
+    {
+      "id": "1.2.4-4",
+      "query": "is_even(7)",
+      "sourceHash": "cb3294857a5e627b275bc049f9a1bad6b662b97bebc8ca7c88a8e426c0dcb075",
+      "passed": true,
+      "steps": 8,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 49,
+      "ms": 0
+    },
+    {
+      "id": "1.2.5-1",
+      "query": "gcd(20, 12)",
+      "sourceHash": "f47e4cd144f359f3bce441eff98019a7e0271794af9fb3c8265a09e757bb9eca",
+      "passed": true,
+      "steps": 29,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 64,
+      "ms": 0
+    },
+    {
+      "id": "1.2.6-1",
+      "query": "smallest_divisor(42)",
+      "sourceHash": "a85b1a9f349ee742be2ce4f61e2d6211e19fa4b6fce6a63b694684f4657b51e3",
+      "passed": true,
+      "steps": 24,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 364,
+      "ms": 0
+    },
+    {
+      "id": "1.2.6-2",
+      "query": "is_prime(42)",
+      "sourceHash": "5142df8f9cbc59780c0e1cbefc8658edd99bc2b111efa1b325e7eafd40bfdc37",
+      "passed": true,
+      "steps": 29,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 428,
+      "ms": 1
+    },
+    {
+      "id": "1.2.6-3",
+      "query": "expmod(4, 3, 5)",
+      "sourceHash": "72a6696026ad70e95251ccd1766393721899080b404a811b1ae2ce5f0e4f1fa5",
+      "passed": true,
+      "steps": 60,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 290,
+      "ms": 1
+    },
+    {
+      "id": "1.2.6-4",
+      "query": "fermat_test(97)",
+      "sourceHash": "8fb3f6fb2ea347cfebbaf52b00607207c02649a067ba839017b89167153b7478",
+      "passed": false,
+      "reason": "Random or timing-dependent example"
+    },
+    {
+      "id": "1.2.6-5",
+      "query": "fast_is_prime(97, 3)",
+      "sourceHash": "d899f044d2ba71c2c65d4684b973e8207e6400e08f2de4c5f23398b2abca2eb5",
+      "passed": false,
+      "reason": "Random or timing-dependent example"
+    },
+    {
+      "id": "1.3-1",
+      "query": "cube(3)",
+      "sourceHash": "1845da3b45aeeee93715fae8aed8ae0513f98939f71e4d84167d79493d94f2a5",
+      "passed": true,
+      "steps": 8,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 44,
+      "ms": 0
+    },
+    {
+      "id": "1.3.1-1",
+      "query": "sum_integers(1, 10)",
+      "sourceHash": "97d1a882042c85721304d1a312231cf10c6434e0ef5879caa5062d57ae761459",
+      "passed": true,
+      "steps": 88,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 106,
+      "ms": 1
+    },
+    {
+      "id": "1.3.1-2",
+      "query": "sum_cubes(3, 7)",
+      "sourceHash": "84ff25d131b298265521f18b125a9cdb343776430d02d4351f74e9bfa526e0d1",
+      "passed": true,
+      "steps": 78,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 150,
+      "ms": 1
+    },
+    {
+      "id": "1.3.1-3",
+      "query": "8 * pi_sum(1, 1000)",
+      "sourceHash": "a96893342342744248d02343b29544b68298ee94f3b04819606a8f427d594fd3",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 73
+    },
+    {
+      "id": "1.3.1-5",
+      "query": "sum_cubes(1, 10)",
+      "sourceHash": "ea0a7afc63f8ec328a88aa2752b41c88eb90fddf37073f7df7e9eee327ca43f1",
+      "passed": true,
+      "steps": 192,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 265,
+      "ms": 3
+    },
+    {
+      "id": "1.3.1-6",
+      "query": "sum_cubes(1, 10)",
+      "sourceHash": "ea0a7afc63f8ec328a88aa2752b41c88eb90fddf37073f7df7e9eee327ca43f1",
+      "passed": true,
+      "steps": 192,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 265,
+      "ms": 3
+    },
+    {
+      "id": "1.3.1-7",
+      "query": "identity(42)",
+      "sourceHash": "27c3dda3dfe211ac5551ffa2e6eba4ddd344806891b95e7ba84043fbf3cf59e7",
+      "passed": true,
+      "steps": 6,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 40,
+      "ms": 0
+    },
+    {
+      "id": "1.3.1-8",
+      "query": "sum_integers(1, 10)",
+      "sourceHash": "030bebd74dc5f9502a4440f35597b40ce5fd707af9ed08fafa2cdcdeee147cd7",
+      "passed": true,
+      "steps": 172,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 269,
+      "ms": 2
+    },
+    {
+      "id": "1.3.1-9",
+      "query": "sum_integers(1, 10)",
+      "sourceHash": "030bebd74dc5f9502a4440f35597b40ce5fd707af9ed08fafa2cdcdeee147cd7",
+      "passed": true,
+      "steps": 172,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 269,
+      "ms": 2
+    },
+    {
+      "id": "1.3.1-10",
+      "query": "8 * pi_sum(1, 1000)",
+      "sourceHash": "7d701d337d5c4a351d620d35c63cf58e527438e0dd11df035f7884820966be3f",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 53
+    },
+    {
+      "id": "1.3.1-11",
+      "query": "8 * pi_sum(1, 1000)",
+      "sourceHash": "7d701d337d5c4a351d620d35c63cf58e527438e0dd11df035f7884820966be3f",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 102
+    },
+    {
+      "id": "1.3.1-12",
+      "query": "integral(cube, 0, 1, 0.01)",
+      "sourceHash": "01d8355380515751cc1a2a3b960cf50e2783685a0cd9ae46d81d6e4e677ade02",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 63
+    },
+    {
+      "id": "1.3.1-13",
+      "query": "integral(cube, 0, 1, 0.01)",
+      "sourceHash": "6a08ddcf55d265c0f2ba77ec293f5430d1ded1be249a694b0a9144a633e61b27",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 59
+    },
+    {
+      "id": "1.3.1-14",
+      "query": "integral(cube, 0, 1, 0.001)",
+      "sourceHash": "6a08ddcf55d265c0f2ba77ec293f5430d1ded1be249a694b0a9144a633e61b27",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 61
+    },
+    {
+      "id": "1.3.2-1",
+      "query": "x => x + 4",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": false,
+      "error": "No recorded query result",
+      "ms": 0
+    },
+    {
+      "id": "1.3.2-2",
+      "query": "x => 1 / (x * (x + 2))",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": false,
+      "error": "No recorded query result",
+      "ms": 0
+    },
+    {
+      "id": "1.3.2-3",
+      "query": "8 * pi_sum(1, 1000)",
+      "sourceHash": "5dc6edd5f43517901d8c0e767cdf6d89e8d89cd91d3a29b64bd33dd337ea5068",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 60
+    },
+    {
+      "id": "1.3.2-4",
+      "query": "integral(cube, 0, 1, 0.01)",
+      "sourceHash": "1a5d8a43e88529fc8f42ea1846f5268c0a49c31a11e18925670a357b4903f5ae",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 62
+    },
+    {
+      "id": "1.3.2-5",
+      "query": "plus4(3)",
+      "sourceHash": "e865141fa1c779c3aa61b6c1df1033dccc4d75104663b608b16890d6a0a36691",
+      "passed": true,
+      "steps": 7,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 43,
+      "ms": 0
+    },
+    {
+      "id": "1.3.2-6",
+      "query": "plus4(3)",
+      "sourceHash": "9b212abe1b589cfecfdef9b48c2c427821335a442e0db9d43af1b59ad5f48575",
+      "passed": true,
+      "steps": 7,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 27,
+      "ms": 0
+    },
+    {
+      "id": "1.3.2-8",
+      "query": "((x, y, z) => x + y + square(z))(1, 2, 3)",
+      "sourceHash": "3fcaafa9fee6b596204af77016a5215fb0a991142fcfaffecc724f460aa9510b",
+      "passed": true,
+      "steps": 12,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 42,
+      "ms": 0
+    },
+    {
+      "id": "1.3.2-9",
+      "query": "f(3, 4)",
+      "sourceHash": "d324698ce80465433aa96c514748654eb13f3986818478faf843d7713307f98e",
+      "passed": true,
+      "steps": 23,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 185,
+      "ms": 0
+    },
+    {
+      "id": "1.3.2-10",
+      "query": "f_2(3, 4)",
+      "sourceHash": "246e39088defa14f950681009e4e9177d44a8a1f65701743a101fcd364026cb7",
+      "passed": true,
+      "steps": 22,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 151,
+      "ms": 0
+    },
+    {
+      "id": "1.3.2-11",
+      "query": "f_3(3, 4)",
+      "sourceHash": "009d61ed09fb3aabee412952008383a6bb8a079268161ecd1d2a7494e4aa2f07",
+      "passed": true,
+      "steps": 21,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 154,
+      "ms": 0
+    },
+    {
+      "id": "1.3.2-12",
+      "query": "expmod(4, 3, 5)",
+      "sourceHash": "77d20d4b50bc3db0bf8cca4b7de7b3e80ef4d501ef7744d2952f267f8ef20f0b",
+      "passed": true,
+      "steps": 79,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 285,
+      "ms": 1
+    },
+    {
+      "id": "1.3.2-13",
+      "query": "expmod(4, 3, 5)",
+      "sourceHash": "77d20d4b50bc3db0bf8cca4b7de7b3e80ef4d501ef7744d2952f267f8ef20f0b",
+      "passed": true,
+      "steps": 79,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 285,
+      "ms": 1
+    },
+    {
+      "id": "1.3.2-15",
+      "query": "expmod(4, 3, 5)",
+      "sourceHash": "52f6f9070d65492cb640384487aeeedd3057a35081c356dfeee1ac303ae247c0",
+      "passed": true,
+      "steps": 57,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 361,
+      "ms": 1
+    },
+    {
+      "id": "1.3.3-1",
+      "query": "search(x => x * x - 1, 0, 2)",
+      "sourceHash": "69922ac7a712c454eb7f27a578df5bd5067bc7b3864e071894c0f9701bb2cf44",
+      "passed": true,
+      "steps": 45,
+      "expressions": 3,
+      "comparison": "value",
+      "queryOffset": 670,
+      "ms": 1
+    },
+    {
+      "id": "1.3.3-2",
+      "query": "close_enough(7.7654, 7.7666)",
+      "sourceHash": "f9f5c2a216864ef2dcc74d44ee73c3d3be9df848397a9649506e85f9ef9f1af8",
+      "passed": true,
+      "steps": 15,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 114,
+      "ms": 0
+    },
+    {
+      "id": "1.3.3-3",
+      "query": "half_interval_method(math_sin, 2, 4)",
+      "sourceHash": "c181d3cae243dceeaa5661d766bc5f688c5de030d1cee1c2e5b8675e6163ab0b",
+      "passed": true,
+      "steps": 454,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1239,
+      "ms": 12
+    },
+    {
+      "id": "1.3.3-4",
+      "query": "half_interval_method(math_sin, 2, 4)",
+      "sourceHash": "c181d3cae243dceeaa5661d766bc5f688c5de030d1cee1c2e5b8675e6163ab0b",
+      "passed": true,
+      "steps": 454,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1239,
+      "ms": 12
+    },
+    {
+      "id": "1.3.3-5",
+      "query": "half_interval_method(x => x * x * x - 2 * x - 3, 1, 2)",
+      "sourceHash": "838664cec4dd3edf510b6e34ef16c3d80fd34a4f38316cf7b965a4bcf617a21f",
+      "passed": true,
+      "steps": 491,
+      "expressions": 61,
+      "comparison": "value",
+      "queryOffset": 1211,
+      "ms": 13
+    },
+    {
+      "id": "1.3.3-6",
+      "query": "fixed_point(math_cos, 1)",
+      "sourceHash": "8c9ed1ddca7215b6cf112b650a9a6dba2593b661a3cb78b9b699ebc1b7136edf",
+      "passed": true,
+      "steps": 573,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 492,
+      "ms": 14
+    },
+    {
+      "id": "1.3.3-7",
+      "query": "fixed_point(math_cos, 1)",
+      "sourceHash": "8c9ed1ddca7215b6cf112b650a9a6dba2593b661a3cb78b9b699ebc1b7136edf",
+      "passed": true,
+      "steps": 573,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 492,
+      "ms": 15
+    },
+    {
+      "id": "1.3.3-8",
+      "query": "fixed_point(y => math_sin(y) + math_cos(y), 1)",
+      "sourceHash": "187196481fb55e0b6a895c99b96af619ab43ca13195aa4857a8f7d90540a6ce7",
+      "passed": true,
+      "steps": 622,
+      "expressions": 76,
+      "comparison": "value",
+      "queryOffset": 520,
+      "ms": 14
+    },
+    {
+      "id": "1.3.3-10",
+      "query": "sqrt(5)",
+      "sourceHash": "6719dffb2b568331deb65713bcd914e848cfe17f8eec2938a60b9a2105322eb5",
+      "passed": true,
+      "steps": 152,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 521,
+      "ms": 2
+    },
+    {
+      "id": "1.3.4-1",
+      "query": "average_damp(square)(10)",
+      "sourceHash": "fa1bfe6461ad036bdf1533d28ddc19e164e6c46887223fb77f49c2059ccec03f",
+      "passed": true,
+      "steps": 20,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 158,
+      "ms": 0
+    },
+    {
+      "id": "1.3.4-2",
+      "query": "average_damp(square)(10)",
+      "sourceHash": "bfc8ad7eb1035f7ae48f78737b7dd34147e651d99f50d9f755b4452d0e5d1142",
+      "passed": true,
+      "steps": 20,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 158,
+      "ms": 0
+    },
+    {
+      "id": "1.3.4-3",
+      "query": "sqrt(6)",
+      "sourceHash": "50085d844fc1e6e65a5e3f152e96f774922ce865f2b13e41b5bd402441b31e9a",
+      "passed": true,
+      "steps": 171,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 587,
+      "ms": 3
+    },
+    {
+      "id": "1.3.4-4",
+      "query": "cube_root(27)",
+      "sourceHash": "7530c3834e2a9b24659e135788a060e6cbdfb1d833a16904f03558cfc9cd3975",
+      "passed": true,
+      "steps": 744,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 642,
+      "ms": 18
+    },
+    {
+      "id": "1.3.4-5",
+      "query": "deriv(cube)(5)",
+      "sourceHash": "68a27f305dcdec7bb22fffb348c9f8250ebfe0097df6c3125137b9d71874af6d",
+      "passed": true,
+      "steps": 25,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 125,
+      "ms": 3
+    },
+    {
+      "id": "1.3.4-6",
+      "query": "dx",
+      "sourceHash": "352ae36f0e4324c1a92e5a29335dbd1626d0fe953794db650b8b4209f47f819a",
+      "passed": true,
+      "steps": 3,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 21,
+      "ms": 0
+    },
+    {
+      "id": "1.3.4-7",
+      "query": "deriv(cube)(5)",
+      "sourceHash": "68a27f305dcdec7bb22fffb348c9f8250ebfe0097df6c3125137b9d71874af6d",
+      "passed": true,
+      "steps": 25,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 125,
+      "ms": 1
+    },
+    {
+      "id": "1.3.4-8",
+      "query": "sqrt(6)",
+      "sourceHash": "1f51c04192def42f5945f308f945167aed707349036a4552765b9ca9933e370d",
+      "passed": true,
+      "steps": 321,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 759,
+      "ms": 7
+    },
+    {
+      "id": "1.3.4-9",
+      "query": "sqrt(6)",
+      "sourceHash": "2f1eedb623cd6020091e8c8a0d12799aad9b77da8674c3cc8080bc558cb8da36",
+      "passed": true,
+      "steps": 321,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 759,
+      "ms": 7
+    },
+    {
+      "id": "1.3.4-10",
+      "query": "sqrt(6)",
+      "sourceHash": "2d69e1ca0ec2234d3056154073833d4aaa6d2ca2e9390fbe2441815769cc7066",
+      "passed": true,
+      "steps": 175,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 751,
+      "ms": 3
+    },
+    {
+      "id": "1.3.4-11",
+      "query": "sqrt(6)",
+      "sourceHash": "629029e0d66098d93d14f735e253bef8272c5853d787b6ecaba8f8427e3e888a",
+      "passed": true,
+      "steps": 175,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 751,
+      "ms": 3
+    },
+    {
+      "id": "1.3.4-12",
+      "query": "sqrt(6)",
+      "sourceHash": "6cf3e3baf770c7900b80ae6f4d0145a409adf50eadcaec6cf4ecbb5c2e50846c",
+      "passed": true,
+      "steps": 321,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 938,
+      "ms": 7
+    },
+    {
+      "id": "2-1",
+      "query": "linear_combination(1, 2, 3, 4)",
+      "sourceHash": "7a05ee376c6993b0eff2f16a8c9b38bbd66225bbb5df96198838f82b328e14c0",
+      "passed": true,
+      "steps": 9,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 71,
+      "ms": 0
+    },
+    {
+      "id": "2.1.1-2",
+      "query": "head(x)",
+      "sourceHash": "a468e324117f855696fe6b719ae3ae5646ff5ee2ea8297cf92e589676a25c16b",
+      "passed": true,
+      "steps": 20,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 565,
+      "ms": 1
+    },
+    {
+      "id": "2.1.1-3",
+      "query": "head(x)",
+      "sourceHash": "a468e324117f855696fe6b719ae3ae5646ff5ee2ea8297cf92e589676a25c16b",
+      "passed": true,
+      "steps": 20,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 565,
+      "ms": 1
+    },
+    {
+      "id": "2.1.1-4",
+      "query": "tail(x)",
+      "sourceHash": "844bf4ccf714bca944c55c7774eae63dfb6ff5613af9f5ea80280bbf578bf0ff",
+      "passed": true,
+      "steps": 20,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 473,
+      "ms": 1
+    },
+    {
+      "id": "2.1.1-5",
+      "query": "head(head(z))",
+      "sourceHash": "82eca0aa5ebc8c7436e5cc1516269843b5862fe98886188f828bdb6d32521507",
+      "passed": true,
+      "steps": 43,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 611,
+      "ms": 1
+    },
+    {
+      "id": "2.1.1-6",
+      "query": "head(head(z))",
+      "sourceHash": "82eca0aa5ebc8c7436e5cc1516269843b5862fe98886188f828bdb6d32521507",
+      "passed": true,
+      "steps": 43,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 611,
+      "ms": 1
+    },
+    {
+      "id": "2.1.1-7",
+      "query": "head(tail(z))",
+      "sourceHash": "82eca0aa5ebc8c7436e5cc1516269843b5862fe98886188f828bdb6d32521507",
+      "passed": true,
+      "steps": 43,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 611,
+      "ms": 1
+    },
+    {
+      "id": "2.1.1-8",
+      "query": "numer(make_rat(2, 3))",
+      "sourceHash": "3f4a3f0542f5c2c184dc8d26fa882908b42c8bef24b1e3c850f3dfd0d6abdf65",
+      "passed": true,
+      "steps": 27,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 668,
+      "ms": 1
+    },
+    {
+      "id": "2.1.1-9",
+      "query": "print_rat(one_half)",
+      "sourceHash": "2dd9d0474a50060d0fd1686e22bd197bcad58ae2d4c3d7b849c573c44a5899be",
+      "passed": true,
+      "steps": 71,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 932,
+      "ms": 2
+    },
+    {
+      "id": "2.1.1-10",
+      "query": "print_rat(one_half)",
+      "sourceHash": "2dd9d0474a50060d0fd1686e22bd197bcad58ae2d4c3d7b849c573c44a5899be",
+      "passed": true,
+      "steps": 71,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 932,
+      "ms": 1
+    },
+    {
+      "id": "2.1.1-12",
+      "query": "print_rat(add_rat(one_half, one_third))",
+      "sourceHash": "f349c3649511900bb29c3a051488c8df133c67a0643814a8c5f58f87c7b89fd2",
+      "passed": true,
+      "steps": 198,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1537,
+      "ms": 4
+    },
+    {
+      "id": "2.1.1-13",
+      "query": "print_rat(mul_rat(one_half, one_third))",
+      "sourceHash": "f349c3649511900bb29c3a051488c8df133c67a0643814a8c5f58f87c7b89fd2",
+      "passed": true,
+      "steps": 162,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1537,
+      "ms": 4
+    },
+    {
+      "id": "2.1.1-14",
+      "query": "print_rat(add_rat(one_third, one_third))",
+      "sourceHash": "de7d8524e79a5f991c0d9fe65ee4fcb0f380e170a033485f47dd902147c25e89",
+      "passed": true,
+      "steps": 189,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1503,
+      "ms": 4
+    },
+    {
+      "id": "2.1.1-15",
+      "query": "make_rat(4, 6)",
+      "sourceHash": "107f00a5519d30147f8ff3d6f7416e9033402b7894b7f0bce6e8f7e362721e83",
+      "passed": true,
+      "steps": 40,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 776,
+      "ms": 3
+    },
+    {
+      "id": "2.1.1-16",
+      "query": "print_rat(add_rat(one_third, one_third))",
+      "sourceHash": "1896d93ff68a13c8d12c9299b5cc291e772a13aaaff244ee41fca470dcae2cb3",
+      "passed": true,
+      "steps": 242,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1611,
+      "ms": 5
+    },
+    {
+      "id": "2.1.2-1",
+      "query": "print_rat(one_half)",
+      "sourceHash": "84f988954dc50c7164d7b26b82b1b24bc9a59d0a31f3d6dac4f258970486cd33",
+      "passed": true,
+      "steps": 167,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1277,
+      "ms": 3
+    },
+    {
+      "id": "2.1.3-1",
+      "query": "head(x)",
+      "sourceHash": "20a4e3440196368f104753c777cfcb3c8a565e60d96f1117a84f45103da12eff",
+      "passed": true,
+      "steps": 17,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 554,
+      "ms": 1
+    },
+    {
+      "id": "2.1.4-1",
+      "query": "print_interval(add_interval(make_interval(1, 2), \n                            make_interval(3, 5)))",
+      "sourceHash": "82fcd2aa0955a63423388458d46866d1a1b27b85930f68ca9d180a9af0b66d37",
+      "passed": true,
+      "steps": 156,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 1254,
+      "ms": 2
+    },
+    {
+      "id": "2.1.4-2",
+      "query": "print_interval(mul_interval(make_interval(1, 2), \n                            make_interval(3, 5)))",
+      "sourceHash": "77db9b1e4281fd9e3dfaf2ec442fc0f49f736b2461f064778f7addeb73f9f5b8",
+      "passed": true,
+      "steps": 234,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 1488,
+      "ms": 6
+    },
+    {
+      "id": "2.1.4-3",
+      "query": "print_interval(div_interval(make_interval(1, 2), \n                            make_interval(3, 5)))",
+      "sourceHash": "7990967138f02e54a517d9aafeb0df2aed07abf361e0bf3bfeefd9f14c31956d",
+      "passed": true,
+      "steps": 282,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 1645,
+      "ms": 7
+    },
+    {
+      "id": "2.1.4-9",
+      "query": "width(my_interval)",
+      "sourceHash": "53b9caf6f0d8aa062a17caee864770e097f1b5db0da674593bbabf6ed8613245",
+      "passed": true,
+      "steps": 57,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 970,
+      "ms": 1
+    },
+    {
+      "id": "2.1.4-11",
+      "query": "display(print_interval(par2(pair(4, 6), pair(7, 8))))",
+      "sourceHash": "b663fc964267713b174cfa2430d64e1ce4985203d3f3a49ff16927bfe4d7df78",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 28
+    },
+    {
+      "id": "2.2.1-1",
+      "query": "pair(1, \n     pair(2, \n          pair(3, \n               pair(4, null))))",
+      "sourceHash": "3f11250417e58ec546868873ce45eebda79c1d6833b5f2bcb39040fd5d8db183",
+      "passed": true,
+      "steps": 18,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 106,
+      "ms": 2
+    },
+    {
+      "id": "2.2.1-2",
+      "query": "one_through_four",
+      "sourceHash": "3f727486b22d15eefc3d90e4297df402e98a513a0d28a33c1085c90c50a07494",
+      "passed": true,
+      "steps": 32,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 224,
+      "ms": 1
+    },
+    {
+      "id": "2.2.1-3",
+      "query": "one_through_four",
+      "sourceHash": "3f727486b22d15eefc3d90e4297df402e98a513a0d28a33c1085c90c50a07494",
+      "passed": true,
+      "steps": 32,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 224,
+      "ms": 1
+    },
+    {
+      "id": "2.2.1-4",
+      "query": "head(one_through_four)",
+      "sourceHash": "8cb875f7bd3525c882634869df46b2512dcbead816419ab4fc012205e4ececa5",
+      "passed": true,
+      "steps": 45,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 660,
+      "ms": 1
+    },
+    {
+      "id": "2.2.1-5",
+      "query": "tail(one_through_four)",
+      "sourceHash": "89bd6149b9866cfad594df97d95c3d581df73cb1e160c19cc0c5a6c1b56fdaef",
+      "passed": true,
+      "steps": 45,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 568,
+      "ms": 1
+    },
+    {
+      "id": "2.2.1-6",
+      "query": "head(tail(one_through_four))",
+      "sourceHash": "8cb875f7bd3525c882634869df46b2512dcbead816419ab4fc012205e4ececa5",
+      "passed": true,
+      "steps": 58,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 660,
+      "ms": 1
+    },
+    {
+      "id": "2.2.1-7",
+      "query": "pair(10, one_through_four)",
+      "sourceHash": "3f727486b22d15eefc3d90e4297df402e98a513a0d28a33c1085c90c50a07494",
+      "passed": true,
+      "steps": 36,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 224,
+      "ms": 1
+    },
+    {
+      "id": "2.2.1-8",
+      "query": "pair(5, one_through_four)",
+      "sourceHash": "3f727486b22d15eefc3d90e4297df402e98a513a0d28a33c1085c90c50a07494",
+      "passed": true,
+      "steps": 36,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 224,
+      "ms": 1
+    },
+    {
+      "id": "2.2.1-11",
+      "query": "list_ref(squares, 3)",
+      "sourceHash": "85a979986ebcda3eb0d559ac9cb3bb30ab87a61d31f97263da2a6c9de04a949c",
+      "passed": true,
+      "steps": 117,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 776,
+      "ms": 3
+    },
+    {
+      "id": "2.2.1-12",
+      "query": "list_ref(squares, 3)",
+      "sourceHash": "85a979986ebcda3eb0d559ac9cb3bb30ab87a61d31f97263da2a6c9de04a949c",
+      "passed": true,
+      "steps": 117,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 776,
+      "ms": 3
+    },
+    {
+      "id": "2.2.1-13",
+      "query": "length(odds)",
+      "sourceHash": "0dd9751565f6850ef403466f3d5c44a61af0c268d3710a382eb464f109feb8a7",
+      "passed": true,
+      "steps": 138,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 523,
+      "ms": 2
+    },
+    {
+      "id": "2.2.1-14",
+      "query": "length(odds)",
+      "sourceHash": "191945a5a42df40b9693a8773deb13535827fee2d7e7450ae2a4a27a3b526aad",
+      "passed": true,
+      "steps": 142,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 556,
+      "ms": 3
+    },
+    {
+      "id": "2.2.1-15",
+      "query": "length(odds)",
+      "sourceHash": "c3e5142f5893c04ccc618890615a9d585eab85c81f950d1d246fdf7dfb55d9e9",
+      "passed": true,
+      "steps": 142,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 620,
+      "ms": 3
+    },
+    {
+      "id": "2.2.1-16",
+      "query": "append(squares, odds)",
+      "sourceHash": "ae3a22b2a0189b321db92fbf5eefa55d39b282c3dbdb4be95590313c1760f70b",
+      "passed": true,
+      "steps": 278,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 828,
+      "ms": 6
+    },
+    {
+      "id": "2.2.1-17",
+      "query": "append(odds, squares)",
+      "sourceHash": "ae3a22b2a0189b321db92fbf5eefa55d39b282c3dbdb4be95590313c1760f70b",
+      "passed": true,
+      "steps": 238,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 828,
+      "ms": 5
+    },
+    {
+      "id": "2.2.1-18",
+      "query": "append(squares, odds)",
+      "sourceHash": "9662262e7d9d6fa4d4b7a6b53c48150c0e104ffc0b3a40559ffa7ef150e96056",
+      "passed": true,
+      "steps": 278,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 828,
+      "ms": 6
+    },
+    {
+      "id": "2.2.1-37",
+      "query": "scale_list(list(1, 2, 3, 4, 5), 10)",
+      "sourceHash": "2818bf4b7cf6157f34202ad8b926b101bbd0fab238565ebaacf61a78581a7d2f",
+      "passed": true,
+      "steps": 252,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 793,
+      "ms": 4
+    },
+    {
+      "id": "2.2.1-39",
+      "query": "map(abs, list(-10, 2.5, -11.6, 17))",
+      "sourceHash": "232483b9442fb05b16d642d9492cfd70ca5e7e5c0563a40f60613e5543b71b10",
+      "passed": true,
+      "steps": 229,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 819,
+      "ms": 4
+    },
+    {
+      "id": "2.2.1-40",
+      "query": "map(abs, list(-10, 2.5, -11.6, 17))",
+      "sourceHash": "232483b9442fb05b16d642d9492cfd70ca5e7e5c0563a40f60613e5543b71b10",
+      "passed": true,
+      "steps": 229,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 819,
+      "ms": 5
+    },
+    {
+      "id": "2.2.1-41",
+      "query": "map(x => x * x, list(1, 2, 3, 4))",
+      "sourceHash": "be938c3c0fa68ab3027e2970878a5fdb362ec6d2393cd80f79de4e2dc98678d1",
+      "passed": true,
+      "steps": 217,
+      "expressions": 6,
+      "comparison": "value",
+      "queryOffset": 769,
+      "ms": 3
+    },
+    {
+      "id": "2.2.1-42",
+      "query": "scale_list(list(1, 2, 3, 4, 5), 10)",
+      "sourceHash": "5469969861f726e65826f55f167534c2fa83470dabf6aeb17d51a69cb73a4350",
+      "passed": true,
+      "steps": 489,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1109,
+      "ms": 14
+    },
+    {
+      "id": "2.2.2-1",
+      "query": "pair(list(1, 2), list(3, 4))",
+      "sourceHash": "41fe3e1a1e0fa1e3ece1325fcfe6ec6451d2812f4429bb0c80dfc856859c4286",
+      "passed": true,
+      "steps": 40,
+      "expressions": 3,
+      "comparison": "value",
+      "queryOffset": 180,
+      "ms": 1
+    },
+    {
+      "id": "2.2.2-2",
+      "query": "x",
+      "sourceHash": "2f5b78da51727b7ae549dbded12fd5e58afeb0a7a8fe87232a5507f95d2e6194",
+      "passed": true,
+      "steps": 41,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 221,
+      "ms": 1
+    },
+    {
+      "id": "2.2.2-3",
+      "query": "length(x)",
+      "sourceHash": "25eb50f0e8a03fbea4902606060419611838881486250b03da9545dc74fe480d",
+      "passed": true,
+      "steps": 127,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 565,
+      "ms": 2
+    },
+    {
+      "id": "2.2.2-4",
+      "query": "count_leaves(x)",
+      "sourceHash": "8993cc8a900c569795866fc8a84aecd781bda9b5f11566986dd05d813820d194",
+      "passed": true,
+      "steps": 363,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 825,
+      "ms": 5
+    },
+    {
+      "id": "2.2.2-5",
+      "query": "list(x, x)",
+      "sourceHash": "2f5b78da51727b7ae549dbded12fd5e58afeb0a7a8fe87232a5507f95d2e6194",
+      "passed": true,
+      "steps": 58,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 221,
+      "ms": 1
+    },
+    {
+      "id": "2.2.2-6",
+      "query": "length(list(x, x))",
+      "sourceHash": "25eb50f0e8a03fbea4902606060419611838881486250b03da9545dc74fe480d",
+      "passed": true,
+      "steps": 120,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 565,
+      "ms": 2
+    },
+    {
+      "id": "2.2.2-7",
+      "query": "count_leaves(list(x, x))",
+      "sourceHash": "8993cc8a900c569795866fc8a84aecd781bda9b5f11566986dd05d813820d194",
+      "passed": true,
+      "steps": 804,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 825,
+      "ms": 14
+    },
+    {
+      "id": "2.2.2-8",
+      "query": "count_leaves(pair(list(1, 2), list(3, 4)))",
+      "sourceHash": "7035c6de17f1a7852d8e8ed264fb57a72db7fb1fe006a025d5d6815d3a214240",
+      "passed": true,
+      "steps": 362,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 784,
+      "ms": 5
+    },
+    {
+      "id": "2.2.2-37",
+      "query": "scale_tree(list(1, list(2, list(3, 4), 5), list(6, 7)),\n           10)",
+      "sourceHash": "c0cb7ac5b26d763cb636ba4b06cf25ca548229a4edd17fada76ab491589aafa7",
+      "passed": true,
+      "steps": 745,
+      "expressions": 5,
+      "comparison": "value",
+      "queryOffset": 856,
+      "ms": 14
+    },
+    {
+      "id": "2.2.2-38",
+      "query": "scale_tree(list(1, list(2, list(3, 4), 5), list(6, 7)),\n           10)",
+      "sourceHash": "c0cb7ac5b26d763cb636ba4b06cf25ca548229a4edd17fada76ab491589aafa7",
+      "passed": true,
+      "steps": 745,
+      "expressions": 5,
+      "comparison": "value",
+      "queryOffset": 856,
+      "ms": 20
+    },
+    {
+      "id": "2.2.2-39",
+      "query": "scale_tree(list(1, list(2, list(3, 4), 5), list(6, 7)),\n           10)",
+      "sourceHash": "a7c3efe574e380de7dee451e9184e0d581eae310452262346332e71f89bda80c",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 37
+    },
+    {
+      "id": "2.2.3-1",
+      "query": "sum_odd_squares(list(list(2, 3), list(4, 5)))",
+      "sourceHash": "62269615c99d7385665c56389f88fb91fbc7da7ecb97c9c997a461e91a4e3ed7",
+      "passed": true,
+      "steps": 469,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 941,
+      "ms": 8
+    },
+    {
+      "id": "2.2.3-2",
+      "query": "even_fibs(9)",
+      "sourceHash": "bfec1d470fccb3aa1c49279804363838da6f87ecaad44c57668d03d853a51d47",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 21
+    },
+    {
+      "id": "2.2.3-3",
+      "query": "map(square, list(1, 2, 3, 4, 5))",
+      "sourceHash": "9ac2507b63bed9944be1f87213fa9e15760b286f435ad792d6b8aab8f7c95651",
+      "passed": true,
+      "steps": 272,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 811,
+      "ms": 5
+    },
+    {
+      "id": "2.2.3-4",
+      "query": "filter(is_odd, list(1, 2, 3, 4, 5))",
+      "sourceHash": "1c57917f7e6c9a4c555cb363c6c9049a5b895a4a0aa50f379f0f25228cf5bf4e",
+      "passed": true,
+      "steps": 313,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 928,
+      "ms": 5
+    },
+    {
+      "id": "2.2.3-5",
+      "query": "filter(is_odd, list(1, 2, 3, 4, 5))",
+      "sourceHash": "1c57917f7e6c9a4c555cb363c6c9049a5b895a4a0aa50f379f0f25228cf5bf4e",
+      "passed": true,
+      "steps": 313,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 928,
+      "ms": 7
+    },
+    {
+      "id": "2.2.3-7",
+      "query": "accumulate(plus, 0, list(1, 2, 3, 4, 5))",
+      "sourceHash": "d38292cb89a7e7dda35d614b03cfc8803ad8161e59af60bc2f27242ca08ff9ec",
+      "passed": true,
+      "steps": 252,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 848,
+      "ms": 4
+    },
+    {
+      "id": "2.2.3-8",
+      "query": "accumulate(times, 1, list(1, 2, 3, 4, 5))",
+      "sourceHash": "9fa3b8783b34a370f07e332e3ac5685ac7278d530254f93c2599d3afbee5bd69",
+      "passed": true,
+      "steps": 252,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 849,
+      "ms": 4
+    },
+    {
+      "id": "2.2.3-9",
+      "query": "accumulate(pair, null, list(1, 2, 3, 4, 5))",
+      "sourceHash": "f92f51293ee56eaaa0c4506a06cce73ee74f2e234765b7f95f934ee10d38ad25",
+      "passed": true,
+      "steps": 247,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 805,
+      "ms": 4
+    },
+    {
+      "id": "2.2.3-10",
+      "query": "enumerate_interval(2, 7)",
+      "sourceHash": "9d8192355275509a0e4a9a378d70db161c38df30c30cefb3a7429b0b88f0783a",
+      "passed": true,
+      "steps": 74,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 267,
+      "ms": 1
+    },
+    {
+      "id": "2.2.3-11",
+      "query": "enumerate_interval(2, 7)",
+      "sourceHash": "9d8192355275509a0e4a9a378d70db161c38df30c30cefb3a7429b0b88f0783a",
+      "passed": true,
+      "steps": 74,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 267,
+      "ms": 1
+    },
+    {
+      "id": "2.2.3-12",
+      "query": "enumerate_tree(list(1, list(2, list(3, 4)), 5))",
+      "sourceHash": "5ff36d2ab2ac89ee8f91269599ccf9172efc450777cc1a162810342778438eae",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 20
+    },
+    {
+      "id": "2.2.3-13",
+      "query": "enumerate_tree(list(1, list(2, list(3, 4)), 5))",
+      "sourceHash": "5ff36d2ab2ac89ee8f91269599ccf9172efc450777cc1a162810342778438eae",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 21
+    },
+    {
+      "id": "2.2.3-14",
+      "query": "sum_odd_squares(list(list(2, 3), list(4, 5)))",
+      "sourceHash": "babc3cd3ef7afc31501c992242b241acf4966640046dee423fc641da8fb43ae7",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 27
+    },
+    {
+      "id": "2.2.3-15",
+      "query": "even_fibs(9)",
+      "sourceHash": "da5fa7bda4e587622277f7d519e815fd83d2f8ed54c6d64d9030786f8fa715d4",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 33
+    },
+    {
+      "id": "2.2.3-16",
+      "query": "list_fib_squares(10)",
+      "sourceHash": "6238a708ba58221c6fb0c6e20f85caf78f95fc07eeea1495d6a0b8a15951cef8",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 33
+    },
+    {
+      "id": "2.2.3-17",
+      "query": "list_fib_squares(10)",
+      "sourceHash": "6238a708ba58221c6fb0c6e20f85caf78f95fc07eeea1495d6a0b8a15951cef8",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 32
+    },
+    {
+      "id": "2.2.3-18",
+      "query": "product_of_squares_of_odd_elements(list(1, 2, 3, 4, 5))",
+      "sourceHash": "7b6c68ab40315e96a497fb5d0365d6689ac1d9e7c804de90e10231f6ffeb4d47",
+      "passed": true,
+      "steps": 887,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1879,
+      "ms": 26
+    },
+    {
+      "id": "2.2.3-19",
+      "query": "product_of_squares_of_odd_elements(list(1, 2, 3, 4, 5))",
+      "sourceHash": "7b6c68ab40315e96a497fb5d0365d6689ac1d9e7c804de90e10231f6ffeb4d47",
+      "passed": true,
+      "steps": 887,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1879,
+      "ms": 25
+    },
+    {
+      "id": "2.2.3-20",
+      "query": "salary_of_highest_paid_programmer(my_records)",
+      "sourceHash": "b37bb302094e846ff333949f971671bfb97a61881b7c4b3f33279af9d1e4cb52",
+      "passed": true,
+      "steps": 817,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 2110,
+      "ms": 38
+    },
+    {
+      "id": "2.2.3-44",
+      "query": "accumulate(append, \n           null, \n           map(i => map(j => list(i, j),\n                        enumerate_interval(1, i - 1)),\n               enumerate_interval(1, n)))",
+      "sourceHash": "65b41761d97d944b9c5b285fb1a9b25fbbc5dc2c0e974ffc48bb515f6cd27311",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 39
+    },
+    {
+      "id": "2.2.3-45",
+      "query": "flatmap(x => list(x, x), list(1, 2, 3, 4))",
+      "sourceHash": "4f7e5da766a1f6fd3cd01dc9365fb70383a8ab4cb27c7592c9286c09b426a99e",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 38
+    },
+    {
+      "id": "2.2.3-46",
+      "query": "is_prime_sum(list(8, 9))",
+      "sourceHash": "038cd05ce9938f7c810f559ed7e4f40003e961acd18667580f792c5f2646936e",
+      "passed": true,
+      "steps": 140,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1129,
+      "ms": 4
+    },
+    {
+      "id": "2.2.3-47",
+      "query": "make_pair_sum(list(8, 9))",
+      "sourceHash": "dfe18010869dba62f381820006d21e1c1acca05193501d1e551c6a0452caf11e",
+      "passed": true,
+      "steps": 125,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 745,
+      "ms": 2
+    },
+    {
+      "id": "2.2.3-48",
+      "query": "prime_sum_pairs(6)",
+      "sourceHash": "96d9a87baf88eb2977dc8a9a8c5ab698f7d125ed1e6c78b469dd802d821247e2",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 43
+    },
+    {
+      "id": "2.2.3-49",
+      "query": "permutations(list(1, 2, 3))",
+      "sourceHash": "953dd17277b243c74783cd050d483ce2713049e9060709e4a0253bd72373ff58",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 89
+    },
+    {
+      "id": "2.2.3-50",
+      "query": "length(remove(3, list(1, 2, 3, 4, 5)))",
+      "sourceHash": "46680854815b770cb8fe7d87c497df7d72dc32417a911638a655a466bf8f6fc3",
+      "passed": true,
+      "steps": 617,
+      "expressions": 3,
+      "comparison": "value",
+      "queryOffset": 1195,
+      "ms": 17
+    },
+    {
+      "id": "2.2.4-14",
+      "query": "my_mapped_vector",
+      "sourceHash": "64f50f25872992bc9b712fa11870888b4fc59656164558752ba76a00e8cf4250",
+      "passed": true,
+      "steps": 498,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 2366,
+      "ms": 18
+    },
+    {
+      "id": "2.2.4-15",
+      "query": "frame_coord_map(a_frame)(make_vect(0, 0))",
+      "sourceHash": "5503b3cf0c612930d02137a3b5192259fbc720fce349289c99f4eef0c9ea1c69",
+      "passed": true,
+      "steps": 492,
+      "expressions": 3,
+      "comparison": "value",
+      "queryOffset": 2200,
+      "ms": 12
+    },
+    {
+      "id": "2.2.4-16",
+      "query": "origin_frame(a_frame)",
+      "sourceHash": "5a89938ebfa2d931182f317be509916e6e18623b06c71f1666affc944fb6464c",
+      "passed": true,
+      "steps": 77,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1861,
+      "ms": 4
+    },
+    {
+      "id": "2.2.4-21",
+      "query": "my_painter(my_frame)",
+      "sourceHash": "fa950026a62ae00956eb0c121c3b10e4336c1738ffcbc12633ec13aca320928e",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 42
+    },
+    {
+      "id": "2.2.4-26",
+      "query": "flipped_outline_painter(unit_frame)",
+      "sourceHash": "8e478b218269b01d8f9758bd349a876f18587f2cc1e4700b798d502c5f2ce970",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 64
+    },
+    {
+      "id": "2.2.4-27",
+      "query": "flipped_outline_painter(unit_frame)",
+      "sourceHash": "928e7facd9b9fbf0028ee1ace626dba83b7b615908939f4d02aaab84fab931a1",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 63
+    },
+    {
+      "id": "2.2.4-28",
+      "query": "shrunk_outline_painter(unit_frame)",
+      "sourceHash": "24ec3ea9a1b28268e4ca61a1006241f0d03a899c55c37ea4589f4a27ed61c0f7",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 64
+    },
+    {
+      "id": "2.2.4-29",
+      "query": "rotated_outline_painter(unit_frame)",
+      "sourceHash": "9504b3ca4b62ad0bb5074bf835ef3146eeb6341da722644be23d5b98c41d1f16",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 65
+    },
+    {
+      "id": "2.2.4-30",
+      "query": "squashed_outline_painter(unit_frame)",
+      "sourceHash": "047e2699b64fa4cd74c8c790d74c6b76fa513a8b0d699e5c756d8ae7202dcbe4",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 91
+    },
+    {
+      "id": "2.2.4-31",
+      "query": "beside(x_painter, x_painter)(unit_frame)",
+      "sourceHash": "1bd61969ed82709110a02bfa59865fea0503edd8a133ae905569e7b9f0a02765",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 44
+    },
+    {
+      "id": "2.3.1-1",
+      "query": "b",
+      "sourceHash": "1bf749c32e447a16c2ea9bd5ea9eec724dc454e85a93997ca37b723e2b882f6a",
+      "passed": true,
+      "steps": 4,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 27,
+      "ms": 0
+    },
+    {
+      "id": "2.3.1-2",
+      "query": "list(a, b)",
+      "sourceHash": "1669c6f4c64b1585b042317486a05fdbcd203f003178c04a5f4bbb6b035d8c80",
+      "passed": true,
+      "steps": 21,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 207,
+      "ms": 1
+    },
+    {
+      "id": "2.3.1-3",
+      "query": "list(\"a\", \"b\")",
+      "sourceHash": "6a84ac8d01478eb043b78860f6d98d5b170fd45b459ed10ccc2fe5c2619e06eb",
+      "passed": true,
+      "steps": 19,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 180,
+      "ms": 0
+    },
+    {
+      "id": "2.3.1-4",
+      "query": "list(\"a\", b)",
+      "sourceHash": "1669c6f4c64b1585b042317486a05fdbcd203f003178c04a5f4bbb6b035d8c80",
+      "passed": true,
+      "steps": 21,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 207,
+      "ms": 0
+    },
+    {
+      "id": "2.3.1-5",
+      "query": "member(\"apple\", list(\"pear\", \"banana\", \"prune\"))",
+      "sourceHash": "2f5e63fd0ab5f5a4c5ccef50e0b6754ea7b98b2908515dcbb2fbcc2d732818a2",
+      "passed": true,
+      "steps": 149,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 767,
+      "ms": 2
+    },
+    {
+      "id": "2.3.1-6",
+      "query": "member(\"apple\", list(\"pear\", \"banana\", \"prune\"))",
+      "sourceHash": "2f5e63fd0ab5f5a4c5ccef50e0b6754ea7b98b2908515dcbb2fbcc2d732818a2",
+      "passed": true,
+      "steps": 149,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 767,
+      "ms": 2
+    },
+    {
+      "id": "2.3.1-7",
+      "query": "member(\"apple\", list(\"x\", \"y\", \"apple\", \"pear\"))",
+      "sourceHash": "2f5e63fd0ab5f5a4c5ccef50e0b6754ea7b98b2908515dcbb2fbcc2d732818a2",
+      "passed": true,
+      "steps": 132,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 767,
+      "ms": 2
+    },
+    {
+      "id": "2.3.2-1",
+      "query": "deriv(list(\"*\", list(\"*\", \"x\", \"y\"), list(\"+\", \"x\", 3)), \"x\")",
+      "sourceHash": "895ec8253bb4134fd86feb804b40656a90798bc36a8efda93c0e8db17a0bae53",
+      "passed": true,
+      "steps": 968,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 2209,
+      "ms": 28
+    },
+    {
+      "id": "2.3.2-11",
+      "query": "deriv(list(\"+\", \"x\", 3), \"x\")",
+      "sourceHash": "895ec8253bb4134fd86feb804b40656a90798bc36a8efda93c0e8db17a0bae53",
+      "passed": true,
+      "steps": 228,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 2209,
+      "ms": 6
+    },
+    {
+      "id": "2.3.2-12",
+      "query": "deriv(list(\"*\", \"x\", \"y\"), \"x\")",
+      "sourceHash": "895ec8253bb4134fd86feb804b40656a90798bc36a8efda93c0e8db17a0bae53",
+      "passed": true,
+      "steps": 418,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 2209,
+      "ms": 9
+    },
+    {
+      "id": "2.3.2-13",
+      "query": "deriv(list(\"*\", list(\"*\", \"x\", \"y\"), list(\"+\", \"x\", 3)), \"x\")",
+      "sourceHash": "895ec8253bb4134fd86feb804b40656a90798bc36a8efda93c0e8db17a0bae53",
+      "passed": true,
+      "steps": 968,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 2209,
+      "ms": 26
+    },
+    {
+      "id": "2.3.2-14",
+      "query": "make_sum(2, 3)",
+      "sourceHash": "9e702b1d969c0a72c25e794be91fc00ba94f719ec88ad351c2ad5bcd7f7a5405",
+      "passed": true,
+      "steps": 43,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 540,
+      "ms": 1
+    },
+    {
+      "id": "2.3.2-15",
+      "query": "number_equal(3, 3)",
+      "sourceHash": "6a1e4d669bf365f3aa4269f0aa9c57a1d2afdd06c5fcd5d2c88f7c880e69f6ee",
+      "passed": true,
+      "steps": 13,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 204,
+      "ms": 0
+    },
+    {
+      "id": "2.3.2-16",
+      "query": "make_product(2, 3)",
+      "sourceHash": "2a7d206a89ab6dc2000251d19fd0023b01fc13e7b3215ec27789b26364646bb3",
+      "passed": true,
+      "steps": 67,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 615,
+      "ms": 1
+    },
+    {
+      "id": "2.3.2-17",
+      "query": "deriv(list(\"+\", \"x\", 3), \"x\")",
+      "sourceHash": "cc175e98aa6c987166e9a9a0ff6264af290673eeef3b58cf26a5db52f6b73e8a",
+      "passed": true,
+      "steps": 229,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 2732,
+      "ms": 6
+    },
+    {
+      "id": "2.3.2-18",
+      "query": "deriv(list(\"*\", \"x\", \"y\"), \"x\")",
+      "sourceHash": "cc175e98aa6c987166e9a9a0ff6264af290673eeef3b58cf26a5db52f6b73e8a",
+      "passed": true,
+      "steps": 419,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 2732,
+      "ms": 9
+    },
+    {
+      "id": "2.3.2-19",
+      "query": "deriv(list(\"*\", list(\"*\", \"x\", \"y\"), list(\"+\", \"x\", 3)), \"x\")",
+      "sourceHash": "cc175e98aa6c987166e9a9a0ff6264af290673eeef3b58cf26a5db52f6b73e8a",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 25
+    },
+    {
+      "id": "2.3.3-1",
+      "query": "is_element_of_set(15,\n    adjoin_set(10, adjoin_set(15, adjoin_set(20, null))))",
+      "sourceHash": "2791cdfc4db8e767a40cbdfb8b33d3a232c57955b4be1fc836a8108425899e30",
+      "passed": true,
+      "steps": 381,
+      "expressions": 4,
+      "comparison": "value",
+      "queryOffset": 1685,
+      "ms": 7
+    },
+    {
+      "id": "2.3.3-2",
+      "query": "adjoin_set(10, adjoin_set(15, adjoin_set(20, null)))",
+      "sourceHash": "72c77183ed44f2a35394021b9af4300657a8e42bd2e4c319268eeae4c1992dc2",
+      "passed": true,
+      "steps": 260,
+      "expressions": 3,
+      "comparison": "value",
+      "queryOffset": 1685,
+      "ms": 4
+    },
+    {
+      "id": "2.3.3-3",
+      "query": "intersection_set(\n   adjoin_set(10, adjoin_set(20, adjoin_set(30, null))),\n   adjoin_set(10, adjoin_set(15, adjoin_set(20, null))))",
+      "sourceHash": "caeb8814371929b2faba20e33313a265553624fbe3a97d8368264365f6422256",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 17
+    },
+    {
+      "id": "2.3.3-9",
+      "query": "entry(\n  left_branch(\n    right_branch(\n      make_tree(10,\n                null,\n                make_tree(30,\n                          make_tree(20, null, null),\n                          null)))))",
+      "sourceHash": "7b6d616f9c983739c3972eaac81af4407933011d83bdeecd6408f1185c01ce84",
+      "passed": true,
+      "steps": 173,
+      "expressions": 6,
+      "comparison": "value",
+      "queryOffset": 864,
+      "ms": 3
+    },
+    {
+      "id": "2.3.3-15",
+      "query": "lookup(3, list(make_record(2, \"Venus\"), \n               make_record(5, \"Jupiter\"),\n               make_record(4, \"Mars\"),\n               make_record(3, \"Earth\"),\n               make_record(6, \"Saturn\")))",
+      "sourceHash": "1283f53aefe5c594c65913620e7d45c3e16d17ca6cf4198b899d737cbb98e59e",
+      "passed": true,
+      "steps": 413,
+      "expressions": 7,
+      "comparison": "value",
+      "queryOffset": 1884,
+      "ms": 10
+    },
+    {
+      "id": "2.3.4-1",
+      "query": "weight_leaf(my_leaf)",
+      "sourceHash": "bf20293fca17649ef531365ebbb305fd2cae8a2b670580c329e788466209b96b",
+      "passed": true,
+      "steps": 73,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 905,
+      "ms": 4
+    },
+    {
+      "id": "2.3.4-2",
+      "query": "make_code_tree(my_leaf_1, my_leaf_2)",
+      "sourceHash": "de8e3ccdc2df4c206681322df278b44793038fd00f6c95f52e63af09f60730a5",
+      "passed": true,
+      "steps": 418,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1731,
+      "ms": 10
+    },
+    {
+      "id": "2.3.4-3",
+      "query": "weight(my_tree)",
+      "sourceHash": "1495a27c6e9fbab5894ec2ea9b5c4978593d5358ebb84c890094ffb1816898b7",
+      "passed": true,
+      "steps": 507,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1785,
+      "ms": 15
+    },
+    {
+      "id": "2.3.4-4",
+      "query": "decode(list(0, 1, 1, 0), my_tree)",
+      "sourceHash": "d267456286cf404a67e9171e444ef1eb2161b5c67270c048780b9c50e9bd41b0",
+      "passed": true,
+      "steps": 996,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 2675,
+      "ms": 37
+    },
+    {
+      "id": "2.3.4-5",
+      "query": "adjoin_set(my_leaf_1, adjoin_set(my_leaf_2, null))",
+      "sourceHash": "0d9076aa0ab684d05eb717f7ea84c37b8d24aaf58435369fc5811f2bfe276688",
+      "passed": true,
+      "steps": 287,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1532,
+      "ms": 7
+    },
+    {
+      "id": "2.3.4-7",
+      "query": "make_leaf_set( list( list(\"A\", 4),\n                     list(\"B\", 2),\n                     list(\"C\", 1),\n                     list(\"D\", 1) ) )",
+      "sourceHash": "1c4fe483a1cd82db314191f89dae7e6587be215fe3df20c0ce1395e103b5ce44",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 32
+    },
+    {
+      "id": "2.4.1-4",
+      "query": "imag_part(result)",
+      "sourceHash": "79b6556dfab316ad94fd6eef3987929c0d7ee72df30d1e88a063b7b5d844b418",
+      "passed": true,
+      "steps": 322,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1963,
+      "ms": 9
+    },
+    {
+      "id": "2.4.1-5",
+      "query": "imag_part(result)",
+      "sourceHash": "66d7c1cc70b06c53f1fc717342c4a4f4bc85566f3d7a3448a1781a1cea8ed82b",
+      "passed": true,
+      "steps": 362,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1970,
+      "ms": 10
+    },
+    {
+      "id": "2.4.2-1",
+      "query": "type_tag(my_frequency_1)",
+      "sourceHash": "a412091105000aff7c41f2a00f8b91e3d630b66acc3afca16f4b6c49f8e5180e",
+      "passed": true,
+      "steps": 54,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1228,
+      "ms": 2
+    },
+    {
+      "id": "2.4.2-3",
+      "query": "imag_part_rectangular(contents(bens_co_num))",
+      "sourceHash": "daf7dc39aa2dd112626ba2ffb99b3c58de6bbd6b54b0e8d83c97db4bbd20f25f",
+      "passed": true,
+      "steps": 69,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1955,
+      "ms": 2
+    },
+    {
+      "id": "2.4.2-4",
+      "query": "imag_part_polar(contents(alyssas_co_num))",
+      "sourceHash": "7f63e28dd6671bd15e349bd829a5747f27ba752e79214f93d15c1d95dc5ca246",
+      "passed": true,
+      "steps": 88,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1858,
+      "ms": 3
+    },
+    {
+      "id": "2.4.2-5",
+      "query": "imag_part(alyssas_co_num)",
+      "sourceHash": "659f0539d195d1d8db8c4f03c0496b1f222728abda17e30917ba631c315d737b",
+      "passed": true,
+      "steps": 154,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 3510,
+      "ms": 5
+    },
+    {
+      "id": "2.4.2-7",
+      "query": "imag_part(alyssas_co_num)",
+      "sourceHash": "dcec63314289e2621e6bcb55e6fdce95260cffa6b4bded2721c190a19fe65a6e",
+      "passed": true,
+      "steps": 158,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 3673,
+      "ms": 5
+    },
+    {
+      "id": "2.4.3-1",
+      "query": "install_rectangular_package()",
+      "sourceHash": "a9f990f466dd16e1ed2fd8eb301486b3cba5c1ea7889cd4c70bd532b2a231e96",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 39
+    },
+    {
+      "id": "2.4.3-2",
+      "query": "install_polar_package()",
+      "sourceHash": "92660623557e6f0c4373e186fb18995307fd4231aa471e505e8e940de1bde702",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 38
+    },
+    {
+      "id": "2.4.3-4",
+      "query": "imag_part(result)",
+      "sourceHash": "f294c89a257128da77781f534f6d9f09e11001f6cc4e24862088d9f4cca5aed9",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 57
+    },
+    {
+      "id": "2.4.3-5",
+      "query": "imag_part(result)",
+      "sourceHash": "6576a24553ef90585016c53bd7b0e012568aea2e0d98f95bc89a4a96f21fd0db",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 79
+    },
+    {
+      "id": "2.4.3-17",
+      "query": "imag_part(result)",
+      "sourceHash": "6e6d38feb94edea53447f40d99613db627b89bbab547baa4de9ea96c7f48a4ae",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 53
+    },
+    {
+      "id": "2.4.3-18",
+      "query": "imag_part(result)",
+      "sourceHash": "6d917d95b6312d6e8536dbb129f88bcffa5a87f432f98b7901509d0817ca5a5d",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 53
+    },
+    {
+      "id": "2.5.1-3",
+      "query": "add(n1, n2)",
+      "sourceHash": "cb5a84204e50e2b10235d11436c936a3a66ed3589aa7c262adde9062da5d0119",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 51
+    },
+    {
+      "id": "2.5.1-4",
+      "query": "add(r1, r2)",
+      "sourceHash": "f492f97ed58d714227a855c07836c2c4b20b551c8cf7c7e8be51986c1d8f1771",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 54
+    },
+    {
+      "id": "2.5.1-5",
+      "query": "install_complex_package()",
+      "sourceHash": "136b737c326e3a489522989d3457399aa5304eba6364335329a091c2642baf39",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 46
+    },
+    {
+      "id": "2.5.1-6",
+      "query": "add(r, p)",
+      "sourceHash": "8ee02d30089b7c29610ca976888a78720233a16b5fb782ad05c84a9deb2ef305",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 56
+    },
+    {
+      "id": "2.5.2-3",
+      "query": "get_coercion(\"javascript_number\", \"complex\")",
+      "sourceHash": "b1477da7864bc2223916bd19d17f7df51fff49e0e12a2f13aa6cc1c4c914e4b3",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 48
+    },
+    {
+      "id": "2.5.2-4",
+      "query": "add(c, n)",
+      "sourceHash": "e366b2e9eac44efc70f3beae03e7d8bbcd5685a1b957097550929c33aadd6788",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 64
+    },
+    {
+      "id": "3.1.1-1",
+      "query": "withdraw(25)",
+      "sourceHash": "e38e9bb5d6858f3761d554242cf17ba280500e2f142f2d5a9556e6f8ee4633da",
+      "passed": true,
+      "steps": 12,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 196,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-2",
+      "query": "withdraw(25)",
+      "sourceHash": "517c86788f5be69739970f01be60709e227437b4530231f3f35b8959b6c77d19",
+      "passed": true,
+      "steps": 22,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 211,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-3",
+      "query": "withdraw(60)",
+      "sourceHash": "c37b9543bc9d06a593b8684c9ff0046fd7ee75fbc20b197414b87539bade4b8c",
+      "passed": true,
+      "steps": 29,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 226,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-4",
+      "query": "withdraw(15)",
+      "sourceHash": "a6f34d1343d4b312e9a2dae894470b79ac5c1da104cced89fffc6dc7e33fa1f0",
+      "passed": true,
+      "steps": 39,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 241,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-5",
+      "query": "withdraw(25)",
+      "sourceHash": "e38e9bb5d6858f3761d554242cf17ba280500e2f142f2d5a9556e6f8ee4633da",
+      "passed": true,
+      "steps": 12,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 196,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-7",
+      "query": "new_withdraw(60)",
+      "sourceHash": "f7fe2a0af62ba7122212934f1ac1cc3596d5caae44f9d71ae1379487b992eb36",
+      "passed": true,
+      "steps": 24,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 382,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-8",
+      "query": "W2",
+      "sourceHash": "6e24d83202099e8502f70cf5b1343807241ee98d2f8030c26b2dd1f993e90b49",
+      "passed": true,
+      "steps": 12,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 348,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-9",
+      "query": "W2",
+      "sourceHash": "6e24d83202099e8502f70cf5b1343807241ee98d2f8030c26b2dd1f993e90b49",
+      "passed": true,
+      "steps": 12,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 348,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-10",
+      "query": "W1(50)",
+      "sourceHash": "6e24d83202099e8502f70cf5b1343807241ee98d2f8030c26b2dd1f993e90b49",
+      "passed": true,
+      "steps": 21,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 348,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-11",
+      "query": "W2(70)",
+      "sourceHash": "50efe164fa7c27c447a06d1fd6df3067ef39aab0d269dc07b8633a0b21c683c9",
+      "passed": true,
+      "steps": 31,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 357,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-12",
+      "query": "W2(40)",
+      "sourceHash": "41e6c7182fdc17c03d4331726655370af0a285903a4d35cb4bfad256702ac24b",
+      "passed": true,
+      "steps": 38,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 366,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-13",
+      "query": "W1(40)",
+      "sourceHash": "f81db259de80fd832039592652ed37c88ae28500a51dcaac946054049cd91ba9",
+      "passed": true,
+      "steps": 48,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 375,
+      "ms": 1
+    },
+    {
+      "id": "3.1.1-14",
+      "query": "acc(\"withdraw\")(50)",
+      "sourceHash": "4be34dde0107c72f34b081660f99f23b961f5153d24b3af83fdcef5614f0de61",
+      "passed": true,
+      "steps": 22,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 834,
+      "ms": 1
+    },
+    {
+      "id": "3.1.1-15",
+      "query": "acc",
+      "sourceHash": "4be34dde0107c72f34b081660f99f23b961f5153d24b3af83fdcef5614f0de61",
+      "passed": true,
+      "steps": 7,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 834,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-16",
+      "query": "acc(\"withdraw\")(50)",
+      "sourceHash": "4be34dde0107c72f34b081660f99f23b961f5153d24b3af83fdcef5614f0de61",
+      "passed": true,
+      "steps": 22,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 834,
+      "ms": 0
+    },
+    {
+      "id": "3.1.1-17",
+      "query": "acc(\"withdraw\")(60)",
+      "sourceHash": "7324a31313826189ebd1763b0acf3c24ca3886e9d560ac28096772a74cb995a8",
+      "passed": true,
+      "steps": 35,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 856,
+      "ms": 1
+    },
+    {
+      "id": "3.1.1-18",
+      "query": "acc(\"deposit\")(40)",
+      "sourceHash": "1975f2a3f3f8f10a164328a3de4f9f3f38210eae7626748dea568341ef6f88ce",
+      "passed": true,
+      "steps": 51,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 878,
+      "ms": 1
+    },
+    {
+      "id": "3.1.1-19",
+      "query": "acc(\"withdraw\")(60)",
+      "sourceHash": "3b9e40d71152b5314c0e0fdf2809a19c0bee3bda1fd8097b3e5a57ac56aa4db8",
+      "passed": true,
+      "steps": 67,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 899,
+      "ms": 1
+    },
+    {
+      "id": "3.1.1-20",
+      "query": "acc2",
+      "sourceHash": "b4e69cfc48a994dcee30bd4eb2e6b9367656a144e716c07dffa74b37338aed5b",
+      "passed": true,
+      "steps": 7,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 835,
+      "ms": 0
+    },
+    {
+      "id": "3.1.2-1",
+      "query": "display(rand())",
+      "sourceHash": "ae622fdad1e7030ac345dcc395d044722c9aea86b6e8f6fe773a1e6077ad07ab",
+      "passed": true,
+      "steps": 71,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 822,
+      "ms": 1
+    },
+    {
+      "id": "3.1.3-1",
+      "query": "W",
+      "sourceHash": "f90676f2e894ff550fdb4849f27bba20596c25d18078d968206f6ba30be8b1b2",
+      "passed": true,
+      "steps": 7,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 200,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-2",
+      "query": "W",
+      "sourceHash": "f90676f2e894ff550fdb4849f27bba20596c25d18078d968206f6ba30be8b1b2",
+      "passed": true,
+      "steps": 7,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 200,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-3",
+      "query": "W(20)",
+      "sourceHash": "f90676f2e894ff550fdb4849f27bba20596c25d18078d968206f6ba30be8b1b2",
+      "passed": true,
+      "steps": 14,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 200,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-4",
+      "query": "W(10)",
+      "sourceHash": "0c0b6912b14d4dd4b5fcf03fd964760dfdf5c364edd6ed9c5b314d1abd6a2f90",
+      "passed": true,
+      "steps": 22,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 208,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-6",
+      "query": "D",
+      "sourceHash": "be71084fc49cecd663310259f463494b256f5169c41143ffc0fc6587a241d338",
+      "passed": true,
+      "steps": 7,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 112,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-7",
+      "query": "D(20)",
+      "sourceHash": "be71084fc49cecd663310259f463494b256f5169c41143ffc0fc6587a241d338",
+      "passed": true,
+      "steps": 11,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 112,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-8",
+      "query": "D(10)",
+      "sourceHash": "55d183ce6b98a4c6684601e92cb5ed4fbdd39671d353ec61b46bc33e97c3165c",
+      "passed": true,
+      "steps": 16,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 120,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-9",
+      "query": "make_decrementer(25)(20)",
+      "sourceHash": "b6874380ebea10e85b1e4dac8bb9bb39e35fccb775b1548eaecd36461271a955",
+      "passed": true,
+      "steps": 10,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 79,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-10",
+      "query": "(amount => 25 - amount)(20)",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 6,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-11",
+      "query": "25 - 20",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 3,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-12",
+      "query": "make_simplified_withdraw(25)(20)",
+      "sourceHash": "75ff2ad9fa050cd9a54b5b66c6063c8e55938489d43aec1116ee1e2fc108984e",
+      "passed": true,
+      "steps": 13,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 159,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-15",
+      "query": "D2",
+      "sourceHash": "b557cf3971c611e11e73709fa14e93de4833aac407667eb2e4756b15e54c7631",
+      "passed": true,
+      "steps": 12,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 147,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-16",
+      "query": "W2",
+      "sourceHash": "493e43f624eeffc27a66b248056215a03ddab8ce6972b0609bae0347883f1c81",
+      "passed": true,
+      "steps": 12,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 243,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-17",
+      "query": "W1(20)",
+      "sourceHash": "493e43f624eeffc27a66b248056215a03ddab8ce6972b0609bae0347883f1c81",
+      "passed": true,
+      "steps": 19,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 243,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-18",
+      "query": "W1(20)",
+      "sourceHash": "3531d01fff7612c457f5fbbde87b0feeebeb6547617f32ba3197e14c8d6cc8f7",
+      "passed": true,
+      "steps": 27,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 252,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-19",
+      "query": "W2(20)",
+      "sourceHash": "5f0153ff22dd59b551194653ec431a2aec20f590aa09a0959b5c72cc0cae5f4a",
+      "passed": true,
+      "steps": 35,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 261,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-20",
+      "query": "paul_acc(\"withdraw\")(50)",
+      "sourceHash": "4509a71c925fcbdea522696d2795407f7ed0d7524470db038c13e24eef4791f2",
+      "passed": true,
+      "steps": 59,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 931,
+      "ms": 1
+    },
+    {
+      "id": "3.1.3-21",
+      "query": "paul_acc(\"withdraw\")(50)",
+      "sourceHash": "0cd22d3950fd0397adfefa0d455be41388226cfa8e9c32460ddf8f94caf39652",
+      "passed": true,
+      "steps": 55,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 922,
+      "ms": 1
+    },
+    {
+      "id": "3.1.3-22",
+      "query": "factorial(5)",
+      "sourceHash": "59f32c8f1c5b04b08de8d29e5cc422d5b95d450a53a88d6a13a0c0d1d5f74c57",
+      "passed": true,
+      "steps": 52,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 257,
+      "ms": 0
+    },
+    {
+      "id": "3.1.3-23",
+      "query": "factorial(5)",
+      "sourceHash": "2a1c7039159ae397e770f2ad83b856b50a57c58762517f3ed783b36cd23bd8aa",
+      "passed": true,
+      "steps": 74,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 301,
+      "ms": 1
+    },
+    {
+      "id": "3.2.1-1",
+      "query": "square(14)",
+      "sourceHash": "3fcaafa9fee6b596204af77016a5215fb0a991142fcfaffecc724f460aa9510b",
+      "passed": true,
+      "steps": 7,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 42,
+      "ms": 0
+    },
+    {
+      "id": "3.2.1-2",
+      "query": "square(14)",
+      "sourceHash": "5cb9fc8ba7cf61c95b8c2eb987facb4f7e36e6cc088172123bf3486ac0c53418",
+      "passed": true,
+      "steps": 7,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 28,
+      "ms": 0
+    },
+    {
+      "id": "3.2.2-1",
+      "query": "f(5)",
+      "sourceHash": "73caf4f95a0e20342d57715ba12e3c91dfaa3a71ce460eeb4edd2a7fddfe2e03",
+      "passed": true,
+      "steps": 23,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 169,
+      "ms": 0
+    },
+    {
+      "id": "3.2.3-2",
+      "query": "W1",
+      "sourceHash": "e31523007eadb12c121a2a3e1cc59c4d0a2c073ceda50ec3e8c015eb3797fd16",
+      "passed": true,
+      "steps": 7,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 317,
+      "ms": 0
+    },
+    {
+      "id": "3.2.3-3",
+      "query": "W1(50)",
+      "sourceHash": "e31523007eadb12c121a2a3e1cc59c4d0a2c073ceda50ec3e8c015eb3797fd16",
+      "passed": true,
+      "steps": 16,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 317,
+      "ms": 0
+    },
+    {
+      "id": "3.2.3-7",
+      "query": "W2(80)",
+      "sourceHash": "9805a3acabd7ac850b32f14ce10fbf2db1e68c360807958db7376edd7bfb581a",
+      "passed": true,
+      "steps": 31,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 356,
+      "ms": 0
+    },
+    {
+      "id": "3.2.4-1",
+      "query": "sqrt(5)",
+      "sourceHash": "9c29a1d72cb9b374d4f8b5ea80e96514b3cf6a6695a2069a24411cb9c0949c2c",
+      "passed": true,
+      "steps": 161,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 500,
+      "ms": 2
+    },
+    {
+      "id": "3.2.5-1",
+      "query": "1 + (2 * 3)",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 4,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 48,
+      "ms": 0
+    },
+    {
+      "id": "3.3.1-1",
+      "query": "z",
+      "sourceHash": "665914a31cf2184465fc96cda1ec42680b30560214af4b35c43a1e8702619c19",
+      "passed": true,
+      "steps": 73,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 617,
+      "ms": 2
+    },
+    {
+      "id": "3.3.1-19",
+      "query": "z1",
+      "sourceHash": "e0bb96f35e1cb49a38e54cd8f1c35b2c3622b83246c0ab969dfeb7d84e4d0f3d",
+      "passed": true,
+      "steps": 25,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 230,
+      "ms": 1
+    },
+    {
+      "id": "3.3.1-20",
+      "query": "z2",
+      "sourceHash": "0ac28ddd41bbaa43a48467d6b2fcc74aec37a21f31f9e44bfdeced185c83e4bd",
+      "passed": true,
+      "steps": 41,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 230,
+      "ms": 1
+    },
+    {
+      "id": "3.3.1-21",
+      "query": "list(list(\"a\", \"b\"), \"a\", \"b\")",
+      "sourceHash": "6a84ac8d01478eb043b78860f6d98d5b170fd45b459ed10ccc2fe5c2619e06eb",
+      "passed": true,
+      "steps": 42,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 180,
+      "ms": 0
+    },
+    {
+      "id": "3.3.1-23",
+      "query": "z1",
+      "sourceHash": "e0bb96f35e1cb49a38e54cd8f1c35b2c3622b83246c0ab969dfeb7d84e4d0f3d",
+      "passed": true,
+      "steps": 25,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 230,
+      "ms": 0
+    },
+    {
+      "id": "3.3.1-24",
+      "query": "set_to_wow(z1)",
+      "sourceHash": "7c5b021f2b8d9b72d3f9f15a62b6953aa9c1d41fc0fb5f0788f0b9ad8050c8f0",
+      "passed": true,
+      "steps": 48,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 774,
+      "ms": 1
+    },
+    {
+      "id": "3.3.1-25",
+      "query": "z2",
+      "sourceHash": "0ac28ddd41bbaa43a48467d6b2fcc74aec37a21f31f9e44bfdeced185c83e4bd",
+      "passed": true,
+      "steps": 41,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 230,
+      "ms": 1
+    },
+    {
+      "id": "3.3.1-26",
+      "query": "set_to_wow(z2)",
+      "sourceHash": "9527812285af6767e192abf7776a0f10334a9afb23d35d2ae3b909d1a8725eca",
+      "passed": true,
+      "steps": 64,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 774,
+      "ms": 1
+    },
+    {
+      "id": "3.3.1-32",
+      "query": "head(x)",
+      "sourceHash": "164642f12131b9f5b045a299434bd4842ccae9955e805d361f4418617dfc5338",
+      "passed": true,
+      "steps": 17,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 573,
+      "ms": 0
+    },
+    {
+      "id": "3.3.1-33",
+      "query": "head(x)",
+      "sourceHash": "3484fb1e28fb6f790d75e3abf26f4ed76e6204f386dc7b71c22cc367da524ab2",
+      "passed": true,
+      "steps": 36,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 878,
+      "ms": 1
+    },
+    {
+      "id": "3.3.2-1",
+      "query": "front_ptr(q)",
+      "sourceHash": "5b52044f1968632085daaf2db7006e0c8af34a38f3c7227ffc3e8c4a5d630419",
+      "passed": true,
+      "steps": 34,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 887,
+      "ms": 1
+    },
+    {
+      "id": "3.3.2-2",
+      "query": "is_empty_queue(q)",
+      "sourceHash": "88e18b5c558d4546e5ef2d8f00c49892871118d6207dcc4e9001adc471a334e6",
+      "passed": true,
+      "steps": 33,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 938,
+      "ms": 1
+    },
+    {
+      "id": "3.3.2-3",
+      "query": "front_ptr(q)",
+      "sourceHash": "578f2c58ed2364addfe185bef8d33da1093b46b9c7987e6b3c91258c52c82b0f",
+      "passed": true,
+      "steps": 28,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 919,
+      "ms": 1
+    },
+    {
+      "id": "3.3.2-4",
+      "query": "front_queue(q)",
+      "sourceHash": "93e46f91954857136e900adfca99c9a1d95b9a507bd5803ebdb5a2f8e1bf0901",
+      "passed": true,
+      "steps": 72,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1277,
+      "ms": 2
+    },
+    {
+      "id": "3.3.2-5",
+      "query": "delete_queue(q1)",
+      "sourceHash": "27952e911fff8a88b6e995f6004334c544d57ac088aefe06597438be145f0fcf",
+      "passed": true,
+      "steps": 281,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1763,
+      "ms": 5
+    },
+    {
+      "id": "3.3.2-6",
+      "query": "delete_queue(q1)",
+      "sourceHash": "32e99e48a789c44bbafa6e638b3133a6edd77efc115b8113022b9efc6815f973",
+      "passed": true,
+      "steps": 281,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1763,
+      "ms": 5
+    },
+    {
+      "id": "3.3.3-2",
+      "query": "lookup(\"a\", t)",
+      "sourceHash": "d96e963b0da8b09c47147e1aa33c94af90616035ac01132ae6e1e8cc640c35cb",
+      "passed": true,
+      "steps": 209,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 2219,
+      "ms": 6
+    },
+    {
+      "id": "3.3.3-6",
+      "query": "lookup(\"a\", \"b\", t)",
+      "sourceHash": "16d35861eec79c0ad76d37e51d2bd889c61c59e3222a62a4154a2912d9a41b2c",
+      "passed": true,
+      "steps": 334,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 3972,
+      "ms": 9
+    },
+    {
+      "id": "3.3.3-9",
+      "query": "get(\"a\", \"b\")",
+      "sourceHash": "044543f4c628c26ef8e032dfc5f9ee7729b858dd5cbee515bd8737aa3ec77c3b",
+      "passed": true,
+      "steps": 354,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 3231,
+      "ms": 9
+    },
+    {
+      "id": "3.3.4-1",
+      "query": "s",
+      "sourceHash": "28acafd5b780f4f75bfa644cceef8cdf08208f9cb56c6d8562c5025ffa29f41c",
+      "passed": true,
+      "steps": 44,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 1770,
+      "ms": 2
+    },
+    {
+      "id": "3.3.4-2",
+      "query": "or_gate(a, b, d)",
+      "sourceHash": "383710579f8f9b457234fd4b60e59df3e0883f310b4f06888bba0d915b45b011",
+      "passed": true,
+      "steps": 550,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 5326,
+      "ms": 33
+    },
+    {
+      "id": "3.3.4-3",
+      "query": "and_gate(a, b, c)",
+      "sourceHash": "4961ce0775181e0b0b4bd3959e64fd91938ed1031043d00caca5f4794e57156d",
+      "passed": true,
+      "steps": 560,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 5256,
+      "ms": 32
+    },
+    {
+      "id": "3.3.4-4",
+      "query": "inverter(c, e)",
+      "sourceHash": "021223f311bf5b31f8b51a2523c21a14f7b670cc7ffcfd51f51a72fe1f81076c",
+      "passed": true,
+      "steps": 259,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 5040,
+      "ms": 17
+    },
+    {
+      "id": "3.3.4-5",
+      "query": "and_gate(d, e, s)",
+      "sourceHash": "4961ce0775181e0b0b4bd3959e64fd91938ed1031043d00caca5f4794e57156d",
+      "passed": true,
+      "steps": 560,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 5256,
+      "ms": 35
+    },
+    {
+      "id": "3.3.4-6",
+      "query": "half_adder(a, b, s, c)",
+      "sourceHash": "727412b81f617ec3dece7209262ad046874a1788893b682b8daacb7284d7406f",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 68
+    },
+    {
+      "id": "3.3.4-7",
+      "query": "full_adder(a, b, c_in, sum, c_out)",
+      "sourceHash": "f42dfd0c7e15452c668f3c9fe1f9ac778c0cc8bb0b9908fcb1546418cb57319b",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 113
+    },
+    {
+      "id": "3.3.4-8",
+      "query": "inverter(c, e)",
+      "sourceHash": "89517b49adef63d4597dff2352d36e2d2d75c6035964d1b38e7796ede82f3ea0",
+      "passed": true,
+      "steps": 259,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 5040,
+      "ms": 17
+    },
+    {
+      "id": "3.3.4-9",
+      "query": "and_gate(a, b, c)",
+      "sourceHash": "4a1f10d16e425668e0ffe4769cf187a127fc5539ecdd7f078456f2934a5b073d",
+      "passed": true,
+      "steps": 560,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 5256,
+      "ms": 35
+    },
+    {
+      "id": "3.3.4-13",
+      "query": "s",
+      "sourceHash": "28acafd5b780f4f75bfa644cceef8cdf08208f9cb56c6d8562c5025ffa29f41c",
+      "passed": true,
+      "steps": 44,
+      "expressions": 0,
+      "comparison": "function type and output",
+      "queryOffset": 1770,
+      "ms": 2
+    },
+    {
+      "id": "3.3.4-19",
+      "query": "or_gate_delay",
+      "sourceHash": "2487f6ce147af273bcbaf4f428d3ec13f5e2ad7b62a2949722afc3e664a32a45",
+      "passed": true,
+      "steps": 21,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 1224,
+      "ms": 1
+    },
+    {
+      "id": "3.3.4-20",
+      "query": "probe(\"sum\", sum)",
+      "sourceHash": "085742236c09b939eb91fd1da37e1c03f8a38b589a3b6e616330c1b9427d5990",
+      "passed": true,
+      "steps": 131,
+      "expressions": 1,
+      "comparison": "undefined and output",
+      "queryOffset": 2988,
+      "ms": 6
+    },
+    {
+      "id": "3.3.4-21",
+      "query": "probe(\"carry\", carry)",
+      "sourceHash": "7f0df98116a033b359d7d61ba996585eab3050c4f8e0c9263513aa73a596917d",
+      "passed": true,
+      "steps": 214,
+      "expressions": 1,
+      "comparison": "undefined and output",
+      "queryOffset": 3008,
+      "ms": 9
+    },
+    {
+      "id": "3.3.4-22",
+      "query": "half_adder(input_1, input_2, sum, carry)",
+      "sourceHash": "cbb2a591167cbd784d42feab7b2e5be462ce7ee19b5083f32e9c98cf88168698",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 65
+    },
+    {
+      "id": "3.3.4-23",
+      "query": "set_signal(input_1, 1)",
+      "sourceHash": "115b797946d01607494703c2da183a2651f8370eb98a2b3946a8e21db808943a",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 65
+    },
+    {
+      "id": "3.3.4-24",
+      "query": "propagate()",
+      "sourceHash": "43e69957f662d890c8c403bcb739bda61fb29ca83c8d7039d17f9ba2b4768597",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 70
+    },
+    {
+      "id": "3.3.4-25",
+      "query": "set_signal(input_2, 1)",
+      "sourceHash": "3ff4573096d3cdfafbb8205025f7493becfbf3e6c090d3558334acf7b6c365e4",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 68
+    },
+    {
+      "id": "3.3.4-26",
+      "query": "propagate()",
+      "sourceHash": "5eb02c3d916f9ae25d6a9e4a6bf322011a45d95a9c2b5b9d11df1db8ad581be7",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 68
+    },
+    {
+      "id": "3.3.5-1",
+      "query": "celsius_fahrenheit_converter(C, F)",
+      "sourceHash": "e9adf725a5187d7b842a2ea0e385275dea56f91c21f45e81110a2ee550574653",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 57
+    },
+    {
+      "id": "3.3.5-2",
+      "query": "celsius_fahrenheit_converter(C, F)",
+      "sourceHash": "e9adf725a5187d7b842a2ea0e385275dea56f91c21f45e81110a2ee550574653",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 56
+    },
+    {
+      "id": "3.3.5-3",
+      "query": "probe(\"Fahrenheit temp\", F)",
+      "sourceHash": "840d7bcd166f89f2ac9306a3e1c7d8ce2742e0871fc094d1db33b9cd342aa1f8",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 60
+    },
+    {
+      "id": "3.3.5-4",
+      "query": "set_value(C, 25, \"user\")",
+      "sourceHash": "43eba0155373933722fef37032c610c47088bfb9e80e59ad96b0ab75150a43d7",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 58
+    },
+    {
+      "id": "3.3.5-6",
+      "query": "forget_value(C, \"user\")",
+      "sourceHash": "ca0b9c30ee2854667b372fb70158f8df0bd52909d7bcbec6a0198cceede847b4",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 91
+    },
+    {
+      "id": "3.3.5-7",
+      "query": "set_value(F, 212, \"user\")",
+      "sourceHash": "3c2b220bcd47db10fee6e839e283cdf790e1c1c7d4c859a356b0e9b9b90f07a7",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 58
+    },
+    {
+      "id": "3.4-1",
+      "query": "withdraw(25)",
+      "sourceHash": "e38e9bb5d6858f3761d554242cf17ba280500e2f142f2d5a9556e6f8ee4633da",
+      "passed": true,
+      "steps": 12,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 196,
+      "ms": 0
+    },
+    {
+      "id": "3.4-2",
+      "query": "withdraw(25)",
+      "sourceHash": "517c86788f5be69739970f01be60709e227437b4530231f3f35b8959b6c77d19",
+      "passed": true,
+      "steps": 22,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 211,
+      "ms": 0
+    },
+    {
+      "id": "3.4.1-1",
+      "query": "withdraw(25)",
+      "sourceHash": "e38e9bb5d6858f3761d554242cf17ba280500e2f142f2d5a9556e6f8ee4633da",
+      "passed": true,
+      "steps": 12,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 196,
+      "ms": 0
+    },
+    {
+      "id": "3.5.1-1",
+      "query": "sum_primes(7, 182)",
+      "sourceHash": "39326250dd4b11169f9dbb79827a59674ebd50291dc73ce23c7223d9118fb962",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 21
+    },
+    {
+      "id": "3.5.1-2",
+      "query": "sum_primes(7, 182)",
+      "sourceHash": "d729e572129ba853a0927b94a8915465e8752a2e8a5afe602ccad6121c3a3da7",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 116
+    },
+    {
+      "id": "3.5.1-4",
+      "query": "stream_tail(pair(4, () => pair(5, () => null)))",
+      "sourceHash": "d89babbc92fc09c817638812581bef56aa274fe29ad2d6ab69f7e97ad73ac83e",
+      "passed": false,
+      "error": "Trace result differs from interpreter: [5,{\"functionName\":\"anonymous\"}]",
+      "ms": 1
+    },
+    {
+      "id": "3.5.1-5",
+      "query": "stream_for_each(display, my_stream_2)",
+      "sourceHash": "fcb4cabf8e460bce324fe22789babf3559399a0a90c59f9e97aaba0dbcd29237",
+      "passed": true,
+      "steps": 291,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1248,
+      "ms": 6
+    },
+    {
+      "id": "3.5.1-6",
+      "query": "display_stream(my_stream)",
+      "sourceHash": "897fe8a0b6085922d565a96a259004eb9a48f4eef69d4b8bc716ff6edb9a0038",
+      "passed": true,
+      "steps": 131,
+      "expressions": 1,
+      "comparison": "undefined and output",
+      "queryOffset": 1057,
+      "ms": 2
+    },
+    {
+      "id": "3.5.1-7",
+      "query": "head(stream_tail(stream_filter(\n                     is_prime,\n                     stream_enumerate_interval(10000, 1000000))))",
+      "sourceHash": "ee737e0055d1796ccfd177396489115fad1a2693b462b77c4598a660583606a9",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 40
+    },
+    {
+      "id": "3.5.1-8",
+      "query": "stream_enumerate_interval(10000, 1000000)",
+      "sourceHash": "47bd2c0a6e2ae9527e088508dc83885585bf8ed17717b9d76dbcad258aa95331",
+      "passed": false,
+      "error": "Trace result differs from interpreter: [10000,{\"functionName\":\"anonymous\"}]",
+      "ms": 2
+    },
+    {
+      "id": "3.5.1-9",
+      "query": "pair(10000, () => stream_enumerate_interval(10001, 1000000))",
+      "sourceHash": "47bd2c0a6e2ae9527e088508dc83885585bf8ed17717b9d76dbcad258aa95331",
+      "passed": false,
+      "error": "Trace result differs from interpreter: [10000,{\"functionName\":\"anonymous\"}]",
+      "ms": 0
+    },
+    {
+      "id": "3.5.1-10",
+      "query": "display_stream(my_filtered_stream)",
+      "sourceHash": "cdc0913d65d3126ffbc7c01ea29c6009f6702a53b3109b287ca2b1a1c11e0c4f",
+      "passed": true,
+      "steps": 257,
+      "expressions": 1,
+      "comparison": "undefined and output",
+      "queryOffset": 1419,
+      "ms": 5
+    },
+    {
+      "id": "3.5.1-11",
+      "query": "pair(10001, () => stream_enumerate_interval(10002, 1000000))",
+      "sourceHash": "47bd2c0a6e2ae9527e088508dc83885585bf8ed17717b9d76dbcad258aa95331",
+      "passed": false,
+      "error": "Trace result differs from interpreter: [10001,{\"functionName\":\"anonymous\"}]",
+      "ms": 0
+    },
+    {
+      "id": "3.5.1-13",
+      "query": "pair(10007,\n     () => stream_filter(\n              is_prime,\n              pair(10008,\n                   () => stream_enumerate_interval(10009, 1000000))))",
+      "sourceHash": "c169edff41c8cb281079be4cd8b8b8b40b78265a23078958e009a885d819ee63",
+      "passed": false,
+      "error": "Trace result differs from interpreter: [10007,{\"functionName\":\"anonymous\"}]",
+      "ms": 1
+    },
+    {
+      "id": "3.5.1-14",
+      "query": "pair(10009,\n     () => stream_filter(\n              is_prime,\n              pair(10010,\n                   () => stream_enumerate_interval(10011, 1000000))))",
+      "sourceHash": "c169edff41c8cb281079be4cd8b8b8b40b78265a23078958e009a885d819ee63",
+      "passed": false,
+      "error": "Trace result differs from interpreter: [10009,{\"functionName\":\"anonymous\"}]",
+      "ms": 1
+    },
+    {
+      "id": "3.5.1-15",
+      "query": "display(memo_square_4())",
+      "sourceHash": "43e7b8fd9d8e9322e093b54f4011525261c7bb50e1e5d3a431d630b6e5d6c954",
+      "passed": true,
+      "steps": 51,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 659,
+      "ms": 1
+    },
+    {
+      "id": "3.5.1-16",
+      "query": "stream_ref(my_stream_2, 1)",
+      "sourceHash": "86970cf67172137f5a6c6ad148f7ad051d74c1ed2d6c7b92a7e223d80eca1441",
+      "passed": true,
+      "steps": 248,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1041,
+      "ms": 4
+    },
+    {
+      "id": "3.5.1-17",
+      "query": "stream_ref(my_stream_3, 1)",
+      "sourceHash": "90eadf889785a8045d426f44db4035cbffbdf3697c5762d4aed7308b9eee8917",
+      "passed": true,
+      "steps": 458,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1767,
+      "ms": 11
+    },
+    {
+      "id": "3.5.2-1",
+      "query": "eval_stream(from_20, 50)",
+      "sourceHash": "822a7d750a9568ae7cd4d71b12be063d9e15c03a6db8fc4c50407b8345a0a2ba",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 42
+    },
+    {
+      "id": "3.5.2-2",
+      "query": "eval_stream(integers, 50)",
+      "sourceHash": "fee8112798d97d049680425dd574668ead8d576bbd150dd8b03e6b6cdf07ead4",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 43
+    },
+    {
+      "id": "3.5.2-3",
+      "query": "is_divisible(42, 7)",
+      "sourceHash": "8a4ed00054076c25a2613f3ca265208677cb1e9e7a564690a08bcdff187769c0",
+      "passed": true,
+      "steps": 8,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 53,
+      "ms": 2
+    },
+    {
+      "id": "3.5.2-4",
+      "query": "eval_stream(no_sevens, 23)",
+      "sourceHash": "e6d63706c07474a96a7ac7a9234436b4143264e9b44a1026162accee6fe4a513",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 35
+    },
+    {
+      "id": "3.5.2-5",
+      "query": "stream_ref(no_sevens, 100)",
+      "sourceHash": "3892a9bfd315d00c702a2fe6b77d0a2e24ec3f0a9cbad55fe5f1ab540bfb86af",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 37
+    },
+    {
+      "id": "3.5.2-6",
+      "query": "eval_stream(fibs, 50)",
+      "sourceHash": "16406f815da322883020920270fa1eb420eadad0a527ec10c2ed55adfa374ba8",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 44
+    },
+    {
+      "id": "3.5.2-7",
+      "query": "eval_stream(primes, 50)",
+      "sourceHash": "5c2b8bbc3e5e0f9c9546cd6d9bdc78fd5a02d50981909d0502d69442eba7a9cf",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 35
+    },
+    {
+      "id": "3.5.2-8",
+      "query": "stream_ref(primes, 50)",
+      "sourceHash": "a1778814dec6b100c8d8e245950253e51f9df77c1c2d36fc24dc765caac48b2e",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 35
+    },
+    {
+      "id": "3.5.2-9",
+      "query": "eval_stream(ones, 50)",
+      "sourceHash": "aedd5ac23f3093187d25ae1ffe5101594d12e7547cf73a4bbd3812466e72a5e7",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 24
+    },
+    {
+      "id": "3.5.2-10",
+      "query": "eval_stream(threes, 50)",
+      "sourceHash": "4fd36dc206ec338678151f0f3f844e8f454a5ce30159fc26703a826919799fa0",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 37
+    },
+    {
+      "id": "3.5.2-11",
+      "query": "eval_stream(integers, 50)",
+      "sourceHash": "eac3cc6e26f4ccc5fbc808460296abceac3ff29cadb5ee790753a4c105a95526",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 41
+    },
+    {
+      "id": "3.5.2-12",
+      "query": "eval_stream(fibs, 20)",
+      "sourceHash": "94515715fceaa7ec1e002e56d5466b50ff21f5c078d9237a2fa3e782607c2268",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 43
+    },
+    {
+      "id": "3.5.2-13",
+      "query": "eval_stream(sixes, 50)",
+      "sourceHash": "f185b2d215bc568915460e77b688e003bbe810b94adc3a9a34f6e5a599d2e40b",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 33
+    },
+    {
+      "id": "3.5.2-14",
+      "query": "eval_stream(double, 50)",
+      "sourceHash": "b99884ebac2381792ea0d7944679e239f217463032d4fa73a642a2281e4cd117",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 39
+    },
+    {
+      "id": "3.5.2-15",
+      "query": "eval_stream(primes, 50)",
+      "sourceHash": "2b1d05dbc07b7287c41fc154b4cd5238c10edd074cb92399973c35628ba772f9",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 42
+    },
+    {
+      "id": "3.5.2-16",
+      "query": "is_prime(100003)",
+      "sourceHash": "f6446e840c5c0d1f9dd8ccd98e9ce2a5ff12370ec82823635cf73f26a5dbb04f",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 31
+    },
+    {
+      "id": "3.5.3-1",
+      "query": "sqrt_improve(1.2, 2)",
+      "sourceHash": "9ec2125d130b8b62d38785048886357449e1b9ec0597375cc085bfe280e5f90c",
+      "passed": true,
+      "steps": 13,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 127,
+      "ms": 0
+    },
+    {
+      "id": "3.5.3-2",
+      "query": "display_stream(sqrt_stream(2))",
+      "sourceHash": "905e0841bae6f5ac8ce755e86cea8f78827563d152c087029e8d4838c93cb6a8",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 41
+    },
+    {
+      "id": "3.5.3-3",
+      "query": "display_stream(sqrt_stream(2))",
+      "sourceHash": "28826e8cd8341867177ece4046669e5f0cadfa55b65ddff451e6867827969c0c",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 43
+    },
+    {
+      "id": "3.5.3-4",
+      "query": "display_stream(pi_stream)",
+      "sourceHash": "818e33ed0ff895bcb179b6aa65a4c3b6479098030328929a4f3dbdf71a96d6b4",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 51
+    },
+    {
+      "id": "3.5.3-5",
+      "query": "display_stream(pi_stream)",
+      "sourceHash": "818e33ed0ff895bcb179b6aa65a4c3b6479098030328929a4f3dbdf71a96d6b4",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 49
+    },
+    {
+      "id": "3.5.3-6",
+      "query": "display_stream(euler_transform(pi_stream))",
+      "sourceHash": "19f3b6216ce837787b67371f0dc4d73b77f7049cedb9a09e684bd0c34ab96c77",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 50
+    },
+    {
+      "id": "3.5.3-8",
+      "query": "display_stream(accelerated_sequence(euler_transform, pi_stream))",
+      "sourceHash": "bfe3869405cea05c250620ba8c477952c02ccfe49c9eebf3939ebe7eac060749",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 54
+    },
+    {
+      "id": "3.5.3-9",
+      "query": "display_stream(accelerated_sequence(euler_transform, pi_stream))",
+      "sourceHash": "391786e1886bfa9ef587804ff9dba9673a3a979c607a22eaa664609a487dfa4a",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 54
+    },
+    {
+      "id": "3.5.3-13",
+      "query": "stream_filter(p => is_prime(head(p) + head(tail(p))),\n              int_pairs)",
+      "sourceHash": "69af9220c5e6a44f39e8a0da390c8285662d11358cb873a48a8ff1a321d1fa69",
+      "passed": false,
+      "error": "Trace result differs from interpreter: [[1,[1,null]],{\"functionName\":\"anonymous\"}]",
+      "ms": 5
+    },
+    {
+      "id": "3.5.3-15",
+      "query": "stream_ref(appended, 100)",
+      "sourceHash": "b8b0c8b9c08f70fc03b6f7b9b4f7481e7d7001f6327e3e0798f5da0680ea85e4",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 34
+    },
+    {
+      "id": "3.5.3-16",
+      "query": "display_stream(pairs(integers, integers))",
+      "sourceHash": "44cbc12a3afd3044d007ac7e84592199262ca826d3866ba386a6db6208eea17f",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 41
+    },
+    {
+      "id": "3.5.3-17",
+      "query": "display_stream(interleaved)",
+      "sourceHash": "5106180c438f036c074ae965fb069838763ccf54c4d72be1a8b2a99eed916a56",
+      "passed": true,
+      "steps": 963,
+      "expressions": 1,
+      "comparison": "undefined and output",
+      "queryOffset": 1260,
+      "ms": 29
+    },
+    {
+      "id": "3.5.3-18",
+      "query": "display_stream(pairs(integers, integers))",
+      "sourceHash": "45756f30586be246abfb073f598b4451a37e2b296fee79dcf0e2533b928e7a57",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 44
+    },
+    {
+      "id": "3.5.3-20",
+      "query": "stream_ref(linear_integral, math_round(3 / dt))",
+      "sourceHash": "0739c4efb2e788764426da270fdf5bd55eb16c0adc95043f6b4778e024eab431",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 52
+    },
+    {
+      "id": "3.5.4-3",
+      "query": "stream_ref(linear_integral, math_round(3 / dt))",
+      "sourceHash": "aee520133f959b736f83a5657c6779ebb512b48c0e2bdf5499efd97c9ff64c77",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 84
+    },
+    {
+      "id": "3.5.4-4",
+      "query": "stream_ref(solve(y => y, 1, 0.001), 1000)",
+      "sourceHash": "02e3f5262bcaa801771adf4b88a323ef76130923d0ecf6a55614ed556f57d546",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 47
+    },
+    {
+      "id": "3.5.4-5",
+      "query": "stream_ref(solve(y => y, 1, 0.001), 1000)",
+      "sourceHash": "02e3f5262bcaa801771adf4b88a323ef76130923d0ecf6a55614ed556f57d546",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 46
+    },
+    {
+      "id": "3.5.5-1",
+      "query": "display(rand())",
+      "sourceHash": "4b37d72758b8dcb100a62afd8003dec3a3813d8bd548112ff77d9ad374e1b691",
+      "passed": true,
+      "steps": 71,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 827,
+      "ms": 1
+    },
+    {
+      "id": "3.5.5-2",
+      "query": "eval_stream(random_numbers, 5)",
+      "sourceHash": "ccfdf58bb24a3ad05dbdcfa9393ab7e894c2ce41553386f114f92c939224daed",
+      "passed": true,
+      "steps": 683,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1658,
+      "ms": 19
+    },
+    {
+      "id": "3.5.5-3",
+      "query": "eval_stream(dirichlet_stream, 20)",
+      "sourceHash": "be9974779b2c103373e2735c56bba46b0d1b7bdf037aee477f3a8846aef59cee",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 30
+    },
+    {
+      "id": "3.5.5-4",
+      "query": "stream_ref(pi, 100)",
+      "sourceHash": "13f154e3f8ee7b546301a3c26fc55b91189f1d29add5024dc7de20ae862433f1",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 37
+    },
+    {
+      "id": "3.5.5-6",
+      "query": "eval_stream(my_account_stream, 3)",
+      "sourceHash": "e79357e0bde97873f8933817c4eef793b393bfa00a7fef2cb7282ece1e2315c8",
+      "passed": true,
+      "steps": 350,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 1388,
+      "ms": 9
+    },
+    {
+      "id": "4.1.1-2",
+      "query": "apply(plus, list(1, 2))",
+      "sourceHash": "b72294e35ceb0cf566b19252fef09c56bc219acd786a42d9926c2396f3aa184a",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 139
+    },
+    {
+      "id": "4.1.2-6",
+      "query": "is_tagged_list(list(\"name\", \"x\"), \"name\")",
+      "sourceHash": "ca139f2b31d5b122f8a0f1db15a501c4256b180fb46eb2fa178ed69ce22aae4c",
+      "passed": true,
+      "steps": 45,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 727,
+      "ms": 1
+    },
+    {
+      "id": "4.1.3-1",
+      "query": "is_truthy(false)",
+      "sourceHash": "4a874ead60da5e3793463c15a5a831347ddeb01d16fd151c9ecb31538b546397",
+      "passed": true,
+      "steps": 12,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 458,
+      "ms": 0
+    },
+    {
+      "id": "4.1.3-3",
+      "query": "display(return_value_content(my_return_value))",
+      "sourceHash": "8d710638d63105f5bc3578ef81bca0a727044ab7cf1247373da20a755e889aee",
+      "passed": true,
+      "steps": 98,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1254,
+      "ms": 2
+    },
+    {
+      "id": "4.1.3-4",
+      "query": "the_empty_environment",
+      "sourceHash": "a10ea73cc06bbfc2e8c6fe160f27605de55f5649148fd799c20f392d14103945",
+      "passed": true,
+      "steps": 3,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 649,
+      "ms": 0
+    },
+    {
+      "id": "4.1.3-5",
+      "query": "frame_symbols(my_frame)",
+      "sourceHash": "56b760d2ef40015a72ee29fac3a9a2efe519d741b623192d37ef7cc4a099439e",
+      "passed": true,
+      "steps": 62,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 855,
+      "ms": 1
+    },
+    {
+      "id": "4.1.3-6",
+      "query": "extend_environment(list(\"x\", \"y\", \"z\"),\n                   list(1, 2, 3),\n                   the_empty_environment)",
+      "sourceHash": "c6c3dec74e1b9727d86c3dcae56434b80ce721d362925030406fd5421e0c1eb5",
+      "passed": true,
+      "steps": 239,
+      "expressions": 3,
+      "comparison": "value",
+      "queryOffset": 1581,
+      "ms": 5
+    },
+    {
+      "id": "4.1.3-7",
+      "query": "lookup_symbol_value(\"x\", my_environment)",
+      "sourceHash": "f3a4fd7941029b052134f18cb24915e8bb1eb3fd670bb6f38e2269f0379ad016",
+      "passed": true,
+      "steps": 340,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 2344,
+      "ms": 9
+    },
+    {
+      "id": "4.1.4-1",
+      "query": "the_global_environment",
+      "sourceHash": "5a91d48ce80796e31229954131f6a118cb7a70ef7cdd09953202c2c5302bbc8b",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 68
+    },
+    {
+      "id": "4.1.4-2",
+      "query": "the_global_environment",
+      "sourceHash": "5a91d48ce80796e31229954131f6a118cb7a70ef7cdd09953202c2c5302bbc8b",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 75
+    },
+    {
+      "id": "4.1.4-3",
+      "query": "display(primitive_implementation(my_primitive_plus))",
+      "sourceHash": "035100f2464b810bab2079a8b66e34c063fcc3c1a420676da1f4af3894db2338",
+      "passed": true,
+      "steps": 93,
+      "expressions": 2,
+      "comparison": "function type and output",
+      "queryOffset": 1051,
+      "ms": 2
+    },
+    {
+      "id": "4.1.4-4",
+      "query": "apply_primitive_function(my_primitive_plus, list(1, 2))",
+      "sourceHash": "882a098861a4ada5a671b2808f35fc20b0a2f38272ee90043b7f4a333793e430",
+      "passed": true,
+      "steps": 222,
+      "expressions": 2,
+      "comparison": "value",
+      "queryOffset": 1449,
+      "ms": 4
+    },
+    {
+      "id": "4.1.5-1",
+      "query": "factorial(5)",
+      "sourceHash": "bae94918c4e36454820e0f09c5d5a150000ef5848e1e2fcb8297eeb68f8a9d23",
+      "passed": true,
+      "steps": 40,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 96,
+      "ms": 0
+    },
+    {
+      "id": "4.1.5-2",
+      "query": "eval(\"5 * 5;\")",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": false,
+      "error": "eval is outside synchronous tracing (line 3).",
+      "ms": 0
+    },
+    {
+      "id": "4.1.7-1",
+      "query": "factorial(5)",
+      "sourceHash": "75d6d3499fb53f9d180e7de6dca0cc0ff307d15519590dbf991fed370c3978ed",
+      "passed": true,
+      "steps": 40,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 102,
+      "ms": 0
+    },
+    {
+      "id": "4.2.2-3",
+      "query": "apply(plus, list(list(\"literal\", 1), list(\"literal\", 2)), the_global_environment)",
+      "sourceHash": "a405ea2f05f88ce683d5152afa2b11e00b71171d2093041dc346b322928ac3eb",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 144
+    },
+    {
+      "id": "4.3.2-3",
+      "query": "articles",
+      "sourceHash": "51518b117e354ead97053c0493e2ae3fc678f85344acb4c5448b96c0532bb4f8",
+      "passed": true,
+      "steps": 98,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 366,
+      "ms": 3
+    },
+    {
+      "id": "4.3.2-8",
+      "query": "not_yet_parsed",
+      "sourceHash": "06acfdce7613825bca9efbdfa3e59193db316079f8b80a7e2f721170fa6393f2",
+      "passed": true,
+      "steps": 3,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 28,
+      "ms": 0
+    },
+    {
+      "id": "4.3.2-11",
+      "query": "prepositions",
+      "sourceHash": "9944ac3670f61e5327af6b77ad5ed5046b90ce8b128abe46359b590e4afc96f6",
+      "passed": true,
+      "steps": 44,
+      "expressions": 0,
+      "comparison": "value",
+      "queryOffset": 249,
+      "ms": 1
+    },
+    {
+      "id": "5.1-1",
+      "query": "gcd(20, 12)",
+      "sourceHash": "f47e4cd144f359f3bce441eff98019a7e0271794af9fb3c8265a09e757bb9eca",
+      "passed": true,
+      "steps": 29,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 64,
+      "ms": 0
+    },
+    {
+      "id": "5.1.1-2",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "b454acc13891e9507f18c009fd81165efcecfbddcc9a7a1e7e862e03675e0113",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 105
+    },
+    {
+      "id": "5.1.2-1",
+      "query": "remainder(29, 5)",
+      "sourceHash": "a8bb1a4469e35f86f5eeb044ee56c9b88e2918a98fe4b4e5d749139b20d07329",
+      "passed": true,
+      "steps": 43,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 96,
+      "ms": 0
+    },
+    {
+      "id": "5.1.4-1",
+      "query": "factorial(5)",
+      "sourceHash": "a78fbe2636b098127e69ff0b4930a836da7dcea4e6d67b29a5a0210b6211ea6c",
+      "passed": true,
+      "steps": 40,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 97,
+      "ms": 0
+    },
+    {
+      "id": "5.1.4-2",
+      "query": "gcd(20, 12)",
+      "sourceHash": "f47e4cd144f359f3bce441eff98019a7e0271794af9fb3c8265a09e757bb9eca",
+      "passed": true,
+      "steps": 29,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 64,
+      "ms": 0
+    },
+    {
+      "id": "5.1.4-3",
+      "query": "fib(6)",
+      "sourceHash": "a604433934045944a5a05101b3f9768647e8453cdfe2380458eb36d1723f2a13",
+      "passed": true,
+      "steps": 228,
+      "expressions": 1,
+      "comparison": "value",
+      "queryOffset": 129,
+      "ms": 1
+    },
+    {
+      "id": "5.2-1",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "3e4e8160856abe8b510557137984e4a3db4cab573222bbb31b69719bbb7142ff",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 99
+    },
+    {
+      "id": "5.2-2",
+      "query": "set_register_contents(gcd_machine, \"a\", 206)",
+      "sourceHash": "4996589fdae22ef281a074803202b3fca01e64486f849038396283a5cbffe21f",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 102
+    },
+    {
+      "id": "5.2-3",
+      "query": "set_register_contents(gcd_machine, \"b\", 40)",
+      "sourceHash": "ef0f117d75cc625f06137fc45946796226e29e728827a41ce24ed1eff6ee104b",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 131
+    },
+    {
+      "id": "5.2-4",
+      "query": "start(gcd_machine)",
+      "sourceHash": "5032179b5981f66e454fd73d01782af4d9e14e6e50f40932872501c52265f188",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 101
+    },
+    {
+      "id": "5.2-5",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "5507cc8007c14d5046c91d67dff4c971e10c6c79b9f644089d16fffe50c18c6f",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.1-1",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "cd238815d572d215458f8a880be84f98494ebfbc5f2c6387454d4e3af531bfc5",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 99
+    },
+    {
+      "id": "5.2.1-2",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "328a2e9196af0a2b5e918fa751f9ab288dca9f5c3d134b6c1a6e16c87acd78bb",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.1-3",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "d4a89d212f34fd5b299ac3535a1a86827c650583a1eab72dca7a77be5396faa2",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.1-5",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "dab027746119eb38d832654f909a2986b281a0d8e7684d050c9105d03f7822f1",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.1-7",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "8962fe46a7fefacc4b37e476f76de15a832a2e1cd2b3edd1abb2d651e6100cc4",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 102
+    },
+    {
+      "id": "5.2.1-8",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "54306e677c57cb44380969d73747eb1bef9dfdc0107ecdeb45b7e2d090d2e477",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 127
+    },
+    {
+      "id": "5.2.2-1",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "f9b2f31cc3580a7c2d5e760c6289e1cd05eb82d3bdf517f6b6ecadeb0fcd1fff",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.2-2",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "7b73254371cd160f900f7ceea10bee9b853ac8fe81cb5f09cb6ff8f4c796863d",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.2-3",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "0f95e64bc1bca845c860c7272da4186c0f7020fa9f50b99832389b98a8f78d87",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 99
+    },
+    {
+      "id": "5.2.2-4",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "d2e9c68d98b986600ef8c69de2cee9ad04aa353d52c578f70a33e66800952ab2",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 99
+    },
+    {
+      "id": "5.2.2-5",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "3a7cce06b3f4bb4f2b2c639df84761639497fbd555a0eb01442b29bc92dfa2a0",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 99
+    },
+    {
+      "id": "5.2.2-6",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "3b33f2b5078ddcaa363a2cbd38aad2359e4f662ebefa670ae9e8eb371d630488",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 99
+    },
+    {
+      "id": "5.2.3-2",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "6b6dfad3c4d1c7ae17d01a53bb9f3d6639ad36eae0efac14ade39514158455ce",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 101
+    },
+    {
+      "id": "5.2.3-3",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "f5a43d131865d4366dc9cac3417708cee259d50bd6c8becf24056a746f6037d0",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 107
+    },
+    {
+      "id": "5.2.3-4",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "7418df9678aff762d3623428175693d58d8473762ad1c8ce49c51fb38ce282ca",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 102
+    },
+    {
+      "id": "5.2.3-5",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "68640a5484bfb03b527ea0e67ccd019558b49aec638b38d8bdefe543d45707d1",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 102
+    },
+    {
+      "id": "5.2.3-6",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "c795183a3925632ff103250ff1cda703b04a44e88404aa6cb64ec219c86b2d49",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 128
+    },
+    {
+      "id": "5.2.3-7",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "af0815871b411ae903599d7c6bfa9f56774948441e361d7ea806509675d0aa33",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 138
+    },
+    {
+      "id": "5.2.3-8",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "84db03b87ef65ad5044aa8cb6d2cea9e556200bd339308ae71e07ee407728f79",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 99
+    },
+    {
+      "id": "5.2.3-9",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "e57ef7f5fb4d30b32015fb9ecbc17afa17eee64d2a9b4ecfae5b3bf6f7148a89",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 99
+    },
+    {
+      "id": "5.2.3-10",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "c3af8a1062ed367e25c77fab3bd984ac89806cd911cfe47a3560aea5ac2899eb",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.3-11",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "4e6f785165fb66c106debeeb35dbabd5b8991cc6635a8f37de1773820bca19cf",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.3-12",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "54989d41c31b638d11774763a35d55206faf0d25bd8b762d026fdd443b439676",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.3-13",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "8086bc074e775b7a7a86a6d9c7ff2e56a265828e67a9937fcf434299c307f19c",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 99
+    },
+    {
+      "id": "5.2.3-14",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "1cc0607400df2f4ed72cf98bbfb4c8acf9c44601eb51e169e898c329e99821db",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 128
+    },
+    {
+      "id": "5.2.3-15",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "eac45afdbb8a2f476233b04a94be03ebd97a87bee0c542da080c2702343ddf14",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 104
+    },
+    {
+      "id": "5.2.3-16",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "55f2ab338bf3c79fdaa576ce37a1bd0f78482b3370203993033ed654e2bffd88",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.3-17",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "2383fec04151b09c758f3d4112ed5902c517d7f37e584a3ed831873daf5fe84b",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 102
+    },
+    {
+      "id": "5.2.3-18",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "5f339e24426fea2fd98410ad4c37474d38b223bb066a2d93b527b2dd8a071419",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.3-19",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "ffadf83f8ee79d0aa7f37ccb5803aa66ebe9ea2e08ffd45911c00d47eba9646f",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.2.3-20",
+      "query": "get_register_contents(gcd_machine, \"a\")",
+      "sourceHash": "a9d206cd60b1f1f7675a3a7a729294765a7761e9d2f9615a84d97721663ce573",
+      "passed": false,
+      "error": "Trace limit: 1,000 events.",
+      "ms": 100
+    },
+    {
+      "id": "5.3.2-5",
+      "query": "get_register_contents(evaluator_machine, \"free\")",
+      "sourceHash": "572f70cb1dd7b829d86cee2fec1285545f7355f8292299bf41340bb91ffe91be",
+      "passed": false,
+      "error": "Source limit: 20,000 characters.",
+      "ms": 0
+    },
+    {
+      "id": "5.5.6-1",
+      "query": "((x, y) =>\n   (a, b, c, d, e) =>\n     ((y, z) => x * y * z)(a * b * x, c + d + x))(3, 4)",
+      "sourceHash": "698f8b99c7daa634393d60df14cd305e151f33f0f103c9e37341e4d6bf71cf03",
+      "passed": true,
+      "steps": 5,
+      "expressions": 1,
+      "comparison": "function type and output",
+      "queryOffset": 48,
+      "ms": 0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+; Comparison-based extrema preserve exact rational endpoints in LIPS.
+(define (minimum x . xs) (if (null? xs) x (apply minimum (if (< x (car xs)) x (car xs)) (cdr xs))))
+(define (maximum x . xs) (if (null? xs) x (apply maximum (if (> x (car xs)) x (car xs)) (cdr xs))))
+(define (make-interval a b) (cons (minimum a b) (maximum a b)))
+(define lower-bound car)
+(define upper-bound cdr)
+(define (add-interval x y) (make-interval (+ (car x) (car y)) (+ (cdr x) (cdr y))))
+(define (sub-interval x y) (make-interval (- (car x) (cdr y)) (- (cdr x) (car y))))
+(define (mul-interval x y)
+ (let ((p (list (* (car x) (car y)) (* (car x) (cdr y)) (* (cdr x) (car y)) (* (cdr x) (cdr y))))) (make-interval (apply minimum p) (apply maximum p))))
+(define (div-interval x y)
+ (if (<= (car y) 0 (cdr y)) (error "Divisor includes zero")
+  (mul-interval x (make-interval (/ 1 (cdr y)) (/ 1 (car y))))))
+
+(define (run-exercise)
+  (sub-interval (make-interval 2 4) (make-interval 1 3)))

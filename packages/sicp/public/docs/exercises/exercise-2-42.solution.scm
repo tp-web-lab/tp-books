@@ -1,0 +1,12 @@
+(define (enumerate low high) (if (> low high) '() (cons low (enumerate (+ low 1) high))))
+(define (flatmap f xs) (apply append (map f xs)))
+(define (unique-pairs n) (flatmap (lambda(i)(map (lambda(j)(list i j)) (enumerate 1 (- i 1)))) (enumerate 1 n)))
+(define (prime? n) (and (> n 1) (let loop ((d 2)) (or (> (* d d) n) (and (not (= (remainder n d) 0)) (loop (+ d 1)))))))
+(define (safe? row rows distance)
+ (or (null? rows) (and (not (= row (car rows))) (not (= (abs (- row (car rows))) distance)) (safe? row (cdr rows) (+ distance 1)))))
+(define (queens n)
+ (let place ((k 0)) (if (= k n) (list '())
+  (flatmap (lambda(rows)(map (lambda(row)(cons row rows)) (filter (lambda(row)(safe? row rows 1)) (enumerate 1 n)))) (place (+ k 1))))))
+
+(define (run-exercise)
+  (length (queens 8)))

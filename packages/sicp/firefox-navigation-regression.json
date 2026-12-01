@@ -1,0 +1,461 @@
+{
+  "startedAt": "2026-11-23T16:01:35.969Z",
+  "requested": 14,
+  "completed": 14,
+  "finishedAt": "2026-11-23T16:04:32.730Z",
+  "browser": "Firefox",
+  "version": "153.0",
+  "environment": {
+    "wakeLock": {
+      "method": "caffeinate -i",
+      "active": true
+    },
+    "timingReliable": true,
+    "interruptions": []
+  },
+  "results": [
+    {
+      "id": "example-113",
+      "round": 1,
+      "actual": "(1 2)\n(2 0)\nnot-found",
+      "executionMilliseconds": 1848,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 1,
+      "status": "passed",
+      "expected": "(1 2)\n(2 0)\nnot-found",
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "milliseconds": 2852
+    },
+    {
+      "id": "example-114",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 12757,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 2,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "24c200468482f0b3e92d2e2577a19a57803b6eaa3328c0d355cb125806ba694e",
+      "milliseconds": 12984
+    },
+    {
+      "id": "example-115",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 12129,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 3,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "d91863bb642a4a9fe9162c78f2bf29faeb00ccc94a91dbb75cc22b5a30af5282",
+      "milliseconds": 12268
+    },
+    {
+      "id": "example-116",
+      "round": 1,
+      "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "executionMilliseconds": 10753,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 4,
+      "status": "passed",
+      "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "signature": "4f4871cfcb3e7df4f66b3494de86f5238699af9f3ae42a1d7d266bb5ac8d5da9",
+      "milliseconds": 10783
+    },
+    {
+      "id": "example-117",
+      "round": 1,
+      "actual": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "executionMilliseconds": 13193,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 5,
+      "status": "passed",
+      "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "signature": "2c46f1a4f5c9eefd85e5a1348838c9f2ad98ae56a6056cd544ed6622b5f586de",
+      "milliseconds": 13513
+    },
+    {
+      "id": "example-118",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 10857,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 6,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "24c200468482f0b3e92d2e2577a19a57803b6eaa3328c0d355cb125806ba694e",
+      "milliseconds": 10897
+    },
+    {
+      "id": "example-119",
+      "round": 1,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 12160,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "d91863bb642a4a9fe9162c78f2bf29faeb00ccc94a91dbb75cc22b5a30af5282",
+      "milliseconds": 12227
+    },
+    {
+      "id": "example-113",
+      "round": 2,
+      "actual": "(1 2)\n(2 0)\nnot-found",
+      "executionMilliseconds": 194,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": "(1 2)\n(2 0)\nnot-found",
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "milliseconds": 252
+    },
+    {
+      "id": "example-114",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 3444,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "24c200468482f0b3e92d2e2577a19a57803b6eaa3328c0d355cb125806ba694e",
+      "milliseconds": 3538
+    },
+    {
+      "id": "example-115",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 1384,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "d91863bb642a4a9fe9162c78f2bf29faeb00ccc94a91dbb75cc22b5a30af5282",
+      "milliseconds": 1407
+    },
+    {
+      "id": "example-116",
+      "round": 2,
+      "actual": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "executionMilliseconds": 3413,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": "(total-pushes = 0 maximum-depth = 0)\n;;; EC-Eval value:\nok",
+      "signature": "4f4871cfcb3e7df4f66b3494de86f5238699af9f3ae42a1d7d266bb5ac8d5da9",
+      "milliseconds": 3442
+    },
+    {
+      "id": "example-117",
+      "round": 2,
+      "actual": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "executionMilliseconds": 1544,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": "(total-pushes = 31 maximum-depth = 14)\n;;; EC-Eval value:\n120",
+      "signature": "2c46f1a4f5c9eefd85e5a1348838c9f2ad98ae56a6056cd544ed6622b5f586de",
+      "milliseconds": 1582
+    },
+    {
+      "id": "example-118",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\nok",
+      "executionMilliseconds": 3470,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\nok",
+      "signature": "24c200468482f0b3e92d2e2577a19a57803b6eaa3328c0d355cb125806ba694e",
+      "milliseconds": 3503
+    },
+    {
+      "id": "example-119",
+      "round": 2,
+      "actual": ";;; EC-Eval value:\n120",
+      "executionMilliseconds": 1530,
+      "sourceMatches": true,
+      "queryMatches": true,
+      "shadow": false,
+      "schemeFrames": 7,
+      "status": "passed",
+      "expected": ";;; EC-Eval value:\n120",
+      "signature": "d91863bb642a4a9fe9162c78f2bf29faeb00ccc94a91dbb75cc22b5a30af5282",
+      "milliseconds": 1840
+    }
+  ],
+  "phases": [
+    {
+      "id": "example-113",
+      "phase": "engine startup",
+      "at": "2026-11-23T16:03:02.637Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "native program loading",
+      "at": "2026-11-23T16:03:03.956Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "native program loading completed",
+      "at": "2026-11-23T16:03:04.243Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query",
+      "at": "2026-11-23T16:03:04.279Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query completed",
+      "at": "2026-11-23T16:03:04.357Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "engine startup",
+      "at": "2026-11-23T16:03:04.715Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "native program loading",
+      "at": "2026-11-23T16:03:05.610Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "native program loading completed",
+      "at": "2026-11-23T16:03:14.426Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query",
+      "at": "2026-11-23T16:03:14.453Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query completed",
+      "at": "2026-11-23T16:03:17.406Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "engine startup",
+      "at": "2026-11-23T16:03:17.611Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "native program loading",
+      "at": "2026-11-23T16:03:18.186Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "native program loading completed",
+      "at": "2026-11-23T16:03:28.373Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query",
+      "at": "2026-11-23T16:03:28.397Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query completed",
+      "at": "2026-11-23T16:03:29.681Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "engine startup",
+      "at": "2026-11-23T16:03:29.768Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "native program loading",
+      "at": "2026-11-23T16:03:30.196Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "native program loading completed",
+      "at": "2026-11-23T16:03:37.261Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query",
+      "at": "2026-11-23T16:03:37.291Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query completed",
+      "at": "2026-11-23T16:03:40.421Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "engine startup",
+      "at": "2026-11-23T16:03:40.843Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "native program loading",
+      "at": "2026-11-23T16:03:41.272Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "native program loading completed",
+      "at": "2026-11-23T16:03:52.334Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query",
+      "at": "2026-11-23T16:03:52.360Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query completed",
+      "at": "2026-11-23T16:03:53.966Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "engine startup",
+      "at": "2026-11-23T16:03:54.076Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "native program loading",
+      "at": "2026-11-23T16:03:54.562Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "native program loading completed",
+      "at": "2026-11-23T16:04:01.717Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query",
+      "at": "2026-11-23T16:04:01.753Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query completed",
+      "at": "2026-11-23T16:04:04.863Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "engine startup",
+      "at": "2026-11-23T16:04:05.002Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "native program loading",
+      "at": "2026-11-23T16:04:05.412Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "native program loading completed",
+      "at": "2026-11-23T16:04:15.815Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query",
+      "at": "2026-11-23T16:04:15.840Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query completed",
+      "at": "2026-11-23T16:04:17.095Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query",
+      "at": "2026-11-23T16:04:17.245Z"
+    },
+    {
+      "id": "example-113",
+      "phase": "query completed",
+      "at": "2026-11-23T16:04:17.332Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query",
+      "at": "2026-11-23T16:04:17.552Z"
+    },
+    {
+      "id": "example-114",
+      "phase": "query completed",
+      "at": "2026-11-23T16:04:20.887Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query",
+      "at": "2026-11-23T16:04:21.000Z"
+    },
+    {
+      "id": "example-115",
+      "phase": "query completed",
+      "at": "2026-11-23T16:04:22.294Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query",
+      "at": "2026-11-23T16:04:22.418Z"
+    },
+    {
+      "id": "example-116",
+      "phase": "query completed",
+      "at": "2026-11-23T16:04:25.734Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query",
+      "at": "2026-11-23T16:04:25.867Z"
+    },
+    {
+      "id": "example-117",
+      "phase": "query completed",
+      "at": "2026-11-23T16:04:27.300Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query",
+      "at": "2026-11-23T16:04:27.447Z"
+    },
+    {
+      "id": "example-118",
+      "phase": "query completed",
+      "at": "2026-11-23T16:04:30.650Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query",
+      "at": "2026-11-23T16:04:31.244Z"
+    },
+    {
+      "id": "example-119",
+      "phase": "query completed",
+      "at": "2026-11-23T16:04:32.665Z"
+    }
+  ]
+}

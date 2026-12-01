@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TP Books</title>
+  <script vite-ignore type="module" src="./@tp/tp-components/tp-loader.js"></script>
+</head>
+<body>
+  <tp-markdown-multi-pages menu repository="./docs" label="TP Books" lang="en" langs="en"></tp-markdown-multi-pages>
+  <script>
+    // Resolve against the site directory, including when a book is hosted below home.
+    document.querySelector('tp-markdown-multi-pages').setAttribute(
+      'repository', new URL('./docs', document.baseURI).pathname
+    );
+  </script>
+</body>
+</html>

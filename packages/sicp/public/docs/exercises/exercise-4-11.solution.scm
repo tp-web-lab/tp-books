@@ -1,0 +1,21 @@
+(load-project "/reference.scm")
+
+(define (make-frame variables values) (cons 'frame (map cons variables values)))
+(define (frame-variables frame) (map car (cdr frame)))
+(define (frame-values frame) (map cdr (cdr frame)))
+(define (add-binding-to-frame! var val frame) (set-cdr! frame (cons (cons var val) (cdr frame))))
+(define (find-binding var env)
+ (if (null? env) #f (or (assq var (cdr (car env))) (find-binding var (cdr env)))))
+(define (lookup-variable-value var env)
+ (let ((binding (find-binding var env))) (if binding (cdr binding) (error "Unbound variable" var))))
+(define (set-variable-value! var val env)
+ (let ((binding (find-binding var env))) (if binding (set-cdr! binding val) (error "Unbound variable" var))))
+(define (define-variable! var val env)
+ (let* ((frame (car env)) (binding (assq var (cdr frame))))
+  (if binding (set-cdr! binding val) (add-binding-to-frame! var val frame))))
+(define the-global-environment (setup-environment))
+
+(define (run-exercise)
+  (eval '(begin (define x 5) (set! x 9) ((lambda(y)(+ x y)) 3)) the-global-environment))
+
+(run-exercise)

@@ -45,189 +45,189 @@
     "title": "1.1 The Elements of Programming",
     "level": 2,
     "start": 35669,
-    "end": 90946,
+    "end": 91420,
     "file": "07-1-1-the-elements-of-programming.md"
   },
   {
     "title": "1.2 Procedures and the Processes They Generate",
     "level": 2,
-    "start": 90946,
-    "end": 148028,
+    "start": 91420,
+    "end": 149643,
     "file": "08-1-2-procedures-and-the-processes-they-generate.md"
   },
   {
     "title": "1.3 Formulating Abstractions with Higher-Order Procedures",
     "level": 2,
-    "start": 148028,
-    "end": 193234,
+    "start": 149643,
+    "end": 195767,
     "file": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
   },
   {
     "title": "2 Building Abstractions with Data",
     "level": 1,
-    "start": 193234,
-    "end": 203275,
+    "start": 195767,
+    "end": 205808,
     "file": "10-2-building-abstractions-with-data.md"
   },
   {
     "title": "2.1 Introduction to Data Abstraction",
     "level": 2,
-    "start": 203275,
-    "end": 234038,
+    "start": 205808,
+    "end": 237410,
     "file": "11-2-1-introduction-to-data-abstraction.md"
   },
   {
     "title": "2.2 Hierarchical Data and the Closure Property",
     "level": 2,
-    "start": 234038,
-    "end": 315396,
+    "start": 237410,
+    "end": 321184,
     "file": "12-2-2-hierarchical-data-and-the-closure-property.md"
   },
   {
     "title": "2.3 Symbolic Data",
     "level": 2,
-    "start": 315396,
-    "end": 371982,
+    "start": 321184,
+    "end": 378916,
     "file": "13-2-3-symbolic-data.md"
   },
   {
     "title": "2.4 Multiple Representations for Abstract Data",
     "level": 2,
-    "start": 371982,
-    "end": 410503,
+    "start": 378916,
+    "end": 417809,
     "file": "14-2-4-multiple-representations-for-abstract-data.md"
   },
   {
     "title": "2.5 Systems with Generic Operations",
     "level": 2,
-    "start": 410503,
-    "end": 473573,
+    "start": 417809,
+    "end": 482118,
     "file": "15-2-5-systems-with-generic-operations.md"
   },
   {
     "title": "3 Modularity, Objects, and State",
     "level": 1,
-    "start": 473573,
-    "end": 476907,
+    "start": 482118,
+    "end": 485452,
     "file": "16-3-modularity-objects-and-state.md"
   },
   {
     "title": "3.1 Assignment and Local State",
     "level": 2,
-    "start": 476907,
-    "end": 516729,
+    "start": 485452,
+    "end": 525666,
     "file": "17-3-1-assignment-and-local-state.md"
   },
   {
     "title": "3.2 The Environment Model of Evaluation",
     "level": 2,
-    "start": 516729,
-    "end": 542170,
+    "start": 525666,
+    "end": 551711,
     "file": "18-3-2-the-environment-model-of-evaluation.md"
   },
   {
     "title": "3.3 Modeling with Mutable Data",
     "level": 2,
-    "start": 542170,
-    "end": 623265,
+    "start": 551711,
+    "end": 634846,
     "file": "19-3-3-modeling-with-mutable-data.md"
   },
   {
     "title": "3.4 Concurrency: Time Is of the Essence",
     "level": 2,
-    "start": 623265,
-    "end": 667356,
+    "start": 634846,
+    "end": 679633,
     "file": "20-3-4-concurrency-time-is-of-the-essence.md"
   },
   {
     "title": "3.5 Streams",
     "level": 2,
-    "start": 667356,
-    "end": 752729,
+    "start": 679633,
+    "end": 767025,
     "file": "21-3-5-streams.md"
   },
   {
     "title": "4 Metalinguistic Abstraction",
     "level": 1,
-    "start": 752729,
-    "end": 762105,
+    "start": 767025,
+    "end": 776401,
     "file": "22-4-metalinguistic-abstraction.md"
   },
   {
     "title": "4.1 The Metacircular Evaluator",
     "level": 2,
-    "start": 762105,
-    "end": 837127,
+    "start": 776401,
+    "end": 852803,
     "file": "23-4-1-the-metacircular-evaluator.md"
   },
   {
     "title": "4.2 Variations on a Scheme: Lazy Evaluation",
     "level": 2,
-    "start": 837127,
-    "end": 863954,
+    "start": 852803,
+    "end": 880140,
     "file": "24-4-2-variations-on-a-scheme-lazy-evaluation.md"
   },
   {
     "title": "4.3 Variations on a Scheme: Nondeterministic Computing",
     "level": 2,
-    "start": 863954,
-    "end": 917800,
+    "start": 880140,
+    "end": 935006,
     "file": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
   },
   {
     "title": "4.4 Logic Programming",
     "level": 2,
-    "start": 917800,
-    "end": 1027606,
+    "start": 935006,
+    "end": 1046210,
     "file": "26-4-4-logic-programming.md"
   },
   {
     "title": "5 Computing with Register Machines",
     "level": 1,
-    "start": 1027606,
-    "end": 1031647,
+    "start": 1046210,
+    "end": 1050251,
     "file": "27-5-computing-with-register-machines.md"
   },
   {
     "title": "5.1 Designing Register Machines",
     "level": 2,
-    "start": 1031647,
-    "end": 1069542,
+    "start": 1050251,
+    "end": 1088977,
     "file": "28-5-1-designing-register-machines.md"
   },
   {
     "title": "5.2 A Register-Machine Simulator",
     "level": 2,
-    "start": 1069542,
-    "end": 1107365,
+    "start": 1088977,
+    "end": 1127457,
     "file": "29-5-2-a-register-machine-simulator.md"
   },
   {
     "title": "5.3 Storage Allocation and Garbage Collection",
     "level": 2,
-    "start": 1107365,
-    "end": 1137314,
+    "start": 1127457,
+    "end": 1157643,
     "file": "30-5-3-storage-allocation-and-garbage-collection.md"
   },
   {
     "title": "5.4 The Explicit-Control Evaluator",
     "level": 2,
-    "start": 1137314,
-    "end": 1176458,
+    "start": 1157643,
+    "end": 1197237,
     "file": "31-5-4-the-explicit-control-evaluator.md"
   },
   {
     "title": "5.5 Compilation",
     "level": 2,
-    "start": 1176458,
-    "end": 1275929,
+    "start": 1197237,
+    "end": 1297998,
     "file": "32-5-5-compilation.md"
   },
   {
     "title": "References",
     "level": 1,
-    "start": 1275929,
-    "end": 1291170,
+    "start": 1297998,
+    "end": 1313239,
     "file": "33-references.md"
   }
 ]

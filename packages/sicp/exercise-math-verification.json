@@ -1,0 +1,1805 @@
+{
+  "date": "2026-11-22T18:09:02.982Z",
+  "base": "http://127.0.0.1:4344/",
+  "results": [
+    {
+      "id": "sicp-exercise-1-2",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "07-1-1-the-elements-of-programming.md"
+    },
+    {
+      "id": "sicp-exercise-1-3",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "07-1-1-the-elements-of-programming.md"
+    },
+    {
+      "id": "sicp-exercise-1-7",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "07-1-1-the-elements-of-programming.md"
+    },
+    {
+      "id": "sicp-exercise-1-8",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "07-1-1-the-elements-of-programming.md"
+    },
+    {
+      "id": "sicp-exercise-1-11",
+      "formulas": 7,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-12",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-16",
+      "formulas": 7,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-17",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-18",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-19",
+      "formulas": 28,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-22",
+      "formulas": 7,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-23",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-24",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-27",
+      "formulas": 5,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-28",
+      "formulas": 19,
+      "missing": [],
+      "errors": [],
+      "page": "08-1-2-procedures-and-the-processes-they-generate.md"
+    },
+    {
+      "id": "sicp-exercise-1-29",
+      "formulas": 14,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-30",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-31",
+      "formulas": 2,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-32",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-33",
+      "formulas": 6,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-35",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-36",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-37",
+      "formulas": 12,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-38",
+      "formulas": 5,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-39",
+      "formulas": 2,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-40",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-41",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-42",
+      "formulas": 5,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-43",
+      "formulas": 19,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-44",
+      "formulas": 11,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-45",
+      "formulas": 7,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-1-46",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md"
+    },
+    {
+      "id": "sicp-exercise-2-1",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-2",
+      "formulas": 2,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-3",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-4",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-5",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-6",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-7",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-8",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-10",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-11",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-12",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-14",
+      "formulas": 4,
+      "missing": [],
+      "errors": [],
+      "page": "11-2-1-introduction-to-data-abstraction.md"
+    },
+    {
+      "id": "sicp-exercise-2-17",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-18",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-19",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-20",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-21",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-23",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-25",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-27",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-28",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-29",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-30",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-31",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-32",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-33",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-34",
+      "formulas": 15,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-35",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-36",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-37",
+      "formulas": 16,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-39",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-40",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-41",
+      "formulas": 5,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-42",
+      "formulas": 15,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-44",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-45",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-46",
+      "formulas": 4,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-47",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-48",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-49",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-50",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-51",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-52",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "12-2-2-hierarchical-data-and-the-closure-property.md"
+    },
+    {
+      "id": "sicp-exercise-2-54",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-56",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-57",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-58",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-59",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-60",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-61",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-62",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-65",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-66",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-68",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-69",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "13-2-3-symbolic-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-73",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "14-2-4-multiple-representations-for-abstract-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-74",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "14-2-4-multiple-representations-for-abstract-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-75",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "14-2-4-multiple-representations-for-abstract-data.md"
+    },
+    {
+      "id": "sicp-exercise-2-78",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-79",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-80",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-81",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-82",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-83",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-84",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-85",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-86",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-87",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-88",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-89",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-90",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-91",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-92",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-93",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-94",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-95",
+      "formulas": 20,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-96",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-2-97",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "15-2-5-systems-with-generic-operations.md"
+    },
+    {
+      "id": "sicp-exercise-3-1",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "17-3-1-assignment-and-local-state.md"
+    },
+    {
+      "id": "sicp-exercise-3-2",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "17-3-1-assignment-and-local-state.md"
+    },
+    {
+      "id": "sicp-exercise-3-3",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "17-3-1-assignment-and-local-state.md"
+    },
+    {
+      "id": "sicp-exercise-3-4",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "17-3-1-assignment-and-local-state.md"
+    },
+    {
+      "id": "sicp-exercise-3-5",
+      "formulas": 11,
+      "missing": [],
+      "errors": [],
+      "page": "17-3-1-assignment-and-local-state.md"
+    },
+    {
+      "id": "sicp-exercise-3-6",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "17-3-1-assignment-and-local-state.md"
+    },
+    {
+      "id": "sicp-exercise-3-7",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "17-3-1-assignment-and-local-state.md"
+    },
+    {
+      "id": "sicp-exercise-3-8",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "17-3-1-assignment-and-local-state.md"
+    },
+    {
+      "id": "sicp-exercise-3-17",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-18",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-19",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-21",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-22",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-23",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-24",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-25",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-26",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-28",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-29",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-30",
+      "formulas": 24,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-33",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-35",
+      "formulas": 5,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-37",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "19-3-3-modeling-with-mutable-data.md"
+    },
+    {
+      "id": "sicp-exercise-3-47",
+      "formulas": 2,
+      "missing": [],
+      "errors": [],
+      "page": "20-3-4-concurrency-time-is-of-the-essence.md"
+    },
+    {
+      "id": "sicp-exercise-3-48",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "20-3-4-concurrency-time-is-of-the-essence.md"
+    },
+    {
+      "id": "sicp-exercise-3-50",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-54",
+      "formulas": 2,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-55",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-56",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-59",
+      "formulas": 13,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-60",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-61",
+      "formulas": 14,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-62",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-64",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-65",
+      "formulas": 2,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-67",
+      "formulas": 2,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-69",
+      "formulas": 8,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-70",
+      "formulas": 12,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-71",
+      "formulas": 2,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-72",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-73",
+      "formulas": 12,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-74",
+      "formulas": 9,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-75",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-76",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-77",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-78",
+      "formulas": 14,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-79",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-80",
+      "formulas": 24,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-81",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-3-82",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "21-3-5-streams.md"
+    },
+    {
+      "id": "sicp-exercise-4-1",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-2",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-3",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-4",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-5",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-6",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-7",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-8",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-9",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-10",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-11",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-12",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-13",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-17",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-21",
+      "formulas": 4,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-22",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-23",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-25",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "23-4-1-the-metacircular-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-4-27",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md"
+    },
+    {
+      "id": "sicp-exercise-4-29",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md"
+    },
+    {
+      "id": "sicp-exercise-4-30",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md"
+    },
+    {
+      "id": "sicp-exercise-4-32",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md"
+    },
+    {
+      "id": "sicp-exercise-4-33",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md"
+    },
+    {
+      "id": "sicp-exercise-4-34",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md"
+    },
+    {
+      "id": "sicp-exercise-4-35",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md"
+    },
+    {
+      "id": "sicp-exercise-4-36",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-37",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-39",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-40",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-41",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-42",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-43",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-44",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-45",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-49",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-50",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-51",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-52",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-53",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-55",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md"
+    },
+    {
+      "id": "sicp-exercise-4-56",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-57",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-58",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-59",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-60",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-61",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-63",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-64",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-67",
+      "formulas": 2,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-68",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-69",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-70",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-75",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-76",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-77",
+      "formulas": 7,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-78",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-79",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-4-80",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "26-4-4-logic-programming.md"
+    },
+    {
+      "id": "sicp-exercise-5-2",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "28-5-1-designing-register-machines.md"
+    },
+    {
+      "id": "sicp-exercise-5-3",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "28-5-1-designing-register-machines.md"
+    },
+    {
+      "id": "sicp-exercise-5-4",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "28-5-1-designing-register-machines.md"
+    },
+    {
+      "id": "sicp-exercise-5-6",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "28-5-1-designing-register-machines.md"
+    },
+    {
+      "id": "sicp-exercise-5-7",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-8",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-9",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-10",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-11",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-12",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-13",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-14",
+      "formulas": 7,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-15",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-16",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-17",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-18",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-19",
+      "formulas": 9,
+      "missing": [],
+      "errors": [],
+      "page": "29-5-2-a-register-machine-simulator.md"
+    },
+    {
+      "id": "sicp-exercise-5-21",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "30-5-3-storage-allocation-and-garbage-collection.md"
+    },
+    {
+      "id": "sicp-exercise-5-22",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "30-5-3-storage-allocation-and-garbage-collection.md"
+    },
+    {
+      "id": "sicp-exercise-5-23",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "31-5-4-the-explicit-control-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-5-24",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "31-5-4-the-explicit-control-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-5-25",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "31-5-4-the-explicit-control-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-5-28",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "31-5-4-the-explicit-control-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-5-30",
+      "formulas": 3,
+      "missing": [],
+      "errors": [],
+      "page": "31-5-4-the-explicit-control-evaluator.md"
+    },
+    {
+      "id": "sicp-exercise-5-32",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-36",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-37",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-38",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-39",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-40",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-41",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-42",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-43",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-44",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-47",
+      "formulas": 1,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-48",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-49",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-50",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    },
+    {
+      "id": "sicp-exercise-5-52",
+      "formulas": 0,
+      "missing": [],
+      "errors": [],
+      "page": "32-5-5-compilation.md"
+    }
+  ]
+}

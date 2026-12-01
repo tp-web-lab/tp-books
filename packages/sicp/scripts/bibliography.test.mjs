@@ -1,10 +1,11 @@
+import {expandExerciseSources} from "./exercise-files.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { linkUnmarkedCitations } from "./bibliography-links.mjs";
 const root = new URL("../", import.meta.url);
-const read = (p) => readFileSync(new URL(p, root), "utf8");
+const read = (p) => expandExerciseSources(readFileSync(new URL(p, root), "utf8"),root);
 const b = JSON.parse(read("bibliography.json")),
 	pages = JSON.parse(read("pages.json"));
 test("Linked edition retains canonical text, including citation wording", () => {

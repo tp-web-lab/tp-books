@@ -1,0 +1,22 @@
+{
+  "sicp": [
+    {
+      "id": "example-036",
+      "sampleHighlights": true
+    },
+    {
+      "id": "example-082",
+      "sampleHighlights": true,
+      "expectedError": "Contradiction"
+    },
+    {
+      "id": "example-093",
+      "sampleHighlights": true
+    },
+    {
+      "id": "example-095",
+      "sampleHighlights": true
+    }
+  ],
+  "sicp-py": []
+}

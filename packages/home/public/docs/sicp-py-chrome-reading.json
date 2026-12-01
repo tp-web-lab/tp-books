@@ -1,0 +1,2170 @@
+{
+  "checkedAt": "2026-11-26T09:26:48.422Z",
+  "browser": "chrome",
+  "version": "158.0.8127.38",
+  "results": [
+    {
+      "id": "1",
+      "title": "1 Building Abstractions with Functions",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 8110,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1658
+    },
+    {
+      "id": "1.1",
+      "title": "1.1 The Elements of Programming",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 3894,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1557
+    },
+    {
+      "id": "1.1.1",
+      "title": "1.1.1 Expressions",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 13528,
+      "examples": 14,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1713
+    },
+    {
+      "id": "1.1.3",
+      "title": "1.1.3 Evaluating Operator Combinations",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-1.svg"
+        }
+      ],
+      "characters": 4430,
+      "examples": 1,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1560
+    },
+    {
+      "id": "1.1.5",
+      "title": "1.1.5 The Substitution Model for Function Application",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 8763,
+      "examples": 1,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1566
+    },
+    {
+      "id": "1.1.8",
+      "title": "1.1.8 Functions as Black-Box Abstractions",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-6.svg"
+        }
+      ],
+      "characters": 16857,
+      "examples": 8,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1616
+    },
+    {
+      "id": "1.2",
+      "title": "1.2 Functions and the Processes They Generate",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 2681,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1558
+    },
+    {
+      "id": "1.2.1",
+      "title": "1.2.1 Linear Recursion and Iteration",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-7.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-10.svg"
+        }
+      ],
+      "characters": 13234,
+      "examples": 2,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1575
+    },
+    {
+      "id": "1.2.2",
+      "title": "1.2.2 Tree Recursion",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-11.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-11.md"
+        },
+        {
+          "src": "exercises/exercise-1-12.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-12.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch1-Z-G-13.svg"
+        }
+      ],
+      "characters": 16239,
+      "examples": 4,
+      "questions": 2,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1594
+    },
+    {
+      "id": "1.2.3",
+      "title": "1.2.3 Orders of Growth",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ex1-14.png"
+        },
+        {
+          "src": "docs/images/img_javascript/cc_1.png"
+        },
+        {
+          "src": "docs/images/img_javascript/cc_2.png"
+        },
+        {
+          "src": "docs/images/img_javascript/cc_3.png"
+        }
+      ],
+      "characters": 8869,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1559
+    },
+    {
+      "id": "1.2.4",
+      "title": "1.2.4 Exponentiation",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-16.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-16.md"
+        },
+        {
+          "src": "exercises/exercise-1-17.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-17.md"
+        },
+        {
+          "src": "exercises/exercise-1-18.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-18.md"
+        },
+        {
+          "src": "exercises/exercise-1-19.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-19.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 15378,
+      "examples": 4,
+      "questions": 4,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1581
+    },
+    {
+      "id": "1.2.5",
+      "title": "1.2.5 Greatest Common Divisors",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 9251,
+      "examples": 1,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1561
+    },
+    {
+      "id": "1.2.6",
+      "title": "1.2.6 Example: Testing for Primality",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-22.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-22.md"
+        },
+        {
+          "src": "exercises/exercise-1-23.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-23.md"
+        },
+        {
+          "src": "exercises/exercise-1-24.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-24.md"
+        },
+        {
+          "src": "exercises/exercise-1-27.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-27.md"
+        },
+        {
+          "src": "exercises/exercise-1-28.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-28.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 33561,
+      "examples": 5,
+      "questions": 5,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1637
+    },
+    {
+      "id": "1.3",
+      "title": "1.3 Formulating Abstractions with Higher-Order Functions",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 2664,
+      "examples": 1,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1567
+    },
+    {
+      "id": "1.3.3",
+      "title": "1.3.3 Functions as General Methods",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-35.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-35.md"
+        },
+        {
+          "src": "exercises/exercise-1-36.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-36.md"
+        },
+        {
+          "src": "exercises/exercise-1-37.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-37.md"
+        },
+        {
+          "src": "exercises/exercise-1-38.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-38.md"
+        },
+        {
+          "src": "exercises/exercise-1-39.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-39.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 26876,
+      "examples": 10,
+      "questions": 5,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1640
+    },
+    {
+      "id": "1.3.4",
+      "title": "1.3.4 Functions as Returned Values",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-40.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-40.md"
+        },
+        {
+          "src": "exercises/exercise-1-41.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-41.md"
+        },
+        {
+          "src": "exercises/exercise-1-42.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-42.md"
+        },
+        {
+          "src": "exercises/exercise-1-43.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-43.md"
+        },
+        {
+          "src": "exercises/exercise-1-44.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-44.md"
+        },
+        {
+          "src": "exercises/exercise-1-45.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-45.md"
+        },
+        {
+          "src": "exercises/exercise-1-46.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-1-46.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 35319,
+      "examples": 12,
+      "questions": 7,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1648
+    },
+    {
+      "id": "2",
+      "title": "2 Building Abstractions with Data",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 11361,
+      "examples": 1,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1553
+    },
+    {
+      "id": "2.1",
+      "title": "2.1 Introduction to Data Abstraction",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 1749,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1565
+    },
+    {
+      "id": "2.1.2",
+      "title": "2.1.2 Abstraction Barriers",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-2.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-2.md"
+        },
+        {
+          "src": "exercises/exercise-2-3.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-3.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-6.svg"
+        }
+      ],
+      "characters": 9784,
+      "examples": 1,
+      "questions": 2,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1560
+    },
+    {
+      "id": "2.1.3",
+      "title": "2.1.3 What Is Meant by Data?",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-4.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-4.md"
+        },
+        {
+          "src": "exercises/exercise-2-5.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-5.md"
+        },
+        {
+          "src": "exercises/exercise-2-6.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-6.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 12825,
+      "examples": 1,
+      "questions": 3,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1568
+    },
+    {
+      "id": "2.1.4",
+      "title": "2.1.4 Extended Exercise: Interval Arithmetic",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-7.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-7.md"
+        },
+        {
+          "src": "exercises/exercise-2-8.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-8.md"
+        },
+        {
+          "src": "exercises/exercise-2-10.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-10.md"
+        },
+        {
+          "src": "exercises/exercise-2-11.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-11.md"
+        },
+        {
+          "src": "exercises/exercise-2-12.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-12.md"
+        },
+        {
+          "src": "exercises/exercise-2-14.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-14.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 25155,
+      "examples": 5,
+      "questions": 6,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1558
+    },
+    {
+      "id": "2.2",
+      "title": "2.2 Hierarchical Data and the Closure Property",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-11.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-12.svg"
+        }
+      ],
+      "characters": 3250,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1555
+    },
+    {
+      "id": "2.2.4",
+      "title": "2.2.4 Example: A Picture Language",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-44.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-44.md"
+        },
+        {
+          "src": "exercises/exercise-2-45.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-45.md"
+        },
+        {
+          "src": "exercises/exercise-2-46.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-46.md"
+        },
+        {
+          "src": "exercises/exercise-2-47.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-47.md"
+        },
+        {
+          "src": "exercises/exercise-2-48.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-48.md"
+        },
+        {
+          "src": "exercises/exercise-2-49.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-49.md"
+        },
+        {
+          "src": "exercises/exercise-2-50.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-50.md"
+        },
+        {
+          "src": "exercises/exercise-2-51.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-51.md"
+        },
+        {
+          "src": "exercises/exercise-2-52.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-52.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/2.9.svg"
+        },
+        {
+          "src": "docs/images/img_original/2.10.svg"
+        },
+        {
+          "src": "docs/images/img_original/2.11.svg"
+        },
+        {
+          "src": "docs/images/img_original/2.12.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-37.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/2.14.svg"
+        },
+        {
+          "src": "docs/images/img_original/ch2-Z-G-42.svg"
+        }
+      ],
+      "characters": 84419,
+      "examples": 19,
+      "questions": 9,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 4829
+    },
+    {
+      "id": "2.3",
+      "title": "2.3 Symbolic Data",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 347,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1578
+    },
+    {
+      "id": "2.3.1",
+      "title": "2.3.1 Strings",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-54.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-54.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 12079,
+      "examples": 9,
+      "questions": 1,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1562
+    },
+    {
+      "id": "2.3.2",
+      "title": "2.3.2 Example: Symbolic Differentiation",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-56.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-56.md"
+        },
+        {
+          "src": "exercises/exercise-2-57.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-57.md"
+        },
+        {
+          "src": "exercises/exercise-2-58.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-58.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 35981,
+      "examples": 10,
+      "questions": 3,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1587
+    },
+    {
+      "id": "2.3.4",
+      "title": "2.3.4 Example: Huffman Encoding Trees",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-68.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-68.md"
+        },
+        {
+          "src": "exercises/exercise-2-69.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-69.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch2-Z-G-53.svg"
+        }
+      ],
+      "characters": 33644,
+      "examples": 6,
+      "questions": 2,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1584
+    },
+    {
+      "id": "2.4",
+      "title": "2.4 Multiple Representations for Abstract Data",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-54.svg"
+        }
+      ],
+      "characters": 5060,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1554
+    },
+    {
+      "id": "2.4.1",
+      "title": "2.4.1 Representations for Complex Numbers",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch2-Z-G-59.svg"
+        }
+      ],
+      "characters": 10491,
+      "examples": 2,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1666
+    },
+    {
+      "id": "2.4.2",
+      "title": "2.4.2 Tagged data",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-62.svg"
+        }
+      ],
+      "characters": 14034,
+      "examples": 5,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1621
+    },
+    {
+      "id": "2.4.3",
+      "title": "2.4.3 Data-Directed Programming and Additivity",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-73.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-73.md"
+        },
+        {
+          "src": "exercises/exercise-2-74.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-74.md"
+        },
+        {
+          "src": "exercises/exercise-2-75.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-75.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-63.svg"
+        }
+      ],
+      "characters": 35787,
+      "examples": 6,
+      "questions": 3,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1644
+    },
+    {
+      "id": "2.5",
+      "title": "2.5 Systems with Generic Operations",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-64.svg"
+        }
+      ],
+      "characters": 2003,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1557
+    },
+    {
+      "id": "2.5.1",
+      "title": "2.5.1 Generic Arithmetic Operations",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-78.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-78.md"
+        },
+        {
+          "src": "exercises/exercise-2-79.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-79.md"
+        },
+        {
+          "src": "exercises/exercise-2-80.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-80.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch2-Z-G-65.svg"
+        }
+      ],
+      "characters": 15696,
+      "examples": 4,
+      "questions": 3,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1572
+    },
+    {
+      "id": "2.5.2",
+      "title": "2.5.2 Combining Data of Different Types",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-81.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-81.md"
+        },
+        {
+          "src": "exercises/exercise-2-82.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-82.md"
+        },
+        {
+          "src": "exercises/exercise-2-83.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-83.md"
+        },
+        {
+          "src": "exercises/exercise-2-84.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-84.md"
+        },
+        {
+          "src": "exercises/exercise-2-85.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-85.md"
+        },
+        {
+          "src": "exercises/exercise-2-86.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-2-86.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch2-Z-G-66.svg"
+        },
+        {
+          "src": "docs/images/img_original/ch2-Z-G-67.svg"
+        }
+      ],
+      "characters": 65949,
+      "examples": 2,
+      "questions": 6,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1596
+    },
+    {
+      "id": "3",
+      "title": "3 Modularity, Objects, and State",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 3234,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1561
+    },
+    {
+      "id": "3.1",
+      "title": "3.1 Assignment and Local State",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 2205,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1554
+    },
+    {
+      "id": "3.2",
+      "title": "3.2 The Environment Model of Evaluation",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-2.svg"
+        }
+      ],
+      "characters": 4075,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1555
+    },
+    {
+      "id": "3.2.1",
+      "title": "3.2.1 The Rules for Evaluation",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch3-Z-G-3.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-4.svg"
+        }
+      ],
+      "characters": 8422,
+      "examples": 2,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1572
+    },
+    {
+      "id": "3.2.2",
+      "title": "3.2.2 Applying Simple Functions",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch3-Z-G-5.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-6.svg"
+        },
+        {
+          "src": "docs/images/img_python/ex3-9-recursive.svg"
+        },
+        {
+          "src": "docs/images/img_python/ex3-9-iterative.svg"
+        }
+      ],
+      "characters": 7057,
+      "examples": 1,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1585
+    },
+    {
+      "id": "3.2.3",
+      "title": "3.2.3 Functions with Local Declaration Assignments",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch3-Z-G-f-3-a.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-f-3-b.svg"
+        }
+      ],
+      "characters": 3208,
+      "examples": 1,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1571
+    },
+    {
+      "id": "3.2.4",
+      "title": "3.2.4 Internal Function Definitions",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch3-Z-G-12.svg"
+        }
+      ],
+      "characters": 6777,
+      "examples": 1,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1622
+    },
+    {
+      "id": "3.2.5",
+      "title": "3.2.5 Frames as the Repository of Local State",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch3-Z-G-7.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-8.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-9.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-10.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-11.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/ex3-10-solution.png"
+        }
+      ],
+      "characters": 10551,
+      "examples": 3,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1611
+    },
+    {
+      "id": "3.3.1",
+      "title": "3.3.1 Mutable Linked-List Structure",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-17.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-17.md"
+        },
+        {
+          "src": "exercises/exercise-3-18.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-18.md"
+        },
+        {
+          "src": "exercises/exercise-3-19.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-19.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch3-Z-G-13.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-14.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-15.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-16.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/ex-3-13-sol.png"
+        },
+        {
+          "src": "docs/images/img_javascript/ex-3-14-sol-1.png"
+        },
+        {
+          "src": "docs/images/img_javascript/ex-3-14-sol-2.png"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-17.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-18.svg"
+        }
+      ],
+      "characters": 30013,
+      "examples": 11,
+      "questions": 3,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1757
+    },
+    {
+      "id": "3.3.3",
+      "title": "3.3.3 Representing Tables",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-24.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-24.md"
+        },
+        {
+          "src": "exercises/exercise-3-25.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-25.md"
+        },
+        {
+          "src": "exercises/exercise-3-26.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-26.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch3-Z-G-22.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-23.svg"
+        }
+      ],
+      "characters": 25392,
+      "examples": 3,
+      "questions": 3,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1600
+    },
+    {
+      "id": "3.3.4",
+      "title": "3.3.4 A Simulator for Digital Circuits",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-28.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-28.md"
+        },
+        {
+          "src": "exercises/exercise-3-29.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-29.md"
+        },
+        {
+          "src": "exercises/exercise-3-30.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-30.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch3-Z-G-24.svg"
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-25.svg"
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-26.svg"
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-27.svg"
+        }
+      ],
+      "characters": 49736,
+      "examples": 18,
+      "questions": 3,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 2658
+    },
+    {
+      "id": "3.4",
+      "title": "3.4 Concurrency: Time Is of the Essence",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 5888,
+      "examples": 2,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1560
+    },
+    {
+      "id": "3.4.1",
+      "title": "3.4.1 The Nature of Time in Concurrent Systems",
+      "questionSources": [],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-31.svg"
+        },
+        {
+          "src": "docs/images/img_original/Fig3.30.svg"
+        }
+      ],
+      "characters": 12301,
+      "examples": 1,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1583
+    },
+    {
+      "id": "3.5",
+      "title": "3.5 Streams",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 3394,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1560
+    },
+    {
+      "id": "3.5.1",
+      "title": "3.5.1 Streams Are Delayed Linked Lists",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-50.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-50.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 39824,
+      "examples": 15,
+      "questions": 1,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 2042
+    },
+    {
+      "id": "3.5.4",
+      "title": "3.5.4 Streams and Delayed Evaluation",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-77.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-77.md"
+        },
+        {
+          "src": "exercises/exercise-3-78.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-78.md"
+        },
+        {
+          "src": "exercises/exercise-3-79.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-79.md"
+        },
+        {
+          "src": "exercises/exercise-3-80.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-80.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch3-Z-G-52.svg"
+        },
+        {
+          "src": "http://127.0.0.1:62352/docs/images/img_original/ch3-Z-G-53.svg"
+        },
+        {
+          "src": "docs/images/img_original/ch3-Z-G-58.svg"
+        },
+        {
+          "src": "http://127.0.0.1:62352/docs/images/img_original/ch3-Z-G-59.svg"
+        }
+      ],
+      "characters": 27241,
+      "examples": 3,
+      "questions": 4,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1798
+    },
+    {
+      "id": "3.5.5",
+      "title": "3.5.5 Modularity of Functional Programs and Modularity of Objects",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-81.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-81.md"
+        },
+        {
+          "src": "exercises/exercise-3-82.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:62352/docs/exercises/exercise-3-82.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch3-Z-G-60.svg"
+        }
+      ],
+      "characters": 27019,
+      "examples": 5,
+      "questions": 2,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1706
+    },
+    {
+      "id": "1.1.2",
+      "duplicateErrors": [],
+      "title": "1.1.2 Naming and the Environment",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 5599,
+      "examples": 9,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1677
+    },
+    {
+      "id": "2.2.2",
+      "duplicateErrors": [],
+      "title": "2.2.2 Hierarchical Structures",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-25.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:63737/docs/exercises/exercise-2-25.md"
+        },
+        {
+          "src": "exercises/exercise-2-27.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:63737/docs/exercises/exercise-2-27.md"
+        },
+        {
+          "src": "exercises/exercise-2-28.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:63737/docs/exercises/exercise-2-28.md"
+        },
+        {
+          "src": "exercises/exercise-2-29.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:63737/docs/exercises/exercise-2-29.md"
+        },
+        {
+          "src": "exercises/exercise-2-30.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:63737/docs/exercises/exercise-2-30.md"
+        },
+        {
+          "src": "exercises/exercise-2-31.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:63737/docs/exercises/exercise-2-31.md"
+        },
+        {
+          "src": "exercises/exercise-2-32.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:63737/docs/exercises/exercise-2-32.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-15.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-16.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-ex-2-24.svg"
+        },
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-ex-2-24-tree.svg"
+        }
+      ],
+      "characters": 27746,
+      "examples": 10,
+      "questions": 7,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1694
+    },
+    {
+      "id": "3.1.3",
+      "duplicateErrors": [],
+      "title": "3.1.3 The Costs of Introducing Reassignment",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-7.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:63737/docs/exercises/exercise-3-7.md"
+        },
+        {
+          "src": "exercises/exercise-3-8.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:63737/docs/exercises/exercise-3-8.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 26875,
+      "examples": 19,
+      "questions": 2,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 2012
+    },
+    {
+      "id": "1.1.6",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "1.1.6 Conditional Expressions and Predicates",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-2.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-1-2.md"
+        },
+        {
+          "src": "exercises/exercise-1-3.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-1-3.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 14545,
+      "examples": 4,
+      "questions": 2,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1571
+    },
+    {
+      "id": "1.1.7",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "1.1.7 Example: Square Roots by Newton’s Method",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-7.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-1-7.md"
+        },
+        {
+          "src": "exercises/exercise-1-8.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-1-8.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 16736,
+      "examples": 9,
+      "questions": 2,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1585
+    },
+    {
+      "id": "1.3.1",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "1.3.1 Functions as Arguments",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-1-29.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-1-29.md"
+        },
+        {
+          "src": "exercises/exercise-1-30.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-1-30.md"
+        },
+        {
+          "src": "exercises/exercise-1-31.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-1-31.md"
+        },
+        {
+          "src": "exercises/exercise-1-32.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-1-32.md"
+        },
+        {
+          "src": "exercises/exercise-1-33.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-1-33.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 21210,
+      "examples": 13,
+      "questions": 5,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1607
+    },
+    {
+      "id": "2.1.1",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "2.1.1 Example: Arithmetic Operations for Rational Numbers",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-1.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-1.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 15605,
+      "examples": 12,
+      "questions": 1,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1611
+    },
+    {
+      "id": "2.2.1",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "2.2.1 Representing Sequences",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-17.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-17.md"
+        },
+        {
+          "src": "exercises/exercise-2-18.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-18.md"
+        },
+        {
+          "src": "exercises/exercise-2-19.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-19.md"
+        },
+        {
+          "src": "exercises/exercise-2-20.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-20.md"
+        },
+        {
+          "src": "exercises/exercise-2-21.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-21.md"
+        },
+        {
+          "src": "exercises/exercise-2-23.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-23.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-13.svg"
+        }
+      ],
+      "characters": 32864,
+      "examples": 17,
+      "questions": 6,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1688
+    },
+    {
+      "id": "2.2.3",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "2.2.3 Sequences as Conventional Interfaces",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-33.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-33.md"
+        },
+        {
+          "src": "exercises/exercise-2-34.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-34.md"
+        },
+        {
+          "src": "exercises/exercise-2-35.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-35.md"
+        },
+        {
+          "src": "exercises/exercise-2-36.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-36.md"
+        },
+        {
+          "src": "exercises/exercise-2-37.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-37.md"
+        },
+        {
+          "src": "exercises/exercise-2-39.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-39.md"
+        },
+        {
+          "src": "exercises/exercise-2-40.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-40.md"
+        },
+        {
+          "src": "exercises/exercise-2-41.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-41.md"
+        },
+        {
+          "src": "exercises/exercise-2-42.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-42.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch2-Z-G-17.svg"
+        },
+        {
+          "src": "docs/images/img_original/ch2-Z-G-23.svg"
+        }
+      ],
+      "characters": 70174,
+      "examples": 23,
+      "questions": 9,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 3732
+    },
+    {
+      "id": "2.3.3",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "2.3.3 Example: Representing Sets",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-59.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-59.md"
+        },
+        {
+          "src": "exercises/exercise-2-60.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-60.md"
+        },
+        {
+          "src": "exercises/exercise-2-61.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-61.md"
+        },
+        {
+          "src": "exercises/exercise-2-62.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-62.md"
+        },
+        {
+          "src": "exercises/exercise-2-65.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-65.md"
+        },
+        {
+          "src": "exercises/exercise-2-66.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-66.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch2-Z-G-51.svg"
+        },
+        {
+          "src": "docs/images/img_original/ch2-Z-G-52.svg"
+        }
+      ],
+      "characters": 37374,
+      "examples": 5,
+      "questions": 6,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 2257
+    },
+    {
+      "id": "2.5.3",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "2.5.3 Example: Symbolic Algebra",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-2-87.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-87.md"
+        },
+        {
+          "src": "exercises/exercise-2-88.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-88.md"
+        },
+        {
+          "src": "exercises/exercise-2-89.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-89.md"
+        },
+        {
+          "src": "exercises/exercise-2-90.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-90.md"
+        },
+        {
+          "src": "exercises/exercise-2-91.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-91.md"
+        },
+        {
+          "src": "exercises/exercise-2-92.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-92.md"
+        },
+        {
+          "src": "exercises/exercise-2-93.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-93.md"
+        },
+        {
+          "src": "exercises/exercise-2-94.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-94.md"
+        },
+        {
+          "src": "exercises/exercise-2-95.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-95.md"
+        },
+        {
+          "src": "exercises/exercise-2-96.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-96.md"
+        },
+        {
+          "src": "exercises/exercise-2-97.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-2-97.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 90170,
+      "examples": 5,
+      "questions": 11,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1654
+    },
+    {
+      "id": "3.1.2",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "3.1.2 The Benefits of Introducing Reassignment",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-5.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-5.md"
+        },
+        {
+          "src": "exercises/exercise-3-6.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-6.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 16719,
+      "examples": 3,
+      "questions": 2,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1774
+    },
+    {
+      "id": "3.3",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "3.3 Modeling with Mutable Data",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 1928,
+      "examples": 0,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1557
+    },
+    {
+      "id": "3.3.2",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "3.3.2 Representing Queues",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-21.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-21.md"
+        },
+        {
+          "src": "exercises/exercise-3-22.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-22.md"
+        },
+        {
+          "src": "exercises/exercise-3-23.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-23.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch3-Z-G-19.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-20.svg"
+        },
+        {
+          "src": "docs/images/img_python/ch3-Z-G-21.svg"
+        }
+      ],
+      "characters": 20352,
+      "examples": 6,
+      "questions": 3,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1569
+    },
+    {
+      "id": "3.3.5",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "3.3.5 Propagation of Constraints",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-33.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-33.md"
+        },
+        {
+          "src": "exercises/exercise-3-35.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-35.md"
+        },
+        {
+          "src": "exercises/exercise-3-37.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-37.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_original/ch3-Z-G-30.svg"
+        }
+      ],
+      "characters": 50425,
+      "examples": 7,
+      "questions": 3,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1599
+    },
+    {
+      "id": "3.4.2",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "3.4.2 Mechanisms for Controlling Concurrency",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-47.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-47.md"
+        },
+        {
+          "src": "exercises/exercise-3-48.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-48.md"
+        }
+      ],
+      "imageSources": [],
+      "characters": 39491,
+      "examples": 1,
+      "questions": 2,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1599
+    },
+    {
+      "id": "3.5.2",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "3.5.2 Infinite Streams",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-54.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-54.md"
+        },
+        {
+          "src": "exercises/exercise-3-55.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-55.md"
+        },
+        {
+          "src": "exercises/exercise-3-56.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-56.md"
+        },
+        {
+          "src": "exercises/exercise-3-59.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-59.md"
+        },
+        {
+          "src": "exercises/exercise-3-60.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-60.md"
+        },
+        {
+          "src": "exercises/exercise-3-61.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-61.md"
+        },
+        {
+          "src": "exercises/exercise-3-62.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-62.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_python/ch3-Z-G-35.svg"
+        }
+      ],
+      "characters": 59549,
+      "examples": 16,
+      "questions": 7,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 2069
+    },
+    {
+      "id": "3.5.3",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "3.5.3 Exploiting the Stream Paradigm",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-64.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-64.md"
+        },
+        {
+          "src": "exercises/exercise-3-65.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-65.md"
+        },
+        {
+          "src": "exercises/exercise-3-67.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-67.md"
+        },
+        {
+          "src": "exercises/exercise-3-69.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-69.md"
+        },
+        {
+          "src": "exercises/exercise-3-70.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-70.md"
+        },
+        {
+          "src": "exercises/exercise-3-71.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-71.md"
+        },
+        {
+          "src": "exercises/exercise-3-72.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-72.md"
+        },
+        {
+          "src": "exercises/exercise-3-73.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-73.md"
+        },
+        {
+          "src": "exercises/exercise-3-74.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-74.md"
+        },
+        {
+          "src": "exercises/exercise-3-75.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-75.md"
+        },
+        {
+          "src": "exercises/exercise-3-76.md",
+          "html": "<details data-tp-question-details=\"\"><summary><tp-icon name=\"python-interpreter-question\" library=\"components\" size=\"1.25em\" aria-hidden=\"true\" data-source=\"&lt;tp-icon name=&quot;python-interpreter-question&quot; library=&quot;components&quot; size=",
+          "source": "http://127.0.0.1:55870/docs/exercises/exercise-3-76.md"
+        }
+      ],
+      "imageSources": [
+        {
+          "src": "docs/images/img_javascript/ch3-Z-G-49.svg"
+        },
+        {
+          "src": "http://127.0.0.1:55870/docs/images/img_original/ch3-Z-G-51.svg"
+        }
+      ],
+      "characters": 75644,
+      "examples": 13,
+      "questions": 11,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 2590
+    },
+    {
+      "id": "1.1.4",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "1.1.4 Compound Functions",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 9075,
+      "examples": 7,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1714
+    },
+    {
+      "id": "1.3.2",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "1.3.2 Constructing Functions using Lambda Expressions",
+      "questionSources": [],
+      "imageSources": [],
+      "characters": 14946,
+      "examples": 15,
+      "questions": 0,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1681
+    },
+    {
+      "id": "3.1.1",
+      "notationErrors": [],
+      "duplicateErrors": [],
+      "title": "3.1.1 Local State Variables",
+      "questionSources": [
+        {
+          "src": "exercises/exercise-3-1.md",
+          "html": ""
+        },
+        {
+          "src": "exercises/exercise-3-2.md",
+          "html": ""
+        },
+        {
+          "src": "exercises/exercise-3-3.md",
+          "html": ""
+        },
+        {
+          "src": "exercises/exercise-3-4.md",
+          "html": ""
+        }
+      ],
+      "imageSources": [],
+      "characters": 25420,
+      "examples": 19,
+      "questions": 4,
+      "brokenImages": [],
+      "error": false,
+      "mathErrors": [],
+      "passed": true,
+      "milliseconds": 1966
+    }
+  ]
+}

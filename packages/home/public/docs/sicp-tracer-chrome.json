@@ -1,0 +1,874 @@
+{
+  "date": "2026-11-24T18:03:22.668Z",
+  "browser": "chrome",
+  "version": "158.0.8127.38",
+  "requested": 88,
+  "results": [
+    {
+      "id": "example-001",
+      "signature": "ea07243fa84140ca13c75de72e3e14367c319445803c7fc99891999a4e7cb58a",
+      "milliseconds": 8938,
+      "steps": 40,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-002",
+      "signature": "df173eb0c5a42e10eee8e6d446b7d8878222861a189790dbc3066d0d5a933fa2",
+      "milliseconds": 1316,
+      "steps": 16,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-003",
+      "signature": "c4ca0ebf102d6faaea26144ad7a077d7b764f7c29a77d79117abf13f865ff043",
+      "milliseconds": 1234,
+      "steps": 4,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-004",
+      "signature": "ffd1190788dfaf34a2e5fb888c8f02dd28d1e5d29b6dc4f5296e81050b569aad",
+      "milliseconds": 1533,
+      "steps": 17,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-005",
+      "signature": "752cba4d0d096799f81d53621cc2ce54f7d8bbc4eea274c5b9f83766a31cb33b",
+      "milliseconds": 1417,
+      "steps": 10,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-006",
+      "signature": "80ea6589708d210e30db64dd25e05479e60e827b36b968012ed5331355c0d414",
+      "milliseconds": 1318,
+      "steps": 11,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-007",
+      "signature": "a4da0abbd218ab4b30e9af4e6bf61fc2e32209b80f07727bcff51a633b2c0ce5",
+      "milliseconds": 1535,
+      "steps": 39,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-008",
+      "signature": "ce42ded3d1b9ef1d70bcb9d0e20fc10ad4d03573faa48e5e7143007e7a8884f2",
+      "milliseconds": 1697,
+      "steps": 32,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-009",
+      "signature": "3df899667b2d9de18661d92314c7f0c57f69fe4dc20caec3874df0e717c41dcd",
+      "milliseconds": 1451,
+      "steps": 38,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-010",
+      "signature": "0505f1d4096df8793f339daebca789cd7f4368bacf719e1526732e969d2ab986",
+      "milliseconds": 1683,
+      "steps": 833,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-011",
+      "signature": "56ca466776d8e5d67510cdd097e76191ba4efc412a80ac2900426c093ec128fd",
+      "milliseconds": 1620,
+      "steps": 25,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-013",
+      "signature": "7e8298ef5b0cc99231d3e81c153cea7d6a3f17e327f7fee8feae557564e11546",
+      "milliseconds": 8600,
+      "steps": 160,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-014",
+      "signature": "ce8c1eef30ec8ad2ce598523e4412cd2ee46e8c28204e30a468e9d93fa9a7940",
+      "milliseconds": 3074,
+      "steps": 146,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-017",
+      "signature": "b67eff1725998d4b753495a8970692549491ac887acd498a322553cf05606d32",
+      "milliseconds": 1319,
+      "steps": 18,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-018",
+      "signature": "0f0faf5cc06312e4382e21d6002dac827a8b3a503862fa3aac053a177b493d63",
+      "milliseconds": 1350,
+      "steps": 33,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-021",
+      "signature": "58530b1c782df3ca48c010ef3a89ccf7dd4fa52477522abbd5de1164e195b9c3",
+      "milliseconds": 1534,
+      "steps": 25,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-022",
+      "signature": "2a1895df5a18d77cee2be4caee447bfe39319d8653052adcc2e82c26b07d0c5a",
+      "milliseconds": 1553,
+      "steps": 26,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-023",
+      "signature": "a2bbc93ae3bc76b4893d0689b15dd19807e2fd0e96ca107008c999d202d75c02",
+      "milliseconds": 2449,
+      "steps": 17,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-024",
+      "signature": "dfc07b48de6f2af5427f659ec4721e729680b8b9f147f04f74fb02502a433a8e",
+      "milliseconds": 2666,
+      "steps": 43,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-025",
+      "signature": "107ed3696c887cf2873d30c2336cd1f9b7e33b6f8398d55d205f7b56712f67ce",
+      "milliseconds": 2783,
+      "steps": 19,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-026",
+      "signature": "e17017f9832d7c4658b7320a6336438317f3a152a9bc430dde702a398cc7f9f0",
+      "milliseconds": 667,
+      "steps": 40,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-027",
+      "signature": "133ccdf0d0e7657e0f3c9f57e9f9452a4363ba0075eaa782cca85123b86b5475",
+      "milliseconds": 716,
+      "steps": 31,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-028",
+      "signature": "cc55f6f15cabc0267122714261e292869c212bcace71f4f67755460150546d96",
+      "milliseconds": 669,
+      "steps": 191,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-029",
+      "signature": "b2b2bacc05c8b77019054af2da7169901ef8fe595a3ff9092e344130b4042526",
+      "milliseconds": 650,
+      "steps": 94,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-030",
+      "signature": "23cbbaf0ebd98a9a48b8c408d3f828d9ea834ab0e33bb3f49c0490fed4a39158",
+      "milliseconds": 43157,
+      "steps": 5,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-031",
+      "signature": "89bd58b4a10971121e23d7eba6368d3251d2f3d80c5200744e43c7e37dcc9840",
+      "milliseconds": 3334,
+      "steps": 44,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-032",
+      "signature": "ecfa6cf9c1b15f2b56b6a4861694113c160a7c8bcc63257dae5376b1a9770e04",
+      "milliseconds": 3738,
+      "steps": 31,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-033",
+      "signature": "94a2883ca8a6ea4019b2bd1906f01d77637414db5d5c8b8933c29a7d353787d6",
+      "milliseconds": 3742,
+      "steps": 103,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-034",
+      "signature": "3bc775349b23f82651cafbd40021c5ad82fde34c15747f5f7c6af3083ed7ac77",
+      "milliseconds": 5845,
+      "steps": 28,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-035",
+      "signature": "2850fb1836afad60ec6af6dffde0f71cccbabd423b4c7dce575da473c6c58273",
+      "milliseconds": 5814,
+      "steps": 3,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-037",
+      "signature": "c467a4e2dc139aeec3aa024cabca2c9f2eca054d06a02bbd654c8c2f4889a5fe",
+      "milliseconds": 5885,
+      "steps": 82,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-038",
+      "signature": "02e16aaa2a2bd93411859fe7773ea9ff89b029a2b716ead7c262532e79a6b1ee",
+      "milliseconds": 3968,
+      "steps": 56,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-039",
+      "signature": "10d4b1d77dd1daa538c6509f54b82c51d64d84368d6474bc213b781e3ca4d85b",
+      "milliseconds": 3172,
+      "steps": 128,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-040",
+      "signature": "2174902ed144934b6c7e9f0ed6cdc0bdaf9e6edd3414f584a0897d6a409b0491",
+      "milliseconds": 5672,
+      "steps": 27,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-041",
+      "signature": "aae3de6c5d4bc2af4d23648ea7b739b941360aeda28b70b3776f961ab4e9f33b",
+      "milliseconds": 6330,
+      "steps": 21,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-042",
+      "signature": "64d6737bb5b7f7079d65715dbe1def487e814cede9d8eb0db9b2e3f987ee5a2e",
+      "milliseconds": 3494,
+      "steps": 156,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-043",
+      "signature": "7ea2071f139fcb17223e6987863ad2941eb7e76e6f7d85d21d8ea41b4a025446",
+      "milliseconds": 6500,
+      "steps": 63,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-044",
+      "signature": "fca75e0610fad593f832e7a550365752b2a16a823e528430b9caf42a64a234b3",
+      "milliseconds": 7057,
+      "steps": 149,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-045",
+      "signature": "a44faa9283159d4bf939f84c7f6a56b4a58ba9088ea05a2ff6f27f80a03904fa",
+      "milliseconds": 4221,
+      "steps": 77,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-046",
+      "signature": "c3e1cc681a9cf1edbd8939c9aad6ae5a3b8c34ea1e341ffa51fd9602f5e697b3",
+      "milliseconds": 7243,
+      "steps": 95,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-047",
+      "signature": "b5bf74da6a2937b8600c1c52be0c0a0c1c8869d12d7c9750544577c8acfda58c",
+      "milliseconds": 4695,
+      "steps": 76,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-048",
+      "signature": "86ceed7cbb7fe3a05ad8290fd4e36f16c11019d4b43ebca928a81087770481ce",
+      "milliseconds": 5177,
+      "steps": 52,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-049",
+      "signature": "d225d1e0f9c3c885d2b42f8623691a17582b78fe44b6b251e640d14a061e9c8f",
+      "milliseconds": 4697,
+      "steps": 162,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-050",
+      "signature": "f087e12b25b3f2d5964a18757e19c60bd1e6794f2b489209f3536e578452b67e",
+      "milliseconds": 4926,
+      "steps": 52,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-051",
+      "signature": "696e027904ed61b5b7bc59c71225d9904c66bb904df4993d62ecff8662aa3a9c",
+      "milliseconds": 3852,
+      "steps": 54,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-053",
+      "signature": "ab5ecf52a32dfe4e2a01178abdd7cfb7627574ca7af9988f290eb13736b34440",
+      "milliseconds": 4640,
+      "steps": 100,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-054",
+      "signature": "d7481ffd1daa89b1026d5d2a36c02950b9cd1c6f5a6bd26b355c49525d1b45b5",
+      "milliseconds": 4546,
+      "steps": 32,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-055",
+      "signature": "af208036ad141af6f5974ece63c3776b9c6c6d9679e0bc21f65fee1d28ab1313",
+      "milliseconds": 850,
+      "steps": 16,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-056",
+      "signature": "1fd98f84329b146ce5c04b987b96002df5fe31e13f93e2e59ee6659faea83730",
+      "milliseconds": 966,
+      "steps": 275,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-057",
+      "signature": "8709e81192d3732dd1cbc15d9a0f198187d7a273da3e1f50f9a0bd9e30b93c9a",
+      "milliseconds": 992,
+      "steps": 359,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-058",
+      "signature": "c3b353ee87354ce2ffe8aad58677d8ba0e0d7c250d3eb35ccf49b96d38fd20ae",
+      "milliseconds": 1699,
+      "steps": 159,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-059",
+      "signature": "ff4530f6833ffab701f1f58bb48eddf0798fccdbf0df1b80b137a34cf3530c95",
+      "milliseconds": 4587,
+      "steps": 64,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-060",
+      "signature": "8299087843e6a985a0b6b1815acefe2771d9132fa97c85af2ee2fbeb218680d7",
+      "milliseconds": 855,
+      "steps": 82,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-061",
+      "signature": "b0b198ba153de01aa9b60db42dbc09b06927bec864c2a539fd0b31246677332f",
+      "milliseconds": 895,
+      "steps": 79,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-062",
+      "signature": "d9e79bd5c2e5214af95c29ba063084d8963fc95b60c10a8f5c5f234be2f81f58",
+      "milliseconds": 1426,
+      "steps": 33,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-063",
+      "signature": "0993a4bf23b82e4211a2e5dba203bca6108c5e1318e6df6af983cd5bac93a2ed",
+      "milliseconds": 1530,
+      "steps": 22,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-064",
+      "signature": "34edc4be6108fb6d22ec0f8edf0d05e0b0fa7d1a38c369f56dcc8780c9ceed41",
+      "milliseconds": 1635,
+      "steps": 39,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-065",
+      "signature": "36bc8440ab51011b4a3b20929faa56755b221596932519355d9d993097ab6bbd",
+      "milliseconds": 1084,
+      "steps": 31,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-066",
+      "signature": "5f567d8536877dcd5520d6bbbed0e3a6eed4d49654edbce0a7af3231b9d88160",
+      "milliseconds": 1015,
+      "steps": 29,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-067",
+      "signature": "1c7548b5d810b40a661d89e8c8e18f4c553685e492ec857128e6f86d6de7c4c6",
+      "milliseconds": 1185,
+      "steps": 61,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-068",
+      "signature": "a6985485f9dba927f1b8065ace27a9d37edbde8127ba41bde40a3e493be9a8c9",
+      "milliseconds": 1175,
+      "steps": 31,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-069",
+      "signature": "a6985485f9dba927f1b8065ace27a9d37edbde8127ba41bde40a3e493be9a8c9",
+      "milliseconds": 563,
+      "steps": 31,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-070",
+      "signature": "1c3bb2daaee97cd009e34a3d914c3bc94ad9c0525f6ce25af084bebdf2f57d49",
+      "milliseconds": 531,
+      "steps": 77,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-071",
+      "signature": "249f6907b5dab9f4d5592b7618b32cc52bb8672b3b43f24daf54c2b5bc8ef528",
+      "milliseconds": 15383,
+      "steps": 32,
+      "comparison": {
+        "status": "exercise-result"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-072",
+      "signature": "bd428b18970918f110b209606047dbdcfbe2b75cb12eba2d5113e33c6920d9d6",
+      "milliseconds": 1401,
+      "steps": 57,
+      "comparison": {
+        "status": "exercise-result"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-073",
+      "signature": "93e9dd616398c12051d7c146df365ee3cdf6166cdd7569e0a7e1a66782ea791f",
+      "milliseconds": 1449,
+      "steps": 60,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-074",
+      "signature": "8a1475c3199f2d0bfb0f0f593de5c558c7484f97e79527ea26de4fdee4225363",
+      "milliseconds": 1624,
+      "steps": 15,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-075",
+      "signature": "e3ea3d35b1e4d4da2fa3c6a3346bdabb9dd556333d6e409a4fc0d50f5a0071d9",
+      "milliseconds": 2644,
+      "steps": 129,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-076",
+      "signature": "a31e8960c6cde3e4580927b8b244b49918c5e00c4aaf868f612a38c3595080cb",
+      "milliseconds": 1886,
+      "steps": 874,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-077",
+      "signature": "f54a2e7773f3ac6c31f62389899fec2ae6d820ef74d5b61e126c74f7c6891ad9",
+      "milliseconds": 1899,
+      "steps": 164,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-080",
+      "signature": "f7c6fb3e862c956c06c2b1584c66b942cb8b617a8376e2c17ce0cc817023e9a6",
+      "milliseconds": 1952,
+      "steps": 614,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-081",
+      "signature": "405df8b519719cbe79d9625059c4f0d1effc027e0931f1a7689de83e3a99abda",
+      "milliseconds": 2300,
+      "steps": 989,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-085",
+      "signature": "da565b1ba47c8bd25909ac65612d107188ab103705245a5683aa8cbd2388642f",
+      "milliseconds": 1744,
+      "steps": 37,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-113",
+      "signature": "ab899de0fcae811c9e701ebe96e0c8119fbeb67a7102052701635cf98a556b1f",
+      "milliseconds": 20220,
+      "steps": 138,
+      "comparison": {
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "id": "example-093",
+      "signature": "0071c4cc9d8ed23ed3d5a84c5aba8c5e7f6e6ce3b8c50b29852c72c4a561cbcd",
+      "milliseconds": 4064,
+      "steps": 609,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 327 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-094",
+      "signature": "18b35ebbe647c0106a0f8568176039eac4a7d4f91dc8bfc925e62979f6920dea",
+      "milliseconds": 3882,
+      "steps": 609,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 327 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-095",
+      "signature": "40489d1df6ee76e1e66e090dd53aea03335370ecc3a01a0362fcb4d2a15bbeca",
+      "milliseconds": 4160,
+      "steps": 635,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 405 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-096",
+      "signature": "c7107a9e23c5409501e5bb9e4d27f38b7a8c02751115c989a35b860d2efbe46f",
+      "milliseconds": 4280,
+      "steps": 635,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 405 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-097",
+      "signature": "0efe883c7f9c68a876e4d50d8cf0960e2cf669e893ae4c71b75352af384a996a",
+      "milliseconds": 4000,
+      "steps": 635,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 405 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-098",
+      "signature": "1606c2268f79b76e1cf3bdca931718dcb9ca9812993042a1d2a72f55e83aac18",
+      "milliseconds": 4061,
+      "steps": 635,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 405 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-100",
+      "signature": "745b2a1cfe0c7960cd1d761940dec1ace7d71d3be5c03b189b65931c4b23202c",
+      "milliseconds": 4220,
+      "steps": 643,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 474 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-101",
+      "signature": "745b2a1cfe0c7960cd1d761940dec1ace7d71d3be5c03b189b65931c4b23202c",
+      "milliseconds": 4122,
+      "steps": 643,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 474 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-102",
+      "signature": "e54f0504f5aada10e717f5cef0acfed6ce3b0cd1fe75d651c99c83af9c70a5a3",
+      "milliseconds": 4321,
+      "steps": 643,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 474 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-103",
+      "signature": "486415d1542a222d7d9cb8886cc7854ddd37b5a31368068ea746a2c75c007568",
+      "milliseconds": 4318,
+      "steps": 643,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 474 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-104",
+      "signature": "ad1c268fcc640ee6521156202559f16037fe62ef5939eb6291cb9106553b1257",
+      "milliseconds": 4221,
+      "steps": 643,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 474 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-105",
+      "signature": "bcbebc57fc36f279137c09db0927ed47d5cf54891e03ff1f39d0590ef266a694",
+      "milliseconds": 4224,
+      "steps": 643,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 474 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-106",
+      "signature": "2ea825fcadaea56fc2c7df1f30176cf5c42ff1145589175f79be76499712f7c3",
+      "milliseconds": 4270,
+      "steps": 643,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 474 and column 0 in tp-scheme-tracer.scm"
+    },
+    {
+      "id": "example-107",
+      "signature": "3dfef25c5ad7d6a7344655b8a9f69da54e08392f5b89e7e3573e46b1bc796abd",
+      "milliseconds": 4245,
+      "steps": 643,
+      "status": "limited",
+      "context": "standalone tp-scheme-tracer",
+      "error": "Internal operation limit: 100,000 operations. at line 474 and column 0 in tp-scheme-tracer.scm"
+    }
+  ]
+}

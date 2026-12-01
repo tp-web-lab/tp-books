@@ -1,0 +1,24 @@
+{
+  "startedAt": "2026-11-23T16:10:05.457Z",
+  "finishedAt": "2026-11-23T16:11:21.435Z",
+  "milliseconds": 75976,
+  "browser": "Safari",
+  "environment": {
+    "wakeLock": {
+      "method": "caffeinate -i",
+      "active": true
+    },
+    "timingReliable": true,
+    "interruptions": []
+  },
+  "aborted": false,
+  "version": "26.6.2",
+  "base": "http://127.0.0.1:4346/",
+  "requested": 6,
+  "completed": 6,
+  "failed": 0,
+  "passed": 6,
+  "statuses": {
+    "passed": 6
+  }
+}

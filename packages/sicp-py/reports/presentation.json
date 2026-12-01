@@ -1,0 +1,259 @@
+{
+  "counts": {
+    "notes": 197,
+    "figures": 79,
+    "exercises": 225,
+    "examples": 412,
+    "feedbacks": 160
+  },
+  "bibliographyDefinitions": 106,
+  "citations": [
+    {
+      "page": "1.1.5.md",
+      "key": "STO77",
+      "label": "Stoy 1977"
+    },
+    {
+      "page": "1.2.1.md",
+      "key": "HEW77",
+      "label": "Hewitt (1977)"
+    },
+    {
+      "page": "1.2.1.md",
+      "key": "STE75",
+      "label": "Steele 1975"
+    },
+    {
+      "page": "1.2.1.md",
+      "key": "STE77",
+      "label": "Steele 1977"
+    },
+    {
+      "page": "1.2.2.md",
+      "key": "sicpy-bib-de372d085e06",
+      "label": "Edwards (2019)"
+    },
+    {
+      "page": "1.2.3.md",
+      "key": "SAG15",
+      "label": "Sagade 2015"
+    },
+    {
+      "page": "1.2.4.md",
+      "key": "KNU97B",
+      "label": "Knuth 1997b"
+    },
+    {
+      "page": "1.2.4.md",
+      "key": "KAL90",
+      "label": "Kaldewaij 1990"
+    },
+    {
+      "page": "1.2.5.md",
+      "key": "sicpy-bib-925a30abb766",
+      "label": "Knuth (1997a)"
+    },
+    {
+      "page": "1.2.6.md",
+      "key": "sicpy-bib-86fb65dc768a",
+      "label": "Rivest, Shamir, and Adleman (1977)"
+    },
+    {
+      "page": "1.3.2.md",
+      "key": "sicpy-bib-be561340f5fd",
+      "label": "Church (1941)"
+    },
+    {
+      "page": "2.1.3.md",
+      "key": "THA78",
+      "label": "Thatcher, Wagner, and Wright 1978"
+    },
+    {
+      "page": "2.1.3.md",
+      "key": "GUT77",
+      "label": "Guttag 1977"
+    },
+    {
+      "page": "2.1.3.md",
+      "key": "sicpy-bib-0e919f3dcd35",
+      "label": "Hoare (1972)"
+    },
+    {
+      "page": "2.1.3.md",
+      "key": "sicpy-bib-21e8c46079fb",
+      "label": "Liskov and Zilles (1975)"
+    },
+    {
+      "page": "2.2.3.md",
+      "key": "BOR75",
+      "label": "Borodin and Munro (1975)"
+    },
+    {
+      "page": "2.2.3.md",
+      "key": "sicpy-bib-166ad607f6a0",
+      "label": "Waters (1979)"
+    },
+    {
+      "page": "2.2.3.md",
+      "key": "KNU97B",
+      "label": "Knuth (1997b)"
+    },
+    {
+      "page": "2.2.3.md",
+      "key": "TUR81",
+      "label": "Turner 1981"
+    },
+    {
+      "page": "2.2.4.md",
+      "key": "HEN82",
+      "label": "Henderson 1982"
+    },
+    {
+      "page": "2.3.3.md",
+      "key": "COR22",
+      "label": "Cormen, Leiserson, Rivest, and Stein 2022"
+    },
+    {
+      "page": "2.3.4.md",
+      "key": "HAM80",
+      "label": "Hamming 1980"
+    },
+    {
+      "page": "2.5.3.md",
+      "key": "sicpy-bib-b4875d6e14d1",
+      "label": "Zippel (1979)"
+    },
+    {
+      "page": "2.5.3.md",
+      "key": "sicpy-bib-2b201d05743a",
+      "label": "Zippel's book (1993)"
+    },
+    {
+      "page": "3.1.2.md",
+      "key": "KNU97B",
+      "label": "Knuth 1997b"
+    },
+    {
+      "page": "3.1.2.md",
+      "key": "KNU97B",
+      "label": "Knuth 1997b"
+    },
+    {
+      "page": "3.1.2.md",
+      "key": "CHA75",
+      "label": "Chaitin 1975"
+    },
+    {
+      "page": "3.1.3.md",
+      "key": "LAM81",
+      "label": "Lampson et al. 1981"
+    },
+    {
+      "page": "3.1.3.md",
+      "key": "MOR80",
+      "label": "Morris, Schmidt, and Wadler 1980"
+    },
+    {
+      "page": "3.1.3.md",
+      "key": "STE77",
+      "label": "Steele (1977)"
+    },
+    {
+      "page": "3.3.5.md",
+      "key": "SUS75",
+      "label": "Sussman and Stallman 1975"
+    },
+    {
+      "page": "3.3.5.md",
+      "key": "SUS80",
+      "label": "Sussman and Steele 1980"
+    },
+    {
+      "page": "3.3.5.md",
+      "key": "KON84",
+      "label": "Konopasek and Jayaraman 1984"
+    },
+    {
+      "page": "3.3.5.md",
+      "key": "sicpy-bib-3183b6af45be",
+      "label": "Sutherland (1963)"
+    },
+    {
+      "page": "3.3.5.md",
+      "key": "sicpy-bib-4a5f888597d4",
+      "label": "Borning (1977)"
+    },
+    {
+      "page": "3.4.2.md",
+      "key": "DIJ68A",
+      "label": "Dijkstra 1968a"
+    },
+    {
+      "page": "3.4.2.md",
+      "key": "HAV68",
+      "label": "Havender (1968)"
+    },
+    {
+      "page": "3.4.2.md",
+      "key": "GRA93",
+      "label": "Gray and Reuter 1993"
+    },
+    {
+      "page": "3.4.2.md",
+      "key": "sicpy-bib-8f0feaf4391e",
+      "label": "Dijkstra's classic exposition (1968b)"
+    },
+    {
+      "page": "3.4.2.md",
+      "key": "sicpy-bib-47abb8c29f6f",
+      "label": "Lamport (1978)"
+    },
+    {
+      "page": "3.5.1.md",
+      "key": "sicpy-bib-418ca7eaf414",
+      "label": "Landin (1965)"
+    },
+    {
+      "page": "3.5.1.md",
+      "key": "sicpy-bib-6f7906747a14",
+      "label": "Friedman and Wise (1976)"
+    },
+    {
+      "page": "3.5.2.md",
+      "key": "HAR60",
+      "label": "Hardy and Wright 1960"
+    },
+    {
+      "page": "3.5.3.md",
+      "key": "TUR81",
+      "label": "Turner 1981"
+    },
+    {
+      "page": "3.5.3.md",
+      "key": "HAR21",
+      "label": "Hardy 1921"
+    },
+    {
+      "page": "3.5.4.md",
+      "key": "GOR79",
+      "label": "Gordon, Milner, and Wadsworth 1979"
+    },
+    {
+      "page": "3.5.5.md",
+      "key": "BAC78",
+      "label": "Backus 1978"
+    },
+    {
+      "page": "3.5.5.md",
+      "key": "HEN80",
+      "label": "Henderson 1980"
+    },
+    {
+      "page": "3.5.5.md",
+      "key": "DAR82",
+      "label": "Darlington, Henderson, and Turner 1982"
+    }
+  ],
+  "unresolvedCitations": [],
+  "index": "Python-edition index: 2022 hierarchical entries, 2291 anchored occurrences, grouped by letter. See the index audit for adaptations and exclusions."
+}

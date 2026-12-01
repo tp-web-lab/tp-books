@@ -1,0 +1,7686 @@
+{
+  "checkedAt": "2026-11-26T18:11:19.782Z",
+  "browser": "firefox",
+  "version": "153.0",
+  "results": [
+    {
+      "value": "\\texttt{ev\\char`_application}",
+      "display": false,
+      "files": [
+        "5.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "parameters",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "1.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "expression",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "1.1.4.md",
+        "1.1.4.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "3.5.3.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      f(x, y)&=&x(1 + x y)^2 +y (1 - y) + (1 + x y)(1 - y)\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{rll}\n      a &=& 1+xy\\\\\n      b &=& 1-y\\\\\n      f(x, y) &= &x a^2 +y b + a b\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "3.5.3.md",
+        "4.4.4.md",
+        "4.4.4.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.5.4.md",
+        "3.5.4.md",
+        "4.4.3.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.1.md",
+        "exercises/exercise-1-44.md",
+        "exercises/exercise-1-44.md",
+        "exercises/exercise-1-44.md",
+        "exercises/exercise-1-44.md",
+        "exercises/exercise-1-11.md",
+        "exercises/exercise-1-11.md",
+        "exercises/exercise-1-11.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-42.md",
+        "exercises/exercise-1-42.md",
+        "exercises/exercise-1-29.md",
+        "exercises/exercise-1-29.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "1.2.3.md",
+        "2.4.1.md",
+        "2.4.1.md",
+        "2.4.1.md",
+        "3.5.md",
+        "3.5.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "3.5.3.md",
+        "2.1.1.md",
+        "2.1.1.md",
+        "2.1.1.md",
+        "2.1.1.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.3.2.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "3.3.5.md",
+        "3.3.5.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.7.md",
+        "3.1.2.md",
+        "2.md",
+        "exercises/exercise-2-34.md",
+        "exercises/exercise-2-34.md",
+        "exercises/exercise-2-34.md",
+        "exercises/exercise-2-34.md",
+        "exercises/exercise-2-2.md",
+        "exercises/exercise-1-44.md",
+        "exercises/exercise-1-35.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-8.md",
+        "exercises/exercise-2-46.md",
+        "exercises/exercise-1-39.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "2.4.1.md",
+        "2.4.1.md",
+        "2.4.1.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "4.4.4.md",
+        "4.4.md",
+        "3.5.4.md",
+        "3.5.4.md",
+        "3.5.4.md",
+        "3.5.4.md",
+        "3.5.4.md",
+        "3.3.5.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "1.1.7.md",
+        "1.1.7.md",
+        "2.md",
+        "exercises/exercise-2-2.md",
+        "exercises/exercise-1-8.md",
+        "exercises/exercise-2-46.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "1.2.3.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "5.1.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "3.5.4.md",
+        "5.4.4.md",
+        "3.3.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.3.1.md",
+        "3.1.2.md",
+        "2.md",
+        "exercises/exercise-1-16.md",
+        "exercises/exercise-1-16.md",
+        "exercises/exercise-1-16.md",
+        "exercises/exercise-1-27.md",
+        "exercises/exercise-1-33.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-2-5.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-29.md",
+        "exercises/exercise-1-29.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "5.1.md",
+        "3.5.4.md",
+        "5.4.4.md",
+        "3.3.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.3.1.md",
+        "3.1.2.md",
+        "1.2.4.md",
+        "2.md",
+        "exercises/exercise-1-16.md",
+        "exercises/exercise-1-33.md",
+        "exercises/exercise-2-5.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-29.md",
+        "exercises/exercise-1-29.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "^,",
+      "display": false,
+      "files": [
+        "1.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "predicate",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.4.1.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "consequent",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "statements",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "1.3.2.md",
+        "exercises/exercise-3-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "alternative",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.3.3.md",
+        "1.1.6.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\lambda",
+      "display": false,
+      "files": [
+        "1.3.2.md",
+        "1.3.2.md",
+        "1.3.2.md",
+        "4.1.6.md",
+        "exercises/exercise-2-6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n",
+      "display": false,
+      "files": [
+        "3.3.3.md",
+        "3.3.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "4.3.1.md",
+        "4.3.1.md",
+        "4.3.1.md",
+        "5.5.7.md",
+        "5.5.7.md",
+        "5.5.7.md",
+        "5.5.7.md",
+        "5.5.7.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "3.3.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "3.5.3.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "5.1.4.md",
+        "5.1.4.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "2.1.1.md",
+        "2.1.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.2.4.md",
+        "5.2.4.md",
+        "5.2.4.md",
+        "5.2.4.md",
+        "5.2.4.md",
+        "5.2.4.md",
+        "5.2.4.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "2.5.3.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "2.5.2.md",
+        "exercises/exercise-2-41.md",
+        "exercises/exercise-2-60.md",
+        "exercises/exercise-2-60.md",
+        "exercises/exercise-2-40.md",
+        "exercises/exercise-1-45.md",
+        "exercises/exercise-1-45.md",
+        "exercises/exercise-1-44.md",
+        "exercises/exercise-1-44.md",
+        "exercises/exercise-1-22.md",
+        "exercises/exercise-1-22.md",
+        "exercises/exercise-1-22.md",
+        "exercises/exercise-1-22.md",
+        "exercises/exercise-1-16.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-43.md",
+        "exercises/exercise-1-27.md",
+        "exercises/exercise-1-27.md",
+        "exercises/exercise-1-33.md",
+        "exercises/exercise-1-33.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-1-29.md",
+        "exercises/exercise-1-29.md",
+        "exercises/exercise-1-29.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "R(n)",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(f(n))",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "R(n)=\\Theta(f(n))",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(n)",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k_1",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k_2",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lllll}\n      k_1\\,f(n) & \\leq & R(n) & \\leq & k_2\\,f(n)\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k_1f(n)",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k_2f(n)",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(n)",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.6.md",
+        "3.3.2.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "exercises/exercise-2-65.md",
+        "exercises/exercise-2-62.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(1)",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "3.3.2.md",
+        "3.3.2.md",
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(\\phi^{n})",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\phi",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "1.2.5.md",
+        "exercises/exercise-1-35.md",
+        "exercises/exercise-1-35.md",
+        "exercises/exercise-1-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n^2",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "2.5.2.md",
+        "2.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1000n^2",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "3n^2+10n+17",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(n^2)",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "2.3.3.md",
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathbb{C}_{1} = 1",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "1.2.3.md",
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathbb{C}_{2} = 5",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathbb{C}_{3} = 10",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathbb{C}_{4} = 25",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathbb{C}_{5} = 50",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(n + k)",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T(n, k)",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(T(n, k))",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\tT(n,1) = 2n + 1 = \\Theta(n)\n\t",
+      "display": true,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T(n,2)",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\epsilon",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\le0",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\big\\lfloor {\\frac {n} {5}} \\big\\rfloor",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T(n,1) + 1",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\tT(n,2) = \\big\\lfloor {\\frac {n} {5} } \\big\\rfloor ( T(n,1) + 1) + 2 = \\big\\lfloor {\\frac {n} {5} } \\big\\rfloor ( 2n + 2 ) + 2 = \\Theta(n^2)\n\t",
+      "display": true,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\tT(n,3) = \\big\\lfloor {\\frac {n} {10} } \\big\\rfloor ( T(n,2) + 1) + 2 = \\big\\lfloor {\\frac {n} {10} } \\big\\rfloor \\times \\Theta(n^2) + 2 = \\Theta(n^3)\n\t",
+      "display": true,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k",
+      "display": false,
+      "files": [
+        "1.2.3.md",
+        "4.4.4.md",
+        "3.5.2.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.1.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "1.2.5.md",
+        "exercises/exercise-2-41.md",
+        "exercises/exercise-1-37.md",
+        "exercises/exercise-1-37.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k \\gt 1",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\tT(n,k) = \\big\\lfloor {\\frac {n} { \\mathbb{C}_{k} } } \\big\\rfloor ( T(n, k-1) + 1) + 2\n\t",
+      "display": true,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathbb{C}_{k}",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k^{th}",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\tT(n,k)\n\t= \\big\\lfloor {\\frac {n} { \\mathbb{C}_{k} } } \\big\\rfloor ( T(n, k-1) + 1 ) + 2\n\t= \\big\\lfloor {\\frac {n} { \\mathbb{C}_{k} } } \\big\\rfloor\n\t( \\big\\lfloor {\\frac {n} { \\mathbb{C}_{k-1} }  } \\big\\rfloor\n\t(... \\big\\lfloor \\frac {n} { \\mathbb{C}_{2} } \\big\\rfloor (2n+1) ...)\n\t) + 2\n\t= \\Theta(n^k)\n\t",
+      "display": true,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\sin x\\approx x",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      \\sin x &=& 3\\sin {\\dfrac{x}{3}}-4\\sin^3{\\dfrac{x}{3}}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\sin",
+      "display": false,
+      "files": [
+        "1.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "name",
+      "display": false,
+      "files": [
+        "1.1.4.md",
+        "3.1.1.md",
+        "3.1.1.md",
+        "3.1.1.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "3.1.3.md",
+        "1.3.1.md",
+        "1.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "function",
+      "display": false,
+      "files": [
+        "1.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "argument",
+      "display": false,
+      "files": [
+        "1.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "expressions",
+      "display": false,
+      "files": [
+        "1.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x^2 +y^2",
+      "display": false,
+      "files": [
+        "1.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ldots",
+      "display": false,
+      "files": [
+        "1.1.4.md",
+        "5.5.3.md",
+        "5.5.7.md",
+        "3.3.2.md",
+        "3.3.2.md",
+        "3.3.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "5.5.2.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.4.2.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.3.3.md",
+        "4.3.3.md",
+        "4.3.3.md",
+        "4.3.3.md",
+        "4.3.3.md",
+        "4.3.3.md",
+        "4.2.2.md",
+        "5.5.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\langle{}",
+      "display": false,
+      "files": [
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "3.3.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "4.4.4.md",
+        "4.4.4.md",
+        "4.4.4.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "5.4.4.md",
+        "4.3.3.md",
+        "4.3.3.md",
+        "4.2.2.md",
+        "4.2.2.md",
+        "4.2.2.md",
+        "4.2.2.md",
+        "4.2.2.md",
+        "5.5.5.md",
+        "5.5.5.md",
+        "5.5.5.md",
+        "5.5.5.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "4.1.4.md",
+        "4.1.4.md",
+        "exercises/exercise-2-34.md",
+        "exercises/exercise-2-21.md",
+        "exercises/exercise-2-21.md",
+        "exercises/exercise-2-21.md",
+        "exercises/exercise-2-21.md",
+        "exercises/exercise-2-35.md",
+        "exercises/exercise-2-35.md",
+        "exercises/exercise-2-35.md",
+        "exercises/exercise-2-35.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-3-56.md",
+        "exercises/exercise-3-56.md",
+        "exercises/exercise-2-39.md",
+        "exercises/exercise-2-39.md",
+        "exercises/exercise-2-32.md",
+        "exercises/exercise-3-59.md",
+        "exercises/exercise-3-59.md",
+        "exercises/exercise-2-36.md",
+        "exercises/exercise-2-36.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-33.md",
+        "exercises/exercise-2-33.md",
+        "exercises/exercise-2-33.md",
+        "exercises/exercise-2-33.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\rangle",
+      "display": false,
+      "files": [
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "4.1.6.md",
+        "3.3.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "4.4.4.md",
+        "4.4.4.md",
+        "4.4.4.md",
+        "4.4.4.md",
+        "4.4.4.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "5.4.4.md",
+        "4.3.3.md",
+        "4.3.3.md",
+        "4.2.2.md",
+        "4.2.2.md",
+        "4.2.2.md",
+        "4.2.2.md",
+        "4.2.2.md",
+        "5.5.5.md",
+        "5.5.5.md",
+        "5.5.5.md",
+        "5.5.5.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "4.1.4.md",
+        "4.1.4.md",
+        "exercises/exercise-2-34.md",
+        "exercises/exercise-2-21.md",
+        "exercises/exercise-2-21.md",
+        "exercises/exercise-2-21.md",
+        "exercises/exercise-2-21.md",
+        "exercises/exercise-2-35.md",
+        "exercises/exercise-2-35.md",
+        "exercises/exercise-2-35.md",
+        "exercises/exercise-2-35.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-1-30.md",
+        "exercises/exercise-3-56.md",
+        "exercises/exercise-3-56.md",
+        "exercises/exercise-2-39.md",
+        "exercises/exercise-2-39.md",
+        "exercises/exercise-2-32.md",
+        "exercises/exercise-3-59.md",
+        "exercises/exercise-3-59.md",
+        "exercises/exercise-2-36.md",
+        "exercises/exercise-2-36.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-33.md",
+        "exercises/exercise-2-33.md",
+        "exercises/exercise-2-33.md",
+        "exercises/exercise-2-33.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{ }\\texttt{ }",
+      "display": false,
+      "files": [
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.3.md",
+        "5.5.7.md",
+        "5.5.5.md",
+        "5.5.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{\"return\"}",
+      "display": false,
+      "files": [
+        "5.5.3.md",
+        "5.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{fun\\_return}",
+      "display": false,
+      "files": [
+        "5.5.3.md",
+        "5.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{continue}",
+      "display": false,
+      "files": [
+        "5.5.3.md",
+        "5.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathit{target}",
+      "display": false,
+      "files": [
+        "5.5.3.md",
+        "5.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{val}",
+      "display": false,
+      "files": [
+        "5.5.3.md",
+        "5.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "linkage",
+      "display": false,
+      "files": [
+        "5.5.3.md",
+        "5.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{target !== \"val\" \\&\\& linkage === \"return\"}",
+      "display": false,
+      "files": [
+        "5.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{compile\\char`_fun\\char`_appl}",
+      "display": false,
+      "files": [
+        "5.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e_1,\\ e_2,\\ldots, e_n",
+      "display": false,
+      "files": [
+        "4.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e_i",
+      "display": false,
+      "files": [
+        "4.3.1.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(i,j,k)",
+      "display": false,
+      "files": [
+        "4.3.1.md",
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i \\leq j",
+      "display": false,
+      "files": [
+        "4.3.1.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i^2 + j^2 =k^2",
+      "display": false,
+      "files": [
+        "4.3.1.md",
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "new",
+      "display": false,
+      "files": [
+        "3.1.1.md",
+        "3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "value",
+      "display": false,
+      "files": [
+        "3.1.1.md",
+        "3.1.1.md",
+        "3.1.1.md",
+        "5.1.5.md",
+        "3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "stmt",
+      "display": false,
+      "files": [
+        "3.1.1.md",
+        "3.1.1.md",
+        "3.1.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_{1}",
+      "display": false,
+      "files": [
+        "3.1.1.md",
+        "3.1.1.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_{2} \\ldots",
+      "display": false,
+      "files": [
+        "3.1.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_{n}",
+      "display": false,
+      "files": [
+        "3.1.1.md",
+        "3.1.1.md",
+        "2.2.1.md",
+        "2.2.1.md",
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "expression_1",
+      "display": false,
+      "files": [
+        "3.1.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "expression_2",
+      "display": false,
+      "files": [
+        "3.1.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_1",
+      "display": false,
+      "files": [
+        "3.1.1.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_2",
+      "display": false,
+      "files": [
+        "3.1.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n!",
+      "display": false,
+      "files": [
+        "5.5.7.md",
+        "5.5.7.md",
+        "5.1.4.md",
+        "5.1.4.md",
+        "5.1.4.md",
+        "5.1.4.md",
+        "5.2.4.md",
+        "5.2.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md",
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "^{\\textrm{TM}}",
+      "display": false,
+      "files": [
+        "5.5.7.md",
+        "1.2.6.md",
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "3+4i",
+      "display": false,
+      "files": [
+        "2.5.1.md",
+        "2.5.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "5",
+      "display": false,
+      "files": [
+        "2.5.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "z=x+iy",
+      "display": false,
+      "files": [
+        "2.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i^{2} =-1",
+      "display": false,
+      "files": [
+        "2.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n        \\begin{array}{lll}\n      \\text{Real-part}(z_{1}+z_{2}) & = & \n         \\text{Real-part}(z_{1})+\\text{Real-part}(z_{2}) \\\\[1ex]\n      \\text{Imaginary-part}(z_{1} +z_{2}) & = & \n         \\text{Imaginary-part}(z_1)+\\text{Imaginary-part}(z_2)\n        \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "r",
+      "display": false,
+      "files": [
+        "2.4.1.md",
+        "1.2.5.md",
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "A",
+      "display": false,
+      "files": [
+        "2.4.1.md",
+        "4.4.4.md",
+        "2.1.4.md",
+        "4.4.3.md",
+        "4.4.3.md",
+        "3.4.1.md",
+        "3.4.1.md",
+        "3.4.1.md",
+        "3.4.1.md",
+        "3.3.5.md",
+        "3.3.5.md",
+        "3.3.5.md",
+        "2.5.3.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n        \\begin{array}{lll}\n      \\text{Magnitude}(z_{1}\\cdot z_{2}) & = & \n      \\text{Magnitude}(z_{1})\\cdot\\text{Magnitude}(z_{2})\\\\[1ex]\n      \\text{Angle}(z_{1}\\cdot z_{2}) & = & \n      \\text{Angle}(z_{1})+\\text{Angle}(z_{2})\n        \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lllllll}\n      x & = & r\\ \\cos A & \\quad \\quad \\quad & r & = & \\sqrt{x^2 +y^2} \\\\\n      y & = & r\\ \\sin A &             & A &= & \\arctan (y,x)\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(r, A)",
+      "display": false,
+      "files": [
+        "2.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y/x",
+      "display": false,
+      "files": [
+        "2.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x(t)",
+      "display": false,
+      "files": [
+        "3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "Y",
+      "display": false,
+      "files": [
+        "4.1.6.md",
+        "4.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e_1",
+      "display": false,
+      "files": [
+        "5.5.6.md",
+        "5.5.6.md",
+        "5.5.6.md",
+        "5.5.2.md",
+        "5.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e_2",
+      "display": false,
+      "files": [
+        "5.5.6.md",
+        "5.5.6.md",
+        "5.5.2.md",
+        "5.5.2.md",
+        "5.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(\\sqrt{n})",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md",
+        "exercises/exercise-1-22.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(\\log n)",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "1.2.5.md",
+        "1.2.4.md",
+        "1.2.4.md",
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\sqrt{n}",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "exercises/exercise-1-22.md",
+        "exercises/exercise-1-22.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a < n",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "exercises/exercise-1-27.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a^n",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md",
+        "exercises/exercise-1-27.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n-1",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "5.1.4.md",
+        "5.3.1.md",
+        "exercises/exercise-1-28.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textit{base}^{\\textit{exp}}",
+      "display": false,
+      "files": [
+        "1.2.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.6.md",
+        "2.5.3.md",
+        "3.1.2.md",
+        "3.1.2.md",
+        "exercises/exercise-2-60.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m^2",
+      "display": false,
+      "files": [
+        "1.2.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "d",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.2.2.md",
+        "2.1.1.md",
+        "2.1.1.md",
+        "3.3.5.md",
+        "3.3.5.md",
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n/d",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e",
+      "display": false,
+      "files": [
+        "1.2.6.md",
+        "1.2.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "exercises/exercise-2-32.md",
+        "exercises/exercise-2-32.md",
+        "exercises/exercise-2-32.md",
+        "exercises/exercise-1-38.md",
+        "exercises/exercise-1-38.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b^{e/2}",
+      "display": false,
+      "files": [
+        "1.2.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{*unassigned*}",
+      "display": false,
+      "files": [
+        "5.4.3.md",
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(x)=0",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(a) < 0 < f(b)",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(x)",
+      "display": false,
+      "files": [
+        "1.3.3.md",
+        "1.3.4.md",
+        "exercises/exercise-1-44.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(x) > 0",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(x) < 0",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(\\log( L/T))",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "L",
+      "display": false,
+      "files": [
+        "1.3.3.md",
+        "3.5.4.md",
+        "3.5.4.md",
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T",
+      "display": false,
+      "files": [
+        "1.3.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\pi",
+      "display": false,
+      "files": [
+        "1.3.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.5.md",
+        "3.5.5.md",
+        "3.5.5.md",
+        "1.3.1.md",
+        "3.1.2.md",
+        "3.1.2.md",
+        "3.1.2.md",
+        "3.1.2.md",
+        "3.1.2.md",
+        "exercises/exercise-1-31.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\sin\\, x = 0",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x^3 - 2x - 3 = 0",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(x)=x",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{l}\n      f(x), \\ f(f(x)), \\ f(f(f(x))), \\ \\ldots\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y=\\sin y + \\cos y",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y^2 = x",
+      "display": false,
+      "files": [
+        "1.3.3.md",
+        "4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y = x/y",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y \\mapsto x/y",
+      "display": false,
+      "files": [
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y_1",
+      "display": false,
+      "files": [
+        "1.3.3.md",
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y_2 = x/y_1",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y_3 = x/y_2 = x/(x/y_1) = y_1",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y_2",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x/y",
+      "display": false,
+      "files": [
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.3.3.md",
+        "1.1.7.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\frac{1}{2}(y+x/y)",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y \\mapsto \\frac{1}{2}(y+x/y)",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y=\\frac{1}{2}(y+x/y)",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y=x/y",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\cos",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mapsto",
+      "display": false,
+      "files": [
+        "1.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{align*}\n\t    \\ll\\ \\mathit{literal}\\textit{-}\\mathit{expression}\\ \\gg & = \n\t    \\texttt{list(\"literal\", }\\mathit{value}\\texttt{)}\n\t    \\end{align*}\n      ",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ ",
+      "display": false,
+      "files": [
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ \\gg",
+      "display": false,
+      "files": [
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\t  \\begin{align*}\n\t  \\ll\\ \\mathit{name}\\ \\gg & = \n\t  \\texttt{list(\"name\", }\\mathit{symbol}\\texttt{)}\n\t  \\end{align*}\n    ",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n    \\ll\\ \\mathit{expression}\\texttt{;}\\ \\gg {=} \\ll\\ \\mathit{expression}\\ \\gg\n    ",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n    \\ll\\ \\mathit{fun}\\textit{-}\\mathit{expr}\\texttt{(}\\mathit{arg}\\textit{-}\\mathit{expr}_1\\texttt{, }\\ldots\\texttt{, } \\mathit{arg}\\textit{-}\\mathit{expr}_n \\texttt{)}\\ \\gg \\\\\n    = \\\\\n    \\texttt{list(\"application\",} \\ll\\ \\mathit{fun}\\textit{-}\\mathit{expr}\\gg\\texttt{, list(} \\ll\\ \\mathit{arg}\\textit{-}\\mathit{expr}_1\\;\\gg \\texttt{, }\\ldots\\texttt{, } \\ll\\ \\mathit{arg}\\textit{-}\\mathit{expr}_n\\;\\gg \\texttt{))}\n    ",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ \\mathit{predicate}\\ \\texttt{?}\\ \\mathit{consequent}\\textit{-}\\mathit{expression}\\ \\texttt{:}\\ \\mathit{alternative}\\textit{-}\\mathit{expression}\\ \\gg\\ \\ = ",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ \\textbf{if}\\ \\texttt{(} \\mathit{predicate} \\texttt{)}\\ \\mathit{consequent}\\textit{-}\\mathit{block}\\ \\textbf{else}\\ \\mathit{alternative}\\textit{-}\\mathit{block}\\ \\gg\\ \\ =",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "block",
+      "display": false,
+      "files": [
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n \\ll\\ \\texttt{(}\\mathit{name}_1\\texttt{, }\\ldots\\texttt{, } \\mathit{name}_n \\texttt{) =>}\\ \\mathit{expression}\\ \\gg \\\\\n = \\\\\n \\ll\\ \\texttt{(}\\mathit{name}_1\\texttt{, }\\ldots\\texttt{, } \\mathit{name}_n \\texttt{) => \\{}\\ \\textbf{return} \\ \\mathit{expression}\\texttt{;}\\ \\texttt{\\}}\\ \\gg\n",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ \\texttt{(}\\mathit{name}_1\\texttt{, }\\ldots\\texttt{, } \\mathit{name}_n \\texttt{) =>}\\ \\mathit{block}\\ \\gg\\ \\ =",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ name_1\\;\\gg",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ name_n\\;\\gg",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ block\\ \\gg",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\\ll\\ \\mathit{statement}_1 \\cdots \\mathit{statement}_n\\;\\gg \\\\\n= \\\\\n\\texttt{list(\"sequence\", list(}\n\\ll\\ \\mathit{statement}_1\\;\\gg \\texttt{, } \\ldots \\texttt{, }\n\\ll\\ \\mathit{statement}_n\\;\\gg \\texttt{))}\n",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\t  \\begin{align*}\n\t  \\ll\\ \\texttt{\\{}\\ \\mathit{statements}\\ \\texttt{\\}}\\ \\gg\n\t  & =\n\t  \\texttt{list(\"block\",}\\ \\ll\\ \\mathit{statements}\\ \\gg \\texttt{)}\n\t  \\end{align*}\n    ",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\t  \\begin{align*}\n\t  \\ll\\ \\textbf{return}\\ \\mathit{expression} \\texttt{;}\\ \\gg\n\t  & =\n\t  \\texttt{list(\"return\\_statement\",}\\ \\ll\\ \\mathit{expression}\\ \\gg \\texttt{)}\n\t  \\end{align*}\n    ",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\t  \\begin{align*}\n\t  \\ll\\ \\mathit{name}\\ \\ \\texttt{=}\\ \\ \\mathit{expression}\\ \\gg & = \n\t  \\texttt{list(\"assignment\", }\\ll\\ \\mathit{name}\\gg \\texttt{, }\\ll\\ \\mathit{expression}\\ \\gg \\texttt{)}\n\t  \\end{align*}\n    ",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n  \\ll\\ \\textbf{const}\\ \\mathit{name}\\ \\ \\texttt{=}\\ \\ \\mathit{expression}\\texttt{;}\\ \\gg \\\\\n  = \\\\\n  \\texttt{list(\"constant\\_declaration\", } \\ll\\ \\mathit{name}\\ \\gg \\texttt{, }\\ll\\ \\mathit{expression}\\ \\gg \\texttt{)}\\\\[3mm]\n  \\ll\\ \\textbf{let}\\ \\mathit{name} \\ \\ \\texttt{=}\\ \\ \\mathit{expression}\\texttt{;}\\ \\gg \\\\\n  = \\\\\n  \\texttt{list(\"variable\\_declaration\", } \\ll\\ \\mathit{name}\\ \\gg \\texttt{, }\\ll\\ \\mathit{expression}\\ \\gg \\texttt{)}\n",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ \\textbf{function}\\ \\mathit{name} \\texttt{(}\\mathit{name}_1\\texttt{, }\\ldots\\texttt{, } \\mathit{name}_n \\texttt{)} \\ \\mathit{block}\\ \\gg\\ \\ =",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_1\\;\\gg",
+      "display": false,
+      "files": [
+        "4.1.2.md",
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_n\\;\\gg",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\t          \\ll\\ \\mathit{unary}\\textit{-}\\mathit{operator}\\ \\ \\mathit{expression}\\ \\gg \\\\\n\t          = \\\\\n\t          \\texttt{list(\"unary\\_operator\\_combination\", \"}\\mathit{unary}\\textit{-}\\mathit{operator}\\texttt{\"},\\ \n            \\texttt{list(}\\ll\\ \\mathit{expression}\\ \\gg \\texttt{))}\n\t      ",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\t          \\ll\\ \\mathit{expression}_1\\ \\mathit{binary}\\textit{-}\\mathit{operator}\\ \\ \\mathit{expression}_2\\;\\gg \\\\\n\t          = \\\\\n\t          \\texttt{list(\"binary\\_operator\\_combination\", \"}\\mathit{binary}\\textit{-}\\mathit{operator}\\texttt{\"},\\\\ \n            \\texttt{list(}\\ll\\ \\mathit{expression}_1\\;\\gg\\texttt{,}\\ \\ll\\ \\mathit{expression}_2\\;\\gg \\texttt{))}\n\t      ",
+      "display": true,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathit{expression}_1",
+      "display": false,
+      "files": [
+        "4.1.2.md",
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathit{expression}_2",
+      "display": false,
+      "files": [
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md",
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " \\mathit{expression}_1",
+      "display": false,
+      "files": [
+        "4.1.2.md",
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ \\mathit{expression}_1\\ \\ \\mathit{logical}\\textit{-}\\mathit{operation}\\ \\ \\mathit{expression}_2\\;\\gg \\ \\ = ",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "logical",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "operation",
+      "display": false,
+      "files": [
+        "4.1.2.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_2\\;\\gg",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "body",
+      "display": false,
+      "files": [
+        "4.1.2.md",
+        "4.4.1.md",
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ll\\ \\textbf{while} \\ \\texttt{(}\\ \\mathit{predicate}\\ \\texttt{)}\\ \\mathit{block}\\ \\gg \\ \\ =",
+      "display": false,
+      "files": [
+        "4.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{l}\n      0, 1, 1, 2, 3, 5, 8, 13, 21, \\ldots\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      \\textrm{Fib}(n) & = & \\left\\{ \\begin{array}{ll}\n      0   &  \\text{if $n=0$}\\\\\n      1   &  \\text{if $n=1$}\\\\\n      \\textrm{Fib}(n-1)+\\textrm{Fib}(n-2) & \\text{otherwise}\n      \\end{array}\n      \\right.\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(n+1)",
+      "display": false,
+      "files": [
+        "1.2.2.md",
+        "1.2.2.md",
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(n)",
+      "display": false,
+      "files": [
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "1.2.2.md",
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\phi^{n} /\\sqrt{5}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lllll}\n      \\phi&=&(1+\\sqrt{5})/2 & \\approx & 1.6180\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      \\phi^{2} &=&\\phi + 1\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(1)=1",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(0)=0",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      a & \\leftarrow & a+b \\\\\n      b & \\leftarrow & a\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a-d",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\phi^n/\\sqrt{5}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\phi= (1+\\sqrt{5})/2",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(n)=(\\phi^n-\\psi^n)/\\sqrt{5}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\psi= (1-\\sqrt{5})/2",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(n) =       \\dfrac{\\phi^n-\\psi^n}{\\sqrt{5}}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\psi = \\dfrac{1-\\sqrt{5}}{2}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(0) = 0",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\dfrac{\\phi^0-\\psi^0}{\\sqrt{5}} = 0",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(1) = 1",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\dfrac{\\phi^1-\\psi^1}{\\sqrt{5}} =       \\dfrac{\\dfrac{1}{2}\\left(1+\\sqrt{5} - 1 + \\sqrt{5}\\right)}{\\sqrt{5}} = 1",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n=0,1",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n \\geq 1",
+      "display": false,
+      "files": [
+        "1.2.2.md",
+        "5.4.4.md",
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "0, 1, \\dots , n",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(n+1) =       \\textrm{Fib}(n) + \\textrm{Fib}(n-1) =       \\dfrac{\\phi^n-\\psi^n + \\phi^{n-1} - \\psi^{n-1}}{\\sqrt{5}}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "= \\dfrac{\\phi^{n-1}(\\phi + 1) -       \\psi^{n-1}(\\psi + 1)}{\\sqrt{5}}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "=\\dfrac{\\phi^{n-1}(\\phi^2) - \\psi^{n-1}(\\psi^2)}{\\sqrt{5}}       = \\dfrac{\\phi^{n+1} - \\psi^{n+1}}{\\sqrt{5}}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "|\\psi| < 1",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\sqrt{5} > 2",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\left|\\dfrac{\\psi^n}{\\sqrt{5}}\\right| <       \\dfrac{1}{2}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{Fib}(n) + \\dfrac{\\psi^n}{\\sqrt{5}} =       \\dfrac{\\phi^n}{\\sqrt{5}}",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(x+y)^n",
+      "display": false,
+      "files": [
+        "1.2.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "or",
+      "display": false,
+      "files": [
+        "5.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "s_1",
+      "display": false,
+      "files": [
+        "5.5.2.md",
+        "5.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "s_2",
+      "display": false,
+      "files": [
+        "5.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "s_1~~",
+      "display": false,
+      "files": [
+        "5.5.2.md",
+        "5.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e_1;~",
+      "display": false,
+      "files": [
+        "5.5.2.md",
+        "5.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "s_2~~",
+      "display": false,
+      "files": [
+        "5.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\t  \\begin{array}{lll}\n          \\dfrac{\\texttt{numer}(\\texttt{x})}{\\texttt{denom}(\\texttt{x})}\n          &=&\n          \\dfrac{\\texttt{n}}{\\texttt{d}}\n\t  \\end{array}\n          ",
+      "display": true,
+      "files": [
+        "2.1.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "0\\leq x, y\\leq 1",
+      "display": false,
+      "files": [
+        "2.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathbf{v}=(x, y)",
+      "display": false,
+      "files": [
+        "2.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\text{Origin(Frame)} + x\\cdot \\text{ Edge}_1\\text{ (Frame)}\n      + y\\cdot \\text{ Edge}_2\\text{ (Frame)}\n      ",
+      "display": true,
+      "files": [
+        "2.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(0, 0)",
+      "display": false,
+      "files": [
+        "2.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(1, 1)",
+      "display": false,
+      "files": [
+        "2.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(0.5, 0.5)",
+      "display": false,
+      "files": [
+        "2.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_i",
+      "display": false,
+      "files": [
+        "5.1.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "register",
+      "display": false,
+      "files": [
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "constant",
+      "display": false,
+      "files": [
+        "5.1.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "input",
+      "display": false,
+      "files": [
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_n",
+      "display": false,
+      "files": [
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "1.1.6.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "label",
+      "display": false,
+      "files": [
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.1.5.md",
+        "5.2.4.md",
+        "5.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      \\dfrac {\\pi}{4} &=& 1-\\dfrac{1}{3}+\\dfrac{1}{5}-\\dfrac{1}{7}+\\cdots\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_n",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{l}\n      S_{n+1} - \\dfrac{(S_{n+1}-S_n)^2}{S_{n-1}-2S_n+S_{n+1}}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_{n-1}",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_{n}",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_{n+1}",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{llllll}\n      s_{00} & s_{01} & s_{02} & s_{03} & s_{04} & \\ldots\\\\\n      & s_{10} & s_{11} & s_{12} & s_{13} & \\ldots\\\\\n      &        & s_{20} & s_{21} & s_{22} & \\ldots\\\\\n      &        &        &        & \\ldots &\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "10^{13}",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "10^{-13}",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      \\ln 2 &=& 1-\\dfrac{1}{2}+\\dfrac{1}{3}-\\dfrac{1}{4}+\\cdots\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(i,j)",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i+j",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S = (S_i)",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T = (T_j)",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{cccc}\n      (S_0,T_0) & (S_0,T_1) & (S_0, T_2) & \\ldots\\\\\n      (S_1,T_0) & (S_1,T_1) & (S_1, T_2) & \\ldots\\\\\n      (S_2,T_0) & (S_2,T_1) & (S_2, T_2) & \\ldots\\\\\n      \\ldots\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{cccc}\n      (S_0,T_0) & (S_0,T_1) & (S_0, T_2) & \\ldots\\\\\n      & (S_1,T_1) & (S_1, T_2) & \\ldots\\\\\n      &           & (S_2, T_2) & \\ldots\\\\\n      &           &            & \\ldots\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "3.3.4.md",
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(S_0,T_0)",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{c|ccc}\n      (S_0,T_0) & (S_0,T_1) & (S_0, T_2) & \\ldots\\\\\n      \\hline{} %--------------------------------------------------- \\\\\n      & (S_1,T_1) & (S_1, T_2) & \\ldots\\\\\n      &           & (S_2, T_2) & \\ldots\\\\\n      &           &            & \\ldots\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "combine",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "in",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "some",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "way",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "U",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(S_i,T_j,U_k)",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i \\leq j \\leq k",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "W(i,j)",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(i_1,j_1)",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(i_2,j_2)",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "W(i_1,j_1) < W(i_2,j_2)",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i \\leq         j",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i + j",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.1.4.md",
+        "2.1.4.md",
+        "2.1.4.md",
+        "3.5.4.md",
+        "exercises/exercise-2-41.md",
+        "exercises/exercise-1-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "j",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.1.4.md",
+        "exercises/exercise-2-41.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2 i + 3 j + 5 i j",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i^3 + j^3",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x=(x_{i})",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "C",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.4.md",
+        "3.5.4.md",
+        "3.3.5.md",
+        "3.3.5.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "dt",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.4.md",
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      S_i &=& C +\\sum_{j=1}^{i} x_{j} \\, dt\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S=(S_{i})",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "R",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.4.md",
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "v",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md",
+        "3.5.4.md",
+        "3.3.5.md",
+        "3.3.5.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-37.md",
+        "exercises/exercise-2-46.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "v_{0}",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "R = 5",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "C = 1",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "+1",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "-1",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "3.5.3.md",
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\ldots\\;",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "0",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "2.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1",
+      "display": false,
+      "files": [
+        "3.5.3.md",
+        "2.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(i,j)",
+      "display": false,
+      "files": [
+        "3.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\langle",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "[\\texttt{\\$y}, 5]",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "[3, 5]",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{term}",
+      "display": false,
+      "files": [
+        "4.4.4.md",
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "g",
+      "display": false,
+      "files": [
+        "4.4.4.md",
+        "4.4.4.md",
+        "4.4.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "exercises/exercise-1-42.md",
+        "exercises/exercise-1-42.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "[\\texttt{\"Bitdiddle\"}, \\texttt{\\$y}]",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "[\\texttt{\"Ben\"}, \\texttt{null}]",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\$",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "[\\texttt{\"Bitdiddle\"}, [\\texttt{\"Ben\"}, \\texttt{null}]]",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{list\\char`_constr}",
+      "display": false,
+      "files": [
+        "4.4.4.md",
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{null}",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{pair}",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "N",
+      "display": false,
+      "files": [
+        "4.4.4.md",
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "N/k",
+      "display": false,
+      "files": [
+        "4.4.4.md",
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "N^{2}/k",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "N^{2}/k^{2}",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P",
+      "display": false,
+      "files": [
+        "4.4.4.md",
+        "4.4.3.md",
+        "4.4.3.md",
+        "4.4.3.md",
+        "4.4.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "B",
+      "display": false,
+      "files": [
+        "4.4.4.md",
+        "2.1.4.md",
+        "4.4.3.md",
+        "4.4.3.md",
+        "3.4.1.md",
+        "3.4.1.md",
+        "3.4.1.md",
+        "3.4.1.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md",
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " = \\langle",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "=",
+      "display": false,
+      "files": [
+        "4.4.4.md",
+        "4.4.2.md",
+        "4.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y = 1 + y/2",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1 + y/2",
+      "display": false,
+      "files": [
+        "4.4.4.md",
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\t    2 \\ = \\ y \\ = \\ 1 + y/2 \\ = \\ 1 + (1+y/2)/2 \\ = \\ 1 + 1/2 + y/4 \\ = \\ \\cdots,\n\t    ",
+      "display": true,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " 2 \\ = \\  1 + 1/2 + 1/4 + 1/8 +\\cdots. ",
+      "display": true,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y \\ = \\  1 + 2y",
+      "display": false,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " -1 \\ = \\  y \\ = \\  1 + 2y \\ = \\  1 + 2(1 + 2y) \\ = \\  1 + 2 + 4y \\ = \\  \\cdots, ",
+      "display": true,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " -1 \\ = \\  1 + 2 + 4 + 8 +\\cdots. ",
+      "display": true,
+      "files": [
+        "4.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(a,b,c)",
+      "display": false,
+      "files": [
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(x,y,z)",
+      "display": false,
+      "files": [
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " \\begin{array}{cccc}\n      (a,b,c,x,y,z) & (a,x,b,y,c,z) & (x,a,b,c,y,z) & (x,a,y,z,b,c)\\\\\n      (a,b,x,c,y,z) & (a,x,b,y,z,c) & (x,a,b,y,c,z) & (x,y,a,b,c,z)\\\\\n      (a,b,x,y,c,z) & (a,x,y,b,c,z) & (x,a,b,y,z,c) & (x,y,a,b,z,c)\\\\\n      (a,b,x,y,z,c) & (a,x,y,b,z,c) & (x,a,y,b,c,z) & (x,y,a,z,b,c)\\\\\n      (a,x,b,c,y,z) & (a,x,y,z,b,c) & (x,a,y,b,z,c) & (x,y,z,a,b,c)\n      \\end{array} ",
+      "display": true,
+      "files": [
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f_{1}",
+      "display": false,
+      "files": [
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f_{2}",
+      "display": false,
+      "files": [
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f_{k}",
+      "display": false,
+      "files": [
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T_1",
+      "display": false,
+      "files": [
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T_2",
+      "display": false,
+      "files": [
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_1",
+      "display": false,
+      "files": [
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_2",
+      "display": false,
+      "files": [
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md",
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_3",
+      "display": false,
+      "files": [
+        "3.4.2.md",
+        "3.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(n-1)!",
+      "display": false,
+      "files": [
+        "5.1.4.md",
+        "5.1.4.md",
+        "5.1.4.md",
+        "5.1.4.md",
+        "5.1.4.md",
+        "1.2.1.md",
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(n-2)!",
+      "display": false,
+      "files": [
+        "5.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(n-1)",
+      "display": false,
+      "files": [
+        "5.1.4.md",
+        "2.2.1.md",
+        "exercises/exercise-1-28.md",
+        "exercises/exercise-1-28.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(n-2)",
+      "display": false,
+      "files": [
+        "5.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n-2",
+      "display": false,
+      "files": [
+        "5.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n\\begin{array}{ccccccccccccl}\n  &   & 1 & 1 & 2 & 3 & 5 &  8 & 13 & 21 & \\ldots & = & \\texttt{stream}\\mathtt{\\_}\\texttt{tail(fibs)} \\\\\n  &   & 0 & 1 & 1 & 2 & 3 &  5 &  8 & 13 & \\ldots & = & \\texttt{fibs} \\\\ \\hline\n0 & 1 & 1 & 2 & 3 & 5 & 8 & 13 & 21 & 34 & \\ldots & = & \\texttt{fibs}\n\\end{array}\n",
+      "display": true,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1, 2, 4, 8, 16, 32,",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n+1",
+      "display": false,
+      "files": [
+        "3.5.2.md",
+        "2.2.3.md",
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_0, S_0+S_1, S_0+S_1+S_2,",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1, 3, 6, 10, 15,\\ldots",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "sin^2 x + cos^2 x = 1",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1/S",
+      "display": false,
+      "files": [
+        "3.5.2.md",
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "X",
+      "display": false,
+      "files": [
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md",
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S\\cdot X= 1",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S=1+S_R",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_R",
+      "display": false,
+      "files": [
+        "3.5.2.md",
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "p_{n+1} \\leq p_{n}^2",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "p_{k}",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "p_{n+1}\\leq p_{1} p_{2}\\,\\cdots\\,\\, p_{n} +1",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "p_{n+1}\\leq 2p_{n}",
+      "display": false,
+      "files": [
+        "3.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\otimes",
+      "display": false,
+      "files": [
+        "5.1.md",
+        "5.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\, =0",
+      "display": false,
+      "files": [
+        "5.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2^7",
+      "display": false,
+      "files": [
+        "2.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\log_2 n",
+      "display": false,
+      "files": [
+        "2.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{",
+      "display": false,
+      "files": [
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\}",
+      "display": false,
+      "files": [
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md",
+        "2.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2^{n-1}",
+      "display": false,
+      "files": [
+        "2.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n - 1",
+      "display": false,
+      "files": [
+        "2.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n, n-1, \\ldots, 1",
+      "display": false,
+      "files": [
+        "2.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O(n \\times n / 2) = O(n^2)",
+      "display": false,
+      "files": [
+        "2.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O(n^2)",
+      "display": false,
+      "files": [
+        "2.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{free}",
+      "display": false,
+      "files": [
+        "5.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "3\\times 10^{16}$ nanosecond",
+      "display": false,
+      "files": [
+        "5.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "nanosecond",
+      "display": false,
+      "files": [
+        "5.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "10^{18}",
+      "display": false,
+      "files": [
+        "5.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_{2}",
+      "display": false,
+      "files": [
+        "2.2.1.md",
+        "2.2.1.md",
+        "4.4.1.md",
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n=0",
+      "display": false,
+      "files": [
+        "2.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "query",
+      "display": false,
+      "files": [
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.4.1.md",
+        "4.4.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_{n})",
+      "display": false,
+      "files": [
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_{1}, \\ldots,",
+      "display": false,
+      "files": [
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_{1} \\ldots",
+      "display": false,
+      "files": [
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "conclusion",
+      "display": false,
+      "files": [
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{\\$}",
+      "display": false,
+      "files": [
+        "4.4.1.md",
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "rule",
+      "display": false,
+      "files": [
+        "4.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{rll}\n      \\dfrac{n_{1}}{d_{1}}+\\dfrac{n_{2}}{d_{2}}\n      &=&\\dfrac{n_{1}d_{2}+n_{2}d_{1}}{d_{1}d_{2}}\\\\[15pt]\n      \\dfrac{n_{1}}{d_{1}}-\\dfrac{n_{2}}{d_{2}}\n      &=&\\dfrac{n_{1}d_{2}-n_{2}d_{1}}{d_{1}d_{2}}\\\\[15pt]\n      \\dfrac{n_{1}}{d_{1}}\\cdot\\dfrac{n_{2}}{d_{2}}\n      &=&\\dfrac{n_{1}n_{2}}{d_{1}d_{2}}\\\\[15pt]\n      \\dfrac{n_{1}/d_{1}}{n_{2}/d_{2}}\n      &=&\\dfrac{n_{1}d_{2}}{d_{1}n_{2}}\\\\[15pt]\n      \\dfrac{n_{1}}{d_{1}}\n      &=&\\dfrac{n_{2}}{d_{2}}\\ \\quad \\textrm{if and only if}\\ \\ \\  n_{1}d_{2}\\ =\\ n_{2}d_{1}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.1.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "reg",
+      "display": false,
+      "files": [
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.3.1.md",
+        "5.5.1.md",
+        "5.5.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "_3",
+      "display": false,
+      "files": [
+        "5.3.1.md",
+        "5.3.1.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\,",
+      "display": false,
+      "files": [
+        "5.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n > 1",
+      "display": false,
+      "files": [
+        "5.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "machine",
+      "display": false,
+      "files": [
+        "5.2.4.md",
+        "5.2.4.md",
+        "5.2.4.md",
+        "5.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n\t  \\texttt{\\$x} & = & \\texttt{list(\"a\", \\$y, \"c\")} \\\\\n\t  \\texttt{\\$x} & = & \\texttt{list(\"a\", \"b\", \\$z)} \\\\\n\t  \\end{array}",
+      "display": true,
+      "files": [
+        "4.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n\t  \\texttt{list(\"a\", \\$y, \"c\")} & = &  \\texttt{list(\"a\", \"b\", \\$z)}\n\t  \\end{array}",
+      "display": true,
+      "files": [
+        "4.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lllllll}\n\t  \\texttt{\"a\"} & = & \\texttt{\"a\"},\\qquad\n             \\texttt{\\$y} & = & \\texttt{\"b\"},\\qquad\n             \\texttt{\"c\"} & = & \\texttt{\\$z}\n\t     \\end{array}",
+      "display": true,
+      "files": [
+        "4.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n\t  \\texttt{\\$x} & = & \\texttt{list(\"a\", \"b\", \"c\")}\n\t  \\end{array}",
+      "display": true,
+      "files": [
+        "4.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Theta(n^{2})",
+      "display": false,
+      "files": [
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{1,3,6,10\\}",
+      "display": false,
+      "files": [
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{x > head(set)}",
+      "display": false,
+      "files": [
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n/2",
+      "display": false,
+      "files": [
+        "2.3.3.md",
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{x2 < x1}",
+      "display": false,
+      "files": [
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{1,3,5,7,9,11\\}",
+      "display": false,
+      "files": [
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{ 1,3,5,7,9,11 \\}",
+      "display": false,
+      "files": [
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{x > entry(set)}",
+      "display": false,
+      "files": [
+        "2.3.3.md",
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O(\\log{n})",
+      "display": false,
+      "files": [
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O(n)",
+      "display": false,
+      "files": [
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "2.3.3.md",
+        "exercises/exercise-2-60.md",
+        "exercises/exercise-2-60.md",
+        "exercises/exercise-2-60.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O(n\\log{n})",
+      "display": false,
+      "files": [
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\lfloor (n - 1) / 2 \\rfloor",
+      "display": false,
+      "files": [
+        "2.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "{\\textrm{Fib}}(k)",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1\\leq j < i\\leq n",
+      "display": false,
+      "files": [
+        "2.2.3.md",
+        "exercises/exercise-2-40.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i +j",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{c|ccccccc}\n      i     & 2 & 3 & 4 & 4 & 5 & 6 & 6 \\\\\n      j     & 1 & 2 & 1 & 3 & 2 & 1 & 5 \\\\\n      \\hline\n      i+j   & 3 & 5 & 5 & 7 & 7 & 7 & 11\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(i, j)",
+      "display": false,
+      "files": [
+        "2.2.3.md",
+        "2.2.3.md",
+        "2.2.3.md",
+        "exercises/exercise-2-40.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(i, j, i+j)",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i\\leq n",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "j < i",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{1, 2, 3\\}",
+      "display": false,
+      "files": [
+        "2.2.3.md",
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{ 1, 3, 2\\}",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{2, 1, 3\\}",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{ 2, 3, 1\\}",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{ 3, 1, 2\\}",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{ 3, 2, 1\\}",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S-x",
+      "display": false,
+      "files": [
+        "2.2.3.md",
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "6\\times 6",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n^n T",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_{n} x^n",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_{n-1}x^{n-1}",
+      "display": false,
+      "files": [
+        "2.2.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "R_{p}",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "R_{1}",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "R_{2}",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      R_{p} & = & \\dfrac{1}{1/R_{1}+1/R_{2}}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "6.8-0.68=6.12",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "6.8+0.68=7.48",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "W(i)",
+      "display": false,
+      "files": [
+        "2.1.4.md",
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "L(i)",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "U(i)",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i_1",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i_2",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(U(i_1) - L(i_1))/2",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(U(i_2) - L(i_2))/2",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "[ L(i_1) + L(i_2), U(i_1) + U(i_2)]",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(U(i_1) + U(i_2) - (L(i_1) + L(i_2)))/2",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "= (U(i_1) - L(i_1))/2 + (U(i_2) - L(i_2))/2",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "= W(i_1) + W(i_2)",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "[ 0, 0 ]",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "[ 1, 1 ]",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "3.5\\pm 0.15",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "[3.35, 3.65]",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Delta i",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Delta j",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Delta k",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " k + \\Delta k = (i+\\Delta i) * (j+\\Delta j)\n      =  ij + j \\Delta i + i\\Delta j + \\Delta i \\Delta j ",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k = i j",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " \\Delta k = j\\Delta i + i \\Delta j + \\Delta i\\Delta j ",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Delta i \\ll i",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Delta j \\ll j",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\Delta i \\Delta j",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " \\Delta k = j \\Delta i + i \\Delta j ",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " \\Delta k / k\n      = (j \\Delta i + i \\Delta j) / ij = \\Delta i/i + \\Delta j/j ",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\dfrac{R_{1}R_{2}}{R_{1}+R_{2}}\n      ",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\dfrac{1}{1/R_{1}+1/R_{2}}\n      ",
+      "display": true,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "A/A",
+      "display": false,
+      "files": [
+        "2.1.4.md",
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "A/B",
+      "display": false,
+      "files": [
+        "2.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "dy/dt=f(y)",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "dy/dt = f(y)",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y_0",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e\\approx 2.718",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y=1",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "dy/dt=y",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y(0)=1",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      \\dfrac {d^{2} y}{dt^{2}}-a\\dfrac{dy}{dt}-by &=& 0\n      \\end{array}",
+      "display": true,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "d^{2}y/dt^{2}",
+      "display": false,
+      "files": [
+        "3.5.4.md",
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "dy/dt",
+      "display": false,
+      "files": [
+        "3.5.4.md",
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y_{0}",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "dy_{0}",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "d^{2} y/dt^{2}=f(dy/dt,\\, y)",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      v_{R} &=& i_{R} R\\\\[9pt]\n      v_{L} &=& L\\dfrac{di_{L}}{dt}\\\\[11pt]\n      i_{C} &=& C\\dfrac{dv_{C}}{dt}\n      \\end{array}",
+      "display": true,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      i_{R} &=& i_{L}=-i_{C}\\\\[3pt]\n      v_{C} &=& v_{L}+v_{R}\n      \\end{array}",
+      "display": true,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "v_{C}",
+      "display": false,
+      "files": [
+        "3.5.4.md",
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i_{L}",
+      "display": false,
+      "files": [
+        "3.5.4.md",
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n    \\dfrac{dv_{C}}{dt}  &=& -\\dfrac{i_{L}}{C}\\\\[11pt]\n    \\dfrac {di_{L}}{dt} &=& \\dfrac{1}{L}v_{C}-\\dfrac{R}{L}i_{L}\n    \\end{array}",
+      "display": true,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "v_{C_{0}}",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i_{L_{0}}",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "R = 1",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "C= 0.2",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "L = 1",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "dt = 0.1",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i_{L_{0}} = 0",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "v_{C_{0}} = 10",
+      "display": false,
+      "files": [
+        "3.5.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2 + 2",
+      "display": false,
+      "files": [
+        "4.4.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "variable",
+      "display": false,
+      "files": [
+        "4.4.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "pattern",
+      "display": false,
+      "files": [
+        "4.4.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P(x)",
+      "display": false,
+      "files": [
+        "4.4.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P(f(x))",
+      "display": false,
+      "files": [
+        "4.4.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "ax^2 + bx +c",
+      "display": false,
+      "files": [
+        "2.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2ax+b",
+      "display": false,
+      "files": [
+        "2.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{rll}\n      \\dfrac{dc}{dx}     & = & \n                         0\\quad \\text{for $c$ a constant or a variable different from $x$} \\\\[12pt]\n      \\dfrac{dx}{dx}     & = &  1  \\\\[12pt]\n      \\dfrac{d(u+v)}{dx} & = & \\dfrac{du}{dx}+\\dfrac{dv}{dx} \\\\[12pt]\n      \\dfrac{d(uv)}{dx}  & = &  u\\left( \\dfrac{dv}{dx}\\right)+v\\left(\n      \\dfrac{du}{dx}\\right)\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "ax+b",
+      "display": false,
+      "files": [
+        "2.3.2.md",
+        "2.3.2.md",
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      \\dfrac{d(xy)}{dx} & = & x\\cdot 0+1\\cdot y\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x\\cdot 0 = 0",
+      "display": false,
+      "files": [
+        "2.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1\\cdot y = y",
+      "display": false,
+      "files": [
+        "2.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "0+y = y",
+      "display": false,
+      "files": [
+        "2.3.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\$100 \\rightarrow \\$90 \\rightarrow\\$65",
+      "display": false,
+      "files": [
+        "3.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\$100 \\rightarrow \\$75 \\rightarrow\\$65",
+      "display": false,
+      "files": [
+        "3.4.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(3,4)",
+      "display": false,
+      "files": [
+        "2.4.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\sqrt{x}",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y\\mapsto x/y",
+      "display": false,
+      "files": [
+        "1.3.4.md",
+        "1.3.4.md",
+        "exercises/exercise-1-45.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x^2",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y\\mapsto x/y^2",
+      "display": false,
+      "files": [
+        "1.3.4.md",
+        "exercises/exercise-1-45.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x\\mapsto g(x)",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "g(x)=0",
+      "display": false,
+      "files": [
+        "1.3.4.md",
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x\\mapsto f(x)",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      f(x) & = & x - \\dfrac{g(x)}{Dg(x)}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "Dg(x)",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x\\mapsto x^3",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x \\mapsto 3x^2",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "dx",
+      "display": false,
+      "files": [
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.4.md",
+        "1.3.1.md",
+        "exercises/exercise-1-44.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "Dg",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      Dg(x) & = & \\dfrac {g(x+dx) - g(x)}{dx}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x \\mapsto x^3",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y\\mapsto y^2-x",
+      "display": false,
+      "files": [
+        "1.3.4.md",
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x_{n+1}=x_n-g(x_n)/Dg(x_n)",
+      "display": false,
+      "files": [
+        "1.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{apply\\_dispatch}",
+      "display": false,
+      "files": [
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\langle\\mathit{complete}\\;\\,\\mathit{list}\\;\\,\\mathit{of}\\;\\mathit{operations}\\:\\,\\mathit{for}\\;\\,\\mathit{eceval}\\;\\,\\mathit{machine}\\rangle",
+      "display": false,
+      "files": [
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "{\\textrm{Fib}}(n)",
+      "display": false,
+      "files": [
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n \\geq 2",
+      "display": false,
+      "files": [
+        "5.4.4.md",
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S(n)",
+      "display": false,
+      "files": [
+        "5.4.4.md",
+        "5.4.4.md",
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S(n-1)",
+      "display": false,
+      "files": [
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S(n-2)",
+      "display": false,
+      "files": [
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a {\\textrm{Fib}}(n+1) + b",
+      "display": false,
+      "files": [
+        "5.4.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{succeed}\\,",
+      "display": false,
+      "files": [
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{(value, fail) =>}~\\ldots",
+      "display": false,
+      "files": [
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{fail}\\,",
+      "display": false,
+      "files": [
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{() =>}~\\ldots",
+      "display": false,
+      "files": [
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "component",
+      "display": false,
+      "files": [
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{pred\\char`_value}",
+      "display": false,
+      "files": [
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{a}",
+      "display": false,
+      "files": [
+        "4.3.3.md",
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{afun}",
+      "display": false,
+      "files": [
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{get\\char`_args}",
+      "display": false,
+      "files": [
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "statement",
+      "display": false,
+      "files": [
+        "4.3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "F",
+      "display": false,
+      "files": [
+        "3.3.5.md",
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "E",
+      "display": false,
+      "files": [
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      d A E & = & F L\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "c",
+      "display": false,
+      "files": [
+        "3.3.5.md",
+        "2.5.3.md",
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a+b=c",
+      "display": false,
+      "files": [
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "xy = z",
+      "display": false,
+      "files": [
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      9C & = & 5(F - 32)\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m_1",
+      "display": false,
+      "files": [
+        "3.3.5.md",
+        "3.3.5.md",
+        "3.3.5.md",
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m_2",
+      "display": false,
+      "files": [
+        "3.3.5.md",
+        "3.3.5.md",
+        "3.3.5.md",
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "p",
+      "display": false,
+      "files": [
+        "3.3.5.md",
+        "3.3.5.md",
+        "3.3.5.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "w",
+      "display": false,
+      "files": [
+        "3.3.5.md",
+        "3.3.5.md",
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "9C = 5(F - 32)",
+      "display": false,
+      "files": [
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "u",
+      "display": false,
+      "files": [
+        "3.3.5.md",
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "25\\cdot 9=225",
+      "display": false,
+      "files": [
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "{(a+b)}\\cdot{(c+d)}",
+      "display": false,
+      "files": [
+        "3.3.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "25",
+      "display": false,
+      "files": [
+        "3.1.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      \\textrm{GCD} (a, b) &=& \\textrm{GCD}(b, r)\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      \\textrm{GCD}(206,40) & = & \\textrm{GCD}(40,6) \\\\\n                           & = & \\textrm{GCD}(6,4) \\\\\n                           & = & \\textrm{GCD}(4,2) \\\\\n                           & = & \\textrm{GCD}(2,0) \\\\\n                           & = & 2\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{GCD}(206, 40)",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{GCD}(2, 0)",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n\\geq {\\textrm{Fib}} (k)\\approx\\phi^k/\\sqrt{5}",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(a_k ,b_k)",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_k\\geq b_k",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(a_{k+1},\\ b_{k+1}) \\rightarrow (a_{k},\\ b_{k})       \\rightarrow (a_{k-1},\\ b_{k-1})",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b_{k+1}\\geq b_{k} + b_{k-1}",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_{k-1} = b_{k}",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b_{k-1} =       \\textrm{remainder of}\\ a_{k}\\ \\textrm{divided by}\\ b_{k}",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_{k} = qb_{k} + b_{k-1}",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "q",
+      "display": false,
+      "files": [
+        "1.2.5.md",
+        "1.2.5.md",
+        "2.5.3.md",
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_{k} = qb_{k} + b_{k-1} \\geq b_{k} + b_{k-1}",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b_{k+1}= a_{k}",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b_{k+1} = a_{k}\\geq b_{k} + b_{k-1}",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k=1",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\text{Fib}(1)=1",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k+1",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(a_{k+1},\\ b_{k+1})\\rightarrow(a_{k},\\ b_{k})       \\rightarrow(a_{k-1},\\ b_{k-1})",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b_{k-1}\\geq {\\textrm{Fib}}(k-1)",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b_{k}\\geq {\\textrm{Fib}}(k)",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b_{k+1} \\geq b_{k} + b_{k-1}\\geq {\\textrm{Fib}}(k) +       {\\textrm{Fib}}(k-1) = {\\textrm{Fib}}(k+1)",
+      "display": false,
+      "files": [
+        "1.2.5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\def\\aal{\\alpha{\\raise 1pt\\hbox{\\hskip -4pt{\\char'47}}}}     M\\epsilon\\tau\\alpha\\beta\\acute{\\alpha}\\lambda\\lambda o \\nu\\     ἀ\\nu\\alpha\\pi\\alpha\\acute{\\upsilon}\\epsilon\\tau\\alpha\\iota",
+      "display": false,
+      "files": [
+        "3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " x^{2}\\, \\sin (y^2+1)+x\\, \\cos 2y+\\cos (y^3 -2y^2) ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " 5x^2 +3x +7 ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " (y^2 +1)x^3 +(2y)x+1 ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "5y^2 +3y +7",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{l}\n      {\\left[3x^2 +(2+3i)x+7\\right] \\cdot \\left[x^4 +\\frac{2}{3}x^2\n      +(5+3i)\\right]}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{l}\n      {\\left[ (y+1)x^2 +(y^2 +1)x+(y-1)\\right]\\cdot \\left[(y-2)x+(y^3 +7)\\right]}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " A:\\quad x^5 +2x^4 +3x^2 -2x -5 ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " B:\\quad x^{100} +2x^2 +1 ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      \\dfrac{x^5-1}{x^2 -1} & = & x^3 +x,\\ \\text{remainder }x-1\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{l}\n      \\dfrac{x+1}{x^3 -1}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      \\dfrac{x+1}{x^3 -1}+\\dfrac{x}{x^2 -1} & = & \\dfrac{x^3 +2x^2 +3x +1}{x^4 +\n      x^3 -x-1}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P_{1}",
+      "display": false,
+      "files": [
+        "2.5.3.md",
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P_{2}",
+      "display": false,
+      "files": [
+        "2.5.3.md",
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P_{3}",
+      "display": false,
+      "files": [
+        "2.5.3.md",
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x^2 - 2x + 1",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "11x^2 + 7",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "13x + 5",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "Q_1",
+      "display": false,
+      "files": [
+        "2.5.3.md",
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P_1",
+      "display": false,
+      "files": [
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P_2",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "Q_2",
+      "display": false,
+      "files": [
+        "2.5.3.md",
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P_3",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "Q",
+      "display": false,
+      "files": [
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md",
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O_1",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O_2",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "c^{1+O_{1} -O_{2}}",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1+O_{1} -O_{2}",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O_{2}",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O_{1}",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      {\\left[ x^2 +(y+1)x+5\\right]+ \\left[ x^2 +2x+1\\right]}\n      ",
+      "display": true,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y+1",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m(x)",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m(xy)\\geq m(x)",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y=qx+r",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "r=0",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m(r) < m(x)",
+      "display": false,
+      "files": [
+        "2.5.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      n! &=& n\\cdot(n-1)\\cdot(n-2)\\cdots3\\cdot2\\cdot1\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      n! &=& n\\cdot\\left[(n-1)\\cdot(n-2)\\cdots3\\cdot2\\cdot1\\right] \\quad = \\quad n \\cdot(n-1)!\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      \\textrm{product} & \\leftarrow & \\textrm{counter} \\cdot \\textrm{product}\\\\\n      \\textrm{counter} & \\leftarrow & \\textrm{counter} + 1\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "6!",
+      "display": false,
+      "files": [
+        "1.2.1.md",
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{do}",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{repeat}",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{until}",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{for}",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{while}",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k(n)",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "5n^2",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2 n",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "g(n)",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2^n",
+      "display": false,
+      "files": [
+        "1.2.1.md",
+        "exercises/exercise-1-43.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "h(n)",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2^{2^{\\cdot^{\\cdot^{\\cdot^2}}}}",
+      "display": false,
+      "files": [
+        "1.2.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "seq_1",
+      "display": false,
+      "files": [
+        "5.5.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "seq_2",
+      "display": false,
+      "files": [
+        "5.5.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "seq",
+      "display": false,
+      "files": [
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md",
+        "5.5.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{l|l|l|l}\n        \\textit{seq}_1 & \\texttt{save(}\\textit{reg}_1\\texttt{),}    & \\texttt{save(}\\textit{reg}_2\\texttt{),}     & \\texttt{save(}\\textit{reg}_2\\texttt{),}    \\\\\n        \\textit{seq}_2 & \\textit{seq}_1                             & \\textit{seq}_1                              & \\texttt{save(}\\textit{reg}_1\\texttt{),}    \\\\\n                       & \\texttt{restore(}\\textit{reg}_1\\texttt{),} & \\texttt{restore(}\\textit{reg}_2\\texttt{),}  & \\textit{seq}_1                             \\\\\n                       & \\textit{seq}_2                             & \\textit{seq}_2                              & \\texttt{restore(}\\textit{reg}_1\\texttt{),} \\\\\n                       &                                            &                                             & \\texttt{restore(}\\textit{reg}_2\\texttt{),} \\\\\n                       &                                            &                                             & \\textit{seq}_2\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "5.5.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n          |x| & = & \\left\\{ \\begin{array}{rl}\n          x   & \\text{if $x \\geq 0$} \\\\\n          -x  & \\text{otherwise}\n          \\end{array}\n          \\right.\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "- x",
+      "display": false,
+      "files": [
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n          |x| &=& \\left\\{ \\begin{array}{rl}\n          x   & \\text{if $x > 0$} \\\\\n          0   & \\text{if $x = 0$} \\\\\n          -x  & \\text{otherwise}\n          \\end{array}\n          \\right.\n          \\end{array}",
+      "display": true,
+      "files": [
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\vdots",
+      "display": false,
+      "files": [
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "final",
+      "display": false,
+      "files": [
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "p_i",
+      "display": false,
+      "files": [
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "5 < x < 10",
+      "display": false,
+      "files": [
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\cdots",
+      "display": false,
+      "files": [
+        "1.1.6.md",
+        "1.1.6.md",
+        "1.1.6.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " \\frac{1}{1\\cdot3}+\\frac{1}{5\\cdot7}+\\frac{1}{9\\cdot11}+\\cdots ",
+      "display": true,
+      "files": [
+        "1.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\pi/8",
+      "display": false,
+      "files": [
+        "1.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "term",
+      "display": false,
+      "files": [
+        "1.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "next",
+      "display": false,
+      "files": [
+        "1.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n      \\displaystyle\\sum_{n=a}^{b}\\ f(n)&=&f(a)+\\cdots+f(b)\n      \\end{array}",
+      "display": true,
+      "files": [
+        "1.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      \\displaystyle\\int_{a}^{b}f & = &\n      \\left[\\,f\\!\\left( a+\\dfrac{dx}{2} \\right)\\,+\\,f\\!\\left(a+dx+\\dfrac{dx}{2}\n      \\right)\\,+\\,f\\!\\left( a+2dx+\\dfrac{dx}{2}\\right)\\,+\\,\\cdots\n      \\right] dx\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\frac {\\pi}{4} = 1-\\frac{1}     {3}+\\frac{1}{5}-\\frac{1}{7}+\\cdots",
+      "display": false,
+      "files": [
+        "1.3.1.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "account",
+      "display": false,
+      "files": [
+        "3.3.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\sqrt{x}\\ =\\text{ the }y\\text{ such that }y \\geq 0\\text{ and }\n      y^2\\ =\\ x\n      ",
+      "display": true,
+      "files": [
+        "1.1.7.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{with}",
+      "display": false,
+      "files": [
+        "1.1.7.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      \\textrm{Guess} & \\textrm{Quotient} & \\textrm{Average}\\\\[1em]\n      1      & {\\displaystyle \\frac{2}{1} = 2}           & {\\displaystyle \\frac{(2+1)}{2} = 1.5} \\\\[1em]\n      1.5    & {\\displaystyle \\frac{2}{1.5} = 1.3333}    & {\\displaystyle \\frac{(1.3333+1.5)}{2} = 1.4167} \\\\[1em]\n      1.4167 & {\\displaystyle \\frac{2}{1.4167} = 1.4118} & {\\displaystyle \\frac{(1.4167+1.4118)}{2} = 1.4142} \\\\[1em]\n      1.4142 & \\ldots & \\ldots\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.1.7.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "A_{1}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "A_{2}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "A_{3}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "A_{n}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "B_{1}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "B_{2}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "B_{3}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "B_{n}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "A_{k}",
+      "display": false,
+      "files": [
+        "3.3.4.md",
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "B_{k}",
+      "display": false,
+      "files": [
+        "3.3.4.md",
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_{1}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_{2}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_{3}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "S_{k}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "C_{\\mathit{in}}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\mathit{SUM}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "C_{\\mathit{out}}",
+      "display": false,
+      "files": [
+        "3.3.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{i}",
+      "display": false,
+      "files": [
+        "4.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{apply}",
+      "display": false,
+      "files": [
+        "4.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{prim}",
+      "display": false,
+      "files": [
+        "4.1.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x_{1}",
+      "display": false,
+      "files": [
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x_2",
+      "display": false,
+      "files": [
+        "3.1.2.md",
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x_1",
+      "display": false,
+      "files": [
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x_3",
+      "display": false,
+      "files": [
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x_1, x_2, x_3, \\ldots",
+      "display": false,
+      "files": [
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "6/\\pi^2",
+      "display": false,
+      "files": [
+        "3.1.2.md",
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "P(x, y)",
+      "display": false,
+      "files": [
+        "3.1.2.md",
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(x, y)",
+      "display": false,
+      "files": [
+        "3.1.2.md",
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "3",
+      "display": false,
+      "files": [
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(5, 7)",
+      "display": false,
+      "files": [
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(x-5)^2 + (y-7)^2\\leq 3^2",
+      "display": false,
+      "files": [
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(2, 4)",
+      "display": false,
+      "files": [
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(8, 10)",
+      "display": false,
+      "files": [
+        "3.1.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b^n",
+      "display": false,
+      "files": [
+        "1.2.4.md",
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      b^{n} &=& b\\cdot b^{n-1}\\\\\n      b^{0} &=& 1\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b^8",
+      "display": false,
+      "files": [
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{l}\n      b\\cdot(b\\cdot(b\\cdot(b\\cdot(b\\cdot(b\\cdot(b\\cdot b))))))\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{lll}\n      b^{2} &= & b\\cdot b\\\\\n      b^{4} &= & b^{2}\\cdot b^{2}\\\\\n      b^{8} &= & b^{4}\\cdot b^{4}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n      \\begin{array}{llll}\n      b^{n} &=& (b^{n/2})^{2}  &\\qquad\\,\\text{if}\\ n\\ \\text{is even}\\\\\n      b^{n} &=& b\\cdot b^{n-1} &\\qquad\\text{if}\\ n\\ \\text{is odd}\n      \\end{array}\n      ",
+      "display": true,
+      "files": [
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b^{2n}",
+      "display": false,
+      "files": [
+        "1.2.4.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n=1000",
+      "display": false,
+      "files": [
+        "1.2.4.md",
+        "exercises/exercise-1-29.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "ax+by",
+      "display": false,
+      "files": [
+        "2.md",
+        "2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2+3i",
+      "display": false,
+      "files": [
+        "2.5.2.md",
+        "2.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "4-3i",
+      "display": false,
+      "files": [
+        "2.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "6+0i",
+      "display": false,
+      "files": [
+        "2.5.2.md",
+        "2.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "6+2i",
+      "display": false,
+      "files": [
+        "2.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1.5+0i",
+      "display": false,
+      "files": [
+        "2.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1+0i",
+      "display": false,
+      "files": [
+        "2.5.2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " a_{n} x^n +a_{n-1}x^{n-1}+\\cdots + a_{1} x+a_{0} ",
+      "display": true,
+      "files": [
+        "exercises/exercise-2-34.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " \\left(\\cdots (a_{n}  x+a_{n-1})x+\\cdots +a_{1}\\right) x+a_{0} ",
+      "display": true,
+      "files": [
+        "exercises/exercise-2-34.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_{n}",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-34.md",
+        "exercises/exercise-2-34.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_{n-1}",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-34.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_{0}",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-34.md",
+        "exercises/exercise-2-34.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1+3x+5x^3+x^5",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-34.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x=2",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-34.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "s",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-41.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\{1,2,3\\}",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-60.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "O(n m)",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-60.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n = 8",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-70.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m = 36",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-70.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\lceil \\log_2{n} \\rceil = 3",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-70.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m \\lceil\\log_2{n}\\rceil = 36 \\times 3 = 108",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-70.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y\\mapsto x/y^3",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-45.md",
+        "exercises/exercise-1-45.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y\\mapsto x/y^{n-1}",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-45.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "alternative_1",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "alternative_2",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "body_1",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "body_2",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(x-dx)",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-44.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(x+dx)",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-44.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n    \t  \\begin{array}{lll}\n    \t  \\dfrac{\\pi}{4} & = & \\dfrac{2 \\cdot 4\\cdot 4\\cdot 6\\cdot 6\\cdot 8\\cdots}{3\\cdot\n              3\\cdot 5\\cdot 5\\cdot 7\\cdot 7\\cdots}\n    \t  \\end{array}\n    \t  ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-31.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(n)=n",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-11.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n < 3",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-11.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(n)={f(n-1)}+2f(n-2)+3f(n-3)",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-11.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n\\ge 3",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-11.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x^3 +ax^2 +bx +c",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-40.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x \\mapsto 1 + 1/x",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " 1 + 1 / x = x ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " x^2 = x + 1 ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " x^2 - x - 1 = 0 ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(1+\\sqrt{5})/2",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-35.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\sqrt{10}",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-22.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(b^{n/2})^2 =(b^2)^{n/2}",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-16.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a b^n",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-16.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "f(f(\\ldots(f(x))\\ldots))",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-43.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x \\mapsto x+1",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-43.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x \\mapsto x+n",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-43.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n          {\n          \\begin{array}{rrrrcrrrr}\n          &   &   &   & 1 &   &   &   &     \\\\\n          &   &   &1  &   &1  &   &   &     \\\\\n          &   &1  &   & 2 &   &1  &   &     \\\\\n          &1  &   &3  &   &3  &   &1  &     \\\\\n          1  &   & 4 &   & 6 &   & 4 &   & 1   \\\\\n          &   &   &   & \\ldots & & & & \n          \\end{array}}\n          ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-12.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x^x = 1000",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-36.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x \\mapsto \\log(1000)/\\log(x)",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-36.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\log(1)=0",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-36.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x\\mapsto f(g(x))",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-42.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n          \\begin{array}{lll}\n          \\dfrac{x/y^{2}+2y} {3}\n          \\end{array}\n          ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-8.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n          \\begin{array}{lll}\n          f & = & {\\dfrac{N_1}{D_1+\n          \\dfrac{N_2}{D_2+\n          \\dfrac{N_3}{D_3+\\cdots }}}}\n          \\end{array}\n          ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "N_i",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-37.md",
+        "exercises/exercise-1-37.md",
+        "exercises/exercise-1-38.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "D_i",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-37.md",
+        "exercises/exercise-1-37.md",
+        "exercises/exercise-1-38.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "1/\\phi",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-37.md",
+        "exercises/exercise-1-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n          {\\dfrac{N_1}{D_1 +\n          \\dfrac{N_2}{\\ddots +\n          \\dfrac{N_K}{D_K}}}}\n          ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "i < n",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-33.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\textrm{GCD}(i,n)=1",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-33.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a^{n-1}",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-28.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n        \\begin{array}{rll}\n        e^{x} &=&\n        1+x+\\dfrac{x^{2}}{2}+\\dfrac{x^{3}}{3\\cdot2}\n                           +\\dfrac{x^{4}}{4\\cdot 3\\cdot 2}+\\cdots, \\\\[9pt]\n        \\cos x &=& 1-\\dfrac{x^{2}}{2}+\\dfrac{x^{4}}{4\\cdot 3\\cdot 2}-\\cdots, \\\\[9pt]\n        \\sin x &=& x-\\dfrac{x^{3}}{3\\cdot 2}\n                              +\\dfrac{x^{5}}{5\\cdot 4\\cdot 3\\cdot 2}- \\cdots,\n        \\end{array}\n        ",
+      "display": true,
+      "files": [
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_0 + a_1 x + a_2 x^2 + a_3 x^3 + \\cdots",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-59.md",
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_0, a_1, a_2, a_3,",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n    \t\\begin{array}{l}\n             c + a_0 x + \\frac{1}{2}a_1 x^2 + \\frac{1}{3}a_2 x^3 + \\frac{1}{4}a_3\n             x^4 + \\cdots\n    \t \\end{array}\n    \t ",
+      "display": true,
+      "files": [
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_0, a_1, a_2,\\ldots",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a_0, \\frac{1}{2}a_1, \\frac{1}{3}a_2,\\ldots",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "x\\mapsto e^x",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e^x",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-59.md",
+        "exercises/exercise-3-59.md",
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e^0 = 1",
+      "display": false,
+      "files": [
+        "exercises/exercise-3-59.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "e-2",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-38.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\"+\"",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-73.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "2^a 3^b",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-5.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a\\leftarrow a+b",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b\\leftarrow a",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T^n",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(1,0)",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "p=0",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "q=1",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T_{pq}",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-19.md",
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "(a,b)",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "a\\leftarrow bq+aq+ap",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "b\\leftarrow bp+aq",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "T_{p'q'}",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "p'",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "q'",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-19.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "v=(v_{i})",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "m=(m_{ij})",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": " \\left[ \n          \\begin{array}{llll}\n          1 & 2 & 3 & 4\\\\\n          4 & 5 & 6 & 6\\\\\n          6 & 7 & 8 & 9\\\\\n          \\end{array}\n          \\right] ",
+      "display": true,
+      "files": [
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\sum_{i}v_{i} w_{i}",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "t",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "t_{i} =\\sum_{j}m_{ij}v_{j}",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "p_{ij}=\\sum_{k} m_{ik}n_{kj}",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n_{ij}=m_{ji}",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-37.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{l}\n          \\quad~~\\dfrac{5+4+\\left(2-\\left(3-(6+\\frac{4}{5})\\right)\\right)}{3 (6-2) (2-7)}\n          \\end{array}",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-2.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "k-1",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md",
+        "exercises/exercise-2-42.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n\\times n",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-42.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n          \\frac{h}{3}[ y_0 +4y_1 +2y_2 +4y_3 +2y_4 +\\cdots+2y_{n-2}\n          +4y_{n-1}+y_n ]\n          ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-29.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "h=(b-a)/n",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-29.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "y_k =f(a+kh)",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-29.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "n=100",
+      "display": false,
+      "files": [
+        "exercises/exercise-1-29.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n          \\begin{array}{lll}\n          \\dfrac {d(u^{n})}{dx} & = & nu^{n-1}\\left( \\dfrac{du}{dx}\\right)\n          \\end{array}\n          ",
+      "display": true,
+      "files": [
+        "exercises/exercise-2-56.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\begin{array}{lll}\n          (x_1, y_1)+(x_2, y_2) &=& (x_1+x_2, y_1+y_2)\\\\\n          (x_1, y_1)-(x_2, y_2) &=& (x_1-x_2, y_1-y_2)\\\\\n          s\\cdot(x, y)&= &(sx, sy)\n          \\end{array}",
+      "display": true,
+      "files": [
+        "exercises/exercise-2-46.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\n          \\begin{array}{lll}\n          \\tan x & = & {\\dfrac{x}{1-\n          \\dfrac{x^2}{3-\n          \\dfrac{x^2}{5-\n          \\dfrac{x^2}{ \\ddots }}}}}\n          \\end{array}\n          ",
+      "display": true,
+      "files": [
+        "exercises/exercise-1-39.md"
+      ],
+      "passed": true
+    },
+    {
+      "value": "\\texttt{math\\char`_exp}",
+      "display": false,
+      "files": [
+        "exercises/exercise-2-81.md"
+      ],
+      "passed": true
+    }
+  ]
+}

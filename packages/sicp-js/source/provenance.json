@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/source-academy/sicp",
+  "commit": "fb2c363abda45e26e174e6a22c771efde20962f0",
+  "chapters": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "generation": "SICP_EDITION=js SICP_PUBLISHED_CHAPTERS=5 node --import tsx javascript/index.ts json",
+  "runtimeReference": "sicp@1.1.4, Apache-2.0; selected list/stream definitions are copied explicitly into each example"
+}

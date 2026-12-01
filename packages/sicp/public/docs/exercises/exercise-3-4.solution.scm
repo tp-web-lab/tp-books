@@ -1,0 +1,11 @@
+(define (make-account balance password)
+ (let ((failures 0))
+  (define (withdraw amount) (if (>= balance amount) (begin (set! balance (- balance amount)) balance) "Insufficient funds"))
+  (define (deposit amount) (set! balance (+ balance amount)) balance)
+  (lambda(supplied operation)
+   (if (not (eq? supplied password))
+    (begin (set! failures (+ failures 1)) (lambda(amount)(if (> failures 7) "Call the cops" "Incorrect password")))
+    (begin (set! failures 0) (case operation ((withdraw) withdraw) ((deposit) deposit) ((authenticate) (lambda(ignored)#t)) (else (error "Unknown operation" operation))))))))
+
+(define (run-exercise)
+  (let ((a (make-account 100 'secret))) (let loop ((n 8)) (let ((message ((a 'wrong 'withdraw) 1))) (if (= n 1) message (loop (- n 1)))))))

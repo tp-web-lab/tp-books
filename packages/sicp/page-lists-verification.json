@@ -1,0 +1,200 @@
+[
+  {
+    "page": "01-foreword.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "02-prefaces.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "03-preface.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "04-preface-to-the-first-edition.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "05-acknowledgments.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "06-1-building-abstractions-with-procedures.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "07-1-1-the-elements-of-programming.md",
+    "figures": 2,
+    "examples": 11,
+    "exercises": 8
+  },
+  {
+    "page": "08-1-2-procedures-and-the-processes-they-generate.md",
+    "figures": 3,
+    "examples": 1,
+    "exercises": 20
+  },
+  {
+    "page": "09-1-3-formulating-abstractions-with-higher-order-procedures.md",
+    "figures": 0,
+    "examples": 12,
+    "exercises": 18
+  },
+  {
+    "page": "10-2-building-abstractions-with-data.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "11-2-1-introduction-to-data-abstraction.md",
+    "figures": 1,
+    "examples": 5,
+    "exercises": 16
+  },
+  {
+    "page": "12-2-2-hierarchical-data-and-the-closure-property.md",
+    "figures": 14,
+    "examples": 24,
+    "exercises": 36
+  },
+  {
+    "page": "13-2-3-symbolic-data.md",
+    "figures": 3,
+    "examples": 4,
+    "exercises": 20
+  },
+  {
+    "page": "14-2-4-multiple-representations-for-abstract-data.md",
+    "figures": 4,
+    "examples": 1,
+    "exercises": 4
+  },
+  {
+    "page": "15-2-5-systems-with-generic-operations.md",
+    "figures": 4,
+    "examples": 0,
+    "exercises": 21
+  },
+  {
+    "page": "16-3-modularity-objects-and-state.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "17-3-1-assignment-and-local-state.md",
+    "figures": 0,
+    "examples": 9,
+    "exercises": 8
+  },
+  {
+    "page": "18-3-2-the-environment-model-of-evaluation.md",
+    "figures": 11,
+    "examples": 3,
+    "exercises": 3
+  },
+  {
+    "page": "19-3-3-modeling-with-mutable-data.md",
+    "figures": 17,
+    "examples": 14,
+    "exercises": 26
+  },
+  {
+    "page": "20-3-4-concurrency-time-is-of-the-essence.md",
+    "figures": 2,
+    "examples": 1,
+    "exercises": 12
+  },
+  {
+    "page": "21-3-5-streams.md",
+    "figures": 8,
+    "examples": 7,
+    "exercises": 33
+  },
+  {
+    "page": "22-4-metalinguistic-abstraction.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "23-4-1-the-metacircular-evaluator.md",
+    "figures": 3,
+    "examples": 2,
+    "exercises": 25
+  },
+  {
+    "page": "24-4-2-variations-on-a-scheme-lazy-evaluation.md",
+    "figures": 0,
+    "examples": 5,
+    "exercises": 10
+  },
+  {
+    "page": "25-4-3-variations-on-a-scheme-nondeterministic-computing.md",
+    "figures": 0,
+    "examples": 8,
+    "exercises": 20
+  },
+  {
+    "page": "26-4-4-logic-programming.md",
+    "figures": 3,
+    "examples": 3,
+    "exercises": 25
+  },
+  {
+    "page": "27-5-computing-with-register-machines.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  },
+  {
+    "page": "28-5-1-designing-register-machines.md",
+    "figures": 13,
+    "examples": 0,
+    "exercises": 6
+  },
+  {
+    "page": "29-5-2-a-register-machine-simulator.md",
+    "figures": 0,
+    "examples": 1,
+    "exercises": 13
+  },
+  {
+    "page": "30-5-3-storage-allocation-and-garbage-collection.md",
+    "figures": 2,
+    "examples": 0,
+    "exercises": 3
+  },
+  {
+    "page": "31-5-4-the-explicit-control-evaluator.md",
+    "figures": 1,
+    "examples": 1,
+    "exercises": 8
+  },
+  {
+    "page": "32-5-5-compilation.md",
+    "figures": 4,
+    "examples": 7,
+    "exercises": 22
+  },
+  {
+    "page": "33-references.md",
+    "figures": 0,
+    "examples": 0,
+    "exercises": 0
+  }
+]

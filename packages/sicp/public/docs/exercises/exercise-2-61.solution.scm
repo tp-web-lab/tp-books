@@ -1,0 +1,10 @@
+(define (adjoin-ordered x xs) (cond ((null? xs) (list x)) ((= x (car xs)) xs) ((< x (car xs)) (cons x xs)) (else (cons (car xs) (adjoin-ordered x (cdr xs))))))
+(define (union-ordered a b)
+ (cond ((null? a) b) ((null? b) a) ((= (car a) (car b)) (cons (car a) (union-ordered (cdr a) (cdr b))))
+ ((< (car a) (car b)) (cons (car a) (union-ordered (cdr a) b))) (else (cons (car b) (union-ordered a (cdr b))))))
+(define (intersection-ordered a b)
+ (cond ((or (null? a) (null? b)) '()) ((= (car a) (car b)) (cons (car a) (intersection-ordered (cdr a) (cdr b))))
+ ((< (car a) (car b)) (intersection-ordered (cdr a) b)) (else (intersection-ordered a (cdr b)))))
+
+(define (run-exercise)
+  (adjoin-ordered 3 '(1 2 4 5)))

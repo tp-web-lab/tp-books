@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-11-26T18:16:53.629Z",
+  "browser": "safari",
+  "version": "26.6.2",
+  "results": [
+    {
+      "images": 98,
+      "broken": [],
+      "firstImage": "http://127.0.0.1:55569/docs/images/img_javascript/ch1-Z-G-1.svg",
+      "figures": 110,
+      "duplicateCaptions": [],
+      "firstCaption": "Figure 1.1 Tree representation, showing the value of each subexpression.",
+      "firstLink": "#/1.1.3.md#fig-1.1",
+      "passed": true,
+      "directory": "/"
+    },
+    {
+      "images": 98,
+      "broken": [],
+      "firstImage": "http://127.0.0.1:55569/books/sicp-js/docs/images/img_javascript/ch1-Z-G-1.svg",
+      "figures": 110,
+      "duplicateCaptions": [],
+      "firstCaption": "Figure 1.1 Tree representation, showing the value of each subexpression.",
+      "firstLink": "#/1.1.3.md#fig-1.1",
+      "passed": true,
+      "directory": "/books/sicp-js/"
+    }
+  ]
+}
