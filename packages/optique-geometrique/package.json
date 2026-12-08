@@ -1,0 +1,20 @@
+{
+  "name": "@tp/book-optique-geometrique",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "adapt": "python3 scripts/adapt.py",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "dependencies": {
+    "@tp/tp-components": "link:../../../tp-components"
+  },
+  "devDependencies": {
+    "vite": "8.1.5",
+    "vite-plugin-static-copy": "4.1.1"
+  }
+}

@@ -1,0 +1,23 @@
+.optics-lab { padding:1rem; border-inline-start:4px solid var(--tp-brand-stroke-mid); margin:2rem auto; }
+.optics-text { min-inline-size:0; overflow-wrap:break-word; }
+.optics-text figure { margin:1.25rem auto; text-align:center; }
+.optics-text img { max-inline-size:100%; block-size:auto; background:white; }
+.optics-text math[display=block], .optics-text table { max-inline-size:100%; overflow-x:auto; }
+.optics-text table { display:block; }
+.optics-text tp-equanum { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.6em; margin-block:1em; }
+.optics-text tp-equanum math { margin:0; }
+[data-tp-global-figure] img { max-inline-size:100%; height:auto; }
+.optics-text iframe { display:block; inline-size:100%; border:0; }
+.history-heading { display:flex; align-items:center; gap:.75em; }
+.history-heading h3 { min-inline-size:0; }
+.history-pin { position:relative; inset-block-start:-1em; flex:0 0 4em; block-size:3em; margin-inline-start:auto; display:grid; grid-template-columns:minmax(0,1fr); place-items:center end; }
+.history-pin tp-post-it[lite] { inline-size:max-content; max-inline-size:none; }
+.history-pin tp-post-it[lite] > [data-post-it-paper] { padding:0; border:0; }
+.history-pin tp-post-it:not(:defined) { visibility:hidden; }
+tp-card.optics-postulate { display:flex; flex-direction:column; box-sizing:border-box; inline-size:50%; margin:1.25em auto; }
+.optics-postulate h4 { margin:0; }
+/* Measure the page containing both the float and article, so text can flow beneath the outline. */
+:has(> tp-toc + .optics-text .optics-postulate) { container:optics-reading / inline-size; }
+@container optics-reading (max-width:48rem) {
+  tp-card.optics-postulate { inline-size:100%; }
+}

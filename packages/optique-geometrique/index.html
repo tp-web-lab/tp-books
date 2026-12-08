@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Optique géométrique</title>
+  <script vite-ignore type="module" src="./@tp/tp-components/tp-loader.js"></script>
+  <link rel="stylesheet" href="./book.css">
+</head>
+<body>
+  <tp-html-multi-pages menu numbering='{
+    "section": {"maxLevel": 2},
+    "figure": {"label": "Figure"},
+    "figure-web": {"label": "Figure web", "selector": "figure[data-series=web]"},
+    "table": {"label": "Tableau"},
+    "table-web": {"label": "Tableau web", "selector": "table[data-series=web]"},
+    "symboles": {"label": "Tableau", "prefix": "S", "within": false, "selector": "table.symbols"},
+    "formule": {"selector": "tp-equanum[data-series=pdf]"},
+    "formule-web": {"selector": "tp-equanum[data-series=web]", "prefix": "W"},
+    "experience": {"selector": ".optics-lab", "label": "Expérience TP Books"},
+    "bibliographie": {"selector": "tp-biblio:not(.history-source)", "within": false},
+    "historique": {"selector": "tp-biblio.history-source", "within": false, "prefix": "H"}
+  }' repository="./docs" label="Optique géométrique" lang="fr" langs="fr"></tp-html-multi-pages>
+  <script>
+    // Preserve bookmarks from the initial Markdown edition.
+    const route = location.hash.replace(/^(#\/[a-z-]+)\.md(?=#|$)/, "$1.html");
+    if (route !== location.hash) history.replaceState(history.state, "", route);
+    // Resolve against the site directory, including when a book is hosted below home.
+    document.querySelector('tp-html-multi-pages').setAttribute(
+      'repository', new URL('./docs', document.baseURI).pathname
+    );
+  </script>
+</body>
+</html>

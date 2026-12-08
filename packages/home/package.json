@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "prepare:docs": "node scripts/prepare.mjs",
-    "predev": "pnpm --filter @tp/book-sicp build && pnpm --filter @tp/book-sicp-py build && pnpm --filter @tp/book-sicp-js build && pnpm prepare:docs",
+    "predev": "pnpm --filter @tp/book-optique-geometrique build && pnpm --filter @tp/book-sicp build && pnpm --filter @tp/book-sicp-py build && pnpm --filter @tp/book-sicp-js build && pnpm prepare:docs",
     "dev": "vite",
-    "prebuild": "pnpm --filter @tp/book-sicp build && pnpm --filter @tp/book-sicp-py build && pnpm --filter @tp/book-sicp-js build && pnpm prepare:docs",
+    "prebuild": "pnpm --filter @tp/book-optique-geometrique build && pnpm --filter @tp/book-sicp build && pnpm --filter @tp/book-sicp-py build && pnpm --filter @tp/book-sicp-js build && pnpm prepare:docs",
     "build": "vite build",
     "preview": "vite preview",
     "test": "node --test scripts/*.test.mjs",

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="fr" prefix="og: https://ogp.me/ns#">
+<head>
+	<link rel="canonical" href="https://femto-physique.fr/optique/instruments.php">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title>QUELQUES INSTRUMENTS D'OPTIQUE</title>
+	<meta name="description" content=">Cours et exercices sur les application courantes de l'optique géométrique. L'oeil, la loupe, la lunette astronomiques, l'appareil photo ainsi que le microscope sont traités">
+	<meta name="author" content="Jimmy Roussel">
+	<!-- Favicons -->
+    <link rel="icon" href="../images/favicon.ico" sizes="any">
+    <link rel="icon" href="../images/favicon.png" type="image/png">
+    <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../images/favicon-64.png" sizes="64x64" type="image/png">
+    <link rel="icon" href="../images/favicon-96.png" sizes="96x96" type="image/png">
+	<meta property="og:title" content="QUELQUES INSTRUMENTS D'OPTIQUE">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://femto-physique.fr/optique/instruments.php">
+	<meta property="og:image" content="https://femto-physique.fr/images/OG-optique.jpg">
+	<link rel="stylesheet" href="../katex/katex.min.css">
+	<link rel="stylesheet" href="../css/style-cours.css?v=10">
+	<script defer src="../katex/katex.min.js"></script>
+	<script defer src="../katex/contrib/auto-render.min.js" onload="renderMathInElement(document.body, { leqno: true });"></script>
+</head>
+
+<body ontouchstart="">
+<header>
+	<a class="logo" href="https://femto-physique.fr/index.html">F</a>
+	<h1>Cours <strong>d'Optique</strong></h1>
+	<a class="button" href="#menu"><i class="fa fa-bars" title="Menu"></i></a>
+</header>
+<main>
+	<aside id="Apropos">
+	<h2>Quelques instruments d'optique</h2>
+	<p>Création&nbsp;:&nbsp;<time datetime="2012-09">Sept. 2012</time>Mise à jour&nbsp;:&nbsp;<time datetime="2024-12-18">Mai 2026</time></p>
+		<ul>
+			<li>
+				<p class="icon-tag">Étude de l'œil, la loupe, la lunette astronomique, l'appareil photographique et le microscope.</p>
+			</li>
+			<li>
+				<p><a class="icon-download" href="http://payhip.com/b/dfVi">Exercices corrigés</a></p>
+				<p><a href="https://femto-physique.fr/quiz/quiz-instruments-optiques.html" class="icon-quiz">QUIZ - Les instruments d'optique</a></p>
+				<p><a class="icon-download" href="tikz/instruments_tikz.zip">Code Ti<em>k</em>Z des figures</a></p>
+				<p><a href="https://github.com/JimRou/template_kaobook"><i class="fa-brands fa-github"></i> Template Latex</a></p>
+			</li>
+		</ul>	
+	</aside>
+	<article>
+	<p id="resume">Ce chapitre aborde quelques applications courantes de l'optique géométrique.</p>
+	<!--======================== section I ================================== -->
+	<h2 id="lil-humain">L’&#338;IL HUMAIN</h2>
+	<h3 id="lil-normal">L’&#339;il normal</h3>
+	<p>L’&#339;il est l’organe de la vision. Il est constitué par une cavité sphérique contenant un corps transparent, l’<em>humeur vitrée</em>. La lumière pénètre dans l’&#339;il par un orifice circulaire situé au centre de l’<em>iris</em>, la <em>pupille</em>. Le <em>cristallin</em> constitue avec la cornée et l’humeur aqueuse une lentille qui projette sur la <em>rétine</em> une image renversée des objets situés devant l’&#339;il. La rétine est le capteur des informations visuelles qu’elle convertit en message nerveux destiné au cerveau.</p>
+	<p>Le cristallin est plus qu’une simple lentille. En effet il se déforme pour faire varier sa vergence et ainsi faire la mise au point sur l’objet observé&nbsp;: on dit que l’&#339;il accommode.</p>
+	<figure class="center" id="Fig1">
+		<img src="./img/oeil.svg" alt="oeil">
+		<figcaption>Schéma de l'&#339;il humain. (<a class="icon-ext"  href="http://commons.wikimedia.org/wiki/File%3ASchematic_diagram_of_the_human_eye_fr.svg">© Wikimedia Commons</a>)
+		</figcaption>
+	</figure>
+	<p id="punctum-remotum"><strong> Punctum remotum &mdash;</strong>Un &#339;il normal (dit <em>emmétrope</em>) au repos (pas d’accommodation) perçoit une image nette d’un point éloigné à l’infini. Ce point, le plus éloigné pour une vision nette, est appelé <em>punctum remotum</em>.</p>
+	<div class="center">
+		<div>
+			<p id="punctum-proximum"><strong>Punctum proximum &mdash;</strong> Le point le plus proche qui puisse être vu nettement est le <em>punctum proximum</em>. Pour un jeune adulte, le punctum proximum est situé à une distance \(d_{\rm m}\approx 20\;\mathrm{cm}\).</p>
+			<p>Ainsi, un maximum de détails est perçu si l’objet est placé au <em>punctum proximum</em>. Un détail de dimension \(h\) est vu sous un angle maximum (on considère un petit objet de telle sorte que \(\theta\) est petit)</p>
+			\[
+				\theta\simeq\frac{h}{d_{\rm m}}
+			\]
+		</div>
+		<figure id="Fig2">
+			<img src="./img/instruments/punctum_proximum.svg" alt="punctum proximum" width="200" >
+			<figcaption>Vision au <em>punctum proximum</em>.</figcaption>
+		</figure>
+	</div>	
+	<p id="pouvoir-de-résolution"><strong>Pouvoir de résolution &mdash;</strong> La rétine est pavée de nombreuses <button class="tooltip">centre<span class="tooltiptext">Pour être plus précis, il existe une région appelée la <em>fovea</em> où l’on ne trouve que des cônes extrêmement serrés. C’est là que l’acuité visuelle est maximum en pleine lumière</span></button>. Lorsque deux points lumineux donnent lieu à deux images ponctuelles reçues par la même  cellule, ces deux images ne sont pas distinguées mais au contraire perçues comme un  point unique. On retiendra qu’un &#339;il normal arrive à distinguer deux points lumineux  séparés de 1mm à la distance de 3m ce qui correspond à un <strong>pouvoir de séparation angulaire</strong></p>
+	\[
+		\theta_{\text{min}}=1&#39;\;\mathrm{d&#39;arc}=1/60°
+	\]
+	<p>En France, on dit que l’&#339;il normal a une acuité visuelle de 10 dixième.</p>
+
+	<h3 id="quelques-défauts-de-lil">Quelques défauts de l’&#339;il</h3>
+	<p>Le fonctionnement de l’&#339;il peut présenter quelques anomalies par rapport à l’&#339;il emmétrope. Citons en quelques une&nbsp;:</p>
+	<ul>
+		<li><strong>Myopie</strong>&nbsp;: anomalie de l’&#339;il dans laquelle l’image d’un objet éloigné se forme en avant de la rétine. L’&#339;il est trop convergent. On peut corriger la myopie en plaçant devant l’&#339;il une lentille divergente.</li>
+		<li><strong>Hypermétropie</strong>&nbsp;: anomalie de l’&#339;il dans laquelle l’image d’un objet éloigné se forme en arrière de la rétine. L’&#339;il n’est pas assez convergent. En plaçant une lentille convergente adaptée on corrige l’hypermétropie.</li>
+		<li><strong>Astigmatisme</strong>&nbsp;: anomalie de l’&#339;il dans laquelle un même point d’un objet donne une tache image entraînant une vison floue, de loin comme de près. La cornée (et parfois le cristallin) présente une forme irrégulière que l'on corrige en plaçant devant l'œil un verre présentant deux courbures différentes suivant deux axes perpendiculaires.</li>
+		<li><strong>Presbytie</strong>&nbsp;: La presbytie n’est pas à proprement parler une anomalie de l’&#339;il, il s’agit d’un vieillissement normal du cristallin qui l’empêche d’accommoder de manière satisfaisante. Le punctum proximum s’éloigne avec l’âge.</li>
+	</ul>
+	<!-- ============ section II =========== -->
+	<h2 id="la-loupe">LA LOUPE</h2>
+	<p>L’invention de la loupe se perd dans la nuit des temps et il est difficile d’attribuer un inventeur de la loupe. Par exemple Sénèque (4 av. JC, 65 ap. J.C) notait déjà que&nbsp;: “une écriture mince et embrouillée paraît plus grosse et plus distincte à travers une boule remplie d’eau”.</p>
+
+	<h3 id="principe-dune-loupe">Principe d’une loupe</h3>
+	<div class="center">
+		<div>
+			<p>La loupe est un instrument d’optique simple puisqu’elle se compose d’une seule lentille convergente. Son intérêt est double&nbsp;:</p>
+			<ol>
+				<li>Elle permet de ne pas faire travailler l’&#339;il&nbsp;;</li>
+				<li>Chaque détail est vu sous un angle plus grand&nbsp;; on dit qu’il y a <em>grossissement</em> (à ne pas confondre avec le grandissement).</li>
+			</ol>
+			<p>La loupe se place de telle sorte que l’objet soit dans le plan focal objet de la lentille, ainsi la loupe en donne une image virtuelle à \(-\infty\). Cette image virtuelle est donc vue par un &#339;il normal sans accommoder.</p>
+		</div>
+		<figure id="Fig3">
+			<img loading="lazy" src="./img/instruments/loupe.svg" alt="Principe de la loupe" width="200" >
+			<figcaption>Principe de la loupe.</figcaption>
+		</figure>
+	</div>
+	
+	<h3 id="grossissement-dune-loupe">Grossissement d’une loupe</h3>
+	<div class="cadre">
+		<h3>Définition</h3>
+		<p>Le grossissement \(G\) d’un appareil est défini par</p>
+		\[
+		G=\frac{\theta'}{\theta}
+		\]
+		<p>où \(\theta&#39;\) est l’angle sous lequel on voit un détail dans l’image alors que \(\theta\) est l’angle maximum sous lequel l’&#339;il nu peut le voir.</p>
+	</div>
+	<p>Ici l’image est virtuelle et vu à l’infini sous l’angle</p>
+	\[\theta&#39;=\frac{h}{f&#39;}\] 
+	<p>alors qu’un &#339;il nu verrait ce détail sous l’angle</p>
+	\[\theta=\frac{h}{d_{\rm m}}\] 
+	<p>Ainsi, une loupe présente un grossissement</p>
+	\[G=\frac{d_{\rm m}}{f&#39;}\] 
+	<p>On aura donc intérêt à choisir une lentille de petite focale si l’on veut un fort grossissement.</p>
+	<p>Dans le commerce, on indique les grossissements en prenant \(d_{\text{m}}=25\;\mathrm{cm}\). Par exemple une loupe de grossissement commercial \(G_{c}=5\) présentera une focale \(f&#39;=5\;\mathrm{cm}\).</p>
+
+	<!-- ============ Section III =========== -->
+	<h2 id="la-lunette-astronomique">LA LUNETTE ASTRONOMIQUE</h2>
+	<p>La lunette astronomique permet d’observer les détails d’objets lointains (considérés à l’infini)&nbsp;; son invention est probablement due à un artisan opticien hollandais, Hans Lippershey (1570-1619) à la fin du XVI<sup>e</sup> siècle.</p>
+
+	<h3 id="principe-de-la-lunette-astronomique">Principe de la lunette astronomique</h3>
+	<p>Dans son principe, la lunette est constituée de deux parties&nbsp;:</p>
+	<ol>
+		<li>Un objectif dont le rôle est de ramener l’image d’un astre sur Terre. L’objectif est une lentille convergente de grande focale \({f_1}&#39;\) qui projette l’astre dans son plan focal.</li>
+		<li>Un oculaire qui joue le rôle d’une loupe. L’oculaire permet de grossir l’image que donne l’objectif.</li>
+	</ol>
+	<figure class="pleine-page" id="Fig4">
+		<img loading="lazy" src="./img/instruments/lunette_astronomique.gif" alt="Principe de la lunette astronomique" width="760">
+		<figcaption>Principe de la lunette astronomique.</figcaption>
+	</figure>
+	<p>La lunette donne donc d’un objet considéré à l’infini, une image virtuelle à l’infini. Le système ne présente donc pas de foyer (ses foyers sont à l’infini)&nbsp;: on dit que la lunette est <em>afocale</em>. Pour qu’il en soit ainsi, il suffit de placer le foyer image de l’objectif dans le plan focal objet de l’oculaire. L’encombrement d’une lunette vaut donc \(\ell={f_1}&#39;+{f_2}&#39;\).</p>
+	<p><strong>Le disque oculaire &mdash;</strong> Une construction des rayons entrant dans la lunette montre que le faisceau sortant se présente sous la forme d’un tube dont le diamètre rétrécit puis augmente. La zone où le diamètre est minimum est appelé <em>disque oculaire.</em> L’étude des rayons permet de montrer que <strong>le disque oculaire est l’image de la pupille d’entrée (entrée de l’objectif) par l’oculaire</strong>. On aura intérêt à placer son &#339;il dans le cercle oculaire pour recevoir le maximum de lumière.</p>
+	<p><strong>Quelques inconvénients &mdash;</strong> La lunette présente quelques défauts. Pour une observation précise, il faut une optique irréprochable (les aberrations géométriques et chromatiques doivent être corrigées). De plus, pour avoir un fort grossissement il faut un objectif de grande focale, d’où un encombrement important. Le télescope (instrument d’observation des astres construit à partir de miroirs) présente l’avantage de produire des grossissements supérieurs avec moins d’aberrations et moins d’encombrement.</p>
+
+	<h3 id="grossissement">Grossissement</h3>
+	<p>Si l’on note \(\theta\) le diamètre apparent de l’astre, c’est-à-dire l’angle sous lequel est vu l’astre depuis la Terre, on a </p>
+	\[\theta\simeq\frac{h}{{f_1}&#39;}\] 
+	<p>avec \(h\) la taille de l’image intermédiaire. L’image est virtuelle vue sous l’angle</p>
+	\[\theta&#39;=\frac{h}{{f_2}&#39;}\] 
+	<p>Le grossissement de la lunette vaut alors</p>
+	\begin{equation}
+		\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+		\(\displaystyle
+		G=\frac{\theta'}{\theta}=\frac{{f_1}&#39;}{{f_2}&#39;}
+		\)\quad}
+		\;\color{#FF9D00}{\heartsuit}
+	\end{equation}
+	<p>On aura donc un fort grossissement si \({f_1}&#39;\gg {f_2}&#39;\) ce qui explique qu’une lunette puissante est forcément encombrante. Par exemple pour la lunette <em>Lunar 70 800</em> on a \({f_1}&#39;=800\;\mathrm{mm}\) et \({f_2}&#39;=4\;\mathrm{mm}\) d'où un grossissement \(G=200\).</p>
+
+	<!-- ========== section IV ========== -->
+	<h2 id="lappareil-photographique-réflex">L’APPAREIL PHOTOGRAPHIQUE RÉFLEX</h2>
+	
+	<h3 id="principe-du-réflex">Principe du Réflex</h3>
+	<p>L’appareil photo Réflex est constitué de trois éléments&nbsp;:</p>
+	<ol>
+		<li><strong>L’objectif</strong>. C’est par là que rentre la lumière. La quantité de lumière est contrôlée par un diaphragme de rayon variable \(R\). L’objectif est un système centré convergent contenant plusieurs lentilles. Dans un souci de simplification, on réduira ce système à une lentille mince convergente de focale \(f&#39;\).</li>
+		<li><strong>Le miroir et le pentaprisme</strong>. La lumière venant de l’objectif est réfléchie (reflex) par un miroir puis par un penta-prisme permettant de redresser l’image que voit le photographe à travers le viseur.</li>
+		<li><strong>Le capteur</strong>. Lors du déclenchement, le miroir pivote pour laisser passer la lumière qui arrive alors sur un film photosensible s’il s’agit d’un appareil argentique, ou d’un capteur CCD s’il s’agit d’un Réflex numérique.</li>
+	</ol>	
+	<figure class="center" id="Fig5">
+		<img loading="lazy" src="./img/instruments/reflex.svg" alt="Schéma d'un appareil photographique Reflex">
+		<figcaption>Description.</figcaption>
+	</figure>
+	<p>La mise au point consiste à déplacer l’objectif par rapport au capteur de façon à conjuguer un certain plan objet avec le capteur. En fonction de la quantité de lumière rentrante, le temps de capture est calculé. Un long temps de capture (en général au dessus de 1/30 s) nécessitera l’utilisation d’un pied si l’on veut éviter le “flou de bougé”&nbsp;; pour fixer une image d’un objet en mouvement il est crucial d’avoir un court temps de capture.</p>
+	<p>Appelons \(d_{\text{o}}\) la distance objet-lentille et \(d_{\text{i}}\) la distance lentille-capteur. Pour faire l’image d’un objet à photographier sur le capteur il faut vérifier</p>
+	\[\frac{1}{d_{\text{i}}}+\frac{1}{d_{\text{o}}}=\frac{1}{f&#39;}\]
+	<p>En général, la focale est de l’ordre de quelques cm alors que \(d_{\text{o}}\) est de l’ordre du mètre de sorte que dans la plupart des situations courantes, on a</p>
+	\[d_{\text{o}}\gg f&#39;\quad\Rightarrow\quad d_{\text{i}}\simeq f&#39;\]
+
+	<h3 id="champ-angulaire-dun-appareil-photo">Champ angulaire d’un appareil photo</h3>
+	<div class="center">
+		<div>
+			<p>Le champ angulaire \(\Delta\theta\) correspond au champ de vision de l’objectif. On définit un champ angulaire horizontal et vertical.</p>
+			<p>Supposons l’appareil réglé à l’infini de sorte que le capteur est placé dans le plan focal image de l’objectif. Appelons \(\ell\) la dimension du capteur (en largeur ou en hauteur). C’est cette quantité qui limite l’angle de vue de l’appareil photo. En effet, on a</p>
+			\[\tan\frac{\Delta\theta}{2}=\frac{\ell}{2f&#39;}\]
+			<p>On voit donc qu’adopter un objectif de grande focale diminue le champ de vision (et agrandie l’image). On note aussi qu’adopter un petit capteur impose des objectifs de petite focale à champ angulaire constant&nbsp;: c’est la stratégie des compacts numériques.</p>
+		</div>
+		<figure id="Fig6">
+			<img loading="lazy" src="./img/instruments/champ_angulaire.svg"  alt="Champ angulaire d'un appareil photo" width="240">
+			<figcaption>Champ angulaire d'un appareil photo.</figcaption>
+		</figure>
+	</div>
+	<div class="exemple">
+		<h3>Exemples</h3>
+		<p>Champ angulaire de différents appareils.</p>
+		<ul>
+			<li>Appareil argentique avec un film \(24\times36\;\mathrm{mm}\) et un objectif de \(35\;\mathrm{mm}\) de focale&nbsp;: on trouve 
+			\[\Delta\theta_{h}=54° \quad\text{et}\quad \Delta\theta_{v}=38°\]
+			</li>
+			<li>Compact numérique équipé d'un capteur de \(7,18\times5,32\;\mathrm{mm}\) et doté d'une focale 7,4&nbsp;mm (caractéristiques du Canon G7)&nbsp;: on trouve
+				\[\Delta\theta_{h}=52°\quad\text{et}\quad \Delta\theta_{v}=33°\]
+			Autrement dit, ce compact possède un champ angulaire similaire à un objectif \(35\;\mathrm{mm}\) sur un Réflex.
+			</li>
+			<li>Téléobjectif de 135&nbsp;mm de focale en \(24\times36\)&nbsp;: on trouve
+				\[\Delta\theta_{h}=15° \quad \text{et}\quad \Delta\theta_{v}=10° \]
+			</li>
+		</ul>
+	</div>
+
+	<h3 id="profondeur-de-champ">Profondeur de champ</h3>
+	<p>Cette notion joue un rôle importante dans la prise de vue photographique. Il s’agit de la longueur de l’intervalle dans lequel tout objet donne une image que l’on peut considérer nette. On considère généralement qu’une tache sera perçue comme un point si son diamètre \(\phi\) est inférieur à \(\phi_0=100\;\mathrm{\mu m}\).</p>
+	<figure class="center" id="Fig7">
+		<img loading="lazy" src="./img/instruments/profondeur_champ.svg" alt="Construction associée au calcul de la profondeur de champ.">
+		<figcaption>Construction associée au calcul de la profondeur de champ.</figcaption>
+	</figure>
+	<p>Supposons qu’un point A ait pour image A’ situé à la distance algébrique \(x\) du capteur. Se formera alors sur le capteur, une tache de diamètre \(\phi\) donné par le théorème de Thales&nbsp;:</p>
+	\[\frac{\phi}{2R}=\pm\frac{x}{\text{OA&#39;}}\]
+	<p>Si l’on fait l’approximation \(\text{OA&#39;}\simeq f&#39;\), on en déduit que l’intervalle de netteté dans le plan image vaut</p>
+	\[\Delta&#39;=2|x|\simeq\frac{f&#39;\phi_0}{R}\] 
+	<p>Cet intervalle est associé à un intervalle de netteté \(\Delta\) dans le plan objet dont la dimension s’obtient à l’aide du grandissement longitudinal&nbsp;:</p>
+ 	\[\frac{\Delta&#39;}{\Delta}=\gamma_{\ell}\] 
+	<p>Rappelons que pour une lentille, le grandissement longitudinal est relié au grandissement transversal</p>
+	\[
+	\gamma_{\ell} = 
+	\gamma_{\text{t}}^2 = 
+	\left(\frac{\text{OA&#39;}}{\text{OA}}\right)^2\simeq\frac{f&#39;^2}{\text{OA}^2}
+	\] 
+	<p><em>In fine</em>, l’intervalle de netteté objet, dite <em>profondeur de champ</em>, vaut</p>
+	\[\Delta\simeq\phi_0\dfrac{\text{OA}^2}{Rf&#39;}\]
+	<p>Que nous dit ce résultat&nbsp;?</p>
+	<ol>
+		<li>La profondeur de champ augmente quand la focale diminue. Ainsi, les appareils numériques compacts donnent des photos avec une grande profondeur de champ ce qui est intéressant pour <q>faire du paysage</q> mais l’est moins pour du portrait.</li>
+		<li>La profondeur de champ augmente lorsque la distance de mise au point augmente.</li>
+		<li>On peut jouer sur la profondeur de champ en agissant sur l’ouverture. Réduire l’ouverture augmente a profondeur de champ. En effet, lorsque l’on réduit le diamètre du diaphragme d’ouverture, on réduit du même coup le diamètre \(\phi\) de la tache sur le capteur.</li>
+	</ol>
+	<div class="exemple">
+		<h3>Exemples</h3>
+		<p>Calcul de la profondeur de champ pour un objet situé à 10&nbsp;m.</p>
+		<ul>
+			<li>Téléobjectif de 135 mm de focale et une ouverture \(N=f'/R=2,8\)&nbsp;: 
+			\[\Delta=10^2\times\dfrac{2,8\times100.10^-6}{0,135^2}=1,5\;\mathrm{m} \]
+			</li>
+			<li>Compact numérique de focale 7,4 mm de même ouverture&nbsp;: 
+			\[\Delta=10^2\times\dfrac{2,8\times100.10^-6}{0,0074^2}=510\;\mathrm{m}\]
+			</li>
+		</ul>
+	</div>
+
+	<!-- ========== section V ========== -->
+	<h2 id="le-microscope">LE MICROSCOPE</h2>
+	
+	<h3 id="principe-du-microscope">Principe du microscope</h3>
+	<p>Le microscope, à l’instar de la lunette astronomique, se compose de deux éléments&nbsp;:</p>
+	<ul>
+		<li>Un objectif convergent dont le rôle est d’agrandir l’objet observé. Pour cela on cherchera à rapprocher l’objet du plan focal objet de l’objectif.</li>
+		<li>Un oculaire qui se comporte comme une loupe et qui permet de grossir l’image intermédiaire.</li>
+	</ul>
+	<figure class="center" id=Fig8>
+	<img loading="lazy" src="./img/instruments/principe_microscope.svg"  alt="Principe du microscope">
+	<figcaption>Principe du microscope.</figcaption>
+	</figure>
+	<p>Par construction, l’objectif et l’oculaire sont solidaires dans un tube que l’on peut translater minutieusement à l’aide d’une molette. On note \(\Delta=\mathrm{F&#39;_1F_2}\), l'<strong>intervalle optique</strong>.</p>
+	<p>Le réglage consiste à placer l’objet suffisamment proche du plan focal objet afin que l’image se forme dans le plan focal objet de l’oculaire. Ce dernier en donne alors une image à l’infini évitant à l’&#339;il un effort d’accommodation. La construction des rayons montre que l’image virtuelle est retournée par rapport à l’objet étudié.</p>
+	<p><strong>Limitations &mdash;</strong> À cause du phénomène de diffraction, on ne peut pas voir des détails de l’ordre de \(\lambda\simeq 0,5\;\mathrm{\mu m}\) dans le domaine visible. Pour observer des détails plus petits il faut utiliser des ondes de longueur d’onde plus courtes. C’est le principe du microscope électronique qui utilise des faisceaux électroniques dont la longueur d’onde associée est donnée par la relation de DeBroglie</p>
+	\[\lambda=\dfrac{h}{mv}\quad\text{(dualité onde-corpuscule)}\]
+	<p>et permet d’obtenir des résolutions allant jusqu’à mille fois celle d’un microscope optique.</p>
+
+	<h3 id="grossissement-1">Grossissement</h3>
+	<p>La propriété essentielle d’un microscope est son grossissement. Calculons son grossissement dit <strong>grossissement commercial</strong> en considérant un punctum proximum standard de \(25\;\mathrm{cm}\).</p>
+	<p>L’angle maximum sous lequel un &#339;il normal standard peut voir l’objet AB vaut, dans l’approximation des petits angles,</p>
+	\[\theta=\frac{\textrm{AB}}{d_{\rm m}}\]
+	<p>Alors que l’image virtuelle finale, située à l’infini, est vue sous l’angle </p>
+	\[\theta&#39;=\dfrac{\textrm{A&#39;B&#39;}}{{f_2}&#39;}\] 
+	<p id="Eq2">De sorte que le grossissement commercial vaut </p>
+	\begin{equation}
+		\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+		\(\displaystyle
+		G_\text{c}=
+		\dfrac{\theta'}{\theta}=
+		\dfrac{\textrm{A'B'}\,d_\text{m}}{\textrm{AB}\,{f_2}'}=
+		|\gamma_\text{t}|\times G_\text{oc}
+		\)\quad}
+		\;\color{#FF9D00}{\heartsuit}
+	\end{equation}
+	<p>où l’on reconnait le grandissement transversale de l’objectif \(|\gamma_\text{t}| = \text{A&#39;B&#39;}/\text{AB}\) ainsi que le grossissement de l’oculaire \(G_\text{oc}\). Le grandissement de l’objectif est lié à l’intervalle optique puisque</p> 
+	\[
+	|\gamma_\text{t}| = \dfrac{\overline{\rm F&#39;_{1}A'}}{{f_1}&#39;} = 
+	\dfrac{\Delta}{{f_1}&#39;}\quad\Rightarrow\quad G_{\rm c}=\dfrac{\Delta\,d_{\rm m}}{{f_1}&#39;\,{f_2}&#39;}
+	\]
+	<p class="remarque">La valeur de \(|\gamma_\text{t}|\) est gravée sur l’objectif, celle de  \(G_\text{oc}\) sur l’oculaire, d’où l’utilité de la relation<a href="#Eq2">(2)</a>. Par exemple, un microscope muni d'un objectif x16 et d'un oculaire  x10 possède un grossissement commercial \(G_\text{c}=10\times16=160\)</p>
+	<!-- Table des matières -->
+	<nav id="navArticle">
+		<h4>Quelques instruments d'optique<i class="fa-light fa-list"></i></h4>
+		<ul>
+			<li>
+				<h2><a href="#lil-humain">L’ &#338;IL HUMAIN</a></h2>
+				<h3><a href="#lil-normal">L’&#339;il normal</a></h3>
+				<h3><a href="#quelques-défauts-de-lil">Quelques défauts de l’&#339;il</a></h3>
+				<h2><a href="#la-loupe">LA LOUPE</a></h2>
+				<h3><a href="#principe-dune-loupe">Principe d’une loupe</a></h3>
+				<h3><a href="#grossissement-dune-loupe">Grossissement d’une loupe</a></h3>
+				<h2><a href="#la-lunette-astronomique">LA LUNETTE ASTRONOMIQUE</a></h2>
+				<h3><a href="#principe-de-la-lunette-astronomique">Principe de la lunette astronomique</a></h3>
+				<h3><a href="#grossissement">Grossissement</a></h3>
+			</li>
+			<li>
+				<h2><a href="#lappareil-photographique-réflex">L’APPAREIL PHOTOGRAPHIQUE RÉFLEX</a></h2>
+				<h3><a href="#principe-du-réflex">Principe du Réflex</a></h3>
+				<h3><a href="#champ-angulaire-dun-appareil-photo">Champ angulaire d’un appareil photo</a></h3>
+				<h3><a href="#profondeur-de-champ">Profondeur de champ</a></h3>
+				<h2><a href="#le-microscope">LE MICROSCOPE</a></h2>
+				<h3><a href="#principe-du-microscope">Principe du microscope</a></h3>
+				<h3><a href="#grossissement-1">Grossissement</a></h3>
+			</li>
+		</ul>	
+	</nav>
+	</article>
+	<nav>
+		<a class="prec" href="lentilles-minces.php">
+			<span class="icon-prec">Chap. préc.</span>
+			<span>Les lentilles minces</span>
+		</a>
+		<a class="next" href="principe-de-fermat.php">
+			<span class="icon-next">Chap. suivant</span>
+			<span>Le principe de Fermat</span>
+		</a>
+	</nav>
+</main>
+<footer>
+	<nav id="menu">
+		<div>
+			<h3>TOUS LES CHAPITRES </h3>
+			<p><a href="./index.php" class="icon-int"> Sommaire</a></p>
+<p><a href="./notations-en-optique.php" class="icon-notations">Notations</a></p>
+<h4>Partie I - Optique géométrique</h4>
+<p><a href="./lois-de-descartes.php" class="icon-int">Les lois de l'optique géométrique</a></p>
+<p><a href="./miroirs-spheriques.php" class="icon-int">Les miroirs</a></p>
+<p><a href="./lentilles-minces.php" class="icon-int">Les lentilles minces</a></p>
+<p><a href="./instruments.php" class="icon-int">Quelques instruments d'optiques</a></p>
+<h4>Complément</h4>
+<p><a href="./principe-de-fermat.php" class="icon-int">Le principe de Fermat</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optgeo.pdf">Partie I en PDF</a>
+</p>
+<h4>Partie II - Optique ondulatoire</h4>
+<p><a href="./modele-scalaire.php" class="icon-int">Modèle scalaire de la lumière</a></p> 
+<p><a href="./interference-a-deux-ondes.php" class="icon-int">Interférence à deux ondes</a></p>
+<p><a href="./interference-a-N-ondes.php" class="icon-int">Interférence à N ondes</a></p>
+<p><a href="./diffraction-de-fresnel.php" class="icon-int">Théorie de la diffraction</a></p>
+<p><a href="./diffraction-de-fraunhofer.php" class="icon-int">Diffraction de Fraunhofer</a></p>
+<h4>Compléments</h4>
+<p><a href="./coherence.php" class="icon-int">Notion de cohérence</a></p>
+<p><a href="./laser.php" class="icon-int">Introduction à la physique du laser</a></p>
+<p><a href="./doppler.php" class="icon-int">L'effet Doppler</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optond.pdf">Partie II en PDF</a>
+</p>
+	
+		</div>
+		<div>
+			<h3>&Agrave; voir</h3>
+			<ul class="fa-ul">
+<li><a href="https://payhip.com/femto"><span class="fa-li"><i class="fa-light fa-pen-to-square"></i></span>Le coin des Exercices</a></li>
+<li><a href="https://femto-physique.fr/quiz/index.php"><span class="fa-li"><i class="fa-light fa-square-check"></i></span>Le coin des Quiz</a></li>
+<li><a href="https://femto-physique.fr/simulations/index.php"><span class="fa-li"><i class="fa-light fa-sliders"></i></span>La page des simulations</a></li>
+<li><a href="https://femto-physique.fr/omp/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Outils et Méthodes pour la Physique</a></li>
+<li><a href="https://femto-physique.fr/electromagnetisme/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électromagnétisme</a></li>
+<li><a href="https://femto-physique.fr/electrocinetique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électrocinétique</a></li>
+<li><a href="https://femto-physique.fr/mecanique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique newtonienne</a></li>
+<li><a href="https://femto-physique.fr/mecanique_des_fluides/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique des fluides</a></li>
+<li><a href="https://femto-physique.fr/thermodynamique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span><span class="new">new</span>Le cours de thermodynamique</a></li>
+<li><a href="https://femto-physique.fr/physique_statistique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de physique statistique</a></li>
+<li><a href="https://femto-physique.fr/analyse-numerique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Introduction à l'analyse numérique</a></li>
+</ul>	
+		</div>
+	</nav>
+	<p>FEMTO &mdash; <strong>Cours d'optique</strong> &mdash; 
+		<a id="copyright" rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
+			<i class="fa-brands fa-creative-commons fa-lg"></i>
+			<i class="fa-brands fa-creative-commons-by fa-lg"></i>
+			<i class="fa-brands fa-creative-commons-nc fa-lg"></i>
+		</a>
+	</p>
+</footer>
+<!-- ========== LES SCRIPTS ==============	 -->
+<script defer src="https://kit.fontawesome.com/e53cdcfd02.js" crossorigin="anonymous"></script>	
+</body>
+</html>

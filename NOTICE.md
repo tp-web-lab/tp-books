@@ -25,3 +25,7 @@ Recovered definitions in `source/pdf-definitions.json` retain their PDF page num
 TP Web Lab created the multi-page structure, interactive presentation, generator, tests and audit. The original Markdown is retained unchanged. See the book's introduction and audit for adaptations and known adaptation limits. Book-text adaptations remain CC BY-SA 4.0; Scheme adaptations remain GPLv3. Infrastructure scripts are Apache-2.0, following TP Examples.
 
 Dependencies, including TP Components and LIPS, retain their own licenses.
+
+## Optique géométrique
+
+*Cours de physique — Optique géométrique*, © 2024 Jimmy Roussel, [Femto-physique](https://femto-physique.fr/optique/pdf/book-optgeo.pdf). L’ouvrage et cette adaptation sont diffusés sous [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fr) pour un usage non commercial. TP Books a ajouté la navigation, les montages interactifs et les questions avec pistes de vérification. Les crédits des illustrations figurent dans les pages originales.

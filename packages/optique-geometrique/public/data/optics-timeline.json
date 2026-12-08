@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "start_date": {
+        "year": 1590
+      },
+      "text": {
+        "headline": "Le microscope des Janssen",
+        "text": "Les opticiens hollandais <strong>Hans Janssen (dates incertaines)</strong> et son fils <strong>Zacharias Janssen (vers 1585-vers 1630)</strong> auraient inventé le premier microscope optique (il existe au sein des historiens une controverse au sujet de la paternité de l'invention)."
+      },
+      "display_date": "Vers 1590",
+      "media": {
+        "url": "https://femto-physique.fr/optique/img/janssen.jpg",
+        "caption": "",
+        "credit": "© 2012 Olympus America Inc."
+      }
+    },
+    {
+      "start_date": {
+        "year": 1609
+      },
+      "text": {
+        "headline": "Galileo Galilei (1564-1642)",
+        "text": "construit une lunette astronomique avec laquelle il découvrira les quatre satellites de Jupiter (Callisto, Europe, Ganymède et Io). Cette observation invalide la théorie aristotélicienne qui veut que tous les corps sublunaires tournent autour de la Terre."
+      },
+      "end_date": {
+        "year": 1610
+      },
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Galileo.arp.300pix.jpg",
+        "caption": "Peinture de Galileo Galilei",
+        "credit": "Justus Sustermans [Public domain], via Wikimedia Commons"
+      }
+    },
+    {
+      "start_date": {
+        "year": 1611
+      },
+      "text": {
+        "headline": "Johannes Kepler (1571-1630)",
+        "text": "découvre la réflexion totale interne, une loi de la réfraction pour de petits angles et les lois des lentilles minces."
+      },
+      "media": {
+        "url": "https://femto-physique.fr/optique/img/kepler-johannes.jpg",
+        "caption": "Kepler, Johannes, by Jacob van der Heyden",
+        "credit": "Public domain"
+      }
+    },
+    {
+      "start_date": {
+        "year": 1613
+      },
+      "text": {
+        "headline": "Galileo Galilei (1564-1642)",
+        "text": "démontre la rotation du soleil grâce à l’observation des taches solaires <tp-ref href=\"@hist-taches-solaires\"></tp-ref>. Il met de nouveau à mal le système aristotélicien dans lequel le soleil est un astre parfait."
+      },
+      "media": {
+        "url": "https://femto-physique.fr/optique/img/taches2.jpg",
+        "caption": "",
+        "credit": ""
+      }
+    },
+    {
+      "start_date": {
+        "year": 1621
+      },
+      "text": {
+        "headline": "Willebrord Snell (1580-1626)",
+        "text": "découvre les lois de la réfraction."
+      },
+      "media": {
+        "url": "https://femto-physique.fr/optique/img/Willebrord_Snell.jpg",
+        "caption": "L’astronome néerlandais Willebrord Snell",
+        "credit": ""
+      }
+    },
+    {
+      "start_date": {
+        "year": 1637
+      },
+      "text": {
+        "headline": "René Descartes (1596-1650)",
+        "text": "publie en annexe du <em>Discours de la méthode</em> <tp-ref href=\"@hist-discours\"></tp-ref> sa théorie de l'arc-en-ciel et montre que les angles des arcs-en-ciel primaires et secondaires dépendent de l’angle d’élévation du soleil."
+      },
+      "media": {
+        "url": "https://femto-physique.fr/optique/img/Descartes_Discours_de_la_Methode.jpg",
+        "caption": "",
+        "credit": ""
+      }
+    },
+    {
+      "start_date": {
+        "year": 1657
+      },
+      "text": {
+        "headline": "Pierre de Fermat (vers 1601-1665)",
+        "text": "introduit le principe du temps minimal en optique <tp-ref href=\"@hist-fermat\"></tp-ref> <blockquote>La lumière se propage d’un point à un autre sur une trajectoire telle que la durée du parcours soit minimale.</blockquote> <a href=\"#/fermat.html#figure-A-6\">Voir la construction du trajet stationnaire dans l’annexe</a>"
+      },
+      "media": {
+        "url": "../figures/principe-de-fermat-fermat_stationnaire.svg",
+        "caption": "Principe de Fermat",
+        "credit": "Jimmy Roussel · Femto-physique"
+      }
+    },
+    {
+      "start_date": {
+        "year": 1665
+      },
+      "text": {
+        "headline": "La diffraction",
+        "text": "L'œuvre du physicien jésuite italien <strong>Francesco Maria Grimaldi (1618-1663)</strong> <em>physico-mathesis de lumine, coloribus et iride</em> <tp-ref href=\"@hist-grimaldi\"></tp-ref> est publié à titre posthume. Dans cet ouvrage, Grimaldi décrit de façon très détaillée l'éparpillement de la lumière au contour des obstacles ou au bord d’un trou, phénomène qu'il appelle diffraction."
+      },
+      "media": {
+        "url": "https://femto-physique.fr/optique/img/ouvrage_grimaldi.jpg",
+        "caption": "",
+        "credit": ""
+      }
+    },
+    {
+      "start_date": {
+        "year": 1676
+      },
+      "text": {
+        "headline": "Mesure de c",
+        "text": "L’astronome danois <strong>Ole Rømer (1644-1710)</strong> donne la première estimation de la vitesse de la lumière à partir d'une mesure astronomique : c'est en étudiant les irrégularités des périodes de révolution des satellites de Jupiter, notamment celles de Io, qu’il estima que la lumière mettait 22 minutes pour traverser le diamètre de l'orbite terrestre <tp-ref href=\"@hist-roemer\"></tp-ref>."
+      },
+      "media": {
+        "url": "https://femto-physique.fr/optique/img/fig-Romer.jpg",
+        "caption": "Schéma accompagnant le mémoire de Rømer",
+        "credit": ""
+      }
+    },
+    {
+      "start_date": {
+        "year": 1678
+      },
+      "text": {
+        "headline": "La lumière est-elle une onde ?",
+        "text": "<strong>Christiaan Huygens (1629-1695)</strong> propose une théorie ondulatoire de la lumière et introduit le principe de sources de front d’ondes qui porte dorénavant son nom. Les succès de Newton et sa vision corpusculaire de la lumière empêcheront l'essor de cette théorie. Il faudra attendre <strong>Thomas Young (1773-1829)</strong> et <strong>Augustin-Jean Fresnel (1788-1827)</strong> au début du 19ème siècle pour valider l'hypothèse ondulatoire."
+      },
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/PSM_V28_D740_Christian_Huygens.jpg",
+        "caption": "Portrait de Christian Huygens",
+        "credit": ""
+      }
+    },
+    {
+      "start_date": {
+        "year": 1704
+      },
+      "text": {
+        "headline": "Isaac Newton (1643-1727)",
+        "text": "publie <em>Opticks</em> <tp-ref href=\"@hist-opticks\"></tp-ref>, ouvrage dans lequel il expose une théorie corpusculaire de la lumière."
+      },
+      "media": {
+        "url": "https://femto-physique.fr/optique/img/177px-Opticks.jpg",
+        "caption": "",
+        "credit": ""
+      }
+    }
+  ]
+}

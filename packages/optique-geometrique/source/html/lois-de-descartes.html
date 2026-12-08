@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr" prefix="og: https://ogp.me/ns#">
+<head>
+	<link rel="canonical" href="https://femto-physique.fr/optique/lois-de-descartes.php">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title>LOIS DE L'OPTIQUE GÉOMÉTRIQUE</title>
+	<meta name="description" content=">Cours et exercices sur les lois de Snell-Descartes. Ce premier chapitre rappelle les bases de l'optique géométrique&nbsp;: la notion de rayon lumineux, d'indice de réfraction, les lois de la réflexion, de la réfraction et de la dispersion">
+	<meta name="author" content="Jimmy Roussel">
+	<!-- Favicons -->
+    <link rel="icon" href="../images/favicon.ico" sizes="any">
+    <link rel="icon" href="../images/favicon.png" type="image/png">
+    <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../images/favicon-64.png" sizes="64x64" type="image/png">
+    <link rel="icon" href="../images/favicon-96.png" sizes="96x96" type="image/png">
+	<meta property="og:title" content="LOIS DE L'OPTIQUE GÉOMÉTRIQUE">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://femto-physique.fr/optique/lois-de-descartes.php">
+	<meta property="og:image" content="https://femto-physique.fr/images/OG-optique.jpg">
+	<link rel="stylesheet" href="../katex/katex.min.css">
+	<link rel="stylesheet" href="../css/style-cours.css?v=10">
+	<script defer src="../katex/katex.min.js"></script>
+	<script defer src="../katex/contrib/auto-render.min.js" onload="renderMathInElement(document.body, { leqno: true });"></script>
+</head>
+
+<body ontouchstart="">
+<header>
+	<a class="logo" href="https://femto-physique.fr/index.html">F</a>
+	<h1>Cours <strong>d'Optique</strong></h1>
+	<a class="button" href="#menu"><i class="fa fa-bars" title="Menu"></i></a>
+</header>
+
+<main>
+	<aside id="Apropos">
+	<h2>Lois de l'optique géométrique</h2>
+		<p>Création&nbsp;:&nbsp;<time datetime="2011-08">Août 2011</time>Mise à jour&nbsp;:&nbsp;<time datetime="2026-05-02">Mai 2026</time></p>
+		<ul>
+			<li>
+				<p class="icon-tag">Rayon lumineux, indice de réfraction, lois de Snell-Descartes, dispersion.</p>
+			</li>
+			<li>
+				<p><a class="icon-download" href="http://payhip.com/b/dfVi">Exercices corrigés</a></p>
+				<p><a href="https://femto-physique.fr/quiz/quiz-optique-geometrique.html" class="icon-quiz">QUIZ - Les bases de l'optique géométrique</a></p>
+				<p><a href="https://femto-physique.fr/quiz/quiz-histoire-lumiere.html" class="icon-quiz">QUIZ - Histoire de la lumière</a></p>
+				<p><a class="icon-download" href="tikz/fondements_tikz.zip">Code Ti<em>k</em>Z des figures</a></p>	
+				<p><a href="https://github.com/JimRou/template_kaobook"><i class="fa-brands fa-github"></i> Template Latex</a></p>
+			</li>
+		</ul>	
+	</aside>
+	<article>
+		<p id="resume">Ce premier chapitre rappelle les bases de l'optique géométrique&nbsp;: la notion de rayon lumineux, d'indice de réfraction, les lois de la réflexion, de la réfraction et de la dispersion.</p>
+		
+		<h2 id="nature-de-la-lumière">NATURE DE LA LUMIÈRE</h2>
+		<p>La question de la nature de la lumière fut probablement l’une des interrogations les plus fécondes en physique&nbsp;: elle est, en quelque sorte, à l’origine des théories géométrique, ondulatoire, électromagnétique, relativiste et quantique de la lumière.</p>
+		
+		<h3 id="aspects-historiques">Aspects historiques</h3>
+		<p>La question de la nature de la lumière remonte à l’antiquité. Pythagore, Démocrite, Aristote et les autres avaient déjà construit une théorie de la lumière et la propagation de la lumière en ligne droite était déjà connue d’Euclide (300 ans av. J.C.). La chute de l’empire romain (475 ap. J.C) a ensuite fortement freiné le développement scientifique et il faudra attendre la fin du XVI<sup>e</sup> siècle pour voir renaître la physique. C’est à cette période que l’on enregistre de grands progrès en optique, tant du point de vue expérimental que théorique.</p>
+		<p>Au niveau théorique, deux conceptions s’affrontent. Newton, père de la mécanique classique, défend une description corpusculaire de la lumière. Pour lui, le phénomène de diffraction de la lumière rapporté dans l’ouvrage du père Grimaldi (publié à titre posthume en 1665) s’explique par une inflexion de la lumière par la matière&nbsp;: on voit ici une vision purement mécaniste. À la même époque, Huygens défend une description ondulatoire de la lumière. Mais le succès des <em>Principia Mathematica</em> et le rayonnement de Newton dans le monde scientifique ont certainement freiné le développement de la théorie ondulatoire. Il faudra attendre plus d’un siècle pour que les idées d’Huygens soient reconnues.</p>
+		<p>La frise chronologique suivante fournit quelques repères historiques relatifs aux progrès en optique géométrique.</p>
+		
+		<!-- =================Frise chronologique ==============================-->
+		<div class="center100">
+			<iframe src='https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1YSffJAGPF3djQly-_WhBg6bJq0lXy9DeujfVE_f5y7U&font=Default&lang=fr&initial_zoom=2&height=360' width='100%' height='360' allowfullscreen></iframe>
+		</div>
+		
+		<h3 id="notion-de-rayon-lumineux">Notion de rayon lumineux</h3>
+		<div class="cadre">
+			<h3>Postulat de l'optique géométrique</h3>
+			<p>La lumière (l'énergie lumineuse) est décrite par un ensemble de rayons lumineux indépendants. Ces rayons lumineux sont caractérisés par une direction de propagation \(\overrightarrow{u}\) et une vitesse de propagation \(v\).<br>Ces rayons lumineux se propagent en ligne droite dans tout milieu homogène à une vitesse qui dépend du milieu. Dans le vide, toute lumière se propage en ligne droite à la vitesse</p>
+			\[	c\simeq3.10^{8}\;\mathrm{m.s^{-1}}	\]
+		</div>
+		<p>L’optique géométrique s’intéresse au trajet qu’empreinte la lumière à partir des propriétés des milieux qu’elle traverse.</p>
+		<p><strong>Le spectre électromagnétique &mdash;</strong> Bien que ce cours ne traite pas des aspects ondulatoires de la lumière, il faut toutefois rappeler que la lumière est une	<em>vibration électromagnétique</em> qui se caractérise par une longueur d’onde <span class="math"><em>λ</em></span> – déplacement de l’onde pendant un cycle de vibrations – et par une fréquence \(\nu\) – nombre de cycles par seconde. La fréquence et la longueur d’onde sont liées par la relation</p>
+		\[	\lambda=\frac{c}{\nu}	\]
+		<p>Le spectre électromagnétique est quasi totalement invisible pour un œil humain, sauf une petite portion dite spectre visible qui s’étend du rouge au violet en passant par toutes les couleurs de l’arc-en-ciel (communément divisé en rouge,	orange, jaune, vert, bleu, indigo et violet).</p>
+		<figure class="pleine-page" id="Fig1">
+			<img src="./img/fondements/fondements_00001.svg" alt="spectre électromagnétique" width="900">
+			<figcaption>Spectre électromagnétique.</figcaption>
+		</figure>
+		<p>La couleur de la lumière est avant tout une question de perception par l’œil et d’interprétation par le cerveau. On retiendra que le spectre visible correspond à l’intervalle</p>
+		\[ 400\;\mathrm{nm}&lt;\lambda_\text{visible}&lt;750\;\mathrm{nm} \]
+		<div class="center">
+			<p>La lumière est dite polychromatique quand elle est constituée de plusieurs longueurs d'onde, monochromatique quand elle est constituée d'une seule. Les sources monochromatiques au sens strict du terme n'existent pas, mais certains lasers produisent une lumière dont le spectre  est très étroit. On les considère donc généralement comme des sources monochromatiques. Ainsi, la très grande majorité, sinon la totalité, des phénomènes lumineux qu'on observe implique une lumière polychromatique.</p>
+			<figure id="Fig2">
+				<img width="200" src="./img/fondements/spectre_Hg.svg" alt="spectre du mercure">
+				<figcaption>Spectre d'émission d'une vapeur de Hg.</figcaption>
+			</figure>
+		</div>
+		<div class="center">
+			<p><strong>Limitations des lois de l’optique géométrique &mdash;</strong> Les lois de l’optique géométrique permettent de traiter la lumière dans un cadre approximatif dans lequel les aspects ondulatoires et quantiques peuvent être négligés. Tant que les propriétés des milieux varient peu à l’échelle de la longueur d’onde <em>λ</em>, l’approximation de l’optique géométrique est valide. La notion de rayon est par exemple purement conceptuelle et toute expérience cherchant à isoler un rayon lumineux est vouée à l’échec à cause du phénomène de diffraction.<br>Si l’on note \(N\) le nombre de photons mis en jeu dans un phénomène optique, \(D\) la dimension caractéristique des obstacles (miroirs, trous, lentilles...) et \(\lambda\) la longueur d’onde, l’approximation de l’optique géométrique est bonne si \(N\gg 1\) et \(D\gg\lambda\).</p>
+			<figure id="Fig3">
+				<img loading="lazy" width="200"  src="./img/fondements/processing_diffraction200x200.png" alt="diffraction par une pupille rectangulaire">
+				<figcaption>Lumière recueillie sur un écran après avoir traversé une pupille rectangulaire. Ce phénomène de diffraction ne peut pas s'expliquer avec les lois de l’optique géométrique.</figcaption>
+			</figure>
+		</div>
+		<h3 id="indice-de-réfraction">Indice de réfraction</h3>
+		<div class="center">
+			<div>
+				<p>Dans le vide, la lumière se propage en ligne droite à la vitesse <span class="math"><em>c</em></span>. C’est en 1676 que Rømer réussit à estimer cette vitesse grâce aux éclipses de quatre satellites de Jupiter (à différentes périodes de l’année&nbsp;: plus la Terre s'éloigne rapidement de Jupiter, plus la durée entre deux éclipses successives augmente). Il obtint alors environ \(212\,000\;\mathrm{km.s^{-1}}\).	Ce résultat astronomique fut confirmé en 1728 par Bradley qui utilisa l’influence de la vitesse de la Terre sur son orbite autour du Soleil (phénomène d’aberration des étoiles qui lui permit, indirectement, d’estimer la vitesse de la lumière). Il obtint alors environ \(280\,000\;\mathrm{km.s^{-1}}\). En 1849 Fizeau obtint environ \(315\,000\;\mathrm{km.s^{-1}}\) en utilisant un système mécanique de miroirs et une roue dentée en rotation (la vitesse de la roue était ajustée pour permettre le passage du rayon lumineux à l’aller, puis au retour après une réflexion sur un miroir). Ensuite, Foucault reprit le même genre d’expérience (la roue dentée fut remplacée  par un miroir en rotation) et sa mesure la plus précise, en 1862, s’approcha de la valeur actuelle (avec moins de 1 % de différence&nbsp;: soit environ \(300\,000\;\mathrm{km.s^{-1}}\)). On pourra retenir que cette vitesse correspond à environ 7,5 circonférences de la Terre parcourues en 1&nbsp;s&nbsp;!</p>
+				<p>Il a fallut attendre les travaux de Léon Foucault en 1850 pour montrer que la lumière se propage moins vite dans les milieux matériels transparents, comme l'eau.</p>
+				<p>On retiendra&nbsp;:</p>
+			</div>
+			<div class="remarque">
+				<h3>Histoire : l'hypothèse de l'Ether</h3>
+				<p>La lumière est une onde et, à l’instar des ondes acoustiques qui ont besoin d’un milieu élastique pour se propager, la question	du support de propagation s’est naturellement posée. Cet hypothétique milieu fut appelé Ether. Deux physiciens, Michelson et Morley  tentèrent de mettre en évidence expérimentalement un mouvement terrestre par rapport à l’Ether à l’aide d’un interféromètre. Leurs  expériences furent négatives. Peu après, Einstein va s’inspirer de ces <q>expériences négatives</q> et osera formuler le postulat selon lequel l’éther n’existe pas et la lumière se propage dans le vide à la vitesse <var>c</var> <em>quel que soit le référentiel d’observation</em>. C’est pourquoi la vitesse de la lumière dans le vide est une constante fondamentale de la Physique&nbsp;:</p>
+				\[c\stackrel{\text{def}} = 299\,792\,458\,\mathrm{m.s^{-1}}\simeq 3\cdot10^8\,\mathrm{m.s^{-1}}\]
+			</div>
+		</div>
+		<div class="cadre">
+			<h3>Indice de réfraction</h3>
+			<p>Dans un milieu transparent, homogène et isotrope, la lumière se propage en ligne droite mais à une vitesse</p>
+			\[	v=\frac{c}{n}	\]
+			<p>où le scalaire	\(n\) est une grandeur sans dimension, appelé <strong>indice de réfraction</strong>.</p>
+		</div>
+		<p>Il est caractéristique du milieu. Le tableau donne quelques valeurs d’indice. On retiendra que \(n\) est de l’ordre de l’unité pour les milieux transparents les plus courants.</p>
+		<table>
+			<caption>Quelques indices de réfraction</caption>
+			<tbody> <!-- Corps du tableau -->
+				<tr>
+					<th>Milieu</th>
+					<td>air</td>
+					<td>eau</td>
+					<td>verre</td>
+					<td>Polyester</td>
+					<td>diamant</td>
+				</tr>
+				<tr>
+					<th>Indice n</th>
+					<td>1,0003</td>
+					<td>1,33</td>
+					<td>1,5&nbsp;-&nbsp;1,8</td>
+					<td>1,57</td>
+					<td>2,42</td>
+				</tr>
+			</tbody>
+		</table>
+		
+		
+		<h2 id="lois-de-snell-descartes">LOIS DE SNELL-DESCARTES</h2>
+		<h3 id="réflexion">Réflexion </h3>
+		<div class="center">
+			<div>
+				<p>Lorsqu’un rayon arrive à l’interface entre deux milieux <em>isotropes et homogènes</em> <em>différents</em>, il donne naissance à un rayon réfléchi et à un rayon transmis (réfracté). On distingue deux types de réflexion&nbsp;:</p>
+				<ul>
+					<li>La réflexion diffuse est produite par une surface irrégulière. Elle ne produit pas d’image discernable. C’est cependant cette sorte de réflexion qui nous permet de voir le monde qui nous entoure.</li>
+					<li>La réflexion spéculaire est produite par une surface très lisse (ex.&nbsp;: miroir ou surface d’eau très calme). Elle produit une image discernable d’un objet.</li>
+				</ul>
+				<p>On s’intéresse ici à la réflexion spéculaire. On définit le plan d’incidence comme le plan contenant le rayon incident et la normale à l’interface. L’angle d’incidence \(i_1\) est l’angle que forme le rayon incident avec la normale.</p>
+			</div>
+			<figure>
+				<img loading="lazy" src="./img/fondements/fondements_00002.svg" alt="Réflexion d’un rayon sur une interface" width="200">
+				<figcaption>Réflexion d’un rayon sur une interface.</figcaption>
+			</figure>
+		</div>
+		<div class="cadre">
+			<h3>Lois de la réflexion</h3>
+			<ul>
+				<li>Le rayon réfléchi est dans le plan d’incidence. On définit alors l’angle de réflexion \(i_{1}'\).</li>
+				<li>Le rayon réfléchi est symétrique du rayon incident par rapport à la normale&nbsp;: 
+					\[i_{1}=i_{1}'\]</li>
+			</ul>
+		</div>
+		<p><strong>Pouvoir Réflecteur &mdash;</strong> La lumière réfléchie n’emporte pas entièrement l’énergie incidente. On définit le pouvoir réflecteur \(R\) d’une interface comme étant le rapport de l’énergie lumineuse réfléchie sur l’énergie lumineuse incidente. En <button class="tooltip">incidence normale<span class="tooltiptext">En incidence normale on a \(i_1=i_{1}'=0\).</span></button>, on a</p> 
+		\[	\mathcal{R}=\left(\frac{n_{1}-n_{2}}{n_{1}+n_{2}}\right)^{2}	\]
+		<p>Pour une interface verre-air \(\mathcal{R}\) vaut 4%. En déposant une couche mince métallique sur l’interface on ramène le pouvoir réflecteur très proche de 100%&nbsp;: on parle alors de miroir. On peut aussi déposer une couche mince de MgF<sub>2</sub> pour réduire le pouvoir réflecteur&nbsp;; on parle alors de couche anti-reflet<a href="#Roussel:2017">[1]</a>.</p>
+		
+		<h3 id="réfraction">Réfraction</h3>
+		<p>La réfraction est la déviation de la lumière lorsqu’elle traverse l’interface entre deux milieux transparents d’indices optiques différents.</p>
+		<div class="center">
+			<div class="cadre">
+				<h3>Lois de la réfraction</h3>
+				<ul>
+					<li>Le rayon réfracté est dans le plan d’incidence. On définit alors l’angle de réfraction \(i_2\).</li>
+					<li>Le rayon réfracté est tel que&nbsp;: 
+						\[
+						n_{1}\sin i_{1}=n_{2}\sin i_{2}
+						\]
+					</li>
+				</ul>
+			</div>
+			<figure>
+				<img loading="lazy" src="./img/fondements/fondements_00003.svg" alt="Réfraction d’un rayon sur une interface" width="200">
+				<figcaption>Réfraction d’un rayon sur une interface.</figcaption>
+			</figure>
+		</div>
+		<p>Il s’en suit plusieurs conséquences&nbsp;:</p>
+		<ul>
+			<li><em>Principe du retour inverse de la lumière</em>. Tout trajet suivi par la lumière dans un sens peut l’être en sens opposé.</li>
+			<li><em>Réflexion totale</em>. Lorsque le milieu 2 est moins réfringent que le milieu 1 (c’est-à-dire \(n_2\lt n_1\)), le rayon réfracté s’éloigne de la normale. Il existe alors un <em>angle limite</em> d’incidence \(i_{\ell}\) tel que
+				\[
+				\sin i_{\ell}=\frac{n_{2}}{n_{1}}
+				\]
+				de sorte que si \(i&gt;i_{\ell}\) le rayon réfracté disparaît&nbsp;; seul le rayon réfléchi existe&nbsp;: on parle alors de réflexion totale car toute l’énergie se retrouve dans le rayon réfléchi.</li>
+		</ul>
+		<figure  class="simu-pleine-page">
+			<canvas id="canvas1" data-processing-sources="./simu/refraction.pde">
+				Your browser does not support the canvas element.
+			</canvas>
+			<noscript><p>JavaScript is required to view the contents of this page.</p></noscript>
+			<div>
+				<form onsubmit="return false" oninput="level.value = slider_incidence.valueAsNumber">
+					<label for="val_i">Incidence du rayon</label>
+					<input name="slider_incidence" id="val_i" type="range" min="0" max="90" step="1" value="30" oninput="updateIncidence('canvas1',this.value)">
+					<output for="val_i" name="level" style="width:1rem">30</output>°
+				</form>
+				<form>
+					<input type="radio" id="radio1" name="radio" checked="checked" onclick="changeIndice('canvas1',1.5)">
+					<label for="radio1">milieu plus réfringent</label>
+					<input type="radio" id="radio2" name="radio" onclick="changeIndice('canvas1',.67)">
+					<label for="radio2">milieu moins réfringent</label>
+				</form>
+			</div>
+			<figcaption>Jouez avec la loi de Snell-Descartes en modifiant l'incidence et/ou le type de milieu.</figcaption>
+		</figure>
+		
+		<h3 id="dispersion">Dispersion</h3>
+		<p>En 1660, Newton réalisa ses fameuses expériences autour de la décomposition de la lumière par un prisme. Lorsque l’on envoie un pinceau de lumière blanche à travers un prisme, on voit apparaître en sortie du prisme un faisceau divergeant et <button class="tooltip">irisé<span class="tooltiptext">qui présente les couleurs de l’arc-en-ciel.</span></button>. Chaque composante spectrale est déviée différemment&nbsp;; on dit qu’il y a <strong>dispersion</strong>.</p>
+		<p>Ce phénomène provient du fait que l’indice de réfraction dépend de la longueur d’onde de la lumière. La relation \(n(\lambda)\) s’appelle <em>relation de dispersion</em>. Dans la plupart des milieux transparents, dans le domaine visible, l’indice suit la loi de Cauchy&nbsp;:</p>
+		\[	n(\lambda)=A+\frac{B}{\lambda^{2}}	\]
+		<p>avec \(A\) et \(B\) des paramètres propres à chaque matériau. En général, ces paramètres sont tous les deux positifs&nbsp;; la lumière rouge est alors plus rapide que la lumière bleue&nbsp;: on parle de dispersion normale.</p>
+		<figure class="simu-center">
+			<div>
+				<canvas data-processing-sources="./simu/dispersionSpherique2.pde" id="canvas2">
+				Your browser does not support the canvas element.
+				</canvas>
+			</div>
+			<figcaption>Dispersion de la lumière au travers d'une goutte d'eau [Poser la souris sur la goutte d'eau pour la déplacer].</figcaption>			
+		</figure>
+		<p><strong>Application&nbsp;: le phénomène d'arc-en-ciel &mdash;</strong> L’observation d’un arc-en-ciel est possible quand le Soleil éclaire une zone humide constituée par un ensemble de fines gouttelettes d’eau et que l’observateur se situe entre le Soleil et la zone humide. C’est Descartes qui, le premier, a donné une explication satisfaisante du phénomène en s’appuyant sur les lois de l’optique géométrique. Lorsqu’un rayon lumineux arrive sur une gouttelette, une partie de l’énergie lumineuse (98%) y pénètre puis en sort, soit directement (98%), soit après avoir subit une réflexion interne (2%). On montre alors que chaque goutte se comporte comme un réflecteur déviant la lumière d’un angle \(D\) fonction de l’incidence et de l’indice de réfraction mais indépendant de la taille des gouttes. Si l’on effectue un lancer de rayons sur une goutte d’eau, la lumière diffusée se répartie essentiellement le long d’un arc. Le phénomène de dispersion donne alors naissance à des arcs irisés comme le montre la simulation ci-dessous. Un observateur attentif remarquera la présence d’un arc secondaire moins intense dont les couleurs sont inversées par rapport à l’arc primaire&nbsp;: cet arc provient d’une double réflexion à l’intérieur des gouttes d'eau.</p>
+		<figure class="simu-center">
+			<div>
+				<canvas data-processing-sources="./simu/arcenciel3.pde" id="canvas3">
+				Your browser does not support the canvas element.
+				</canvas>
+			</div>
+			<figcaption>Simulation Monte Carlo d'un arc-en-ciel obtenu par N lancers de rayons lumineux dont la longueur d'onde est choisie aléatoirement dans le spectre visible.</figcaption>			
+		</figure>
+		
+
+	<div id="biblio">
+		<h3>Pour en savoir plus...</h3>
+		<ol>
+		<li id="Roussel:2017">
+			<span class="author">J. Roussel</span>
+			<span class="article"><a href="./interference-a-deux-ondes.php">Interférence à deux ondes</a></span>[en ligne], 2017. Disponible sur 
+			<span class="site"><a href="https://femto-physique.fr">femto-physique.fr</a></span>
+		</li>	
+		</ol>	
+	</div>
+	<nav id="navArticle">
+		<h4>Lois de l'optique géométrique<i class="fa-light fa-list"></i></h4>
+		<ul>
+			<li>
+				<h2><a href="#nature-de-la-lumière">NATURE DE LA LUMIÈRE</a></h2>
+				<h3><a href="#aspects-historiques">Aspects historiques</a></h3>
+				<h3><a href="#notion-de-rayon-lumineux">Notion de rayon lumineux</a></h3>
+				<h3><a href="#indice-de-réfraction">Indice de réfraction</a></h3>
+				<h2><a href="#lois-de-snell-descartes">LOIS DE SNELL-DESCARTES</a></h2>
+				<h3><a href="#réflexion">Réflexion</a></h3>
+				<h3><a href="#réfraction">Réfraction</a></h3>
+				<h3><a href="#dispersion">Dispersion</a></h3>
+			</li>
+			<li>
+				<p><strong><i class="fa-light fa-sliders"></i>SIMULATIONS</strong></p>
+				<p><a href="#canvas1">réfraction</a></p>
+				<p><a href="#canvas2">dispersion</a></p>
+				<p><a href="#canvas3">arc-en-ciel</a></p>
+			</li>
+		</ul>	
+	</nav>
+	</article>
+	<nav>
+		<a class="prec" href="index.php">
+			<span class="icon-prec">Chap. préc.</span>
+			<span>Sommaire</span>
+		</a>
+		<a class="next" href="miroirs-spheriques.php">
+			<span class="icon-next">Chap. suivant</span>
+			<span>Les miroirs</span>
+		</a>
+	</nav>
+</main>
+<footer>
+		<nav id="menu">
+			<div>
+				<h3>TOUS LES CHAPITRES </h3>
+				<p><a href="./index.php" class="icon-int"> Sommaire</a></p>
+<p><a href="./notations-en-optique.php" class="icon-notations">Notations</a></p>
+<h4>Partie I - Optique géométrique</h4>
+<p><a href="./lois-de-descartes.php" class="icon-int">Les lois de l'optique géométrique</a></p>
+<p><a href="./miroirs-spheriques.php" class="icon-int">Les miroirs</a></p>
+<p><a href="./lentilles-minces.php" class="icon-int">Les lentilles minces</a></p>
+<p><a href="./instruments.php" class="icon-int">Quelques instruments d'optiques</a></p>
+<h4>Complément</h4>
+<p><a href="./principe-de-fermat.php" class="icon-int">Le principe de Fermat</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optgeo.pdf">Partie I en PDF</a>
+</p>
+<h4>Partie II - Optique ondulatoire</h4>
+<p><a href="./modele-scalaire.php" class="icon-int">Modèle scalaire de la lumière</a></p> 
+<p><a href="./interference-a-deux-ondes.php" class="icon-int">Interférence à deux ondes</a></p>
+<p><a href="./interference-a-N-ondes.php" class="icon-int">Interférence à N ondes</a></p>
+<p><a href="./diffraction-de-fresnel.php" class="icon-int">Théorie de la diffraction</a></p>
+<p><a href="./diffraction-de-fraunhofer.php" class="icon-int">Diffraction de Fraunhofer</a></p>
+<h4>Compléments</h4>
+<p><a href="./coherence.php" class="icon-int">Notion de cohérence</a></p>
+<p><a href="./laser.php" class="icon-int">Introduction à la physique du laser</a></p>
+<p><a href="./doppler.php" class="icon-int">L'effet Doppler</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optond.pdf">Partie II en PDF</a>
+</p>
+	
+			</div>
+			<div>
+				<h3>&Agrave; voir</h3>
+				<ul class="fa-ul">
+<li><a href="https://payhip.com/femto"><span class="fa-li"><i class="fa-light fa-pen-to-square"></i></span>Le coin des Exercices</a></li>
+<li><a href="https://femto-physique.fr/quiz/index.php"><span class="fa-li"><i class="fa-light fa-square-check"></i></span>Le coin des Quiz</a></li>
+<li><a href="https://femto-physique.fr/simulations/index.php"><span class="fa-li"><i class="fa-light fa-sliders"></i></span>La page des simulations</a></li>
+<li><a href="https://femto-physique.fr/omp/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Outils et Méthodes pour la Physique</a></li>
+<li><a href="https://femto-physique.fr/electromagnetisme/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électromagnétisme</a></li>
+<li><a href="https://femto-physique.fr/electrocinetique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électrocinétique</a></li>
+<li><a href="https://femto-physique.fr/mecanique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique newtonienne</a></li>
+<li><a href="https://femto-physique.fr/mecanique_des_fluides/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique des fluides</a></li>
+<li><a href="https://femto-physique.fr/thermodynamique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span><span class="new">new</span>Le cours de thermodynamique</a></li>
+<li><a href="https://femto-physique.fr/physique_statistique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de physique statistique</a></li>
+<li><a href="https://femto-physique.fr/analyse-numerique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Introduction à l'analyse numérique</a></li>
+</ul>	
+			</div>
+		</nav>
+		<p>FEMTO &mdash; <strong>Cours d'optique</strong> &mdash; 
+			<a id="copyright" rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
+				<i class="fa-brands fa-creative-commons fa-lg"></i>
+				<i class="fa-brands fa-creative-commons-by fa-lg"></i>
+				<i class="fa-brands fa-creative-commons-nc fa-lg"></i>
+			</a>
+		</p>
+	</footer>
+<!-- ========== LES SCRIPTS ==============	 -->
+<script defer src="https://kit.fontawesome.com/e53cdcfd02.js" crossorigin="anonymous"></script>	
+<script defer src="../js/processing-1.4.8.min.js"></script>	
+<script>
+    var pjs; 
+    function updateIncidence(id,newValue){
+        pjs = Processing.getInstanceById(id);
+        pjs.changeIncidence(newValue);
+	}
+</script>
+<script>
+	var pjs; 
+	function changeIndice(id, num) {
+		pjs = Processing.getInstanceById(id);
+		pjs.setIndice(num);
+	}
+</script>	
+</body>
+</html>

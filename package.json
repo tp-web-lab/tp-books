@@ -12,6 +12,7 @@
     "test": "pnpm -r test",
     "dev:home": "pnpm --filter @tp/book-home dev",
     "dev:sicp-py": "pnpm --filter @tp/book-sicp-py dev",
-    "dev:sicp-js": "pnpm --filter @tp/book-sicp-js dev"
+    "dev:sicp-js": "pnpm --filter @tp/book-sicp-js dev",
+    "dev:optique": "pnpm --filter @tp/book-optique-geometrique dev"
   }
 }

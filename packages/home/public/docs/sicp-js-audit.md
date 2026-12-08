@@ -1,6 +1,6 @@
 # SICP JavaScript — adaptation and verification
 
-Updated: 2026-11-26.
+Updated: 2026-12-06.
 
 ## Source and scope
 

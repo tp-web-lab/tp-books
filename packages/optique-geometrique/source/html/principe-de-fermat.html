@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="fr" prefix="og: https://ogp.me/ns#">
+<head>
+	<link rel="canonical" href="https://femto-physique.fr/optique/principe-de-fermat.php">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title>PRINCIPE DE FERMAT</title>
+	<meta name="description" content="Cours gratuit sur le principe de Fermat. Om montre comment le principe de Fermat permet d'établir les lois de l'optique géométrique et plus générallement l'équation d'un rayon lumineux en milieu hétérogène. Comme application, on discute du mirage optique et du phénomène de mirage gravitationnelle (lentille gravitationnelle).">
+	<meta name="author" content="Jimmy Roussel">
+	<!-- Favicons -->
+    <link rel="icon" href="../images/favicon.ico" sizes="any">
+    <link rel="icon" href="../images/favicon.png" type="image/png">
+    <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../images/favicon-64.png" sizes="64x64" type="image/png">
+    <link rel="icon" href="../images/favicon-96.png" sizes="96x96" type="image/png">
+	<meta property="og:title" content="PRINCIPE DE FERMAT">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://femto-physique.fr/optique/principe-de-fermat.php">
+	<meta property="og:image" content="https://femto-physique.fr/images/OG-optique.jpg">
+	<link rel="stylesheet" href="../katex/katex.min.css">
+	<link rel="stylesheet" href="../css/style-cours.css?v=10">
+	<script defer src="../katex/katex.min.js"></script>
+	<script defer src="../katex/contrib/auto-render.min.js" onload="renderMathInElement(document.body, { leqno: true });"></script>
+</head>
+
+<body ontouchstart="">
+<header>
+	<a class="logo" href="https://femto-physique.fr/index.html">F</a>
+	<h1>Cours <strong>d'Optique</strong></h1>
+	<a class="button" href="#menu"><i class="fa fa-bars" title="Menu"></i></a>
+</header>
+
+<main>
+<aside id="Apropos">
+		<h2>LE PRINCIPE DE FERMAT</h2>
+		<p>Création&nbsp;:&nbsp;<time datetime="2016-10-25">Oct. 2016</time>Mise à jour&nbsp;:&nbsp;<time datetime="2026-05-02">Mai 2026</time></p>
+		<ul>
+			<li>
+				<p class="icon-tag">Principe variationnel, chemin optique, fonction stationnaire, calcul variationnel, équation des rayons lumineux, mirages.</p>
+			</li>
+			<li>
+				<p><a class="icon-download" href="http://payhip.com/b/dfVi">Exercices corrigés</a></p>
+				<p><a class="icon-download" href="tikz/tikz_fermat.zip">Codes Ti<em>k</em>Z des figures</a></p>
+				<p><a href="https://github.com/JimRou/template_kaobook"><i class="fa-brands fa-github"></i> Template Latex</a></p>
+			</li>
+		</ul>
+	</aside>
+<article>
+<blockquote>
+	<q>La nature agit toujours par les voies les plus courtes</q>
+	<cite>Pierre de Fermat</cite>		
+</blockquote>
+<p id="resume">Pierre de Fermat proposa que les rayons lumineux répondaient à un principe très général auquel on donna son nom. Ce principe, de nature variationnelle, permet à lui seul de retrouver toutes les lois de l'optique géométrique. Après une présentation de ce principe tel qu'il a été formulé par Fermat, on met en évidence la nécessité d'un énoncé plus général. On passe en revue différentes applications allant des lois de Snell-Descartes à l'équation fondamentale de l'optique géométrique.<br>Les deux premières parties de ce cours sont d'un accès facile et peuvent suffire pour une première approche du principe de Fermat. En revanche, la dernière partie est plus exigeante, car elle demande une certaine maîtrise du calcul variationnel.</p>
+
+
+<h2 id="le_principe_de_moindre_temps">Le principe de moindre temps</h2>
+<h3 id="énoncé_de_fermat">Énoncé de Fermat</h3>
+<div class="center">
+	<div>
+		<p>En 1637, René Descartes (1596-1650) publie, en complément de son célèbre <em>Discours de la méthode</em>, un traité d'optique. Il y explique notamment le phénomène de réfraction et prévoit la loi des sinus&nbsp;:</p>
+		\[	\frac{\sin i_1}{\sin i_2}=\mathrm{C^{te}}	\]
+		<p>Les conceptions de Descartes reposent essentiellement sur l'analogie avec la mécanique et sa description prévoit notamment que la lumière va plus vite dans l'eau que dans l'air. Ces considérations suscitent un débat au sein de la communauté scientifique, et des savants tels que Pierre de Fermat (1601-1665) contestent l'approche de Descartes. Fermat adopte un point de vue différent, reposant sur un principe d'économie. <br>Il étend le principe de Héron d'Alexandrie relatif à la <button class="tooltip">réflexion<span class="tooltiptext">Héron d'Alexandrie (1er siècle avant notre ère) avait déjà prouvé que la lumière qui se réfléchit sur un miroir plan emprunte le chemin le plus court.</span></button>. Imaginez un rayon lumineux partant d'un point A et se dirigeant jusqu'à un autre point B. Fermat propose que parmi tous les chemins possibles entre A et B, la lumière emprunte seulement le chemin le plus rapide.</p>
+	</div>
+	<figure id="Fig1">
+		<img src="img/fermat/Descartes_Discours_de_la_Methode_2.jpg" alt="Discours De La Methode" width="200">
+		<figcaption>Dans son Discours de la méthode, Descartes aborde la Dioptrique.</figcaption>
+	</figure>
+</div>
+<div class="cadre">
+	<h3>Principe de Fermat (1657)</h3>
+	<p>La lumière se propage d'un point à un autre de façon à minimiser son temps de trajet</p>
+</div>
+<p>Il publiera ses résultats en 1662 dans <em>synthèses pour les réfractions</em>. Son principe est le premier principe variationnel de la physique&nbsp;; il présente en outre l'intérêt d'être d'une très grande généralité, et nous verrons que son énoncé moderne contient en elle <strong>toute l'optique géométrique</strong>. De surcroît, ce point de vue variationnel sera très fécond en physique puisqu'il mènera à la mécanique analytique jusqu'aux théories quantiques des champs<a href="#basdevant:2010">[1]</a>.</p>
+
+<h3 id="propagation_dans_un_milieu_homogène">Propagation dans un milieu homogène</h3>
+<p>Illustrons les premières conséquences élémentaires de ce principe.</p>
+<p>Dans un milieu homogène, la lumière se propage à la même vitesse partout. Dans ce cas, le trajet qui minimise la durée entre deux points A et B correspond  à la courbe de longueur minimale, c'est-à-dire au segment [AB] si l'espace est <button class="tooltip">euclidien<span class="tooltiptext">Dans un espace non euclidien, la courbe recherchée est appelée géodésique&nbsp;; notion qui généralise la notion de droite dans les espaces courbes.</span></button>. Ainsi, dans tout milieu homogène, la lumière se propage en ligne droite. Inversons le sens du parcours et -bien entendu- cela n'affecte pas la durée du trajet qui reste minimale. En conséquence, le chemin suivi est indépendant du sens de parcours.</p>
+<p>En résumé, le principe de propagation rectiligne et celui du retour inverse de la lumière découlent naturellement du principe de Fermat.</p>
+
+<h3 id="réflexion_sur_un_miroir_plan">Réflexion sur un miroir plan</h3>
+<div class="center">
+	<p>Considérons un rayon lumineux issu d'un point source A se propageant dans un milieu homogène en direction d'un miroir plan. Après réflexion sur celui-ci, le rayon atteint le point B. Cherchons quel trajet doit suivre la lumière. Pour cela, définissons le repère O\(xyz\) de sorte que le plan \(x\)O\(z\) matérialise le miroir plan. Plaçons A et B dans le plan \(x\)O\(y\)&nbsp;: on note \((x_1,y_1,0)\) et \((x_2,y_2,0)\) leurs coordonnées avec \(y_1>0\) et \(y_2>0\). Calculons la durée \(T_\text{AB}\) du trajet d'un rayon qui se réfléchit en un point I de coordonnées \((x,0,z)\) à déterminer. La durée du trajet vaut</p>
+	\[	T_\text{AB}=\frac{\text{AI}+\text{IB}}{v_1}	\]
+	<figure id="Fig2">
+		<img src="img/fermat/fermat_reflexion.svg"  alt="Réflexion sur un miroir plan" width="200" >
+		<figcaption>Réflexion sur un miroir plan.</figcaption>
+	</figure>
+</div>
+<p>où \(v_1\) est la vitesse de la lumière. En vertu du théorème de Pythagore, on obtient</p>
+\[	T_\text{AB}(x,z)=\frac{1}{v_1} \left(\sqrt{(x-x_1)^2+y_1^2+z^2}+\sqrt{(x-x_2)^2+y_2^2+z^2}\right)	\]
+<p>La fonction \(T_\text{AB}(x,z)\) présente un minimum si \(\dfrac{\partial T}{\partial x}=0\) et \(\dfrac{\partial T}{\partial z}=0\), c'est-à-dire si</p>
+\[\left\{\begin{array}{ccl}
+\dfrac{(x-x_1)}{\sqrt{(x-x_1)^2+y_1^2+z^2}}+\dfrac{(x-x_2)}{\sqrt{(x-x_2)^2+y_2^2+z^2}}
+&amp;=
+&amp;0\\[4mm]
+\text{et}
+&amp;
+&amp;\\[1mm]
+\dfrac{z}{\sqrt{(x-x_1)^2+y_1^2+z^2}}+\dfrac{z}{\sqrt{(x-x_2)^2+y_2^2+z^2}}
+&amp;=
+&amp;0	
+\end{array}\right.\]
+<p>La dernière relation aboutit à \(z=0\). En d'autres termes, A, I et B appartiennent au plan d'incidence. On retrouve donc ici la première loi de la réflexion.</p>
+<p>Quant à l'autre relation, elle donne</p>
+\[	\dfrac{(x-x_1)}{\text{AI}}=\frac{(x_2-x)}{\text{IB}}	\]
+<p>égalité qui n'est possible que si \(x\) est compris entre \(x_1\) et \(x_2\)&nbsp;: le rayon réfléchi passe donc de l'autre côté de la normale. Si l'on appelle \(i_1\) et \(i_2\) les angles de chaque côté, la relation précédente se réécrit \(\sin i_1=\sin i_2\), soit</p>
+\begin{equation}
+	\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+	\(\displaystyle
+	i_1=i_2
+	\notag
+	\)\quad}
+	\;\color{#FF9D00}{\heartsuit}
+\end{equation}
+<p>Et la deuxième loi de la réflexion est ainsi prouvée.</p>
+<p>un calcul de dérivée seconde permet de vérifier que la durée \(T_\text{AB}(x,z)\) présente bien un minimum local lorsque \(i_1=i_2\). Pour s'en convaincre, jouez avec la simulation ci-dessous</p>
+<figure class="simu-center" id="Fig3">
+	<div>
+		<canvas id="sketch1" data-processing-sources="./simu/fermat_reflexion.pde">
+		Your browser does not support the canvas element.
+		</canvas>
+	</div>
+	<figcaption>Déplacer le point I à l'aide de la souris ou du clavier (touches &#8594; ou &#8592;) et trouver le chemin optimal.</figcaption>			
+</figure>
+	
+<h3 id="réfraction">Réfraction</h3>
+<div class="center">
+	<p>De la même manière, le principe de Fermat permet de retrouver les lois de Snell-Descartes en y apportant un éclairage nouveau.  En effet, imaginons deux milieux transparents homogènes séparés par un dioptre plan. Appelons \(v_1\) et \(v_2\) les vitesses respectives de la lumière dans chacun de ces milieux. Pour simplifier, supposons le problème plan (on pourrait montrer comme précédemment que le rayon optimal reste dans le plan d'incidence). Considérons A un point fixe du milieu 1 de coordonnées \((x_1,y_1)\) et un point B du milieu 2 de coordonnées \((x_2,y_2)\) puis cherchons le trajet qui minimise le temps de parcours entre A et B.</p> 
+	<figure id="Fig4">
+		<img loading="lazy" src="img/fermat/fermat_refraction.svg" alt="Réfraction à travers un dioptre plan" width="200" >
+		<figcaption>Réfraction à travers un dioptre plan.</figcaption>
+	</figure>
+</div>
+<p>On comprend aisément que si la lumière se déplace plus vite dans le milieu 1, elle "aura intérêt" à allonger son parcours dans ce milieu et à le raccourcir dans l'autre ce qui explique la réfraction. La durée \(T_\text{AB}\) du  trajet ne dépend alors que de la position du point incident I de coordonnées \((x,0)\)&nbsp;:</p>
+\[	T_\text{AB} = \frac{\text{AI}}{v_1}+\frac{\text{IB}}{v_2} = 
+\frac{\sqrt{(x-x_1)^2+{y_1}^2}}{v_1}+\frac{\sqrt{(x-x_2)^2+{y_2}^2}}{v_2}	\]
+<p>Cette durée présente un extremum (minimum ici) si sa dérivée s'annule&nbsp;:</p>
+\[	\frac{\mathrm{d}T_\text{AB}}{\mathrm{d}x} =
+\frac{1}{v_1}\frac{(x-x_1)}{\sqrt{(x-x_1)^2+{y_1}^2}}-\frac{1}{v_2}\frac{(x_2-x)}{\sqrt{(x-x_2)^2+{y_2}^2}} = 0	\]
+<p>Par conséquent, \((x-x_1)\) et \((x_2-x)\) sont de même signe, ce qui signifie que \(x\) est entre \(x_1\) et \(x_2\) et que le rayon se réfracte en passant de l'autre côté de la normale (comme pour la réflexion). Si l'on fait intervenir les angles d'incidence et de réfraction \(i_1\) et \(i_2\), la dernière relation se ramène simplement à</p>
+\[	\frac{\sin i_1}{v_1}=\frac{\sin i_2}{v_2}	\]
+<p>Non seulement on retrouve la loi de Snell-Descartes, mais on donne un sens physique aux indices de réfraction en prévoyant qu'ils doivent varier comme l'inverse de la vitesse de la lumière dans le milieu. La lumière doit donc voyager moins vite dans l'eau que dans l'air car on sait que l'angle de réfraction diminue lors du passage eau-air. Il fallut attendre l'année 1850 pour confirmer cette prévision à l'origine du désaccord entre Fermat et Descartes. C'est Léon Foucault qui fournira la preuve mettant définitivement fin au dogme cartésien selon lequel la lumière se propage plus vite dans les corps denses.</p>
+<p>En adoptant la convention que l'indice du vide vaut un, on obtient \(n\stackrel{\text{def}}= \frac{c}{v}\) et la relation de réfraction s'écrit</p>
+\begin{equation}
+	\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+	\(\displaystyle
+	n_1\sin i_1=n_2\sin i_2
+	\quad\text{avec}\quad
+	n_1=\frac{c}{v_1}
+	\quad\text{et}\quad
+	n_2=\frac{c}{v_2}
+	\notag
+	\)\quad}
+	\;\color{#FF9D00}{\heartsuit}
+\end{equation}
+<p>Un calcul de dérivée seconde permet de vérifier que la durée \(T_\text{AB}\) présente bien un minimum local lorsque \(n_1\sin i_1=n_2\sin i_2\). On peut aussi s'en convaincre en jouant avec l'animation ci-dessous (\(L(\text{AB})\) est proportionnel à \(T_\text{AB}\)).</p>
+<figure class="simu-center" id="Fig5">
+	<div>
+		<canvas id="sketch2" data-processing-sources="./simu/fermat_refraction.pde">
+		Your browser does not support the canvas element.
+		</canvas>
+	</div>
+	<figcaption>Déplacer le point I à l'aide de la souris ou du clavier (touches &#8594; ou &#8592;) et trouver le chemin optimal.</figcaption>			
+</figure>
+	
+<!---			2EME PARTIE 			-->
+<h2 id="énoncé_moderne">Énoncé moderne</h2>
+<h3 id="la_durée_est-elle_toujours_minimale_?">La durée est-elle toujours minimale&nbsp;?</h3>
+<p>Selon Fermat, la durée du trajet lumineux est supposée présenter un minimum local. Or, il existe des situations simples où, à l'évidence, le principe initial de Fermat est invalidé. Analysons deux cas particuliers.</p>
+<div class="center">
+	<div>
+		<p><strong>Le miroir elliptique &mdash;</strong> Considérons une surface elliptique de révolution dont la face interne est rendue parfaitement réfléchissante. Raisonnons dans le plan contenant l'axe de révolution. Dans ce plan, le miroir est représenté par une ellipse. On peut montrer que pour tout point M situé sur l'ellipse, on a</p>
+		\[	\text{FM}+\text{F'M}=\mathrm{C^{te}}	\]
+		<p>où F et F' sont deux points &mdash;que l'on appelle les foyers&mdash; placés sur l'axe de révolution de part et d'autre du centre O.</p>
+	</div>
+	<figure id="Fig6">
+		<img loading="lazy" src="img/fermat/fermat_miroir_elliptique.svg" alt="Miroir elliptique" width="200" >
+		<figcaption>Miroir elliptique.</figcaption>
+	</figure>
+</div>
+<p>Prenons maintenant un rayon lumineux issu de F que l'on dirige vers le point I situé à l'intersection du miroir et du plan de symétrie perpendiculaire à l'axe optique. Compte tenu des lois de la réflexion, le rayon se réfléchit en se dirigeant vers F'. La durée du trajet [FIF'] vaut donc</p>
+\[	T_\text{FF'}=\frac{\text{FI}+\text{IF'}}{v}	\]
+<p>où \(v\) est la vitesse de la lumière dans l'air. Si maintenant on considère un point M sur l'ellipse, voisin de I, on a par construction,</p>
+\[	\text{FI}+\text{IF'}=\text{FM}+\text{MF'}	\]
+<p>de sorte que le trajet [FIF'] n'est pas de moindre durée mais de durée <em>stationnaire</em>. Ici tous les rayons issus de F se réfléchiront en passant par F' avec la même durée constante.</p>
+<p><strong>Le miroir sphérique concave &mdash;</strong> Imaginons maintenant un miroir sphérique concave de rayon \(R\) et de centre C. Fixons un point B dans la sphère mais ailleurs qu'en C et cherchons quel(s) trajet(s) peut parcourir un rayon lumineux s'il part de C et arrive en B après une réflexion.</p>
+<div class="center">
+	<div>
+		<p>Tout rayon issu de C arrive sur la surface sphérique en un point I avec un angle d'incidence nul, car [CI] est un rayon de la sphère. Par conséquent, le rayon doit se réfléchir avec également un angle nul, c'est-à-dire rebrousser chemin. En conclusion, il n'existe que deux trajets possibles&nbsp;: ceux pour lesquels I, C et B sont alignés.</p>
+		<p>Intéressons nous de plus près au cas où C est entre I et B. Envisageons un trajet virtuel [CMB] avec M voisin de I sur la sphère et comparons sa longueur avec celle du trajet réellement emprunté par la lumière. Pour cela, définissons le point N comme l'intersection de la droite (BM) avec le cercle de centre B et de rayon [BI]. On a</p>
+		\[	\text{CI}+\text{IB}=\text{CM}+\text{NB}>\text{CM}+\text{MB}	\]
+		<p>car \(\text{NB}>\text{MB}\) par hypothèse. Ainsi, le trajet [CIB] présente une durée localement <em>maximum</em>.</p>
+	</div>
+	<figure id="Fig7">
+		<img loading="lazy" src="img/fermat/fermat_miroir_spherique.svg" alt="style=width:200px;">
+		<figcaption>Miroir sphérique concave</figcaption>
+	</figure>
+</div>
+<p>Comme on le voit, il existe des situations où la lumière choisit des trajets qui présentent des durées localement maximales voire constantes, en contradiction avec l'énoncé de Fermat. On peut <button class="tooltip">montrer<span class="tooltiptext">Un des résultats importants de l'optique ondulatoire stipule que le parcours de la lumière respecte le principe de Fermat dans son énoncé moderne lorsque &lambda;&nbsp;➜&nbsp;0, c'est-à-dire dans la limite de l'optique géométrique.</span></button> qu'il faut changer la formulation initiale en remplaçant le terme "durée minimale" par "durée stationnaire".</p>
+<div class="cadre">
+	<h3>Principe de Fermat</h3>
+	<p>Lors de son parcours entre deux points A et B, la lumière suit un trajet qui rend la durée de celui-ci stationnaire par rapport à tout trajet infiniment voisin.</p>
+</div>
+<p>Précisons ce que le terme "stationnaire" signifie mathématiquement. Imaginons que \(\mathcal{C}\) représente la courbe effectivement suivie par la lumière entre A et B. Lorsque l'on modifie de façon infinitésimale \(\mathcal{C}\), tout en fixant A et B, alors le temps de trajet \(T_\text{AB}\) varie également de façon infinitésimale. Cependant, dans le cas d'une durée stationnaire, sa variation est nulle au premier ordre. Une durée minimale ou maximale sont des durées stationnaires mais la réciproque n'est pas vraie. Mathématiquement, cela signifie que la différentielle de \(T_\text{AB}\) est nulle.</p>
+<figure class="center" id="Fig8">
+	<img loading="lazy" src="img/fermat/fermat_stationnaire.svg" alt="Principe de Fermat">
+	<figcaption>Principe de Fermat.</figcaption>
+</figure>
+
+<h3 id="relation_avec_le_chemin_optique">Relation avec le chemin optique</h3>
+<p>Par définition, le chemin optique d'un rayon lumineux partant de A et arrivant en B est la quantité </p>
+<div class="cadre">
+	<h3>Chemin optique</h3>
+	\[L_\text{AB}\stackrel{\text{def}}=\int_\text{A}^\text{B} n(\text{M})\,\mathrm{d}s
+	\quad\text{avec}\quad	\text{M}\,\in\,\mathcal{C}\]
+</div>
+<p>c'est-à-dire l'indice de réfraction intégré le long du trajet lumineux \(\mathcal{C}\) (\(\mathrm{d}s\) est l'élément d'arc infinitésimal). Le chemin optique étant homogène à une longueur, il s'exprime en mètre. Notez que dans le vide, cette notion se confond avec la longueur d'arc \(\overset{\frown}{AB}\).</p>
+<p>Le temps de parcours est lié au chemin optique. En effet, en un point M de \(\mathcal{C}\), la lumière se propage à la vitesse \(v=c/n\) de sorte que la durée du trajet s'écrit</p>
+\[T_\text{AB}=\int_{t_\text{A}}^{t_\text{B}}\mathrm{d}t =
+\int_\text{A}^\text{B}\frac{\mathrm{d}s}{v(\text{M})} =
+\frac{1}{c}\int_\text{A}^\text{B}n(\text{M})\,\mathrm{d}s\]
+<p>On trouve donc la relation simple</p>
+\begin{equation}
+	\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+	\(\displaystyle
+	L_\text{AB}=c\,T_\text{AB}
+	\notag
+	\)\quad}
+	\;\color{#FF9D00}{\heartsuit}
+\end{equation}
+<p>Le chemin optique est tout simplement proportionnel à la durée du trajet. On peut donc reformuler le principe de Fermat en terme de chemin optique&nbsp;:</p>
+<div class="cadre">
+	<h3>Principe de Fermat</h3>
+	<p>Lors de son parcours entre deux points A et B, la lumière suit un trajet qui rend le chemin optique de celui-ci stationnaire par rapport à tout trajet infiniment voisin.</p>
+</div>
+
+<h3 id="stigmatisme">Stigmatisme</h3>
+<p>Considérons un système optique constitué de dioptres et/ou de miroirs. Si tout rayon issu d'un point A arrive, après avoir traversé le système optique, en un point A', on dit que A' est l'image de A, et le système optique est <em>rigoureusement stigmatique</em> vis à vis des points A et A'.</p>
+<p>En vertu du principe de Fermat, un rayon lumineux issu de A et traversant le système optique, parviendra en A' s'il existe un trajet qui présente un chemin optique stationnaire. Aussi, tous les rayons issus de A arriveront en A' si le chemin optique \(L_\text{AA'}\) est une fonction partout stationnaire, c'est-à-dire constante.</p>
+<div class="cadre">
+	<h3 id="condition_de_stigmatisme">Condition de stigmatisme</h3>
+	<p>Un système optique est stigmatique vis à vis du couple objet-image (A,A') si, et seulement si le chemin optique \(L_\text{AA'}\) est constant pour tous les rayons lumineux joignant A à A' à travers le système optique.</p>
+</div>
+<p>Excepté le miroir plan, il n'existe pas de système optique rigoureusement stigmatique pour tout point. En revanche, de nombreux systèmes présentent un stigmatisme rigoureux pour certains points particuliers. Par exemple&nbsp;:</p>
+<ul>
+	<li>le miroir sphérique conjugue son centre avec lui-même&nbsp;;</li>
+	<li>le miroir elliptique conjugue un foyer avec l'autre foyer&nbsp;;</li>
+	<li>la parabole conjugue un point à l'infini sur son axe optique avec son foyer.</li>
+</ul>
+<p>Le stigmatisme est évidemment une propriété très recherchée si l'on souhaite former des images. La plupart du temps, cette propriété n'est vérifiée que dans un cadre approximatif pour un ensemble restreint de rayons&nbsp;; on parle alors de stigmatisme approché.</p>
+<div class="exemple">
+	<h3>Application&nbsp;: lentille plan-convexe dans l'approximation paraxiale</h3>
+	<img loading="lazy" src="img/fermat/fermat_lentille.svg" alt="Lentille mince plan-convexe" width="330">
+	<p>Plaçons entre deux points A et A' une lentille mince plan convexe, d'indice \(n\). Appelons \(d_1\) et \(d_2\) les distances qui séparent ces points de la lentille. On souhaite déterminer le profil  de la lentille, c'est-à-dire la façon dont l'épaisseur locale \(e(z)\) varie avec la coordonnée \(z\), qui garantisse que A et A' soient conjugués, ceci dans l'approximation paraxiale. </p>
+	<p>Prenons un rayon issu de A arrivant sur la lentille à la hauteur \(z\) et convergeant ensuite vers A'. Le chemin optique se décompose en deux termes \(L_\text{AA'}=L_\text{vide}+\Delta L\) où \(L_\text{vide}\) représente le chemin optique du rayon dans le vide et \(\Delta L\), celui introduit par la lentille. D'après le théorème de Pythagore, on a</p>
+	\[L_\text{vide} = \sqrt{{d_1}^2+z^2}+\sqrt{{[d_2-e(z)]}^2+z^2}\simeq d_1+d_2-e(z)+\frac{z^2}{2D}\]
+	<p>à condition de poser \(D=d_1d_2/(d_1+d_2)\) et de considérer \(z\) et \(e(z)\) petit devant \(d_1\) et \(d_2\). Le terme supplémentaire vaut simplement</p>	
+	\[	\Delta L\simeq n\,e(z)	\]
+	<p>Pour ces deux calculs, on a utilisé l'approximation paraxiale puisque l'on a considéré le rayon dans la lentille quasi parallèle à l'axe optique. Finalement, le chemin optique vaut</p>
+	\[L_\text{AA'} \simeq d_1+d_2+\frac{z^2}{2D}+(n-1)\,e(z)\]
+	<p>A et A' seront conjugués (dans l'approximation paraxiale) si, et seulement si \(L_\text{AA'}\) est constant. Cette constante peut être obtenue en prenant \(z=0\)&nbsp;:</p>
+	\[d_1+d_2+\frac{z^2}{2D}+(n-1)e(z)=d_1+d_2+(n-1)\,e_0\]
+	<p>soit</p>
+	\[e(z)=e_0-\frac{z^2}{2(n-1)D}\]
+	<p>La lentille doit donc présenter un profil parabolique.</p>
+	<p>Renversons maintenant le raisonnement. Donnons-nous une lentille plan-convexe de profil parabolique \(e=e_0-az^2\)&nbsp;; on sait alors que tout point A et A' seront conjugués à condition que</p>
+	\[	a=\frac{1}{2(n-1)D}	\quad\text{c'est-à-dire}\quad	\frac{1}{d_1}+\frac{1}{d_2}=2a(n-1)=V	\]
+	<p>On retrouve ainsi la formule de conjugaison des lentilles minces où \(V\) désigne la vergence. Notez que, compte tenu de l'approximation paraxiale, on peut approcher la surface parabolique par une sphère de rayon \(R=1/(2a)\). On retrouve alors le résultat des lentilles minces sphériques, notamment \(V=(n-1)/R\) pour une lentille plan-convexe.</p>
+</div>
+
+<!--			3ÈME PARTIE			 -->
+<h2 id="calcul_de_trajet_lumineux">Calcul de trajet lumineux</h2>
+<p>Le principe de Fermat, en tant que principe variationnel, montre toute sa puissance lorsqu'il est associé aux techniques mathématiques inventées par Euler et Lagrange au 19<sup>ème</sup> siècle. La présentation qui suit repose sur ces techniques de calcul variationnel qui devraient faire parti du bagage de fond de tout bon physicien.</p>
+
+<h3 id="calcul_variationnel">Calcul variationnel</h3>
+<p>Fixons deux points A et B dans le plan \(x\)O\(y\) et considérons une courbe d'équation \(y(x)\) passant par ces deux points. Définissons l'intégrale</p>
+\[	I_\text{AB}[y]=\int_{x_\text{A}}^{x_\text{B}}f(x,y(x),y'(x))\, \mathrm{d}x	\]
+<p>où \(f(x,y,y')\) est une fonction connue à 3 variables de classe \(\mathcal{C}^1\) et \(y'(x)\) la dérivée de \(y\) par rapport à \(x\). Cette intégrale est un nombre dont la valeur dépend de la fonction \(y(x)\). On appelle ce type d'objets, une <em>fonctionnelle</em>. Le calcul variationnel permet de trouver la fonction \(y(x)\) qui rend \(I_\text{AB}[y]\) stationnaire.  C'est Euler le premier qui a établit le résultat suivant&nbsp;:</p>
+\begin{equation}
+	\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+	\(\displaystyle
+	\mathrm{d}I_\text{AB}[y]=0
+	\quad\Longleftrightarrow\quad
+	\frac{\partial f}{\partial y}=
+	\frac{\mathrm{d}}{\mathrm{d}x}\left(\frac{\partial f}{\partial y'}\right)
+	\notag
+	\)\quad}
+	\;\color{#FF9D00}{\heartsuit}
+\end{equation}
+<p>C'est l'équation d'Euler-Lagrange.</p>
+<div class="exemple">
+	<h3>Exemple</h3>	
+	<p>Cherchons la courbe du plan qui relie deux points A et B et qui minimise la longueur d'arc \(\overset{\frown}{AB}\) le long de la courbe. Cette longueur s'obtient en intégrant l'élément de longueur \(\mathrm{d}s=\sqrt{\mathrm{d}x^2+\mathrm{d}y^2}\) entre A et B. On obtient</p>
+	\[\overset{\frown}{AB}=\int_{x_\text{A}}^{x_\text{B}} f(x,y(x),y'(x))\,\mathrm{d}x
+	\quad\text{avec}\quad	f(x,y,y')=\sqrt{1+{y'}^2}\]
+	<p>Cherchant la courbe qui rend la longueur d'arc minimale (et donc stationnaire), on peut écrire l'équation d'Euler-Lagrange: \(\dfrac{\partial f}{\partial y}=\dfrac{\mathrm{d}}{\mathrm{d}x}\dfrac{\partial f}{\partial y'}\). Or, \(f\) ne dépend pas de \(y\), par conséquent on trouve</p>
+	\[	\frac{\partial f}{\partial y'}=\mathrm{C^{te}}=\frac{y'}{\sqrt{1+{y'}^2}}	\]
+	<p>Il en découle \(y'=a\), c'est-à-dire \(y(x)=ax+b\), avec \(a\) et \(b\) deux constantes obtenues à l'aide des conditions aux limites \(y_\text{A}=y(x_\text{A})\) et \(y_\text{B}=y(x_\text{B})\). Ainsi, comme attendu, le chemin qui rend stationnaire la longueur \(\overset{\frown}{AB}\) est la ligne droite. Ce chemin est de longueur minimale, car tout déformation du segment AB augmente la longueur \(\overset{\frown}{AB}\).</p>
+</div>
+<p>L'équation d'Euler-Lagrange s'étend également au cas où la fonction \(f\) dépend, non pas d'une seule fonction inconnue \(y(x)\), mais de \(n\) fonctions \(y_1(x),\ldots,y_n(x)\). On retiendra le résultat suivant.</p>
+<div class="cadre">
+	<h3>Équation d'Euler-Lagrange</h3>
+	<p>La fonctionnelle</p>
+	\[I[y_1,\,\ldots,\,y_n] =
+	\int_{x_\text{A}}^{x_\text{B}}f(x,\,y_1(x),\,y_1'(x),\,\ldots,\,y_n(x),\,y'_n(x))\, \mathrm{d}x \]
+	<p>est stationnaire si</p>
+	\[\frac{\partial f}{\partial y_i} =
+	\frac{\mathrm{d}}{\mathrm{d}x}\left(\frac{\partial f}{\partial y_i'}\right)
+	\qquad\text{pour}\qquad	i=1\ldots n	\]
+</div>
+
+<h3 id="équation_du_rayon_lumineux">Équation du rayon lumineux</h3>
+<p>Appliquons maintenant le calcul variationnel à la recherche du rayon lumineux dans un milieu transparent hétérogène d'indice optique \(n(x,y,z)\) où \(x\), \(y\) et \(z\) désignent les coordonnées cartésiennes. Le chemin optique d'un trajet quelconque entre A et B s'écrit</p>
+\[	L_\text{AB}\stackrel{\text{def}}=\int_\text{A}^\text{B} n(x,y,z)\, \mathrm{d}s	\]
+<p>Le théorème de Pythagore permet de relier l'élément d'arc \(\mathrm{d}s\) avec les déplacements cartésiens \(\mathrm{d}x\), \(\mathrm{d}y\) et \(\mathrm{d}z\), <em>via</em></p>
+\[	\mathrm{d}s=\sqrt{\mathrm{d}x^2+\mathrm{d}y^2+\mathrm{d}z^2}=\sqrt{1+{y'}^2+{z'}^2}\, \mathrm{d}x	\]
+<p>où \(y'\) et \(z'\) désignent les dérivées par rapport à \(x\). Finalement, le chemin optique s'écrit</p>
+\[\begin{split}
+L_\text{AB}&=\int_{x_\text{A}}^{x_\text{B}} f(x,\,y(x),\,y'(x),\,z(x),\,z'(x))\,\mathrm{d}x\\
+&\quad\text{avec}\quad
+f(x,y,y',z,z')=n(x,y,z)\sqrt{1+{y'}^2+{z'}^2}\end{split}\]
+<p>Le chemin optique est donc une fonctionnelle qui dépend de la forme du trajet <em>via</em> les fonctions \(y(x)\) et \(z(x)\). Le rayon lumineux étant de chemin optique stationnaire, on doit avoir</p>
+\[\left\{\begin{array}{rcl}
+		\dfrac{\partial f}{\partial y}&amp;=&amp;
+		\dfrac{\mathrm{d}}{\mathrm{d}x}\dfrac{\partial f}{\partial y'}\\[3mm]
+		\dfrac{\partial f}{\partial z}&amp;=&amp;
+		\dfrac{\mathrm{d}}{\mathrm{d}x}\dfrac{\partial f}{\partial z'}
+	\end{array}\right.\]
+<p>soit</p>
+\[\left\{\begin{array}{rcl}
+\dfrac{\partial n}{\partial y}\sqrt{1+{y'}^2+{z'}^2}&amp;=&amp;
+\dfrac{\mathrm{d}}{\mathrm{d}x}\dfrac{ny'}{\sqrt{1+{y'}^2+{z'}^2}}\\[3mm]
+\dfrac{\partial n}{\partial z}\sqrt{1+{y'}^2+{z'}^2}&amp;=&amp;
+\dfrac{\mathrm{d}}{\mathrm{d}x}\dfrac{nz'}{\sqrt{1+{y'}^2+{z'}^2}}
+\end{array}\right.\]
+<p>utilisant le fait que \(\mathrm{d}s=\sqrt{1+{y'}^2+{z'}^2}\,\mathrm{d}x\), on trouve</p>
+\[	\frac{\partial n}{\partial y} =
+\frac{\mathrm{d}}{\mathrm{d}s}\left(n\frac{\mathrm{d}y}{\mathrm{d}s}\right)
+\quad\text{et}\quad
+\dfrac{\partial n}{\partial z} =
+\dfrac{\mathrm{d}}{\mathrm{d}s}\left(n\frac{\mathrm{d}z}{\mathrm{d}s}\right)\]
+<p>On obtient également la même équation pour \(x\), à savoir</p>
+\[\frac{\partial n}{\partial x} = \frac{\mathrm{d}}{\mathrm{d}s}\left(n\frac{\mathrm{d}x}{\mathrm{d}s}\right)\]
+<p>Pour cela, il suffit d'exprimer le chemin optique en choisissant \(y\) comme variable d'intégration à la place de \(x\). Ces trois équations aux dérivées partielles permettent d'obtenir l'équation du rayon lumineux dans tout milieu. On peut les résumer par la relation vectorielle&nbsp;:</p>
+\[\overrightarrow{\text{grad}}n = 
+\frac{\mathrm{d}}{\mathrm{d}s}\left[n\left(\frac{\mathrm{d}x}{\mathrm{d}s} \overrightarrow{u_x} +
+\frac{\mathrm{d}y}{\mathrm{d}s} \overrightarrow{u_y} + 
+\frac{\mathrm{d}z}{\mathrm{d}s} \overrightarrow{u_z}\right)\right]\]
+<p>Or, le vecteur \(\frac{\mathrm{d}x}{\mathrm{d}s}\overrightarrow{u_x}+\frac{\mathrm{d}y}{\mathrm{d}s} \overrightarrow{u_y}+\frac{\mathrm{d}z}{\mathrm{d}s} \overrightarrow{u_z}\) représente le vecteur unitaire tangent au rayon, que nous noterons \(\overrightarrow{u}\). Finalement, l'équation du rayon se met sous la forme</p>
+<div class="cadre" id="eq:iconale">
+	<h3>Équation du rayon lumineux</h3>
+	\begin{equation}
+		\overrightarrow{\text{grad}}n=\frac{\mathrm{d}}{\mathrm{d}s}\left(n \overrightarrow{u}\right)
+	\end{equation}
+</div>
+<p><strong>Courbure des rayons &mdash;</strong> La relation<a href="#eq:iconale">(1)</a>nous confirme bien que dans un milieu homogène \((n=\mathrm{C^{te}})\) le rayon se propage en ligne droite \((\overrightarrow{u} = \overrightarrow{\mathrm{C^{te}}})\). À l'inverse, dans un milieu hétérogène, l'existence d'un gradient d'indice fait courber les rayons lumineux. Voyons plus précisément comment se courbent les rayons.</p> 
+<p>Par définition du rayon de courbure<a href="#roussel:2014">[2]</a>\(R\), on a</p>
+\[\frac{\overrightarrow{u}_{\!\perp}}{R}\stackrel{\text{def}}= \frac{\mathrm{d}\overrightarrow{u}}{\mathrm{d}s}\]
+<p>où \(\overrightarrow{u}_{\!\perp}\) représente le vecteur normal au rayon et dirigé vers le centre de courbure. Or, d'après l'équation<a href="#eq:iconale">(1)</a>, on a</p>
+\[\frac{\mathrm{d}(n \overrightarrow{u})}{\mathrm{d}s} =
+n\frac{\mathrm{d}\overrightarrow{u}}{\mathrm{d}s} + \overrightarrow{u}\frac{\mathrm{d}n}{\mathrm{d}s} =
+\overrightarrow{\text{grad}}n\]
+<p>En prenant le produit scalaire avec le vecteur normal on aboutit à la relation</p>
+\[	\frac{n}{R}=\frac{\overrightarrow{u}_{\!\perp}\cdot \overrightarrow{\text{grad}}n}{n}	\]
+<p>Étant donné que le rayon de courbure est une quantité positive, l'angle formé par les vecteurs \(\overrightarrow{u}_{\!\perp}\) et \(\overrightarrow{\text{grad}}n\) est nécessairement aigu. Autrement dit&nbsp;:</p>
+<div class="cadre">
+<p><strong>Le vecteur gradient de l'indice est orienté dans le sens de la concavité du trajet</strong></p>
+</div>
+
+<h3 id="exemple_1_:_mirage_optique">Exemple 1&nbsp;: mirage optique</h3>
+<blockquote>
+	<q>Le phénomène du mirage le plus apparent, le mieux constaté, et qui a le plus attiré l'attention générale, est celui que M. Monge a décrit et expliqué dans les <span style="font-style: normal;">Mémoires de l'Institut du Caire</span>&nbsp;: <q style="font-style: normal">lorsque les soldats français entrèrent dans le désert de l'Égypte, toute l'armée fut témoin d'un effet d'optique aussi nouveau que remarquable&nbsp;: le pays qui forme une vaste plaine horizontale parut tout couvert d'eau&nbsp;; les villages bâtis sur de petits tertres... présentaient de loin, outre leur image directe, une image renversée&nbsp;; les soldats, séduits par l'illusion, couraient vainement vers cette eau imaginaire pour étancher la soif qui les dévorait,...</q></q>
+	<cite>Biot, <em>Instit. Mém. sciences</em>, 1809, p. 5</cite>
+</blockquote>
+<p>Que ce soit sur une route surchauffée en été ou -comme nous le rapporte Gaspard Monge dans ses mémoires- dans une zone désertique, il peut nous arriver d'avoir l'impression  que le sol réfléchit un coin de ciel bleu nous faisant croire à l'existence d'une plus ou moins grande étendue d'eau présente sur le sol. Ces <button class="tooltip">mirages<span class="tooltiptext">du latin <em>miror, mirari</em>&nbsp;: s'étonner, voir avec étonnement.</span></button> sont liés à la courbure des rayons à proximité du sol surchauffé. En effet, l'air chaud étant moins dense que l'air froid, l'indice optique augmente avec l'altitude ce qui fait naitre un gradient d'indice vertical. Par conséquent, les rayons se courbent comme indiqué sur la Figure ci-dessous. L'observateur voit une image virtuelle du ciel en surimpression du sol.</p>
+<figure class="center" id="Fig9">
+	<img loading="lazy" src="img/fermat/fermat_mirage.svg" alt="Courbure des rayons au voisinage d'un sol surchauffé">
+	<figcaption>Courbure des rayons au voisinage d'un sol surchauffé.</figcaption>
+</figure>
+<p>Établissons l'équation différentielle du rayon en supposant que l'indice ne varie qui suivant l'altitude \(y\) du lieu. Le chemin optique s'écrit, dans le plan \(x\)O\(y\),</p>
+\[L_\text{AB} = \int_{\text{A}}^{\text{B}}n(y)\,\mathrm{d}s = 
+\int_{\text{A}}^{\text{B}}n(y)\,\sqrt{{\mathrm{d}x}^2+{\mathrm{d}y}^2}\]
+<p>On a le choix entre deux variables d'intégration&nbsp;: \(y\) ou \(x\). Il se trouve que les calculs sont grandement simplifiés si l'on choisit la variable \(y\). Nous allons donc décrire la courbe de lumière par la relation à déterminer \(x(y)\). On obtient</p>
+\[L_\text{AB} = \int_{y_\text{A}}^{y_\text{B}}n(y)\sqrt{1+{x'(y)}^2}\, \mathrm{d}y\]
+<p>Selon le principe de Fermat, le rayon lumineux est le trajet qui rend stationnaire  \(\int_{y_\text{A}}^{y_\text{B}} f(y,x(y),x'(y))\, \mathrm{d}y\) avec \(f(y,x,x') = n(y)\sqrt{1+{x'}^2}\). L'équation d'Euler-Lagrange donne</p>
+\[\frac{\partial f}{\partial x}=\frac{\mathrm{d}}{\mathrm{d}y}\left(\frac{\partial f}{\partial x'}\right)
+\quad\text{c'est-à-dire}\quad
+0=\frac{\mathrm{d}}{\mathrm{d}y}\left(\frac{n\, x'}{\sqrt{1+{x'}^2}}\right)\]
+<p>on en déduit</p>
+\[\frac{n\, x'}{\sqrt{1+{x'}^2}}=a	\quad\text{avec}\quad	a=\mathrm{C^{te}}	\]
+<p>On notera que la constante d'intégration \(a\) représente l'indice de réfraction au sommet de la courbe \(\mathcal{C}\) (lorsque \(x'\to \pm\infty\)). Si l'on note \((x_0,y_0)\) les coordonnées du sommet, on a donc \(a=n(y_0)\). Séparons maintenant les variables&nbsp;:</p>
+\[\mathrm{d}x=\frac{\pm a}{\sqrt{n^2-a^2}}\, \mathrm{d}y\]
+<p>Prolongeons le calcul en choisissant un modèle d'atmosphère. Pour simplifier notre propos, adoptons un modèle linéarisé de \(n^2\)&nbsp;:</p>
+\[n^2=a^2+\alpha(y-y_0)	\quad\text{avec}\quad	\alpha>0\]
+<p>En substituant dans l'équation différentielle, on trouve</p>
+\[\int_{x_0}^x \mathrm{d}x=\pm \frac{a}{\sqrt{\alpha}} \int_{y_0}^y  \frac{\mathrm{d}y}{\sqrt{y-y_0}}\]
+<p>L'intégrale se calcule aisément&nbsp;; on obtient \(x-x_0=\pm 2a\sqrt{y-y_0}/\sqrt{\alpha}\). Élevant au carré, on aboutit à l'équation du rayon lumineux&nbsp;:</p>
+\[	y=y_0+\frac{\alpha}{4a^2}(x-x_0)^2	\]
+<p>Le rayon lumineux adopte donc une trajectoire parabolique dont la courbure est d'autant plus prononcée que le gradient d'indice est important.</p>
+
+<h3 id="exemple_2_:_mirage_gravitationnel">Exemple 2&nbsp;: mirage gravitationnel</h3>
+<p>On peut montrer, à partir des équations de la Relativité Générale, que la présence d'un champ de gravitation déforme l'espace temps et allonge la durée d'un trajet lumineux par rapport au trajet dans un espace <button class="tooltip">vide<span class="tooltiptext">C'est l'<em>effet Shapiro</em> prévu par Irwin Shapiro en 1964 et mis en évidence dès 1967 par l'étude de l'écho radar émis depuis la Terre et réfléchi par Mercure. Lorsque l'alignement Terre-Mercure se rapproche du Soleil, on mesure un retard de plus en plus important.</span></button>. Plus précisément, en présence d'un astre à symétrie sphérique de masse \(M\), le temps que met la lumière pour aller d'un point A vers un point B vaut</p>
+\[T_\text{AB}=\frac{1}{c}\int_\text{A}^\text{B} \left(1-\frac{2\phi}{c^2}\right)\,\mathrm{d}s
+\quad\text{avec}\quad	\phi=-\frac{\mathcal{G}M}{r}\]
+<p>où \(\phi\) désigne le potentiel gravitationnel et \(r\) la distance entre l'astre et un point du rayon lumineux. Ainsi, tout se passe comme si la présence d'un astre modifiait l'indice de réfraction de l'espace. On peut écrire</p>
+\[	n(r)=1-\frac{2\phi}{c^2}=1+\frac{2\mathcal{G}M}{rc^2}	\]
+<p>Notez que le terme \(2\mathcal{G}M/(rc^2)\) est très faible pour une étoile. Par exemple, à la surface du Soleil ce terme vaut environ 4.10<sup>-6</sup>. Il existe donc au voisinage des étoiles un faible gradient d'indice qui courbe les rayons lumineux. Ce phénomène, prévu dès 1915 par A. Einstein, fut observé la première fois par Eddington en 1919 lors d'une éclipse solaire.</p> 
+<figure class="center" id="Fig10">
+	<img loading="lazy" src="img/fermat/fermat_lentille_gravitationnelle.svg" alt="Déviation d'un rayon lumineux au voisinage d'un astre massif">
+	<figcaption>Déviation d'un rayon lumineux au voisinage d'un astre massif.</figcaption>
+</figure>
+<p>Cherchons à déterminer l'angle de déviation \(\theta\)  que subit un rayon lumineux au passage d'un astre de masse \(M\) à partir de l'équation<a href="#eq:iconale">(1)</a>. On a</p>
+\[\overrightarrow{\text{grad}}n = \frac{\mathrm{d}}{\mathrm{d}s}\left(n\overrightarrow{u}\right)
+\quad\Longrightarrow\quad \left[n\overrightarrow{u}\right]_\text{A}^\text{B} =
+\int_\text{A}^\text{B} \overrightarrow{\text{grad}}n\, \mathrm{d}s	\]
+<p>Prenons deux points A et B suffisamment éloignés de l'astre pour considérer que \(n=1\) en ces points. De plus, une construction géométrique (<a href="#Fig10">Fig.10</a>) fait apparaître que</p>
+\[\left\|\overrightarrow{u}_\text{B}-\overrightarrow{u}_\text{A}\right\|=2\sin\frac{\theta}{2}\simeq \theta\]
+<p>Par ailleurs, \(\overrightarrow{\text{grad}}n=-\frac{2}{c^2}\overrightarrow{\text{grad}}\phi\) de sorte que l'on trouve, pour les faibles déviations</p>
+\[\theta\simeq 
+\frac{2}{c^2}\left\|\int_\text{A}^\text{B} \overrightarrow{\text{grad}}\phi\, \mathrm{d}s	\right\|\]
+<p>Cette relation ne nous aide pas beaucoup car l'intégrale nécessite de connaitre l'équation du rayon. Cependant, puisque \(2\phi/c^2 \ll 1\), on s'attend à ce que la déviation soit faible. On peut donc procéder à l'approximation de Born, couramment utilisée en théorie de la diffusion, qui consiste à intégrer sur le chemin non perturbé, c'est-à-dire ici la ligne droite. Ce rayon non perturbé passe à la distance \(b\) de l'astre. Le calcul de l'intégrale donne alors</p>
+\[\begin{array}{rcl}
+	\displaystyle{\int_{-\infty}^{\infty}\overrightarrow{\text{grad}}\phi\, \mathrm{d}s}
+	&amp;=
+	&amp;\displaystyle{\int_{-\infty}^{\infty} -\dfrac{\mathcal{G}M}{r^3}\overrightarrow{r}\mathrm{d}s}\\[3mm]
+	&amp;=
+	&amp;\displaystyle{\int_{-\infty}^{\infty} -\dfrac{\mathcal{G}M}{(b^2+s^2)^{3/2}}(b \overrightarrow{u}_\perp+s\overrightarrow{u})\,\mathrm{d}s}\\[3mm]
+	&amp;=
+	&amp;\displaystyle{\int_{-\infty}^{\infty} -\dfrac{\mathcal{G}M}{(b^2+s^2)^{3/2}}(b \overrightarrow{u}_\perp)\,\mathrm{d}s}\\[3mm]
+	&amp;=
+	&amp;-\mathcal{G}Mb\,\overrightarrow{u}_\perp \displaystyle{\left[\dfrac{s}{b^2(b^2+s^2)^{1/2}}\right]_{-\infty}^{\infty}}\\[3mm]
+	\displaystyle{\int_{-\infty}^{\infty}\overrightarrow{\text{grad}}\phi\, \mathrm{d}s}
+	&amp;=
+	&amp;-\dfrac{2\mathcal{G}M}{b}\,\overrightarrow{u}_\perp
+\end{array}	\]
+<figure class="center" id="Fig11">
+	<img loading="lazy" src="img/fermat/fermat_calcul_deflexion.svg" alt="Schéma correspondant au calcul de la déviation.">
+	<figcaption>Schéma correspondant au calcul de l'angle \(\theta\).</figcaption>
+</figure>
+\begin{equation}
+	\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+	\(\displaystyle
+	\theta=\frac{4\mathcal{G}M}{b\,c^2}
+	\notag
+	\)\quad}
+\end{equation}
+<p>Cet angle vaut 1,75" pour un rayon rasant le Soleil&nbsp;; résultat qui fut confirmé en 1919 par Eddington. Une conséquence immédiate est que si l'alignement A-B passe par le centre de l'étoile, on s'attend à observer, par symétrie de révolution, un anneau lumineux dit <em>anneau d'Einstein</em>. En 1936, Albert Einstein publia un article<a href="#einstein:1936">[3]</a>dans lequel il émettait des réserves sur notre capacité à observer ce type de <button class="tooltip">mirages gravitationnels<span class="tooltiptext">Dans son article sur l'effet de lentille gravitationnelle, A. Einstein écrit <q>Of course, there is no hope of observing this phenomenon directly. First we shall scarcely ever approach closely enough to such a central line. Second, the angle will defy the resolving power of our instruments</q>. Son pessimisme fut démenti à partir des années 80 où on a commencé à  détecter quelques mirages gravitationnels en forme d'anneau.</span></button>.</p>
+<figure class="center">
+	<img loading="lazy" src="img/fermat/800px-A_Horseshoe_Einstein_Ring_from_Hubble.jpg" alt="Anneau d'Einstein capturé par le télescope spatial Hubble">
+	<figcaption>Anneau d'Einstein presque complet suite à l'effet mirage produit par une galaxie rouge sur une galaxie lointaine bleu. © ESA-Hubble-NASA.</figcaption>
+</figure>
+<p>En revanche, si le centre de l'astre déflecteur n'est pas dans l'alignement, le phénomène de déflexion gravitationnelle fait apparaître deux images (dues aux rayons passant par dessus et par dessous), en plus de l'image due au trajet direct (visible si l'astre déflecteur est transparent). C'est d'abord ce type de mirage que l'on découvrit en premier. En effet, en 1979, l'équipe qui étudiait le quasar double Q0957+561 s'aperçut qu'il s'agissait, en réalité, d'un seul et même quasar dédoublé à cause de la présence d'une grosse galaxie située sur la ligne de visée.</p>
+<div class="center">
+	<p>Depuis, de nombreux mirages gravitationnels furent observés. De nos jours, ces effets dit de lentille gravitationnelle sont couramment utilisés pour sonder le cosmos et même pour détecter des exoplanètes.</p>
+	<p class="remarque">Il est d'usage de parler d'effet de lentille gravitationnelle (<em>gravitational lens effect</em>) bien que, contrairement aux lentilles, ces systèmes gravitationnels ne présentent pas de foyers.</p>
+</div>
+<div id="biblio">
+	<h3>Pour en savoir plus...</h3>
+	<ol>  
+		<li id="basdevant:2010">
+			<span class="author">J-L Basdevant</span>
+			<span class="book">Le principe de moindre action et les principes variationnels en physique</span>Paris, Vuibert, 2010.</li>
+		<li id="roussel:2014">
+			<span class="author">J. Roussel</span>
+			<span class="article"><a href="https://femto-physique.fr/mecanique/cinematique.php#expression-du-vecteur-accélération-dans-la-base-de-frenet">Cinématique du point matériel</a></span>[en ligne], 2014. Disponible sur
+			<span class="site"><a href="https://femto-physique.fr">femto-physique.fr</a></span>
+		
+		</li>
+		<li id="einstein:1936"> 
+			<span class="author">A. Einstein</span>
+			<span class="article">Lens-like action of a star by the deviation of light in the gravitational field</span>
+			<span class="ouvrage">Science</span>vol. 84, &#8470;2188, p.506-507, 1936.
+		</li>
+		<li>
+			<span class="author">M. Born <em>et al.</em></span>
+			<span class="book">Principles of optics: electromagnetic theory of propagation, interference and diffraction of light</span> 2000.
+		</li>
+		<li><span class="author">M.J. Nandor <em>et al.</em></span>
+			<span class="article">Fermat’s principle and multiple imaging by gravitational lenses</span>
+			<span class="ouvrage">American Journal of Physics</span>vol. 64, &#8470;1, p.45-49, 1996.
+		</li>	
+	</ol>
+</div>
+<!-- Table des matières -->
+<nav id="navArticle">
+	<h4>Le principe de Fermat<i class="fa-light fa-list"></i></h4>
+	<ul>
+		<li>
+			<h2><a href="#le_principe_de_moindre_temps">Le principe de moindre temps</a></h2>
+			<h3><a href="#énoncé_de_fermat">Énoncé de Fermat</a></h3>
+			<h3><a href="#propagation_dans_un_milieu_homogène">Propagation dans un milieu homogène</a></h3>
+			<h3><a href="#réflexion_sur_un_miroir_plan">Réflexion sur un miroir plan</a></h3>
+			<h3><a href="#réfraction">Réfraction</a></h3>
+			<h2><a href="#énoncé_moderne">Énoncé moderne</a></h2>
+			<h3><a href="#la_durée_est-elle_toujours_minimale_?">La durée est-elle toujours minimale&nbsp;?</a></h3>
+			<h3><a href="#relation_avec_le_chemin_optique">Relation avec le chemin optique</a></h3>
+			<h3><a href="#stigmatisme">Stigmatisme</a></h3>
+		</li>
+		<li>
+			<h2><a href="#calcul_de_trajet_lumineux">Calcul de trajet lumineux</a></h2>
+			<h3><a href="#calcul_variationnel">Calcul variationnel</a></h3>
+			<h3><a href="#équation_du_rayon_lumineux">Équation du rayon lumineux</a></h3>
+			<h3><a href="#exemple_1_:_mirage_optique">Exemple 1&nbsp;: mirage optique</a></h3>
+			<h3><a href="#exemple_2_:_mirage_gravitationnel">Exemple 2&nbsp;: mirage gravitationnel</a></h3>
+			<p><strong><i class="fa-light fa-sliders"></i>SIMULATIONS</strong></p>
+			<p><a  href="#sketch1">Réflexion sur un plan</a></p>
+			<p><a  href="#sketch2">Réfraction à travers un dioptre plan</a></p>
+		</li>
+	</ul>
+</nav>
+</article>
+<nav>
+	<a class="prec" href="instruments.php">
+		<span class="icon-prec">Chap. préc.</span>
+		<span>Quelques instruments d'optiques</span>
+	</a>
+	<a class="next" href="modele-scalaire.php">
+		<span class="icon-next">Chap. suivant</span>
+		<span>Modèle scalaire de la lumière</span>
+	</a>
+</nav>
+</main>
+<footer>
+	<nav id="menu">
+		<div>
+			<h3>TOUS LES CHAPITRES </h3>
+			<p><a href="./index.php" class="icon-int"> Sommaire</a></p>
+<p><a href="./notations-en-optique.php" class="icon-notations">Notations</a></p>
+<h4>Partie I - Optique géométrique</h4>
+<p><a href="./lois-de-descartes.php" class="icon-int">Les lois de l'optique géométrique</a></p>
+<p><a href="./miroirs-spheriques.php" class="icon-int">Les miroirs</a></p>
+<p><a href="./lentilles-minces.php" class="icon-int">Les lentilles minces</a></p>
+<p><a href="./instruments.php" class="icon-int">Quelques instruments d'optiques</a></p>
+<h4>Complément</h4>
+<p><a href="./principe-de-fermat.php" class="icon-int">Le principe de Fermat</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optgeo.pdf">Partie I en PDF</a>
+</p>
+<h4>Partie II - Optique ondulatoire</h4>
+<p><a href="./modele-scalaire.php" class="icon-int">Modèle scalaire de la lumière</a></p> 
+<p><a href="./interference-a-deux-ondes.php" class="icon-int">Interférence à deux ondes</a></p>
+<p><a href="./interference-a-N-ondes.php" class="icon-int">Interférence à N ondes</a></p>
+<p><a href="./diffraction-de-fresnel.php" class="icon-int">Théorie de la diffraction</a></p>
+<p><a href="./diffraction-de-fraunhofer.php" class="icon-int">Diffraction de Fraunhofer</a></p>
+<h4>Compléments</h4>
+<p><a href="./coherence.php" class="icon-int">Notion de cohérence</a></p>
+<p><a href="./laser.php" class="icon-int">Introduction à la physique du laser</a></p>
+<p><a href="./doppler.php" class="icon-int">L'effet Doppler</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optond.pdf">Partie II en PDF</a>
+</p>
+	
+		</div>
+		<div>
+			<h3>&Agrave; voir</h3>
+			<ul class="fa-ul">
+<li><a href="https://payhip.com/femto"><span class="fa-li"><i class="fa-light fa-pen-to-square"></i></span>Le coin des Exercices</a></li>
+<li><a href="https://femto-physique.fr/quiz/index.php"><span class="fa-li"><i class="fa-light fa-square-check"></i></span>Le coin des Quiz</a></li>
+<li><a href="https://femto-physique.fr/simulations/index.php"><span class="fa-li"><i class="fa-light fa-sliders"></i></span>La page des simulations</a></li>
+<li><a href="https://femto-physique.fr/omp/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Outils et Méthodes pour la Physique</a></li>
+<li><a href="https://femto-physique.fr/electromagnetisme/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électromagnétisme</a></li>
+<li><a href="https://femto-physique.fr/electrocinetique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électrocinétique</a></li>
+<li><a href="https://femto-physique.fr/mecanique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique newtonienne</a></li>
+<li><a href="https://femto-physique.fr/mecanique_des_fluides/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique des fluides</a></li>
+<li><a href="https://femto-physique.fr/thermodynamique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span><span class="new">new</span>Le cours de thermodynamique</a></li>
+<li><a href="https://femto-physique.fr/physique_statistique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de physique statistique</a></li>
+<li><a href="https://femto-physique.fr/analyse-numerique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Introduction à l'analyse numérique</a></li>
+</ul>	
+		</div>
+	</nav>
+	<p>FEMTO &mdash; <strong>Cours d'optique</strong> &mdash; 
+		<a id="copyright" rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
+			<i class="fa-brands fa-creative-commons fa-lg"></i>
+			<i class="fa-brands fa-creative-commons-by fa-lg"></i>
+			<i class="fa-brands fa-creative-commons-nc fa-lg"></i>
+		</a>
+	</p>
+</footer>
+<!-- ========== LES SCRIPTS ==============	 -->
+<script defer src="https://kit.fontawesome.com/e53cdcfd02.js" crossorigin="anonymous"></script>	
+<script defer src="../js/processing-1.4.8.min.js"></script>
+</body>
+</html>

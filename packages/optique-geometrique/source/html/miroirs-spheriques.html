@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr" prefix="og: https://ogp.me/ns#">
+<head>
+	<link rel="canonical" href="https://femto-physique.fr/optique/miroirs-spheriques.php">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title>LES MIROIRS OPTIQUES</title>
+	<meta name="description" content="Cours et exercices sur les miroirs dans le cadre de l'optique géométrique. Ce chapitre est consacré à l'étude du miroir plan et des miroirs sphériques. On montre comment ces systèmes permettent la formation des images.">
+	<meta name="author" content="Jimmy Roussel">
+	<!-- Favicons -->
+    <link rel="icon" href="../images/favicon.ico" sizes="any">
+    <link rel="icon" href="../images/favicon.png" type="image/png">
+    <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../images/favicon-64.png" sizes="64x64" type="image/png">
+    <link rel="icon" href="../images/favicon-96.png" sizes="96x96" type="image/png">
+	<meta property="og:title" content="LES MIROIRS OPTIQUES">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://femto-physique.fr/optique/miroirs-spheriques.php">
+	<meta property="og:image" content="https://femto-physique.fr/images/OG-optique.jpg">
+	<link rel="stylesheet" href="../katex/katex.min.css">
+	<link rel="stylesheet" href="../css/style-cours.css?v=10">
+	<script defer src="../katex/katex.min.js"></script>
+	<script defer src="../katex/contrib/auto-render.min.js" onload="renderMathInElement(document.body, { leqno: true });"></script>
+</head>
+
+
+<body ontouchstart="">
+<header>
+	<a class="logo" href="https://femto-physique.fr/index.html">F</a>
+	<h1>Cours <strong>d'Optique</strong></h1>
+	<a class="button" href="#menu"><i class="fa fa-bars" title="Menu"></i></a>
+</header>
+
+<main>
+	<aside id="Apropos">
+	<h2>Les miroirs</h2>
+	<p>Création&nbsp;:&nbsp;<time datetime="2011-08">Août 2011</time>Mise à jour&nbsp;:&nbsp;<time datetime="2026-05-02">Mai 2026</time></p>
+		<ul>
+			<li>
+				<p class="icon-tag">Stigmatisme et aplanétisme, approximation de Gauss, relation de conjugaison des miroirs plan et sphériques.</p>
+			</li>
+			<li>
+				<p><a class="icon-download" href="http://payhip.com/b/dfVi">Exercices corrigés</a></p>			
+				<p><a class="icon-download" href="tikz/miroirs_tikz.zip">Code Ti<em>k</em>Z des figures</a></p>
+				<p><a href="https://github.com/JimRou/template_kaobook"><i class="fa-brands fa-github"></i> Template Latex</a></p>
+			</li>
+		</ul>	
+	</aside>
+	<article>
+	<p id="resume">Ce chapitre est consacré à l'étude des miroirs et plus particulièrement les miroirs sphériques. On montre comment ces systèmes permettent la formation des images.</p>
+
+	
+	<h2 id="section-1">GÉNÉRALITÉS SUR LES SYSTÈMES OPTIQUES</h2>
+	<h3 id="section-1.1">Stigmatisme</h3>
+	<p><strong>Sources de lumière &mdash;</strong> On distingue usuellement les sources primaires qui sont des sources autonomes de lumière (comme par exemple le Soleil, une lampe, une flamme etc.) des sources secondaires qui renvoient la lumière par réflexion, diffraction ou diffusion (comme par exemple la Lune, la plupart des objets de notre environnement, etc.). L'optique géométrique s'intéressant au trajet de la lumière, la nature de la source n'a pas d'importance.</p>
+	<p>Une source de lumière peut se décomposer en une infinité de sources ponctuelles émettant des rayons lumineux, <em>a priori</em>, dans toutes les directions de l'espace. La figure ci-dessous illustre quelques types de faisceaux issus d'un point source.</p>	
+	<figure class="center" id="Fig1">
+		<img src="./img/miroirs/COURS_miroirs-01.svg" alt="Quelques exemples de sources ponctuelles">
+		<figcaption>Quelques exemples de sources ponctuelles</figcaption>
+	</figure>
+	<p><strong>Système optique centré &mdash;</strong> On appelle système optique centré tout système constitué d'éléments transparents (dioptres) ou réfléchissants (miroirs) et possédant un axe de symétrie de révolution appelé <strong>axe optique</strong>. Ce système transforme un rayon lumineux incident en un rayon émergeant dans une direction, <em>a priori</em> différente de la direction incidente. Si le rayon émergeant ressort par la face d'entrée, on parle de système <strong>catadioptrique</strong>, sinon on parle de système <strong>dioptrique</strong>.</p>
+	<p>Par la suite, tous les systèmes optiques seront considérés centrés.</p>
+	<p><strong>Stigmatisme &mdash;</strong> Considérons un point source A envoyant des rayons lumineux sur un système optique. On dira que A est un <strong>objet ponctuel réel</strong>. Le système est <strong>stigmatique</strong> si les rayons émergeant ou leurs prolongements se coupent tous en un même point.</p>
+	<figure class="center" id="Fig2">
+		<img src="./img/miroirs/COURS_miroirs-02.svg" alt="Formation de l'image d'un objet ponctuel réel par un système optique stigmatique">
+		<figcaption>Formation de l'image d'un objet ponctuel réel par un système optique stigmatique.</figcaption>
+	</figure>
+	<p>Deux cas de figure se présentent&nbsp;:</p>
+	<ol>
+		<li>Les rayons émergeant convergent en un point A’. Ce point lumineux peut être enregistré sur une plaque photosensible sans nécessiter de système optique annexe. On dit qu’il s’agit d’une <strong>image réelle</strong>.
+		</li>
+		<li>Les rayons émergeant semblent provenir d’un point A’ (leurs prolongements se coupent en A’). Dans ce cas, on ne peut pas capturer A’ sur une plaque photosensible mais on peut le voir à l’œil nu&nbsp;: en effet, pour l’œil, tout se passe comme s’il y avait un point lumineux en A’ de sorte que s’il fait la mise au point en A’, un point lumineux sera produit sur la rétine. on dit que A’ est une <strong>image virtuelle.</strong>
+		</li>
+	</ol>
+	<p>Focalisons maintenant un faisceau sur un système optique de telle sorte que le point de convergence A des rayons se trouve dans ou derrière le système. Dans ce cas on dit que A est un <strong>objet virtuel</strong>. Là encore, si les rayons émergeant ou leurs prolongements se coupent tous en un même point A’, on dira que le système est stigmatique.</p>
+	<figure class="center" id="Fig3">
+		<img src="./img/miroirs/COURS_miroirs-03.svg" alt="Formation de l'image d'un objet ponctuel virtuel par un système optique stigmatique">
+		<figcaption>Formation de l'image d'un objet ponctuel virtuel par un système optique stigmatique.</figcaption>
+	</figure>
+	<p><strong>Relation de conjugaison &mdash;</strong> Lorsqu’un système donne d’un point objet A une image A’, on dit qu’il <strong>conjugue</strong> A et A’ ou que A’ est le conjugué de A. La <strong>relation de conjugaison</strong> est la relation mathématique \(f(\text{A,A'})=0\) qui relie la position de A avec celle de A’. Pour schématiser le fait qu’un système optique (SO) conjugue un objet A et une image A’ on écrit</p> 
+	\[	\text{A}  \xrightarrow{\text{(SO)}}  \text{A'}	\]
+	<div class="center">
+		<div>
+			<p><strong>Grandissement longitudinal &mdash;</strong> Considérons un segment lumineux AB sur l'axe optique. L'image est nécessairement un segment A'B' sur l'axe optique puisque la symétrie de révolution oblige tout rayon incident confondu avec l'axe optique à sortir en restant sur l'axe optique. On définit alors le grandissement longitudinal</p>
+			\[
+				\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+				\(\displaystyle
+				\gamma_{\ell}\stackrel{\text{def}}=\frac{\overline{\text{A'B'}}}{\overline{\text{AB}}}
+				\)\quad}
+				\;\color{#FF9D00}{\heartsuit}
+			\]
+		</div>
+		<figure id="Fig4">
+			<img loading="lazy" src="./img/miroirs/COURS_miroirs-05.svg" width="240"  alt="Déformation longitudinale d'un système optique aplanétique">
+			<figcaption>Déformation longitudinale d'une image.</figcaption>
+		</figure>
+	</div>
+
+	<h3 id="aplanétisme">Aplanétisme</h3>
+	<p>Un système optique est le plus souvent destiné à donner d'un objet étendu une image la plus nette possible que l'on peut recueillir sur un capteur généralement plan et perpendiculaire à l'axe optique. Aussi, il est souhaitable que l'image d'un objet plan soit également plane.</p> 
+	<div class="cadre">
+		<h3>Aplanétisme</h3>
+		<p>Un système optique est aplanétique s'il donne de tout objet lumineux situé dans un plan perpendiculaire à l'axe optique une image plane également perpendiculaire à l'axe optique.</p>
+	</div>
+	<div class="center">
+		<div>
+			<p>Le système optique présentant un axe de révolution, on peut étudier le système dans un plan contenant l'axe optique. Dans ce cas il suffit que l'image d'un segment droit soit un segment droit pour parler d'aplanétisme. Cependant le segment image n'a pas nécessairement la même taille que le segment objet. On définit alors le <strong>grandissement transversal</strong> \(\gamma_\text{t}:\)</p>
+			\begin{equation}
+				\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+				\(\displaystyle
+				\gamma_\text{t}\stackrel{\text{def}}=\frac{\overline{\text{A'B'}}}{\overline{\text{AB}}}
+				\notag
+				\)\quad}
+				\;\color{#FF9D00}{\heartsuit}
+			\end{equation}
+		</div>
+		<figure id="Fig5">
+			<img loading="lazy" src="./img/miroirs/COURS_miroirs-06.svg" alt="Déformation transversale d'une image" width="240" >
+			<figcaption>Déformation transversale d'une image</figcaption>
+		</figure>
+	</div>
+	<div class="center">
+		<ul>
+			<li>Si \(\gamma_\text{t}&gt;1\), l'image est droite et agrandie.</li>
+			<li>Si \(0&lt;\gamma_\text{t}&lt;1\), l'image est droite et rétrécie.</li>
+			<li>Si \(-1&lt;\gamma_\text{t}&lt;0\), l'image est renversée et rétrécie.</li>
+			<li>Enfin, si \(\gamma_\text{t}&lt;-1\), l'image est renversée et agrandie.</li>
+		</ul>
+		<p class="remarque">La définition des grandissements fait intervenir des mesures algébriques ce qui suppose d'orienter les axes. Les résultats ne  dépendent pas du choix de cette orientation mais il est d'usage d'orienter l'axe horizontal de gauche à droite (comme le sens de  la lumière) et l'axe vertical de bas en haut.</p>
+	</div>
+
+	<h3 id="exemples">Exemples</h3>
+	<p>Le miroir plan est une surface plane dont le pouvoir de réflexion est proche de 1. C’est le seul type de miroir qui soit rigoureusement stigmatique et aplanétique, comme nous allons le voir.</p>
+	<div class="center">
+		<div>
+			<p>Considérons un point source A envoyant des rayons lumineux sur un miroir plan. Une simple construction des rayons réfléchis montre que tous les rayons émergeant semblent provenir d'un point A', image virtuelle de A. De la même manière, si l'on inverse le sens de la lumière, on constate que l'image d'un objet virtuel placé en A' est une image réelle placée en A. En résumé nous avons </p>
+			\[\begin{array}{ccc}
+			\text{Objet réel} &amp; \xrightarrow{\text{Miroir plan}}&amp; \text{Image virtuelle}\\
+			\text{Objet virtuel} &amp; \xrightarrow{\text{Miroir plan}} &amp; \text{Image réelle}\end{array}\]
+		</div>
+		<figure id="Fig6">
+			<img loading="lazy" src="./img/miroirs/COURS_miroirs-07.svg" alt="formation d'une image à l'aide d'un miroir plan" width="220" >
+			<figcaption>Image dans un miroir plan.</figcaption>
+		</figure>
+	</div>
+	<div class="center">
+		<div>
+			<p>On voit sur ces deux exemples que le miroir est un système qui donne d’un point objet lumineux un point image que l’on peut, soit capturer directement sur un écran (image réelle), soit capturer à l’aide d’un système optique (&#339;il, appareil photo, etc.). Le miroir plan est donc rigoureusement stigmatique. La relation de conjugaison qui lie la position de l’objet A à celle de l’image associée A’ s’écrit</p>
+			\begin{equation}
+				\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+				\(\displaystyle
+				\overline{\text{AH}}=\overline{\text{HA'}}
+				\notag
+				\)\quad}
+				\;\color{#FF9D00}{\heartsuit}
+			\end{equation}
+			<p>où H est le projeté orthogonal de A sur le miroir&nbsp;: <strong>L’image de A est le symétrique orthogonal de A</strong>.</p>
+			<p>La projection orthogonale étant une isométrie, l’image que donne un miroir plan conserve ses dimensions. Il n’y a donc aucune déformation. Plus précisément, pour un objet AB perpendiculaire à l’axe optique, on a</p> 
+			\[\gamma_\text{t}=\frac{\overline{\text{A'B'}}}{\overline{\text{AB}}}=1\]
+			<p>et pour un objet AB sur l’axe optique,</p>
+			\[\gamma_{\ell}=\frac{\overline{\text{A'B'}}}{\overline{\text{AB}}}=-1\]
+			<p>Dans le cas du miroir, on a \(\gamma_{\rm \ell} = − 1\) ce qui traduit l’inversion gauche-droite.</p>
+		</div>
+		<figure id="Fig7">
+			<img loading="lazy" src="./img/miroirs/COURS_miroirs-08.svg"  alt="Formation d'une image avec un miroir plan" width="220" >
+			<figcaption>Formation d'une image avec un miroir plan. L'image est inversée (gauche/droite) mais pas renversée (haut/bas).</figcaption>
+		</figure>
+	</div>
+	
+	<p>Mis à part le miroir plan, il n’existe pas de système optique rigoureusement stigmatique pour tout point. Par contre il est possible de trouver la forme que doit avoir un système optique pour conjuguer deux points particuliers. Par exemple, le miroir parabolique est rigoureusement stigmatique pour le couple (\(\infty\),F)&nbsp;: l’image d’un point à l’infini sur l’axe de révolution est le foyer de la surface parabolique. De même, l’ellipse conjugue parfaitement ses deux foyers.</p>
+	<figure class="center" id="Fig8">
+		<img loading="lazy" src="./img/miroirs/COURS_miroirs-04.svg" alt="Exemples de stigmatisme rigoureux">
+		<figcaption>Exemples de stigmatisme rigoureux.</figcaption>
+	</figure>
+
+	<h2 id="le-miroir-sphérique-dans-lapproximation-de-gauss">LE MIROIR SPHÉRIQUE DANS L’APPROXIMATION DE GAUSS</h2>
+	<h3 id="description">Description</h3>
+	<p>Un miroir sphérique est une calotte sphérique de centre C et de sommet S rendue réfléchissante. L’axe de symétrie est l’axe optique du miroir. Cet axe est habituellement orienté de la gauche vers la droite car la lumière arrive de la gauche (par convention). On distingue deux types de miroirs sphériques&nbsp;:</p>
+	<figure class="center" id="Fig9">
+		<img loading="lazy" src="./img/miroirs/COURS_miroirs-09.svg" alt="miroirs concave et convexe">
+	<figcaption>Miroirs sphériques concave et convexe.</figcaption>
+	</figure>
+	<ol>
+		<li>le miroir concave est un miroir sphérique tel que \(\overline{\text{SC}}&lt;0\)</li>
+		<li>le miroir convexe est un miroir sphérique tel que \(\overline{\text{SC}}&gt;0\)</li>
+	</ol>
+	<p>Une simulation du trajet des rayons provenant d’un point A situé à l’infini sur l’axe montre que les rayons réfléchis ne se coupent pas en un seul point&nbsp;: <em>il n’ y a pas stigmatisme rigoureux !</em> En revanche, si l’on se limite aux rayons proches de l’axe optique et de faible inclinaison par rapport à celui-ci (ces rayons sont dit <strong>paraxiaux</strong>), les rayons se coupent quasiment tous en un même point image&nbsp;: <em>il y a stigmatisme approché</em>. Cela constitue  <strong>l’approximation de Gauss</strong>.</p>
+	<figure class="center" id="Fig10">
+		<img loading="lazy" src="./img/miroirs/COURS_miroirs-10.svg" alt="Conditions de stigmatisme approché">
+		<figcaption>Conditions de stigmatisme approché&nbsp;: L’image d’un point (ici un point à l’infini sur l’axe) est un point si les rayons font des angles faibles et sont proches de l’axe optique (rayons paraxiaux).</figcaption>
+	</figure>
+	<p>De la même manière, on montre que si l’on se limite aux rayons paraxiaux, l’image d’un segment droit est aussi un segment droit. Ainsi, le miroir sphérique présente un aplanétisme approché.</p>
+	<div class="center">
+		<div class="cadre">
+			<h3>Approximation de Gauss</h3>
+			<p>Si les rayons sont peu inclinés de l'axe optique et peu écartés, on se trouve alors dans le cadre des conditions de Gauss. Dans ces conditions,	on admettra que le miroir sphérique est aplanétique et stigmatique&nbsp;: L'image d'un segment droit est un segment droit.</p>
+		</div>
+		<p class="remarque">Le miroir sphérique n'est rigoureusement stigmatique que pour un point lumineux situé en C (objet réel dans le cas du miroir concave et virtuel dans le cas convexe). En effet, tout rayon issu de C est réfléchi en rebroussant chemin de telle sorte que l'image de C est lui-même.</p>
+	</div>
+
+	<h3 id="notion-de-foyers">Notion de foyers</h3>
+	<p>Deux points jouent un rôle particulier dans tout système optique centré&nbsp;:&nbsp;le foyer objet F et foyer image F'.</p>
+	<div class="cadre">
+		<h3>Définitions</h3>
+		<dl>
+		    <dt>Foyer image</dt>
+		    <dd>L'image d'un point à l'infini sur l'axe est le foyer image F'. La distance focale image \(f'\) est la mesure algébrique \(\overline{\text{SF'}}\).</dd>
+		    <dt>Foyer objet</dt>
+		    <dd>Un point à l'infini sur l'axe est l'image du foyer objet F. La distance focale objet \(f\) est la mesure algébrique  \(\overline{\text{SF}}\).</dd>
+		</dl>
+	</div>
+	<p>Dans le cas des miroirs sphériques, le principe du retour inverse de la lumière implique</p>
+	\[\text{F}=\text{F'}\] 
+	<p>La position des foyers s’obtient grâce aux relations de Descartes. Dans les conditions de Gauss, on montre (<em>cf</em> démonstration ci-dessous) que le foyer est le milieu de [CS]&nbsp;:</p>
+	\[	\overline{\text{SF'}}=\overline{\text{SF}}=\frac{\overline{\text{SC}}}{2}=f=f'	\]
+	<details>
+	<summary>Démonstration</summary>
+		<img loading="lazy" src="./img/miroirs/COURS_miroirs-11.svg" alt="schéma pour la démonstration" width="240">
+		<p>Un rayon parallèle à l'axe optique coupe l'axe optique suite à la réflexion en I. Les lois de la réflexion permettent de montrer que le triangle CF'I est isocèle et donc que&nbsp;:</p>
+		\[\cos\alpha=\frac{R/2}{\text{CF'}}=\sqrt{1-\sin^{2}\alpha}\]
+		<p>de plus, si l'on note \(y\) la distance entre le rayon incident et l'axe optique, on a</p>
+		\[\sin\alpha=\frac{y}{R}\]
+		<p>Ainsi, on a</p>
+		\[\text{CF'}=\frac{R}{2\sqrt{1-\left(\frac{y}{R}\right)^{2}}}\]
+		<p>Cette formule montre que la position du foyer dépend de la position du rayon par rapport à l'axe optique&nbsp;: ainsi le miroir sphérique n'est pas rigoureusement stigmatique. Par contre, dans l'approximation de Gauss, c'est-à-dire pour \(y\ll R\) on obtient à l'ordre 1 en \(y/R\)&nbsp;:</p>
+		\[\text{CF'}=\frac{R}{2}\left[1+{\cal{O}}(y^2/R^2)\right]\]
+		<p>F' est donc le milieux de [CS].</p>
+	</details>
+
+	<h3 id="construction-des-rayons-lumineux">Construction des rayons lumineux</h3>
+	<p>Pour construire les images d’un objet étendu on obéira à ces quelques principes&nbsp;:</p>
+	<ul>
+		<li>On se placera dans l’approximation de Gauss&nbsp;: il y a donc stigmatisme approché et aplanétisme approché. Pour trouver l’image d’un point il suffit de considérer deux rayons issus de ce point&nbsp;; tous les autres issus du même point passeront nécessairement par le point image. De plus, l’image d’un point sur l’axe optique étant sur l’axe optique, pour trouver l’image d’un objet droit vertical AB (A est sur l’axe optique et B est l’extrémité de l’objet) il suffit de trouver B’ l’image de B&nbsp;; on sait alors que l’image est A’B’ où A’ est le projeté orthogonal de B’ sur l ’axe optique.
+		</li>
+		<li>Avant toute chose il faut placer l’objet.<br>Si l’objet AB est réel, il est forcément à gauche du miroir (là où la lumière peut se propager) et les rayons sont issus de chaque point de l’objet.<br>Si l’objet est virtuel, il se situe à droite du miroir et les rayons “objets” se dirigent vers l’objet mais sont réfléchis <em>avant</em> d’atteindre l’objet.
+		</li>
+		<li>Pour trouver l’image d’un point il faut choisir des rayons dont on connait le comportement.
+			<ul>
+				<li>Un rayon horizontal arrivant sur un miroir sphérique convergera en F’ s’il est concave et divergera en semblant provenir de F’ si le miroir est convexe.</li>
+				<li>Un rayon passant par C (cas concave) ou dont le prolongement passe par C (cas convexe) rebrousse chemin.</li>
+				<li>Un rayon arrivant en S est réfléchi de façon symétrique par rapport à l’axe optique.</li>
+			</ul>
+		</li>
+		<li>Une fois les rayons tracés on détermine si l’image est réelle ou virtuelle. Si les rayons issus de B se coupent effectivement en B’, alors B’ est une image réelle. On pourra la capturer sur un écran. Si les rayons issus de B divergent après réflexion en semblant provenir de B’, alors B’ sera une image virtuelle visible à l’œil nu mais que l’on ne pourra pas capturer sur un écran.</li>
+	</ul>
+	<figure class="pleine-page" id="Fig11">
+		<img loading="lazy" src="./img/miroirs/COURS_miroirs-13.svg" alt="Construction de l'image d'un objet réel, donnée par un miroir sphérique" width="700">
+		<img loading="lazy" src="./img/miroirs/COURS_miroirs-14.svg" alt="Construction de l'image d'un objet virtuel, donnée par un miroir sphérique" width="700">
+		<figcaption>Construction de l'image d'un objet donnée par un miroir sphérique. L'objet (en rouge) est réel quand il est à gauche du miroir, et virtuel quand il est à droite. Idem pour l’image (en gris).</figcaption>
+	</figure>
+
+	<h3 id="formule-de-conjugaison">Formule de conjugaison</h3>
+	<p>La formule de conjugaison est la relation qui relie la position objet A avec la position de l'image A'. On l'obtient rigoureusement à l'aide des lois de Descartes, mais on peut l'obtenir à l'aide de considérations géométriques (les notions de foyers objet et image étant admises). Pour cela nous allons calculer le grandissement transversal de deux manières différentes.</p>
+	<figure class="pleine-page" id="Fig12">
+		<img loading="lazy"  src="./img/miroirs/COURS_miroirs-15.svg"  alt="Les différentes étapes de la construction d'image avec un miroir concave" width="760">
+		<figcaption>Les différentes étapes de la construction d'image avec un miroir concave.</figcaption>
+	</figure>
+	<p>Aidons nous de la formation d'une image réelle par un miroir concave ; les résultats se généraliseront à toutes les situations et pour tous les miroirs sphériques. Les formules de Thales permettent d'exprimer différemment le grandissement \(\overline{\text{A'B'}}/\overline{\text{AB}}\) (cf. <a href="#Fig12">Fig.12</a>)&nbsp;:</p>
+	\begin{align}
+		\gamma_\text{t}	&=\frac{\overline{\text{FA'}}}{\overline{\text{FS}}}\quad \text{(triangles A'B'F et FHS)}\notag\\
+		\gamma_\text{t}	&=\frac{\overline{\text{FS}}}{\overline{\text{FA}}}\quad \text{(triangles SH'F et FBA)}\notag\\
+		\gamma_\text{t}	&=-\frac{\overline{\text{SA'}}}{\overline{\text{SA}}}\quad \text{(triangles SA'H'' et SAB)}\notag
+	\end{align}
+	<p>Posons \(f'=\overline{\text{SF'}}\) et \(f=\overline{\text{SF}}\) ; bien sûr ici \(f=f'\). Les deux premières formules du grandissement permettent d'obtenir deux lois équivalentes&nbsp;: 
+	<div class="cadre">
+		<h3>Relations de conjugaison</h3>
+		<ul>
+			<li>Loi de Newton (relation avec origine aux foyers)&nbsp;: 
+				\[\overline{\text{F'A'}}\times\overline{\text{FA}}=ff'\]
+			</li>
+			<li>En développant \(\overline{\text{FA}}=\overline{\text{FS}}+\overline{\text{SA}}\) et \(\overline{\text{F'A'}}=\overline{\text{F'S}}+\overline{\text{SA'}}\), puis en divisant par \(f\,\overline{\text{SA}}\,\overline{\text{SA'}}\) on obtient la relation avec origine au sommet&nbsp;:
+				\[
+				\frac{1}{\overline{\text{SA}}}+\frac{1}{\overline{\text{SA'}}} = 
+				\frac{2}{\overline{\text{SC}}}=\frac{1}{f}=\frac{1}{f'}
+				\]
+			</li>
+		</ul>
+	</div>
+	<div class="exemple">
+		<h3>Exemple</h3>
+		<p>On dispose d'un petit miroir de poche concave de rayon de courbure \(R=2\,\mathrm{m}\). Calculons la position de notre reflet et le facteur d'agrandissement si notre visage est à 20&thinsp;cm du miroir.</p>
+		<p>Le miroir étant concave on a \(\overline{\text{SC}}=-R\). Trouvons la position de l'image A' d'un objet réel situé à 20&thinsp;cm&nbsp;:
+		\[\frac{1}{\overline{\text{SA}}}+\frac{1}{\overline{\text{SA'}}} =
+		-\frac{2}{R}	\quad\text{soit}\quad
+		\overline{\text{SA'}}=\left(\frac{-2}{R}-\frac{1}{\overline{\text{SA}}}\right)^{-1}	\]
+		<p>Avec \(\overline{\text{SA}}=-20\,\mathrm{cm}\) cela donne \(\overline{\text{SA'}}=25\,\mathrm{cm}\). L'image est donc virtuelle. Le grandissement vaut</p>
+		\[	\gamma_\text{t}=-\frac{\overline{\text{SA'}}}{\overline{\text{SA}}}=1{,}25	\]
+		<p>L'image est donc agrandie de 25% et à l'endroit.</p>
+	</div>
+	<div id="biblio">
+		<h3>Pour en savoir plus...</h3>
+		<ol>
+		<li id="Roussel:2019">
+			<span class="author">J. Roussel</span>
+			<span class="article"><a href="../simulations/aberrations-miroir.php">Aberrations géométriques d'un miroir</a></span>[en ligne], 2019. Disponible sur 
+			<span class="site"><a href="https://femto-physique.fr">femto-physique.fr</a></span>
+		</li>	
+		</ol>
+	
+	</div>
+	<nav id="navArticle"><!-- Table des matières -->
+		<h4>Les miroirs<i class="fa-light fa-list"></i></h4>
+		<ul>
+			<li>
+				<h2><a href="#section-1">Généralités sur les systèmes optiques</a></h2>
+				<h3><a href="#section-1.1">Stigmatisme</a></h3>
+				<h3><a href="#aplanétisme">Aplanétisme</a></h3>
+				<h3><a href="#exemples">Exemples</a></h3>
+				<h2><a href="#le-miroir-sphérique-dans-lapproximation-de-gauss">LE MIROIR SPHÉRIQUE DANS L'APPROXIMATION DE GAUSS</a></h2>
+				<h3><a href="#description">Description</a></h3>
+				<h3><a href="#notion-de-foyers">Notion de foyers</a></h3>
+				<h3><a href="#construction-des-rayons-lumineux">Construction des rayons lumineux</a></h3>
+				<h3><a href="#formule-de-conjugaison">Formule de conjugaison</a></h3>
+			</li>
+		</ul>	
+	</nav><!-- /table des matieres -->
+	</article>	
+	<nav>
+		<a class="prec" href="lois-de-descartes.php">
+			<span class="icon-prec">Chap. préc.</span>
+			<span>Les lois de l'optique géométrique</span>
+		</a>
+		<a class="next" href="lentilles-minces.php">
+			<span class="icon-next">Chap. suivant</span>
+			<span>Les lentilles minces</span>
+		</a>
+	</nav>
+</main>
+<footer>
+		<nav id="menu">
+			<div>
+				<h3>TOUS LES CHAPITRES </h3>
+				<p><a href="./index.php" class="icon-int"> Sommaire</a></p>
+<p><a href="./notations-en-optique.php" class="icon-notations">Notations</a></p>
+<h4>Partie I - Optique géométrique</h4>
+<p><a href="./lois-de-descartes.php" class="icon-int">Les lois de l'optique géométrique</a></p>
+<p><a href="./miroirs-spheriques.php" class="icon-int">Les miroirs</a></p>
+<p><a href="./lentilles-minces.php" class="icon-int">Les lentilles minces</a></p>
+<p><a href="./instruments.php" class="icon-int">Quelques instruments d'optiques</a></p>
+<h4>Complément</h4>
+<p><a href="./principe-de-fermat.php" class="icon-int">Le principe de Fermat</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optgeo.pdf">Partie I en PDF</a>
+</p>
+<h4>Partie II - Optique ondulatoire</h4>
+<p><a href="./modele-scalaire.php" class="icon-int">Modèle scalaire de la lumière</a></p> 
+<p><a href="./interference-a-deux-ondes.php" class="icon-int">Interférence à deux ondes</a></p>
+<p><a href="./interference-a-N-ondes.php" class="icon-int">Interférence à N ondes</a></p>
+<p><a href="./diffraction-de-fresnel.php" class="icon-int">Théorie de la diffraction</a></p>
+<p><a href="./diffraction-de-fraunhofer.php" class="icon-int">Diffraction de Fraunhofer</a></p>
+<h4>Compléments</h4>
+<p><a href="./coherence.php" class="icon-int">Notion de cohérence</a></p>
+<p><a href="./laser.php" class="icon-int">Introduction à la physique du laser</a></p>
+<p><a href="./doppler.php" class="icon-int">L'effet Doppler</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optond.pdf">Partie II en PDF</a>
+</p>
+	
+			</div>
+			<div>
+				<h3>&Agrave; voir</h3>
+				<ul class="fa-ul">
+<li><a href="https://payhip.com/femto"><span class="fa-li"><i class="fa-light fa-pen-to-square"></i></span>Le coin des Exercices</a></li>
+<li><a href="https://femto-physique.fr/quiz/index.php"><span class="fa-li"><i class="fa-light fa-square-check"></i></span>Le coin des Quiz</a></li>
+<li><a href="https://femto-physique.fr/simulations/index.php"><span class="fa-li"><i class="fa-light fa-sliders"></i></span>La page des simulations</a></li>
+<li><a href="https://femto-physique.fr/omp/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Outils et Méthodes pour la Physique</a></li>
+<li><a href="https://femto-physique.fr/electromagnetisme/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électromagnétisme</a></li>
+<li><a href="https://femto-physique.fr/electrocinetique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électrocinétique</a></li>
+<li><a href="https://femto-physique.fr/mecanique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique newtonienne</a></li>
+<li><a href="https://femto-physique.fr/mecanique_des_fluides/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique des fluides</a></li>
+<li><a href="https://femto-physique.fr/thermodynamique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span><span class="new">new</span>Le cours de thermodynamique</a></li>
+<li><a href="https://femto-physique.fr/physique_statistique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de physique statistique</a></li>
+<li><a href="https://femto-physique.fr/analyse-numerique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Introduction à l'analyse numérique</a></li>
+</ul>	
+			</div>
+		</nav>
+		<p>FEMTO &mdash; <strong>Cours d'optique</strong> &mdash; 
+			<a id="copyright" rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
+				<i class="fa-brands fa-creative-commons fa-lg"></i>
+				<i class="fa-brands fa-creative-commons-by fa-lg"></i>
+				<i class="fa-brands fa-creative-commons-nc fa-lg"></i>
+			</a>
+		</p>
+	</footer>
+<!-- ========== LES SCRIPTS ==============	 -->
+<script defer src="https://kit.fontawesome.com/e53cdcfd02.js" crossorigin="anonymous"></script>	
+</body>
+</html>

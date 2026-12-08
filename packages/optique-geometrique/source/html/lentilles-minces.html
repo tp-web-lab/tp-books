@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="fr" prefix="og: https://ogp.me/ns#">
+<head>
+	<link rel="canonical" href="https://femto-physique.fr/optique/lentilles-minces.php">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title>LES LENTILLES MINCES</title>
+	<meta name="description" content=">Cours et exercices sur les lentilles minces dans l'approximation paraxiale de l'optique géométrique. L'approche est	essentiellement descriptive et repose sur la maîtrise de la construction des rayons lumineux.">
+	<meta name="author" content="Jimmy Roussel">
+	<!-- Favicons -->
+    <link rel="icon" href="../images/favicon.ico" sizes="any">
+    <link rel="icon" href="../images/favicon.png" type="image/png">
+    <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="../images/favicon-64.png" sizes="64x64" type="image/png">
+    <link rel="icon" href="../images/favicon-96.png" sizes="96x96" type="image/png">
+	<meta property="og:title" content="LES LENTILLES MINCES">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://femto-physique.fr/optique/lentilles-minces.php">
+	<meta property="og:image" content="https://femto-physique.fr/images/OG-optique.jpg">
+	<link rel="stylesheet" href="../katex/katex.min.css">
+	<link rel="stylesheet" href="../css/style-cours.css?v=10">
+	<script defer src="../katex/katex.min.js"></script>
+	<script defer src="../katex/contrib/auto-render.min.js" onload="renderMathInElement(document.body, { leqno: true });"></script>
+</head>
+
+<body ontouchstart="">
+<header>
+	<a class="logo" href="https://femto-physique.fr/index.html">F</a>
+	<h1>Cours <strong>d'Optique</strong></h1>
+	<a class="button" href="#menu"><i class="fa fa-bars" title="Menu"></i></a>
+</header>
+
+<main>
+	<aside id="Apropos">
+	<h2>Lentilles minces dans l'approximation de Gauss</h2>
+	<p>Création&nbsp;:&nbsp;<time datetime="2011-08">Août 2011</time>Mise à jour&nbsp;:&nbsp;<time datetime="2026-05-02">Mai 2026</time></p>
+		<ul>
+			<li>
+				<p class="icon-tag">Lentilles convergente et divergente, défauts géométriques et chromatiques, foyers image et objet, construction des images, formules de conjugaison, association de deux lentilles accolées.</p>
+			</li>
+			<li>
+				<p><a class="icon-download" href="http://payhip.com/b/dfVi">Exercices corrigés</a></p>
+				<p><a class="icon-download" href="tikz/lentilles_tikz.zip">Code Ti<em>k</em>Z des figures</a></p>
+				<p><a href="https://github.com/JimRou/template_kaobook"><i class="fa-brands fa-github"></i> Template Latex</a></p>
+			</li>
+		</ul>	
+	</aside>
+	<article>
+	<p id="resume">Cette fiche de cours porte sur les lentilles minces. L'approche est	essentiellement descriptive et repose sur la maîtrise de la construction des rayons lumineux.</p>
+	
+	<h2 id="généralités">Propriétés des lentilles minces</h2>
+	<h3 id="description">Description</h3>
+	<div class="center">
+		<div>
+			<p>Une lentille mince est formée par l’association de deux dioptres sphériques de grand rayon de courbure par rapport à l’épaisseur de la lentille. Plus précisément, si l'on note \(R_{1}\), \(R_{2}\) les rayons de courbure, \(\mathrm{C_{1}}\), \(\mathrm{C_{2}}\) les centres de courbure et \(e\) l'épaisseur de la lentille, on a</p>
+			\[e \ll R_{1}\qquad e \ll R_{2}\qquad \text{et}\quad e\ll C_{1}C_{2}\]
+			<p>Dans l’approximation des lentilles minces, les sommets \(\mathrm{S_{1}}\) et \(\mathrm{S_{2}}\) sont considérés confondus en un point O appelé <em>centre optique</em>. On considèrera que les lentilles sont plongées dans l'air d'indice \(n'\simeq 1\). On distingue deux types de lentilles&nbsp;:</p>
+		</div>
+		<figure id="Fig1">
+			<img src="./img/lentilles/lentille.svg"  alt="Lentille optique" width="270" >
+			<figcaption>Lentille optique.</figcaption>
+		</figure>
+	</div>
+	<ul>
+		<li>les lentilles à bords minces qui sont convergentes,</li>
+		<li>les lentilles à bords épais qui sont divergentes.</li>
+	</ul>
+	<figure class="center" id="Fig2">
+		<img src="./img/lentilles/lentilles_minces.svg" alt="Les différentes formes de lentilles minces">
+		<figcaption>Les différentes formes de lentilles minces.</figcaption>
+	</figure>
+
+	<h3 id="aberrations-géométriques">Aberrations géométriques</h3>
+	<p>La lentille n’est pas un système rigoureusement stigmatique. On dit que la lentille présente des <em>aberrations géométriques</em>. La figure ci-dessous montre qu'une lentille plan-convexe donne d'un point à l'infini sur l'axe une image ponctuelle à condition que son épaisseur soit faible devant son rayon de courbure ou, ce qui est équivalent, que les rayons considérés soient peu éloignés de l'axe optique. On pourrait montrer qu'il faut également que l'inclinaison des rayons soit faible.</p>
+	<figure class="center" id="Fig3">
+		<img src="./img/lentilles/lentille_astigmate.svg" alt="Aberrations géométriques d'une lentille convergente plan-convexe.">
+		<figcaption>Aberrations géométriques&nbsp;: simulation du trajet de la lumière traversant deux lentilles convergentes plan-convexe de même rayon de courbure et d'épaisseur différente.</figcaption>
+	</figure>
+	<div class="cadre">
+		<h3 id="approximation_de_gauss">Approximation de Gauss</h3>
+		<p>Les défauts des lentilles s'observent surtout quand les rayons sont très inclinés par rapport à l'axe optique ou très éloignés de l'axe optique. L'<em>approximation de Gauss</em> ou l'<em>approximation paraxiale</em> consiste à se limiter aux rayons peu inclinés et peu éloignés de l'axe optique. Dans ce cadre, on admettra que </p>
+		<ul>
+			<li>Les lentilles sont stigmatiques&nbsp;: l'image d'un point est un point. C'est ce qui permet la formation des images.</li>
+			<li>Les lentilles sont aplanétiques&nbsp;: l'image d'un objet perpendiculaire à l'axe optique est perpendiculaire à l'axe optique.</li>
+		</ul>
+		<p><a class="icon-int" href="https://femto-physique.fr/simulations/aberrations-lentille.php">Simulation</a></p>
+	</div>
+
+	<h3 id="aberrations-chromatiques">Aberrations chromatiques</h3>
+	<figure class="center" id="Fig4">
+		<img src="./img/lentilles/lentille_dispersive.svg" alt="Aberrations chromatiques">
+		<figcaption>Aberrations chromatiques&nbsp;: le trajet des rayons lumineux dépend de la longueur d'onde.</figcaption>
+	</figure>
+	<p>L’indice variant avec la longueur d’onde (phénomène de dispersion), la lumière rouge n’aura pas le même comportement que la lumière bleue. Ainsi, en lumière polychromatique, l’image que donne une lentille sera <button class="tooltip">irisée<span class="tooltiptext">Qui a les couleurs de l’arc-en-ciel.</span></button>. On parle alors d’<em>aberrations chromatiques</em>. On lutte contre ce défaut en ajoutant des lentilles qui permettent de compenser la dispersion chromatique (<em>cf.</em> <a href="#lentilles-accolées">§2.4-Lentilles-accolées</a> ).</p>
+
+	<h3 id="notion-de-foyers">Notion de foyers</h3>
+	<p>Dans le cadre de l’approximation de Gauss, l’image d’un point est un point. Deux points jouent un rôle particulier dans les lentilles&nbsp;: il s’agit des <strong>foyers objet et image</strong>.</p>
+	<p><strong>Foyer image &mdash;</strong> Par définition, l’image d’un point à l’infini sur l’axe est le foyer image F’. Dans le cas d’une lentille convergente, le foyer image est réel alors qu’il a le statut d’image virtuelle pour une lentille divergente.</p>
+	<p>On définit la distance focale image \(f' \stackrel{\text{def}}= \overline{\text{OF'}}\).</p>
+	<figure class="center" id="Fig5">
+		<img loading="lazy" src="./img/lentilles/foyer_image.svg"  alt="Foyer image">
+		<figcaption>Foyers images.</figcaption>
+	</figure>
+	<p><strong>Foyer objet &mdash;</strong> Par définition, un objet lumineux placé au foyer objet F aura pour image un point à l'infini sur l'axe. Dans le cas d'une lentille convergente, le foyer objet  est réel  alors qu'il a le statut d'objet virtuel pour une lentille divergente. De façon analogue, on définit la distance focale objet \(f \stackrel{\text{def}}= \overline{\text{OF}}\).</p>
+	<figure class="center" id="Fig6">
+		<img loading="lazy" src="./img/lentilles/foyer_objet.svg"  alt="Foyer objet">
+		<figcaption>Foyers objets.</figcaption>
+	</figure>
+	<div class="cadre">
+		<h3>À retenir</h3>
+		<p>On admettra que dans le cas des lentilles minces dont les milieux extrêmes sont identiques, on a</p> 
+		\[f=\overline{\text{OF}}=-\overline{\text{OF'}}=-f'\]
+	</div>
+	<div class="center">
+		<div>
+			<p>Cette relation est évidente pour les lentilles symétriques (principe du retour inverse de la lumière) ; dans ce cas O est le centre de symétrie de la lentille. Elle est valable pour les lentilles asymétriques parce que l'on se place dans l'approximation des lentilles infiniment minces. On montre également que dans ce cas, tout rayon passant par le centre optique O n'est pas dévié.</p>
+			<p>Pour quantifier la capacité à faire converger les rayons on définit la <strong>vergence</strong> \(V\) d'une lentille par</p>
+			\begin{equation}
+				\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+				\(\displaystyle
+				V\stackrel{\text{def}}=\frac{n'}{f'}=\frac{1}{f'} \quad\text{si}\quad n'=1
+				\notag
+				\)\quad}
+				\;\color{#FF9D00}{\heartsuit}
+			\end{equation}
+			<p>Il s'agit donc d'une quantité algébrique qui a la dimension de l'inverse d'une longueur. Dans le SI, on l'exprime en dioptrie (&delta;)&nbsp;: 1&nbsp;&delta;&nbsp;=&nbsp;1&nbsp;m<sup>-1</sup>.</p>
+		</div>
+		<p class="remarque">On montre que \(V=k(n-1)\), où \(n\) est l'indice du matériaux dans lequel est taillée la lentille et \(k\) un facteur  géométrique qui dépend des courbures des dioptres formant la lentille. On comprend ainsi l'origine des aberrations  chromatiques&nbsp;: le foyer rouge n'est pas au même endroit que le foyer bleu à cause de la dispersion.</p>
+	</div>
+	<ul>
+		<li>Si \(V&gt;0\) la lentille est convergente et F' est à droite de O.</li>
+		<li>Si \(V&lt;0\) la lentille est divergente et F' est à gauche de O</li>
+	</ul>
+
+	<h3 id="plans_focaux">Plans focaux</h3>
+	<p>On appelle <em>plan focal image</em>, le plan perpendiculaire à l'axe optique passant par F'. De même, on appelle <em>plan focal objet</em>, celui perpendiculaire à l'axe optique et passant par F.</p>
+	<p>Du fait de l'aplanétisme supposé des lentilles minces, on peut affirmer que l'image d'un point à l'infini se situe dans le plan focal image. Il découle de la même façon que toute objet situé dans le plan focal objet a son image située à l'infini (pas nécessairement sur l'axe optique).</p>
+	<figure class="pleine-page" id="Fig7">
+		<img loading="lazy" src="./img/lentilles/plans_focaux.svg" alt="Image d'un point à l'infini hors de l'axe et d'un point du plan focal objet (construction pour une lentille convergente)" width="760">
+		<figcaption>Image d'un point à l'infini hors de l'axe et d'un point du plan focal objet (construction pour une lentille convergente).</figcaption>
+	</figure>
+
+	<!--======================== section II ================================================ -->
+	<h2 id="formation-des-images">Formation des images </h2>
+
+	<h3 id="construction-des-rayons-lumineux">Construction des rayons lumineux</h3>
+	<p>Pour construire l’image d’un objet étendu on obéira à ces quelques principes&nbsp;:</p>
+	<ul>
+		<li>On se placera dans l’approximation de Gauss&nbsp;: il y a donc stigmatisme approché et aplanétisme approché. Pour trouver l’image d’un point il suffit de considérer deux rayons issus de ce point&nbsp;; tous les autres issus du même point passeront par le point image. De plus, l’image d’un point sur l’axe optique étant sur l’axe optique, pour trouver l’image d’un objet droit vertical AB (A est sur l’axe optique et B est l’extrémité de l’objet) il suffit de trouver B’ l’image de B&nbsp;; on sait alors que l’image est A’B’ avec A’ situé sur l’axe optique tel que A’B’ est perpendiculaire à l’axe optique.</li>
+		<li>Avant toute chose il faut placer l’objet. Si l’objet AB est réel, il est forcément à gauche de la lentille et les rayons sont issus de chaque point de l’objet. Si l’objet est virtuel, il se situe à droite de la lentille et les rayons “objets” se dirigent vers l’objet mais sont réfractés <em>avant</em> d’atteindre l’objet.</li>
+		<li>Pour trouver l’image d’un point il faut choisir des rayons dont on connait le comportement.
+			<ul>
+				<li>un rayon horizontal arrivant sur une lentille convergera en F’ si elle est convergente et divergera en semblant provenir de F’ si la lentille est divergente.</li>
+				<li>un rayon passant ou se prolongeant en F ressortira horizontalement.</li>
+				<li>un rayon passant par O n’est pas dévié (Propriété valable si les milieux extrêmes sont identiques, ce que l'on supposera dans nos constructions).</li>
+			</ul>
+		</li>
+		<li>Une fois les rayons tracés on détermine si l’image est réelle ou virtuelle. Si les rayons issus de B se coupent effectivement en B’, alors B’ est une image réelle. On peut la capturer sur un écran. Si les rayons issus de B divergent après réfraction en semblant provenir de B’, alors B’ est une image virtuelle visible à l’œil nu mais que l’on ne peut pas capturer directement sur un écran.</li>
+	</ul>
+	<figure  class="simu-center" style="position:relative">
+		<div id="sketch" style="width:640px"></div>
+		<figcaption>Construction des rayons lumineux avec une lentille : déplacez l'objet pour tester les  différentes situations.<br>
+			<a class="icon-int" href="https://femto-physique.fr/simulations/lentilles-minces.html">VERSION PLEIN ÉCRAN</a></figcaption>
+	</figure>
+	
+	<h3 id="formules-de-conjugaison">Formules de conjugaison</h3>
+	<p>La formule de conjugaison d'une lentille mince s'établit rigoureusement à l'aide des lois de Descartes, mais on peut l'obtenir à partir de la notion de foyers (une fois leur existence postulée). Pour cela, comme avec les miroirs, il suffit d'exprimer le grandissement de différentes manières à l'aide des lois de Thales.</p>
+	<figure class="center" id="Fig9">
+		<img loading="lazy" src="./img/lentilles/demo_relation_conjugasion_4.svg" alt="Les deux triangles grisés sont équivalents">
+		<figcaption>Les deux triangles grisés sont équivalents.</figcaption>
+	</figure>
+	<p>À partir des deux triangles grisés de la <a href="#Fig9">Fig.9</a> on déduit</p>
+	\[\gamma=\frac{\overline{\rm A'B'}}{\overline{\text{AB}}} = 
+	\frac{\overline{\text{F'A'}}}{\overline{\text{F'O}}}\]
+	<figure id="Fig10" class="center">
+		<img loading="lazy" src="./img/lentilles/demo_relation_conjugasion_3.svg" alt="Les deux triangles grisés sont équivalents">
+		<figcaption>Les deux triangles grisés sont équivalents.</figcaption>
+	</figure>	
+	<p>À partir des deux triangles grisés de la <a href="#Fig10">Fig.10</a> on trouve une autre expression du grandissement&nbsp;:</p> 
+	\[\gamma=\frac{\overline{\rm A'B'}}{\overline{\text{AB}}} =  
+	\frac{\overline{\text{FO}}}{\overline{\text{FA}}}\]
+	<p>Si l'on pose \(f'=\overline{\text{OF'}}\) et \(f=\overline{\text{OF}}\), les deux relations précédentes permettent d'obtenir la relation de conjugaison avec origine aux foyers (dite formule de Newton)&nbsp;:</p>
+	<div class="cadre">
+		<h3>Relation de Newton</h3>
+		\[
+		 \overline{\text{F'A'}}\cdot\overline{\text{FA}}=f\,f'
+		 \]
+	</div>
+	<p>On peut aussi préférer une relation qui exprime les positions de l'image et de l'objet par rapport au centre. Partant de la relation précédente on peut écrire</p>
+	\[(\overline{\text{F'O}}+\overline{\text{OA'}})(\overline{\text{FO}}+\overline{\text{OA}})=ff'\]
+	<p>Si les milieux extrêmes sont identiques on a \(f=-f'=\overline{\text{OF}}=-\overline{\text{OF'}}\) de sorte que la relation devient</p>
+	\[	(\overline{\text{OA'}}-f')(\overline{\text{OA}}+f')=-f'^2	\]
+	<p>Développons puis divisons par \(f'\overline{\text{OA'}}\,\overline{\text{OA}}\). On trouve</p>
+	<div class="cadre">
+		<h3>Relation de Descartes</h3>
+		\[
+		\frac{1}{\overline{\text{OA'}}}-\frac{1}{\overline{\text{OA}}}=\frac{1}{f'}
+		\]
+	</div>
+	<div class="center">
+		<div>
+			<p>Relation avec origine au centre (dite loi de Descartes). Notez que cette relation est moins générale que la relation de Newton puisqu'elle suppose \(f'=-f\). Notez également que dans ce cas, le rayon passant par O n'est pas dévié ce qui permet de relier le grandissement aux positions relatives de A et A' via la relation</p>
+			\begin{equation}
+				\fcolorbox{#FFFFFF}{#FFF8F0}{\quad
+				\(\displaystyle
+				\gamma=
+				\frac{\overline{\rm A'B'}}{\overline{\text{AB}}} =
+				\frac{\overline{\text{OA'}}}{\overline{\text{OA}}}
+				\notag			
+				\)\quad}
+				\;\color{#FF9D00}{\heartsuit}
+			\end{equation}
+		</div>
+		<p class="remarque">Bien que le raisonnement s'appuie sur la construction d'une image par une lentille convergente, les résultats obtenus sont valables pour toutes les lentilles minces.</p>
+	</div>
+
+	<h3 id="projection-dune-image">Projection d’une image</h3>
+	<p>Il est courant de vouloir agrandir un objet pour en apprécier les détails en projetant l’objet réel sur un écran. Les constructions géométriques précédentes montrent que la relation \(\text{objet réel} \xrightarrow{\mathcal{L}}\text{image réelle}\) n’est possible qu’avec une lentille convergente. La technique de projection consiste alors à éclairer un objet réel puis à placer une lentille convergente et enfin à placer un écran pour recueillir l’image réelle. Notons \(D\) la distance objet–écran, \(x\) la distance objet–lentille et \(f'\) la distance focale image de la lentille. D’après la formule de conjugaison on a</p>
+	\[\frac{1}{D-x}+\frac{1}{x}=\frac{1}{f'}\]
+	<p>ce qui donne l’équation du second degré suivante</p>
+	\[x^2−D\,x+f'\,D = 0\]
+	<p>équation qui a deux solutions réelles à condition que le discriminant soit positif&nbsp;:</p>
+	\[\Delta=D^{2}-4f'D\geq0\Rightarrow D\geq4f'\]
+	<P>Il faut donc une distance objet–écran supérieure à 4 fois la distance focale de la lentille.</p>
+	<ul>
+		<li>Lorsque \(D=4f'\) la racine est double et vaut \(x=D/2\)&nbsp;: la lentille est donc au milieu entre l’objet et l’écran. On parle d’un <strong>montage 2f-2f</strong>. Dans ce cas le grandissement vaut -1&nbsp;; l’image est donc simplement renversée.</li>
+		<li>Lorsque \(D&gt;4f'\) il y a deux positions possibles&nbsp;: \(x_{\pm}=\frac{D}{2}\left(1\pm\sqrt{1-4f'/D}\right)\). Lorsque la lentille est proche de l'objet (\(x=x_{-}\)), le grandissement \(\gamma_{-}\) est -en valeur absolue- supérieur à 1&nbsp;: l'image est renversée et agrandie. Lorsque la lentille est placée loin de l'objet (\(x=x_{+}\)), le grandissement \(\gamma_{+}\) est -en valeur absolue- inférieur à 1&nbsp;: l'image est renversée et rétrécie. Il est facile de montrer que 				\[\gamma_{-}\gamma_{+}=1\]
+		</li>
+	</ul>
+	<div class="cadre">
+		<h3>À retenir</h3>
+		<p>Quand on veut agrandir un objet en le projetant sur un écran à l'aide d'une lentille convergente on a intérêt à utiliser une lentille de petite focale, à placer l'objet près de la lentille mais à une distance supérieure à \(f'\)	puis à placer un écran assez loin de telle sorte que \(D>4f'.\) Il suffit ensuite de jouer sur la position de la lentille pour voir apparaître une image nette sur l'écran.</p>
+	</div>
+
+	<h3 id="lentilles-accolées">Lentilles accolées</h3>
+	<p>Considérons deux lentilles \(\mathcal{L}_{1}\) et \(\mathcal{L}_{2}\), de vergence \(V_{1}\) et \(V_{2}\) et montrons qu'en les accolant on constitue un système optique qui se comporte comme une lentille mince.</p>
+	<p>Considérons un point lumineux A sur l'axe optique. La lentille \(\mathcal{L}_{1}\) en donne une image \(A_{1}\) qui devient objet pour \(\mathcal{L}_{2}\) laquelle en donne une image finale A'.</p>
+	\[	\text{A}  \quad\xrightarrow{\mathcal{L}_1}\quad  \text{A}_1
+	\quad\xrightarrow{\mathcal{L}_2}\quad  \text{A'}\]
+	<p>Relions la position de A' avec celle de A par rapport au centre optique commun, appelé O. On a</p>
+	\[	\frac{1}{\overline{\mathrm{OA_{1}}}}-\frac{1}{\overline{\text{OA}}}=V_{1}
+		\quad\text{et}\quad
+		\frac{1}{\overline{\text{OA'}}}-\frac{1}{\overline{\mathrm{OA_{1}}}}=V_{2}	\]
+	<p>d'où l'on déduit en sommant ces relations&nbsp;:</p>
+	\[\frac{1}{\overline{\text{OA'}}}-\frac{1}{\overline{\text{OA}}}=V_{1}+V_{2}\]
+	<div class="cadre">
+		<h3>Vergence de deux lentilles accolées</h3>
+		<p>Deux lentilles minces accolées se comportent comme une lentille mince de centre optique le centre des deux lentilles et de vergence équivalente</p>
+		\[	V_\text{eq}=V_{1}+V_{2}	\]
+	</div>
+	<div class="exemple">
+		<h3>Application&nbsp;: lentille achromatique</h3>
+		<p>Pour corriger les défauts chromatiques d'une lentille on accole en général une lentille très dispersive de faible vergence et de signe opposé pour former un système achromatique (on dit un achromat).</p>
+		<p>Considérons une lentille convergente d'indice \(n_{1}\) et de vergence \(V_{1}\) et une lentille divergente d'indice \(n_{2}\) (taillée dans un matériau différent) que l'on accole à la lentille convergente. La vergence de l'ensemble est \(V=V_{1}+V_{2}=k_{1}(n_{1}-1)+k_{2}(n_{2}-1)\) où \(k_{1}\) et \(k_{2}\) sont des facteurs géométriques. Lorsque la longueur d'onde varie, la vergence varie (dispersion) de \(\text{d}V = k_{1}\text{d}n_{1} + k_{2}\text{d}n_{2}\). On cherche par exemple à ce que la vergence soit la même pour deux longueurs d'ondes extrêmes du spectre visible&nbsp;: l'une bleue l'autre rouge. On doit donc avoir \(k_{1}(n_{1B} - n_{1R}) + k_{2}(n_{2B} - n_{2R}) = 0\). Ainsi il faut choisir un matériaux telle que</p>
+		\[\frac{k_{2}}{k_{1}}=-\frac{n_{1B}-n_{1R}}{n_{2B}-n_{2R}}\]
+		<p>Ainsi un rayon rouge convergera au même endroit que le rayon bleu. Pour un rayon jaune, le foyer sera peu éloigné.<br>Cette correction modifie la vergence de l'ensemble. En effet, on obtient</p>
+		\[V=k_{1}[(n_{1}-1)-\frac{n_{1B}-n_{1R}}{n_{2B}-n_{2R}}(n_{2}-1)]\]
+		<p>Notons au passage que si l'on choisit deux matériaux identiques, alors l'achromat est forcément afocal (\(V=0\) si \(n_{2}=n_{1}\)). En général on souhaite que la correction modifie peu la focale de la lentille que l'on corrige, c'est pourquoi on utilise un matériaux telle que \(n_{2B}-n_{2R}\gg n_{1B}-n_{1R}\) : il faut donc choisir un matériau correcteur très dispersif comme par exemple du Flint extra dense.</p>
+		<table style="margin:auto;">
+			<caption>Indice (pour le jaune) et dispersion d'indice, pour quelques verres.</caption>
+			<tr><th>Verre</th><th>Indice</th><th>Dispersion \(n_\text{B}-n_\text{R}\)</th></tr>
+			<tr><td>Fluorine CaF<sub>2</sub></td><td>1,4895</td><td>7,2.10<sup>-3</sup></td></tr>		
+			<tr><td>Crown C</td><td>1,5125</td><td>8,5.10<sup>-3</sup></td></tr>
+			<tr><td>Light Flint (LF1)</td><td>1,5731</td><td>13,4.10<sup>-3</sup></td></tr>		
+			<tr><td>Flint (LaK10)</td><td>1,72</td><td>14,3.10<sup>-3</sup></td></tr>
+			<tr><td>Flint Extra Dense (SF6)</td><td>1,8052</td><td>31,6.10<sup>-3</sup></td></tr>
+		</table>
+	</div>
+	<!-- Table des matières -->
+	<nav id="navArticle">
+		<h4>Lentilles minces<i class="fa-light fa-list"></i></h4>
+		<ul>
+			<li>
+				<h2><a href="#généralités">Propriétés des lentilles minces</a></h2>
+				<h3><a href="#description">Description</a></h3>	
+				<h3><a href="#aberrations-géométriques">Aberrations géométriques</a></h3>
+				<h3><a href="#aberrations-chromatiques">Aberrations chromatiques</a></h3>
+				<h3><a href="#notion-de-foyers">Notion de foyers</a></h3>
+				<h3><a href="#plans_focaux">Plans focaux</a></h3>		
+			</li>
+			<li>
+				<h2><a href="#formation-des-images">FORMATION DES IMAGES</a> </h2>
+				<h3><a href="#construction-des-rayons-lumineux">Construction des rayons lumineux</a></h3>
+				<h3><a href="#formules-de-conjugaison">Formules de conjugaison</a></h3>
+				<h3><a href="#projection-dune-image">Projection d'une image</a></h3>
+				<h3><a href="#lentilles-accolées">Lentilles-accolées</a></h3>
+				<p><strong><i class="fa-light fa-sliders"></i>SIMULATIONS</strong></p>
+				<p><a  href="#sketch">Construction des rayons lumineux avec une lentille mince</a></p>
+			</li>
+		</ul>	
+	</nav>
+	<!-- /table des matières -->
+	</article>
+	<nav>
+		<a class="prec" href="miroirs-spheriques.php">
+			<span class="icon-prec">Chap. préc.</span>
+			<span>Les miroirs</span>
+		</a>
+		<a class="next" href="instruments.php">
+			<span class="icon-next">Chap. suivant</span>
+			<span>Quelques instruments d'optiques</span>
+		</a>
+	</nav>
+</main>
+<footer>
+	<nav id="menu">
+		<div>
+			<h3>TOUS LES CHAPITRES </h3>
+			<p><a href="./index.php" class="icon-int"> Sommaire</a></p>
+<p><a href="./notations-en-optique.php" class="icon-notations">Notations</a></p>
+<h4>Partie I - Optique géométrique</h4>
+<p><a href="./lois-de-descartes.php" class="icon-int">Les lois de l'optique géométrique</a></p>
+<p><a href="./miroirs-spheriques.php" class="icon-int">Les miroirs</a></p>
+<p><a href="./lentilles-minces.php" class="icon-int">Les lentilles minces</a></p>
+<p><a href="./instruments.php" class="icon-int">Quelques instruments d'optiques</a></p>
+<h4>Complément</h4>
+<p><a href="./principe-de-fermat.php" class="icon-int">Le principe de Fermat</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optgeo.pdf">Partie I en PDF</a>
+</p>
+<h4>Partie II - Optique ondulatoire</h4>
+<p><a href="./modele-scalaire.php" class="icon-int">Modèle scalaire de la lumière</a></p> 
+<p><a href="./interference-a-deux-ondes.php" class="icon-int">Interférence à deux ondes</a></p>
+<p><a href="./interference-a-N-ondes.php" class="icon-int">Interférence à N ondes</a></p>
+<p><a href="./diffraction-de-fresnel.php" class="icon-int">Théorie de la diffraction</a></p>
+<p><a href="./diffraction-de-fraunhofer.php" class="icon-int">Diffraction de Fraunhofer</a></p>
+<h4>Compléments</h4>
+<p><a href="./coherence.php" class="icon-int">Notion de cohérence</a></p>
+<p><a href="./laser.php" class="icon-int">Introduction à la physique du laser</a></p>
+<p><a href="./doppler.php" class="icon-int">L'effet Doppler</a></p>
+<p>
+	<a class="icon-download" href="./pdf/book-optond.pdf">Partie II en PDF</a>
+</p>
+	
+		</div>
+		<div>
+			<h3>&Agrave; voir</h3>
+			<ul class="fa-ul">
+<li><a href="https://payhip.com/femto"><span class="fa-li"><i class="fa-light fa-pen-to-square"></i></span>Le coin des Exercices</a></li>
+<li><a href="https://femto-physique.fr/quiz/index.php"><span class="fa-li"><i class="fa-light fa-square-check"></i></span>Le coin des Quiz</a></li>
+<li><a href="https://femto-physique.fr/simulations/index.php"><span class="fa-li"><i class="fa-light fa-sliders"></i></span>La page des simulations</a></li>
+<li><a href="https://femto-physique.fr/omp/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Outils et Méthodes pour la Physique</a></li>
+<li><a href="https://femto-physique.fr/electromagnetisme/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électromagnétisme</a></li>
+<li><a href="https://femto-physique.fr/electrocinetique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours d'électrocinétique</a></li>
+<li><a href="https://femto-physique.fr/mecanique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique newtonienne</a></li>
+<li><a href="https://femto-physique.fr/mecanique_des_fluides/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de mécanique des fluides</a></li>
+<li><a href="https://femto-physique.fr/thermodynamique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span><span class="new">new</span>Le cours de thermodynamique</a></li>
+<li><a href="https://femto-physique.fr/physique_statistique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Le cours de physique statistique</a></li>
+<li><a href="https://femto-physique.fr/analyse-numerique/index.php"><span class="fa-li"><i class="fa-light fa-briefcase"></i></span>Introduction à l'analyse numérique</a></li>
+</ul>	
+		</div>
+	</nav>
+	<p>FEMTO &mdash; <strong>Cours d'optique</strong> &mdash; 
+		<a id="copyright" rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
+			<i class="fa-brands fa-creative-commons fa-lg"></i>
+			<i class="fa-brands fa-creative-commons-by fa-lg"></i>
+			<i class="fa-brands fa-creative-commons-nc fa-lg"></i>
+		</a>
+	</p>
+</footer>
+<!-- ========== LES SCRIPTS ==============	 -->
+<script defer src="https://kit.fontawesome.com/e53cdcfd02.js" crossorigin="anonymous"></script>	
+<script defer src="../js/p5.min.js"></script>
+<script>
+	let over = false;  // If mouse over
+	let move = false;  // If mouse down and over
+	var focale;//focale de la lentille
+	var posO;//position de l'objet
+	var posI;//position de l'image
+	var gamma;//grandissement
+	var hObjet;//hauteur de l'objet
+	var w1, h1;
+	var ObjetCol;
+	//-------- GUI
+	let selecteur; //pour sélectionner la nature de la lentile
+
+	function setup() {
+		BoiteSimu = document.getElementById('sketch');
+		largeur = BoiteSimu.offsetWidth;
+		var myCanvas = createCanvas(largeur,.5*largeur);
+		myCanvas.parent('sketch');
+	  strokeCap(SQUARE);
+	  frameRate(15);
+	  focale=-width/6;
+	  posO=1.5*focale;
+	  hObjet=height/10;
+	  selecteur = createSelect();
+	  selecteur.parent('sketch');
+	  selecteur.option('divergente');
+	  selecteur.option('convergente');
+	  selecteur.position(20,20);
+	  selecteur.changed(mySelectEvent);
+	  //couleurs
+	  colorMode(RGB, 1.0);
+	  w1=width/2;
+	  h1=height/2;
+	  ObjetCol=color(.75);
+	}
+	function draw() {
+	  background(.25);
+	  traceObjet(ObjetCol);
+	  calcul();
+	  traceImage(.78);
+	  traceRayons(1);
+	  traceLentille(focale);
+	  resultats();
+	  // On teste si la souris est sur l'objet
+	  if (mouseX > (w1+posO-15) && mouseX < (w1+posO+15) && mouseY < h1 && mouseY >h1-hObjet)
+	  {
+	    over = true;
+	    ObjetCol=color('#FF9D00');
+	    dessineFleche();
+	  } else {
+	    over = false;
+	    ObjetCol=color(.75);
+	  }
+	  if (move) {
+	    posO = mouseX-w1;
+	  }
+	}
+	function dessineFleche() {
+	  //strokeWeight(2);
+	  fill(1, sin(frameCount/2));
+	  translate(w1+posO, h1+20);
+	  textAlign(CENTER, BASELINE);
+	  textSize(int(6+width*0.01));
+	  text('\u2194', 0, 0);
+	}
+	//procédure pour tracer une lentille - focale est la distance focale image
+	function traceLentille(focale) {
+	  var hL='.45'*height;
+	  push();
+	  translate(w1, h1);
+	  strokeWeight(3);
+	  stroke(color('#09C'));
+	  //tracé de la lentille
+	  line(0, hL, 0, -hL);
+	  stroke(color('#FF9D00'));
+	  fill(color('#FF9D00'));
+	  beginShape(TRIANGLES);
+	  if (focale<0) {
+	    vertex(0, hL-10);
+	    vertex(5, hL);
+	    vertex(-5, hL);
+	    vertex(0, -hL+10);
+	    vertex(5, -hL);
+	    vertex(-5, -hL);
+	  } else {
+	    vertex(0, hL);
+	    vertex(5, hL-10);
+	    vertex(-5, hL-10);
+	    vertex(0, -hL);
+	    vertex(5, -hL+10);
+	    vertex(-5, -hL+10);
+	  }
+	  endShape();
+	  //Tracé de son axe optique
+	  strokeWeight(1);
+	  line(-w1, 0, w1, 0);
+	  //Tracé des foyers
+	  textAlign(CENTER, BASELINE);
+	  textSize(int(6+width*0.01));
+	  fill(1);
+	  line(-focale, -2, -focale, 2);
+	  line(focale, -2, focale, 2);
+	  noStroke();
+	  text("F", -focale, -5);
+	  text("F'", focale, -5);
+	  pop();
+	}
+	//Tracé de l'objet
+	function traceObjet(couleurObjet) {
+	  textAlign(CENTER, BASELINE);
+	  stroke(couleurObjet);
+	  fill(couleurObjet);
+	  push();
+	  translate(width/2, height/2);
+	  textSize(height/8);
+	  text("\u261D", posO, 0);//la forme de l'objet est un caractère (codé en js)
+	  pop();
+	}
+	// Tracé de l'image
+	function traceImage(couleurImage) {
+	  textAlign(CENTER, BASELINE);
+	  textSize(height/8);
+	  stroke(couleurImage);
+	  fill(couleurImage);
+	  push();
+	  translate(width/2+posI, height/2);
+	  scale(pow(gamma, 2), abs(gamma));
+	  if (gamma<0) {
+	    rotate(PI);
+	  }
+	  text("\u261D", 0, 0);
+	  pop();
+	}
+	//calcul du grandissement et de la position de l'image
+	function calcul() {
+	  if (posO+focale!=0 & posO!=0) {
+	    posI=int(posO*focale/(posO+focale));
+	    gamma=float(focale)/float(posO+focale);
+	  }
+	  if (posO+focale==0) {
+	    posI=-1000;
+	    gamma=1000/focale;
+	  }
+	  if (posO==0) {
+	    posI=0;
+	    gamma=1;
+	  }
+	}
+	// Tracé des rayons
+	function traceRayons(couleurRayons) {
+	  push();
+	  translate(w1, h1);
+	  if (posO<0) {
+	    Rayon(posO, -hObjet, w1, -hObjet*w1/posO, couleurRayons);//passant par l'origine
+	    Rayon(posO, -hObjet, 0, -hObjet, couleurRayons);//parallèle à l'axe optique
+	    Rayon(0, -hObjet, w1, -hObjet+(w1*hObjet)/focale, couleurRayons);
+	    Rayon(posO, -hObjet, 0, -hObjet*focale/(posO+focale), couleurRayons);//rayon se prolongeant en F
+	    Rayon(0, -hObjet*focale/(posO+focale), w1, -hObjet*focale/(posO+focale), couleurRayons);//rayon émergeant parallèlement
+	    stroke(couleurRayons, 0.25);
+	    line(focale, 0, w1, -hObjet+(w1*hObjet)/focale);//prolongement passant par  F'
+	    line(0, -hObjet*focale/(posO+focale), -focale, 0);//prolongement en F
+	    line(0, -gamma*hObjet, posI, -gamma*hObjet);
+	  }
+	  if (posO>0) {
+	    Rayon(-w1, hObjet*w1/posO, w1, -hObjet*w1/posO, couleurRayons);//passant par l'origine
+	    Rayon(-w1, -hObjet, 0, -hObjet, couleurRayons);//parallèle à l'axe optique
+	    Rayon(0, -hObjet, w1, -hObjet*(1-w1/focale), couleurRayons);//issu de F'
+	    if (posO+focale<0) {//objet avant F
+	      Rayon(-w1, -hObjet*(-w1+focale)/(posO+focale), 0, -hObjet*focale/(posO+focale), couleurRayons);
+	      Rayon(0, -hObjet*focale/(posO+focale), w1, -hObjet*focale/(posO+focale), couleurRayons);
+	      stroke(couleurRayons, 0.25);//ci dessous les prolongements
+	      line(0, -hObjet, posO, -hObjet);//parallèle à l'axe optique
+	      line(focale, 0, 0, -hObjet);//issu de F'
+	      line(0, -hObjet*focale/(posO+focale), posO, -hObjet);
+	    }
+	    if (posO+focale>0) {
+	      Rayon(-w1, -hObjet*(-w1+focale)/(posO+focale), 0, -hObjet*focale/(posO+focale), couleurRayons);//passant par F
+	      Rayon(0, -hObjet*focale/(posO+focale), w1, -hObjet*focale/(posO+focale), couleurRayons);//emergeant parallèle à l'axe optique
+	      stroke(couleurRayons, 0.25);//ci dessous les prolongements
+	      line(0, -hObjet, posO, -hObjet);//parallèle à l'axe optique
+	      line(posI, -hObjet*focale/(posO+focale), w1, -hObjet*focale/(posO+focale));//parallèle à l'axe optique
+	      line(posI, -hObjet*focale/(posO+focale), 0, -hObjet);//issu de F'
+	      line(0, -hObjet*focale/(posO+focale), posO, -hObjet);
+	    }
+	  }
+	  if (posO==0) {
+	    posI=0;
+	  }
+	  pop();
+	}
+	function Rayon(x1, y1, x2, y2, c) {
+	  for (var k=5; k>0; k--) {
+	    strokeWeight(k);
+	    stroke(color(red(c), green(c), blue(c), 1/k));
+	    line(x1, y1, x2, y2)
+	  }
+	}
+	function resultats() {
+	  var offset=height-10;
+	  textAlign(LEFT, BASELINE);
+	  fill(1, 0.5);
+	  noStroke();
+	  //rect(0, 0, .25*width, height);
+	  textSize(int(9+width/200));
+	  fill(1);
+	  if (posO<0) {
+	    text("Objet réel", width/20, offset);
+	  } else {
+	    text("Objet virtuel", width/20, offset);
+	  }
+	  if (posI<0) {
+	    text("Image virtuelle", .3*width, offset);
+	  } else {
+	    text("Image réelle", .3*width, offset);
+	  }
+	  text("\u0194 transversal = "+nfp(gamma, 2, 1), .55*width, offset);
+	  text("\u0194 longitudinal = "+nfp(pow(gamma, 2), 2, 1), .8*width, offset);
+	}
+	function mySelectEvent() {
+	  let nom = selecteur.value();
+	  switch(nom) {
+	  case 'convergente':
+	    focale=width/6;
+	    break;
+	  case 'divergente':
+	    focale=-width/6;
+	    break;
+	  }
+	}
+	function windowResized() {
+	  // redimensionner dynamiquement notre canvas aux dimensions de la fenêtre de notre navigateur
+	  largeur = BoiteSimu.offsetWidth;
+	  resizeCanvas(largeur,.5*largeur);
+	  w1=width/2;
+	  h1=height/2;
+	  focale=-width/6;
+	  selecteur.value('divergente');
+	  posO=1.5*focale;
+	  hObjet=height/10;
+	}
+	function touchStarted() {
+	  if (over) {
+	    move = true;
+	  }
+	}
+	function touchEnded() {
+	  move = false;
+	  ObjetCol=color(.75);
+	}
+</script>
+<!-- <script defer src="./simu/lentilles/lentilles.js"></script> -->
+</body>
+</html>

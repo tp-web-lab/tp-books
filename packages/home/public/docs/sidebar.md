@@ -8,3 +8,5 @@
   - [Adaptation and verification](sicp-py-audit.md)
 - [SICP JavaScript](sicp-js.md)
   - [Adaptation and verification](sicp-js-audit.md)
+
+- [Optique géométrique](optique-geometrique.md)

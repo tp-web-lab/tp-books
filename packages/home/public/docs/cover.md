@@ -14,6 +14,7 @@ Reading an explanation and trying it are complementary activities. Editable exam
 
 | Book | Authors | Explore |
 | --- | --- | --- |
+| *Optique géométrique* | Jimmy Roussel | [Presentation and adaptation](optique-geometrique.md) · [Read the book](./optique-geometrique/#/cover.html){target=_top} |
 | *Structure and Interpretation of Computer Programs* (SICP) | Harold Abelson and Gerald Jay Sussman, with Julie Sussman | [Presentation and adaptation](sicp.md) · [Read the book](./sicp/#/cover.md){target=_top} |
 | *SICPy — Python edition*, chapters 1–3 | Martin Henz, adapting Abelson, Sussman and Sussman | [Presentation and adaptation](sicp-py.md) · [Read the book](./sicp-py/#/cover.md){target=_top} |
 | *SICP JavaScript*, chapters 1–5 | Martin Henz and Tobias Wrigstad, adapting Abelson, Sussman and Sussman | [Presentation and adaptation](sicp-js.md) · [Read the book](./sicp-js/#/cover.md){target=_top} |

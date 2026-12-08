@@ -25,7 +25,7 @@ export default defineConfig(({ isPreview }) => {
 						name: "book-directory-index",
 						configureServer(server) {
 							server.middlewares.use((req, _res, next) => {
-								if (["/sicp/", "/sicp-py/", "/sicp-js/"].includes(req.url?.split("?")[0])) {
+								if (["/optique-geometrique/", "/sicp/", "/sicp-py/", "/sicp-js/"].includes(req.url?.split("?")[0])) {
 									req.url = req.url.replace(/\/(?=\?|$)/, "/index.html");
 								}
 								next();
@@ -34,6 +34,7 @@ export default defineConfig(({ isPreview }) => {
 					},
 					viteStaticCopy({
 						targets: [
+ { src: "../optique-geometrique/dist/**/*", dest: "optique-geometrique", rename: {stripBase:2} },
 { src: "../sicp-js/dist/**/*", dest: "sicp-js", rename: {stripBase:2} },
 							{
 								src: "node_modules/@tp/tp-components/dist/**/*",
