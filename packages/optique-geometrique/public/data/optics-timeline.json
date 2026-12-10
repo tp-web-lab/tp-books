@@ -38,7 +38,7 @@
       },
       "text": {
         "headline": "Johannes Kepler (1571-1630)",
-        "text": "découvre la réflexion totale interne, une loi de la réfraction pour de petits angles et les lois des lentilles minces."
+        "text": "découvre la réflexion totale interne, une loi de la réfraction pour de petits angles et les lois des lentilles minces. Dans la <em>Dioptrice</em> <tp-ref href=\"@hist-dioptrice\"></tp-ref>, il décrit une lunette à deux lentilles convergentes."
       },
       "media": {
         "url": "https://femto-physique.fr/optique/img/kepler-johannes.jpg",
@@ -66,7 +66,7 @@
       },
       "text": {
         "headline": "Willebrord Snell (1580-1626)",
-        "text": "découvre les lois de la réfraction."
+        "text": "fait circuler un manuscrit exposant la loi des sinus de la réfraction <tp-ref href=\"@hist-snell\"></tp-ref>."
       },
       "media": {
         "url": "https://femto-physique.fr/optique/img/Willebrord_Snell.jpg",
@@ -136,7 +136,7 @@
       },
       "text": {
         "headline": "La lumière est-elle une onde ?",
-        "text": "<strong>Christiaan Huygens (1629-1695)</strong> propose une théorie ondulatoire de la lumière et introduit le principe de sources de front d’ondes qui porte dorénavant son nom. Les succès de Newton et sa vision corpusculaire de la lumière empêcheront l'essor de cette théorie. Il faudra attendre <strong>Thomas Young (1773-1829)</strong> et <strong>Augustin-Jean Fresnel (1788-1827)</strong> au début du 19ème siècle pour valider l'hypothèse ondulatoire."
+        "text": "<strong>Christiaan Huygens (1629-1695)</strong> propose une construction des fronts d’onde, publiée en 1690 dans son <em>Traité de la lumière</em> <tp-ref href=\"@hist-huygens\"></tp-ref>. Au XIXᵉ siècle, <strong>Thomas Young (1773-1829)</strong> étudie les interférences dans sa conférence publiée en 1802 <tp-ref href=\"@hist-young\"></tp-ref>. <strong>Augustin-Jean Fresnel (1788-1827)</strong> applique la théorie ondulatoire à la diffraction dans son mémoire de 1818 <tp-ref href=\"@hist-fresnel-diffraction\"></tp-ref>."
       },
       "media": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/PSM_V28_D740_Christian_Huygens.jpg",

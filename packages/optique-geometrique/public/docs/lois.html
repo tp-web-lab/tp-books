@@ -1,194 +1,1065 @@
 <h1>Lois de l’optique géométrique</h1>
+
 <tp-toc expand-all position="end"></tp-toc>
-<article class="optics-text">
-<p id="resume">Ce premier chapitre rappelle les bases de l'optique géométrique : la notion de rayon lumineux, d'indice de réfraction, les lois de la réflexion, de la réfraction et de la dispersion.</p>
-<h2 id="nature-de-la-lumière">NATURE DE LA LUMIÈRE</h2>
-<p>La question de la nature de la lumière fut probablement l’une des interrogations les plus fécondes en physique : elle est, en quelque sorte, à l’origine des théories géométrique, ondulatoire, électromagnétique, relativiste et quantique de la lumière.</p>
-<div class="history-heading"><h3 id="aspects-historiques">Aspects historiques</h3><div class="history-pin"><tp-post-it heading="Précisions historiques de TP Books" lite=""><p>Les témoignages sur la vision chez les pythagoriciens sont tardifs. L’attribution à Pythagore lui-même reste incertaine <tp-ref href="@hist-diogene"></tp-ref> <tp-ref href="@hist-huffman"></tp-ref>.</p><p>Euclide postule des rayons visuels rectilignes partant de l’œil <tp-ref href="@hist-euclide"></tp-ref>.</p><p>La déposition de Romulus Augustule est généralement datée de 476. L’optique se développe aussi au Moyen Âge, notamment avec Ibn al-Haytham, puis dans la tradition latine <tp-ref href="@hist-rome"></tp-ref> <tp-ref href="@hist-lindberg"></tp-ref>.</p><p>Le rôle précis du succès des Principia dans la réception de Huygens relève de l’interprétation. Les travaux de Young et de Fresnel documentent la reprise des théories ondulatoires au début du XIXᵉ siècle <tp-ref href="@hist-young"></tp-ref> <tp-ref href="@hist-fresnel"></tp-ref>.</p></tp-post-it></div></div>
-<p>La question de la nature de la lumière remonte à l’antiquité. Pythagore <tp-ref href="@hist-diogene"></tp-ref> <tp-ref href="@hist-huffman"></tp-ref>, Démocrite <tp-ref href="@hist-democrite"></tp-ref>, Aristote <tp-ref href="@hist-aristote"></tp-ref> et les autres avaient déjà construit une théorie de la lumière et la propagation de la lumière en ligne droite était déjà connue d’Euclide (300 ans av. J.C.) <tp-ref href="@hist-euclide"></tp-ref>. La chute de l’empire romain (475 ap. J.C) <tp-ref href="@hist-rome"></tp-ref> a ensuite fortement freiné le développement scientifique et il faudra attendre la fin du XVI<sup>e</sup> siècle pour voir renaître la physique. C’est à cette période que l’on enregistre de grands progrès en optique, tant du point de vue expérimental que théorique <tp-ref href="@hist-lindberg"></tp-ref>.</p>
-<p>Au niveau théorique, deux conceptions s’affrontent. Newton, père de la mécanique classique, défend une description corpusculaire de la lumière <tp-ref href="@hist-opticks"></tp-ref>. Pour lui, le phénomène de diffraction de la lumière rapporté dans l’ouvrage du père Grimaldi (publié à titre posthume en 1665) <tp-ref href="@hist-grimaldi"></tp-ref> s’explique par une inflexion de la lumière par la matière <tp-ref href="@hist-opticks"></tp-ref> : on voit ici une vision purement mécaniste. À la même époque, Huygens défend une description ondulatoire de la lumière <tp-ref href="@hist-huygens"></tp-ref>. Mais le succès des <em>Principia Mathematica</em> <tp-ref href="@hist-principia"></tp-ref> et le rayonnement de Newton dans le monde scientifique ont certainement freiné le développement de la théorie ondulatoire <tp-ref href="@hist-fresnel"></tp-ref>. Il faudra attendre plus d’un siècle pour que les idées d’Huygens soient reconnues <tp-ref href="@hist-young"></tp-ref> <tp-ref href="@hist-fresnel"></tp-ref>.</p><tp-biblio class="history-source" id="hist-diogene" ref="hist-diogene"><a href="https://www.geestkunde.net/uittreksels/diogenes-laertius-lives-of-philosophers-pythagoras.html">Diogène Laërce, Vies et doctrines des philosophes illustres, VIII, § 29.</a> Témoignage tardif sur la vision dans la tradition pythagoricienne.</tp-biblio><tp-biblio class="history-source" id="hist-huffman" ref="hist-huffman"><a href="https://plato.stanford.edu/entries/pythagoras/">Carl Huffman, « Pythagoras », Stanford Encyclopedia of Philosophy, § 2.</a> État des sources et difficultés d’attribution à Pythagore.</tp-biblio><tp-biblio class="history-source" id="hist-democrite" ref="hist-democrite"><a href="https://plato.stanford.edu/entries/democritus/">Sylvia Berryman, « Democritus », Stanford Encyclopedia of Philosophy, § 3, « Theory of Perception ».</a> Reconstruction de la théorie atomiste de la vision à partir de témoignages, notamment celui de Théophraste.</tp-biblio><tp-biblio class="history-source" id="hist-aristote" ref="hist-aristote"><a href="https://classics.mit.edu/Aristotle/soul.2.ii.html">Aristote, De l’âme, II, 7, 418a–419a.</a> Sur le visible, le transparent et la lumière.</tp-biblio><tp-biblio class="history-source" id="hist-euclide" ref="hist-euclide"><a href="https://doi.org/10.1364/JOSA.35.000357">Euclide, Optique, premier postulat. Trad. H. E. Burton, « The Optics of Euclid », Journal of the Optical Society of America 35 (1945), p. 357–372.</a> Les droites du modèle euclidien sont des rayons visuels issus de l’œil.</tp-biblio><tp-biblio class="history-source" id="hist-rome" ref="hist-rome"><a href="https://www.newadvent.org/cathen/13179c.htm">« Romulus Augustulus », The Catholic Encyclopedia.</a> 475 marque son accession au pouvoir et 476 sa déposition en Occident. Cette chronologie ne démontre aucun lien causal avec l’évolution des sciences.</tp-biblio><tp-biblio class="history-source" id="hist-lindberg" ref="hist-lindberg"><a href="https://press.uchicago.edu/ucp/books/book/chicago/T/bo28119973.html">David C. Lindberg, Theories of Vision from Al-Kindi to Kepler, University of Chicago Press, 1976.</a> L’optique médiévale en langues arabe et latine, les travaux d’Ibn al-Haytham et la théorie de la vision de Kepler.</tp-biblio><tp-biblio class="history-source" id="hist-opticks" ref="hist-opticks"><a href="https://www.gutenberg.org/files/33504/33504-h/33504-h.htm">Isaac Newton, Opticks (1704), livre III, observations sur l’inflexion et questions 1 et 29 dans l’édition de 1730.</a> Newton décrit les franges et formule sous forme de questions ses hypothèses sur l’action des corps et les corpuscules.</tp-biblio><tp-biblio class="history-source" id="hist-grimaldi" ref="hist-grimaldi"><a href="https://www.e-rara.ch/zut/content/titleinfo/2803787">Francesco Maria Grimaldi, Physico-mathesis de lumine, coloribus et iride, Bologne, 1665, livre I, proposition I.</a> Ouvrage posthume décrivant la diffraction. Exemplaire numérisé de l’ETH-Bibliothek.</tp-biblio><tp-biblio class="history-source" id="hist-huygens" ref="hist-huygens"><a href="https://library.si.edu/digital-library/book/traiteydelalumi00huyg">Christiaan Huygens, Traité de la lumière, Leyde, 1690, chap. I.</a> Construction des fronts d’onde. Édition française numérisée par la Smithsonian Libraries.</tp-biblio><tp-biblio class="history-source" id="hist-principia" ref="hist-principia"><a href="https://library.chethams.com/collections/101-treasures-of-chethams/newtons-principia/">Isaac Newton, Philosophiae naturalis principia mathematica, Londres, 1687.</a> Traité de mécanique. La notice de Chetham’s Library présente l’ouvrage et sa portée.</tp-biblio><tp-biblio class="history-source" id="hist-fresnel" ref="hist-fresnel"><a href="https://www.aps.org/apsnews/2016/07/fresnel-wave-theory-light">American Physical Society, « July 1816: Fresnel’s Evidence for the Wave Theory of Light », APS News, juillet 2016.</a> Synthèse sur le modèle corpusculaire et la réception des travaux de Young et de Fresnel.</tp-biblio><tp-biblio class="history-source" id="hist-young" ref="hist-young"><a href="https://doi.org/10.1098/rstl.1802.0004">Thomas Young, « On the Theory of Light and Colours », Philosophical Transactions 92 (1802), p. 12–48.</a> Conférence de 1801 publiée en 1802, jalon de la reprise de la théorie ondulatoire.</tp-biblio><tp-biblio class="history-source" id="hist-discours" ref="hist-discours"><a href="https://catalogue.bnf.fr/ark:/12148/cb30328384x">René Descartes, Discours de la méthode, suivi de La Dioptrique, Les Météores et La Géométrie, Leyde, Jan Maire, 1637.</a> Notice de l’édition originale au catalogue de la Bibliothèque nationale de France.</tp-biblio><tp-biblio class="history-source" id="hist-taches-solaires" ref="hist-taches-solaires"><a href="https://www2.museogalileo.it/en/library-and-research-institute/projects/meet-galileo/38-works/466-istoria-e-dimostrazioni-intorno-alle-macchie-solari-1613.html">Galileo Galilei, Istoria e dimostrazioni intorno alle macchie solari e loro accidenti, Rome, 1613.</a> Trois lettres à Mark Welser sur les taches solaires et le mouvement de rotation du Soleil.</tp-biblio><tp-biblio class="history-source" id="hist-fermat" ref="hist-fermat"><a href="https://rcin.org.pl/impan/Content/180233/PDF/WA35_198817_12629-2_Art123.pdf">Pierre de Fermat, lettre à Marin Cureau de La Chambre, 1ᵉʳ janvier 1662, Œuvres de Fermat, t. II, Correspondance, lettre CXII.</a> Fermat y reprend le principe du moindre temps étudié dès 1657 et en tire la loi de la réfraction.</tp-biblio><tp-biblio class="history-source" id="hist-roemer" ref="hist-roemer"><a href="https://gallica.bnf.fr/ark:/12148/bpt6k56527v/f234.item">Ole Rømer, « Démonstration touchant le mouvement de la lumière », Journal des sçavans, 7 décembre 1676.</a> Mémoire sur le temps de propagation de la lumière déduit des observations du premier satellite de Jupiter, Io. Fac-similé sur Gallica.</tp-biblio>
-<p>La frise chronologique suivante fournit quelques repères historiques relatifs aux progrès en optique géométrique.</p>
-<div>
-<tp-timeline aria-label="Frise chronologique de l’histoire de l’optique" interactive="" lang="fr"><dl><dt>Time</dt><dd><time datetime="1590">Vers 1590</time></dd><dt>Title</dt><dd>Le microscope des Janssen</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://femto-physique.fr/optique/img/janssen.jpg" alt="Le microscope des Janssen" width="246" height="191" loading="lazy"></figure><div><slot name="title"></slot>Les opticiens hollandais <strong>Hans Janssen (dates incertaines)</strong> et son fils <strong>Zacharias Janssen (vers 1585-vers 1630)</strong> auraient inventé le premier microscope optique (il existe au sein des historiens une controverse au sujet de la paternité de l'invention). <tp-ref href="^illustration-optique-1590"></tp-ref><tp-note ref="illustration-optique-1590" title="Illustration · Le microscope des Janssen">© 2012 Olympus America Inc.</tp-note></div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1609">1609</time> – <time datetime="1610">1610</time></dd><dt>Title</dt><dd>Galileo Galilei (1564-1642)</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Galileo.arp.300pix.jpg" alt="Galileo Galilei (1564-1642)" width="1180" height="1448" loading="lazy"></figure><div><slot name="title"></slot>construit une lunette astronomique avec laquelle il découvrira les quatre satellites de Jupiter (Callisto, Europe, Ganymède et Io). Cette observation invalide la théorie aristotélicienne qui veut que tous les corps sublunaires tournent autour de la Terre. <tp-ref href="^illustration-optique-1609"></tp-ref><tp-note ref="illustration-optique-1609" title="Illustration · Galileo Galilei (1564-1642)">Peinture de Galileo Galilei · Justus Sustermans [Public domain], via Wikimedia Commons</tp-note></div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1611">1611</time></dd><dt>Title</dt><dd>Johannes Kepler (1571-1630)</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://femto-physique.fr/optique/img/kepler-johannes.jpg" alt="Johannes Kepler (1571-1630)" width="759" height="1024" loading="lazy"></figure><div><slot name="title"></slot>découvre la réflexion totale interne, une loi de la réfraction pour de petits angles et les lois des lentilles minces. <tp-ref href="^illustration-optique-1611"></tp-ref><tp-note ref="illustration-optique-1611" title="Illustration · Johannes Kepler (1571-1630)">Kepler, Johannes, by Jacob van der Heyden · Public domain</tp-note></div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1613">1613</time></dd><dt>Title</dt><dd>Galileo Galilei (1564-1642)</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://femto-physique.fr/optique/img/taches2.jpg" alt="Galileo Galilei (1564-1642)" width="172" height="256" loading="lazy"></figure><div><slot name="title"></slot>démontre la rotation du soleil grâce à l’observation des taches solaires <tp-ref href="@hist-taches-solaires"></tp-ref>. Il met de nouveau à mal le système aristotélicien dans lequel le soleil est un astre parfait.</div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1621">1621</time></dd><dt>Title</dt><dd>Willebrord Snell (1580-1626)</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://femto-physique.fr/optique/img/Willebrord_Snell.jpg" alt="Willebrord Snell (1580-1626)" width="198" height="256" loading="lazy"></figure><div><slot name="title"></slot>découvre les lois de la réfraction. <tp-ref href="^illustration-optique-1621"></tp-ref><tp-note ref="illustration-optique-1621" title="Illustration · Willebrord Snell (1580-1626)">L’astronome néerlandais Willebrord Snell</tp-note></div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1637">1637</time></dd><dt>Title</dt><dd>René Descartes (1596-1650)</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://femto-physique.fr/optique/img/Descartes_Discours_de_la_Methode.jpg" alt="René Descartes (1596-1650)" width="188" height="256" loading="lazy"></figure><div><slot name="title"></slot>publie en annexe du <em>Discours de la méthode</em> <tp-ref href="@hist-discours"></tp-ref> sa théorie de l'arc-en-ciel et montre que les angles des arcs-en-ciel primaires et secondaires dépendent de l’angle d’élévation du soleil.</div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1657">1657</time></dd><dt>Title</dt><dd>Pierre de Fermat (vers 1601-1665)</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="figures/principe-de-fermat-fermat_stationnaire.svg" alt="Pierre de Fermat (vers 1601-1665)" width="493" height="104" loading="lazy"></figure><div><slot name="title"></slot>introduit le principe du temps minimal en optique <tp-ref href="@hist-fermat"></tp-ref> <blockquote>La lumière se propage d’un point à un autre sur une trajectoire telle que la durée du parcours soit minimale.</blockquote> <a href="#/fermat.html#figure-A-6">Voir la construction du trajet stationnaire dans l’annexe</a> <tp-ref href="^illustration-optique-1657"></tp-ref><tp-note ref="illustration-optique-1657" title="Illustration · Pierre de Fermat (vers 1601-1665)">Principe de Fermat · Jimmy Roussel · Femto-physique</tp-note></div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1665">1665</time></dd><dt>Title</dt><dd>La diffraction</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://femto-physique.fr/optique/img/ouvrage_grimaldi.jpg" alt="La diffraction" width="180" height="256" loading="lazy"></figure><div><slot name="title"></slot>L'œuvre du physicien jésuite italien <strong>Francesco Maria Grimaldi (1618-1663)</strong> <em>physico-mathesis de lumine, coloribus et iride</em> <tp-ref href="@hist-grimaldi"></tp-ref> est publié à titre posthume. Dans cet ouvrage, Grimaldi décrit de façon très détaillée l'éparpillement de la lumière au contour des obstacles ou au bord d’un trou, phénomène qu'il appelle diffraction.</div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1676">1676</time></dd><dt>Title</dt><dd>Mesure de c</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://femto-physique.fr/optique/img/fig-Romer.jpg" alt="Mesure de c" width="135" height="256" loading="lazy"></figure><div><slot name="title"></slot>L’astronome danois <strong>Ole Rømer (1644-1710)</strong> donne la première estimation de la vitesse de la lumière à partir d'une mesure astronomique : c'est en étudiant les irrégularités des périodes de révolution des satellites de Jupiter, notamment celles de Io, qu’il estima que la lumière mettait 22 minutes pour traverser le diamètre de l'orbite terrestre <tp-ref href="@hist-roemer"></tp-ref>. <tp-ref href="^illustration-optique-1676"></tp-ref><tp-note ref="illustration-optique-1676" title="Illustration · Mesure de c">Schéma accompagnant le mémoire de Rømer</tp-note></div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1678">1678</time></dd><dt>Title</dt><dd>La lumière est-elle une onde ?</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/PSM_V28_D740_Christian_Huygens.jpg" alt="La lumière est-elle une onde ?" width="1729" height="2246" loading="lazy"></figure><div><slot name="title"></slot><strong>Christiaan Huygens (1629-1695)</strong> propose une théorie ondulatoire de la lumière et introduit le principe de sources de front d’ondes qui porte dorénavant son nom. Les succès de Newton et sa vision corpusculaire de la lumière empêcheront l'essor de cette théorie. Il faudra attendre <strong>Thomas Young (1773-1829)</strong> et <strong>Augustin-Jean Fresnel (1788-1827)</strong> au début du 19ème siècle pour valider l'hypothèse ondulatoire. <tp-ref href="^illustration-optique-1678"></tp-ref><tp-note ref="illustration-optique-1678" title="Illustration · La lumière est-elle une onde ?">Portrait de Christian Huygens</tp-note></div></tp-sidebar></dd></dl>
-<dl><dt>Time</dt><dd><time datetime="1704">1704</time></dd><dt>Title</dt><dd>Isaac Newton (1643-1727)</dd><dt>Content</dt><dd><tp-sidebar side-width="12rem" style="align-items:center"><figure><img src="https://femto-physique.fr/optique/img/177px-Opticks.jpg" alt="Isaac Newton (1643-1727)" width="177" height="240" loading="lazy"></figure><div><slot name="title"></slot>publie <em>Opticks</em> <tp-ref href="@hist-opticks"></tp-ref>, ouvrage dans lequel il expose une théorie corpusculaire de la lumière.</div></tp-sidebar></dd></dl></tp-timeline>
-</div>
+
+<p id="resume">Ce premier chapitre rappelle les bases de l'optique géométrique : la notion de rayon
+  lumineux, d'indice de réfraction, les lois de la réflexion, de la réfraction et de la dispersion.</p>
+
+<h2 id="nature-de-la-lumière">Nature de la lumière</h2>
+
+<p>La question de la nature de la lumière fut probablement l’une des interrogations les plus
+  fécondes en physique : elle est, en quelque sorte, à l’origine des théories géométrique,
+  ondulatoire, électromagnétique, relativiste et quantique de la lumière.</p>
+
+<header class="history-heading">
+  <h3 id="aspects-historiques">Aspects historiques</h3>
+  <tp-post-it heading="Précisions historiques" lite="">
+    <p>Les
+      témoignages sur la vision chez les pythagoriciens sont tardifs. L’attribution à Pythagore
+      lui-même reste incertaine <tp-ref href="@hist-diogene"></tp-ref> <tp-ref href="@hist-huffman"></tp-ref>.</p>
+    <p>Euclide
+      postule des rayons visuels rectilignes partant de l’œil <tp-ref href="@hist-euclide"></tp-ref>.</p>
+    <p>La
+      déposition de Romulus Augustule est généralement datée de 476. L’optique se développe aussi au
+      Moyen Âge, notamment avec Ibn al-Haytham, puis dans la tradition latine <tp-ref href="@hist-rome"></tp-ref> <tp-ref href="@hist-lindberg"></tp-ref>.</p>
+    <p>Le
+      rôle précis du succès des Principia dans la réception de Huygens relève de l’interprétation.
+      Les travaux de Young et de Fresnel documentent la reprise des théories ondulatoires au début
+      du XIXᵉ siècle <tp-ref href="@hist-young"></tp-ref> <tp-ref href="@hist-fresnel"></tp-ref>.</p>
+  </tp-post-it>
+</header>
+
+<p>La question de la nature de la lumière remonte à l’antiquité. Pythagore <tp-ref href="@hist-diogene"></tp-ref> <tp-ref href="@hist-huffman"></tp-ref>,
+  Démocrite <tp-ref href="@hist-democrite"></tp-ref>,
+  Aristote <tp-ref href="@hist-aristote"></tp-ref> et
+  les autres avaient déjà construit une théorie de la lumière et la propagation de la lumière en
+  ligne droite était déjà connue d’Euclide (300 ans av. J.C.) <tp-ref href="@hist-euclide"></tp-ref>.
+  La chute de l’empire romain (475 ap. J.C) <tp-ref href="@hist-rome"></tp-ref> a
+  ensuite fortement freiné le développement scientifique et il faudra attendre la fin du XVI<sup>e</sup> siècle
+  pour voir renaître la physique. C’est à cette période que l’on enregistre de grands progrès en
+  optique, tant du point de vue expérimental que théorique <tp-ref href="@hist-lindberg"></tp-ref>.</p>
+
+<p>Au niveau théorique, deux conceptions s’affrontent. Newton, père de la mécanique classique,
+  défend une description corpusculaire de la lumière <tp-ref href="@hist-opticks"></tp-ref>.
+  Pour lui, le phénomène de diffraction de la lumière rapporté dans l’ouvrage du père Grimaldi
+  (publié à titre posthume en 1665) <tp-ref href="@hist-grimaldi"></tp-ref> s’explique
+  par une inflexion de la lumière par la matière <tp-ref href="@hist-opticks"></tp-ref> :
+  on voit ici une vision purement mécaniste. À la même époque, Huygens défend une description
+  ondulatoire de la lumière <tp-ref href="@hist-huygens"></tp-ref>.
+  Mais le succès des <em>Principia
+    Mathematica</em> <tp-ref href="@hist-principia"></tp-ref> et
+  le rayonnement de Newton dans le monde scientifique ont certainement freiné le développement de la
+  théorie ondulatoire <tp-ref href="@hist-fresnel"></tp-ref>.
+  Il faudra attendre plus d’un siècle pour que les idées d’Huygens soient reconnues <tp-ref href="@hist-young"></tp-ref> <tp-ref href="@hist-fresnel"></tp-ref>.</p>
+
+<tp-biblio class="history-source" id="hist-diogene" ref="hist-diogene"><a href="https://www.geestkunde.net/uittreksels/diogenes-laertius-lives-of-philosophers-pythagoras.html">Diogène
+    Laërce, Vies et doctrines des philosophes illustres, VIII, § 29.</a> Témoignage
+  tardif sur la vision dans la tradition pythagoricienne.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-huffman" ref="hist-huffman"><a href="https://plato.stanford.edu/entries/pythagoras/">Carl
+    Huffman, « Pythagoras », Stanford Encyclopedia of Philosophy, § 2.</a> État
+  des sources et difficultés d’attribution à Pythagore.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-democrite" ref="hist-democrite"><a href="https://plato.stanford.edu/entries/democritus/">Sylvia
+    Berryman, « Democritus », Stanford Encyclopedia of Philosophy, § 3, « Theory of Perception ».</a> Reconstruction
+  de la théorie atomiste de la vision à partir de témoignages, notamment celui de Théophraste.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-aristote" ref="hist-aristote"><a href="https://classics.mit.edu/Aristotle/soul.2.ii.html">Aristote,
+    De l’âme, II, 7, 418a–419a.</a> Sur
+  le visible, le transparent et la lumière.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-euclide" ref="hist-euclide"><a href="https://doi.org/10.1364/JOSA.35.000357">Euclide,
+    Optique, premier postulat. Trad. H. E. Burton, « The Optics of Euclid », Journal of the Optical
+    Society of America 35 (1945), p. 357–372.</a> Les
+  droites du modèle euclidien sont des rayons visuels issus de l’œil.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-rome" ref="hist-rome"><a href="https://www.newadvent.org/cathen/13179c.htm">«
+    Romulus Augustulus », The Catholic Encyclopedia.</a> 475
+  marque son accession au pouvoir et 476 sa déposition en Occident. Cette chronologie ne démontre
+  aucun lien causal avec l’évolution des sciences.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-lindberg" ref="hist-lindberg"><a href="https://press.uchicago.edu/ucp/books/book/chicago/T/bo28119973.html">David
+    C. Lindberg, Theories of Vision from Al-Kindi to Kepler, University of Chicago Press, 1976.</a> L’optique
+  médiévale en langues arabe et latine, les travaux d’Ibn al-Haytham et la théorie de la vision de
+  Kepler.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-opticks" ref="hist-opticks"><a href="https://www.gutenberg.org/files/33504/33504-h/33504-h.htm">Isaac
+    Newton, Opticks (1704), livre III, observations sur l’inflexion et questions 1 et 29 dans
+    l’édition de 1730.</a> Newton
+  décrit les franges et formule sous forme de questions ses hypothèses sur l’action des corps et les
+  corpuscules.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-grimaldi" ref="hist-grimaldi"><a href="https://www.e-rara.ch/zut/content/titleinfo/2803787">Francesco
+    Maria Grimaldi, Physico-mathesis de lumine, coloribus et iride, Bologne, 1665, livre I,
+    proposition I.</a> Ouvrage
+  posthume décrivant la diffraction. Exemplaire numérisé de l’ETH-Bibliothek.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-huygens" ref="hist-huygens"><a href="https://library.si.edu/digital-library/book/traiteydelalumi00huyg">Christiaan
+    Huygens, Traité de la lumière, Leyde, 1690, chap. I.</a> Construction
+  des fronts d’onde. Édition française numérisée par la Smithsonian Libraries.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-principia" ref="hist-principia"><a href="https://library.chethams.com/collections/101-treasures-of-chethams/newtons-principia/">Isaac
+    Newton, Philosophiae naturalis principia mathematica, Londres, 1687.</a> Traité
+  de mécanique. La notice de Chetham’s Library présente l’ouvrage et sa portée.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-fresnel" ref="hist-fresnel"><a href="https://www.aps.org/apsnews/2016/07/fresnel-wave-theory-light">American
+    Physical Society, « July 1816: Fresnel’s Evidence for the Wave Theory of Light », APS News,
+    juillet 2016.</a> Synthèse
+  sur le modèle corpusculaire et la réception des travaux de Young et de Fresnel.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-young" ref="hist-young"><a href="https://doi.org/10.1098/rstl.1802.0004">Thomas
+    Young, « On the Theory of Light and Colours », Philosophical Transactions 92 (1802), p. 12–48.</a> Conférence
+  de 1801 publiée en 1802, jalon de la reprise de la théorie ondulatoire.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-discours" ref="hist-discours"><a href="https://catalogue.bnf.fr/ark:/12148/cb30328384x">René
+    Descartes, Discours de la méthode, suivi de La Dioptrique, Les Météores et La Géométrie, Leyde,
+    Jan Maire, 1637.</a> Notice
+  de l’édition originale au catalogue de la Bibliothèque nationale de France.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-snell" ref="hist-snell"><a href="https://doi.org/10.1001/archopht.118.3.405">R.
+    S. Fishman, « Perish, Then Publish: Thomas Harriot and the Sine Law of Refraction », Archives of
+    Ophthalmology, 118 (2000), p. 405–409.</a> Étude
+  historique sur la loi des sinus et sa circulation manuscrite en 1621.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-fresnel-diffraction" ref="hist-fresnel-diffraction"><a href="https://www.academie-sciences.fr/pdf/dossiers/Fresnel/Fresnel_pubd1.htm">Augustin
+    Fresnel, Mémoire sur la diffraction de la lumière, présenté le 29 juillet 1818, Mémoires de
+    l’Académie des sciences, t. V, p. 339–475.</a> Mémoire
+  répertorié dans le dossier Fresnel de l’Académie des sciences.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-dioptrice" ref="hist-dioptrice"><a href="https://dbc.library.uu.nl/handle/20.500.14918/456909">Johannes
+    Kepler, Dioptrice, Augsbourg, David Franck, 1611.</a> Exemplaire
+  de l’édition originale numérisé par la bibliothèque de l’université d’Utrecht.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-taches-solaires" ref="hist-taches-solaires"><a href="https://www2.museogalileo.it/en/library-and-research-institute/projects/meet-galileo/38-works/466-istoria-e-dimostrazioni-intorno-alle-macchie-solari-1613.html">Galileo
+    Galilei, Istoria e dimostrazioni intorno alle macchie solari e loro accidenti, Rome, 1613.</a> Trois
+  lettres à Mark Welser sur les taches solaires et le mouvement de rotation du Soleil.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-fermat" ref="hist-fermat"><a href="https://rcin.org.pl/impan/Content/180233/PDF/WA35_198817_12629-2_Art123.pdf">Pierre
+    de Fermat, lettre à Marin Cureau de La Chambre, 1ᵉʳ janvier 1662, Œuvres de Fermat, t. II,
+    Correspondance, lettre CXII.</a> Fermat
+  y reprend le principe du moindre temps étudié dès 1657 et en tire la loi de la réfraction.</tp-biblio>
+
+<tp-biblio class="history-source" id="hist-roemer" ref="hist-roemer"><a href="https://gallica.bnf.fr/ark:/12148/bpt6k56527v/f234.item">Ole
+    Rømer, « Démonstration touchant le mouvement de la lumière », Journal des sçavans, 7 décembre
+    1676.</a> Mémoire
+  sur le temps de propagation de la lumière déduit des observations du premier satellite de Jupiter,
+  Io. Fac-similé sur Gallica.</tp-biblio>
+
+<p>La frise chronologique suivante fournit quelques repères historiques relatifs aux progrès en
+  optique géométrique.</p>
+
+<figure data-series="web" id="frise-histoire-optique">
+  <tp-timeline aria-label="Frise chronologique de l’histoire de l’optique" interactive="" lang="fr">
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1590">Vers
+          1590</time></dd>
+      <dt>Title</dt>
+      <dd>Le
+        microscope des Janssen</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://femto-physique.fr/optique/img/janssen.jpg" alt="Le microscope des Janssen" width="246" height="191" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>Les
+            opticiens hollandais <strong>Hans
+              Janssen (dates incertaines)</strong> et
+            son fils <strong>Zacharias
+              Janssen (vers 1585-vers 1630)</strong> auraient
+            inventé le premier microscope optique (il existe au sein des historiens une controverse
+            au sujet de la paternité de l'invention). <tp-ref href="^illustration-optique-1590"></tp-ref><tp-note ref="illustration-optique-1590" title="Illustration · Le microscope des Janssen">©
+              2012 Olympus America Inc.</tp-note></div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1609">1609</time> – <time datetime="1610">1610</time></dd>
+      <dt>Title</dt>
+      <dd>Galileo
+        Galilei (1564-1642)</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Galileo.arp.300pix.jpg" alt="Galileo Galilei (1564-1642)" width="1180" height="1448" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>construit
+            une lunette astronomique avec laquelle il découvrira les quatre satellites de Jupiter
+            (Callisto, Europe, Ganymède et Io). Cette observation invalide la théorie
+            aristotélicienne qui veut que tous les corps sublunaires tournent autour de la Terre. <tp-ref href="^illustration-optique-1609"></tp-ref><tp-note ref="illustration-optique-1609" title="Illustration · Galileo Galilei (1564-1642)">Peinture
+              de Galileo Galilei · Justus Sustermans [Public domain], via Wikimedia Commons</tp-note></div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1611">1611</time></dd>
+      <dt>Title</dt>
+      <dd>Johannes Kepler
+        (1571-1630)</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://femto-physique.fr/optique/img/kepler-johannes.jpg" alt="Johannes Kepler (1571-1630)" width="759" height="1024" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>découvre
+            la réflexion totale interne, une loi de la réfraction pour de petits angles et les lois
+            des lentilles minces. Dans la <em>Dioptrice</em> <tp-ref href="@hist-dioptrice"></tp-ref>,
+            il décrit une lunette à deux lentilles convergentes. <tp-ref href="^illustration-optique-1611"></tp-ref><tp-note ref="illustration-optique-1611" title="Illustration · Johannes Kepler (1571-1630)">Kepler,
+              Johannes, by Jacob van der Heyden · Public domain</tp-note></div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1613">1613</time></dd>
+      <dt>Title</dt>
+      <dd>Galileo Galilei
+        (1564-1642)</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://femto-physique.fr/optique/img/taches2.jpg" alt="Galileo Galilei (1564-1642)" width="172" height="256" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>démontre
+            la rotation du soleil grâce à l’observation des taches solaires <tp-ref href="@hist-taches-solaires"></tp-ref>.
+            Il met de nouveau à mal le système aristotélicien dans lequel le soleil est un astre
+            parfait.</div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1621">1621</time></dd>
+      <dt>Title</dt>
+      <dd>Willebrord Snell
+        (1580-1626)</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://femto-physique.fr/optique/img/Willebrord_Snell.jpg" alt="Willebrord Snell (1580-1626)" width="198" height="256" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>fait
+            circuler un manuscrit exposant la loi des sinus de la réfraction <tp-ref href="@hist-snell"></tp-ref>. <tp-ref href="^illustration-optique-1621"></tp-ref><tp-note ref="illustration-optique-1621" title="Illustration · Willebrord Snell (1580-1626)">L’astronome
+              néerlandais Willebrord Snell</tp-note></div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1637">1637</time></dd>
+      <dt>Title</dt>
+      <dd>René Descartes
+        (1596-1650)</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://femto-physique.fr/optique/img/Descartes_Discours_de_la_Methode.jpg" alt="René Descartes (1596-1650)" width="188" height="256" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>publie
+            en annexe du <em>Discours
+              de la méthode</em> <tp-ref href="@hist-discours"></tp-ref> sa
+            théorie de l'arc-en-ciel et montre que les angles des arcs-en-ciel primaires et
+            secondaires dépendent de l’angle d’élévation du soleil.</div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1657">1657</time></dd>
+      <dt>Title</dt>
+      <dd>Pierre de Fermat (vers
+        1601-1665)</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="figures/principe-de-fermat-fermat_stationnaire.svg" alt="Pierre de Fermat (vers 1601-1665)" width="493" height="104" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>introduit
+            le principe du temps minimal en optique <tp-ref href="@hist-fermat"></tp-ref>
+            <blockquote>La
+              lumière se propage d’un point à un autre sur une trajectoire telle que la durée du
+              parcours soit minimale.</blockquote> <a href="#/fermat.html#figure-A-6">Voir
+              la construction du trajet stationnaire dans l’annexe</a> <tp-ref href="^illustration-optique-1657"></tp-ref><tp-note ref="illustration-optique-1657" title="Illustration · Pierre de Fermat (vers 1601-1665)">Principe
+              de Fermat · Jimmy Roussel · Femto-physique</tp-note>
+          </div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1665">1665</time></dd>
+      <dt>Title</dt>
+      <dd>La diffraction</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://femto-physique.fr/optique/img/ouvrage_grimaldi.jpg" alt="La diffraction" width="180" height="256" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>L'œuvre
+            du physicien jésuite italien <strong>Francesco
+              Maria Grimaldi (1618-1663)</strong> <em>physico-mathesis
+              de lumine, coloribus et iride</em> <tp-ref href="@hist-grimaldi"></tp-ref> est
+            publié à titre posthume. Dans cet ouvrage, Grimaldi décrit de façon très détaillée
+            l'éparpillement de la lumière au contour des obstacles ou au bord d’un trou, phénomène
+            qu'il appelle diffraction.</div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1676">1676</time></dd>
+      <dt>Title</dt>
+      <dd>Mesure de c</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://femto-physique.fr/optique/img/fig-Romer.jpg" alt="Mesure de c" width="135" height="256" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>L’astronome
+            danois <strong>Ole
+              Rømer (1644-1710)</strong> donne
+            la première estimation de la vitesse de la lumière à partir d'une mesure astronomique :
+            c'est en étudiant les irrégularités des périodes de révolution des satellites de
+            Jupiter, notamment celles de Io, qu’il estima que la lumière mettait 22 minutes pour
+            traverser le diamètre de l'orbite terrestre <tp-ref href="@hist-roemer"></tp-ref>. <tp-ref href="^illustration-optique-1676"></tp-ref><tp-note ref="illustration-optique-1676" title="Illustration · Mesure de c">Schéma
+              accompagnant le mémoire de Rømer</tp-note></div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1678">1678</time></dd>
+      <dt>Title</dt>
+      <dd>La lumière est-elle une
+        onde ?</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/PSM_V28_D740_Christian_Huygens.jpg" alt="La lumière est-elle une onde ?" width="1729" height="2246" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot><strong>Christiaan
+              Huygens (1629-1695)</strong> propose
+            une construction des fronts d’onde, publiée en 1690 dans son <em>Traité
+              de la lumière</em> <tp-ref href="@hist-huygens"></tp-ref>.
+            Au XIXᵉ siècle, <strong>Thomas
+              Young (1773-1829)</strong> étudie
+            les interférences dans sa conférence publiée en 1802 <tp-ref href="@hist-young"></tp-ref>. <strong>Augustin-Jean
+              Fresnel (1788-1827)</strong> applique
+            la théorie ondulatoire à la diffraction dans son mémoire de 1818 <tp-ref href="@hist-fresnel-diffraction"></tp-ref>. <tp-ref href="^illustration-optique-1678"></tp-ref><tp-note ref="illustration-optique-1678" title="Illustration · La lumière est-elle une onde ?">Portrait
+              de Christian Huygens</tp-note></div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+
+    <dl>
+      <dt>Time</dt>
+      <dd><time datetime="1704">1704</time></dd>
+      <dt>Title</dt>
+      <dd>Isaac Newton
+        (1643-1727)</dd>
+      <dt>Content</dt>
+      <dd>
+        <tp-sidebar side-width="12rem" style="align-items:center">
+          <figure>
+            <img src="https://femto-physique.fr/optique/img/177px-Opticks.jpg" alt="Isaac Newton (1643-1727)" width="177" height="240" loading="lazy">
+          </figure>
+          <div><slot name="title"></slot>publie <em>Opticks</em> <tp-ref href="@hist-opticks"></tp-ref>,
+            ouvrage dans lequel il expose une théorie corpusculaire de la lumière.</div>
+        </tp-sidebar>
+      </dd>
+    </dl>
+  </tp-timeline>
+  <figcaption>Frise
+    chronologique de l’histoire de l’optique.</figcaption>
+</figure>
+
 <h3 id="notion-de-rayon-lumineux">Notion de rayon lumineux</h3>
-<tp-card class="optics-postulate"><dl><dt>header</dt><dd><h4>Postulat de l'optique géométrique</h4></dd><dt>main</dt><dd>
-<p>La lumière (l'énergie lumineuse) est décrite par un ensemble de rayons lumineux indépendants. Ces rayons lumineux sont caractérisés par une direction de propagation <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>u</mi><mo stretchy="true">→</mo></mover></mrow><annotation encoding="application/x-tex">\overrightarrow{u}</annotation></semantics></math> et une vitesse de propagation <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi></mrow><annotation encoding="application/x-tex">v</annotation></semantics></math>.<br/>Ces rayons lumineux se propagent en ligne droite dans tout milieu homogène à une vitesse qui dépend du milieu. Dans le vide, toute lumière se propage en ligne droite à la vitesse</p>
-<tp-equanum data-series="web" id="eq-W1-1" ref="eq-W1-1"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>≃</mo><msup><mn>3.10</mn><mn>8</mn></msup><mtext>  </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">c\simeq3.10^{8}\;\mathrm{m.s^{-1}}</annotation></semantics></math></tp-equanum>
-</dd></dl></tp-card>
-<p>L’optique géométrique s’intéresse au trajet qu’empreinte la lumière à partir des propriétés des milieux qu’elle traverse.</p>
-<p><strong>Le spectre électromagnétique —</strong> Bien que ce cours ne traite pas des aspects ondulatoires de la lumière, il faut toutefois rappeler que la lumière est une	<em>vibration électromagnétique</em> qui se caractérise par une longueur d’onde <span><em>λ</em></span> – déplacement de l’onde pendant un cycle de vibrations – et par une fréquence <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi></mrow><annotation encoding="application/x-tex">\nu</annotation></semantics></math> – nombre de cycles par seconde. La fréquence et la longueur d’onde sont liées par la relation</p>
+
+<tp-card class="optics-definition">
+  <dl>
+    <dt>header</dt>
+    <dd>Postulat de l'optique géométrique</dd>
+    <dt>main</dt>
+    <dd>
+      <p>La lumière (l'énergie lumineuse) est décrite par un ensemble de rayons lumineux indépendants. Ces
+        rayons lumineux sont caractérisés par une direction de propagation <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>u</mi><mo stretchy="true">→</mo></mover></mrow><annotation encoding="application/x-tex">\overrightarrow{u}</annotation></semantics></math> et
+        une vitesse de propagation <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi></mrow><annotation encoding="application/x-tex">v</annotation></semantics></math>.</p>
+			<p>Les rayons lumineux se propagent en ligne droite dans tout milieu homogène à une vitesse qui
+        dépend du milieu.</p>
+			<p>Dans le vide, toute lumière se propage en ligne droite à la vitesse</p>
+      <tp-equanum data-series="web" id="eq-W1-1" ref="eq-W1-1"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>≃</mo><msup><mn>3.10</mn><mn>8</mn></msup><mtext>  </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">c\simeq3.10^{8}\;\mathrm{m.s^{-1}}</annotation></semantics></math></tp-equanum>
+    </dd>
+  </dl>
+</tp-card>
+
+<p>L’optique géométrique s’intéresse au trajet qu’empreinte la lumière à partir des propriétés des
+  milieux qu’elle traverse.</p>
+
+<p><strong>Le spectre électromagnétique —</strong> Bien que ce cours ne traite pas des aspects
+  ondulatoires de la lumière, il faut toutefois rappeler que la lumière est une	<em>vibration
+    électromagnétique</em> qui
+  se caractérise par une longueur d’onde <span><em>λ</em></span> –
+  déplacement de l’onde pendant un cycle de vibrations – et par une fréquence <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi></mrow><annotation encoding="application/x-tex">\nu</annotation></semantics></math> –
+  nombre de cycles par seconde. La fréquence et la longueur d’onde sont liées par la relation</p>
+
 <tp-equanum data-series="pdf" id="eq-1-1" ref="eq-1-1"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mfrac><mi>c</mi><mi>ν</mi></mfrac></mrow><annotation encoding="application/x-tex">\lambda=\frac{c}{\nu}</annotation></semantics></math></tp-equanum>
-<p>Le spectre électromagnétique est quasi totalement invisible pour un œil humain, sauf une petite portion dite spectre visible qui s’étend du rouge au violet en passant par toutes les couleurs de l’arc-en-ciel (communément divisé en rouge,	orange, jaune, vert, bleu, indigo et violet).</p>
-<div class="figure-entry" data-series="pdf" id="entry-figure-1-1"><figure data-series="pdf" id="figure-1-1">
-<img alt="spectre électromagnétique" id="illustration-1" src="figures/lois-de-descartes-fondements_00001.svg"/>
-<figcaption id="Fig1">Spectre électromagnétique.</figcaption>
-</figure></div>
-<p>La couleur de la lumière est avant tout une question de perception par l’œil et d’interprétation par le cerveau. On retiendra que le spectre visible correspond à l’intervalle</p>
+
+<p>Le spectre électromagnétique est quasi totalement invisible pour un œil humain, sauf une petite
+  portion dite spectre visible qui s’étend du rouge au violet en passant par toutes les couleurs de
+  l’arc-en-ciel (communément divisé en rouge,	orange, jaune, vert, bleu, indigo et violet).</p>
+
+<figure data-series="pdf" id="figure-1-1">
+  <tp-tikz id="illustration-1" label="spectre électromagnétique">
+    <script type="tp/tikz">% Jimmy Roussel, Femto-physique
+\tikzset{>=stealth,inner sep=0pt, outer sep=2pt,}
+% TP Books adaptation of Jimmy Roussel's published fondements_00001.svg.
+% Both axes are logarithmic. Each horizontal unit spans one decade.
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,inner sep=0pt]
+  \definecolor{radio}{RGB}{229,245,229}
+  \definecolor{infra}{RGB}{245,229,229}
+  \definecolor{ultra}{RGB}{234,229,246}
+  \definecolor{xray}{RGB}{217,217,236}
+  \definecolor{gammafill}{RGB}{191,191,217}
+  \fill[radio] (0,0) rectangle (7.6,1);
+  \fill[infra] (7.6,0) rectangle (10.72,1);
+  \fill[ultra] (11.02,0) rectangle (12.6,1);
+  \fill[xray] (12.6,0) rectangle (15.6,1);
+  \fill[gammafill] (15.6,0) rectangle (17.2,1);
+  \draw[gray,dashed,thin] (4.6,0) -- (4.6,1);
+
+  % A continuous red-to-violet band, drawn with overlapping color strips.
+  \definecolor{violetend}{RGB}{127,0,128}
+  \foreach \k/\from/\to in {0/red/yellow,1/yellow/green,2/green/cyan,
+    3/cyan/blue,4/blue/violetend} {
+    \foreach \i in {0,...,20} {
+      \pgfmathtruncatemacro{\mix}{100-5*\i}
+      \fill[\from!\mix!\to] ({10.72+.06*\k+.003*\i},0)
+        rectangle ++(.004,1);
+    }
+  }
+  \foreach \x/\band in {2.6/Ondes radio,6.1/Micro-ondes,9.16/Infrarouge,
+    11.81/Ultraviolet,14.1/Rayons X,16.4/Rayons $\gamma$}
+    \node at (\x,.5) {\band};
+
+  \draw[->] (17.2,1) -- (-.3,1) node[left=2pt] {$\lambda$ [m]};
+  \draw[->] (0,0) -- (17.5,0) node[right=2pt] {$\nu$ [Hz]};
+  \foreach \p in {4,3,...,-12} {
+    \draw ({4.6-\p},1) -- ++(0,.1)
+      node[above=2pt] {\small $\ifnum\p=0 1\else 10^{\p}\fi$};
+  }
+  \foreach \p in {4,...,21}
+    \draw ({\p-3.88},0) -- ++(0,-.1) node[below=2pt] {\small $10^{\p}$};
+
+  \foreach \x/\unit in {1.6/km,4.6/m,7.6/mm,10.6/$\mu$m,13.6/nm,16.6/pm}
+    \node at (\x,1.7) {\textbf{\unit}};
+  \foreach \x/\unit in {2.12/MHz,5.12/GHz,8.12/THz,11.12/PHz,14.12/EHz}
+    \node at (\x,-.7) {\textbf{\unit}};
+\end{tikzpicture}
+</script>
+  </tp-tikz>
+  <figcaption id="Fig1">Spectre électromagnétique.</figcaption>
+</figure>
+
+<p>La couleur de la lumière est avant tout une question de perception par l’œil et d’interprétation
+  par le cerveau. On retiendra que le spectre visible correspond à l’intervalle</p>
+
 <tp-equanum data-series="web" id="eq-W1-2" ref="eq-W1-2"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mtext>  </mtext><mrow><mi mathvariant="normal">n</mi><mi mathvariant="normal">m</mi></mrow><mo>&lt;</mo><msub><mi>λ</mi><mtext>visible</mtext></msub><mo>&lt;</mo><mn>750</mn><mtext>  </mtext><mrow><mi mathvariant="normal">n</mi><mi mathvariant="normal">m</mi></mrow></mrow><annotation encoding="application/x-tex">400\;\mathrm{nm}&lt;\lambda_\text{visible}&lt;750\;\mathrm{nm}</annotation></semantics></math></tp-equanum>
-<div>
-<p>La lumière est dite polychromatique quand elle est constituée de plusieurs longueurs d'onde, monochromatique quand elle est constituée d'une seule. Les sources monochromatiques au sens strict du terme n'existent pas, mais certains lasers produisent une lumière dont le spectre  est très étroit. On les considère donc généralement comme des sources monochromatiques. Ainsi, la très grande majorité, sinon la totalité, des phénomènes lumineux qu'on observe implique une lumière polychromatique.</p>
-<div class="figure-entry" data-series="pdf" id="entry-figure-1-2"><figure data-series="pdf" id="figure-1-2">
-<img alt="spectre du mercure" id="illustration-2" src="figures/lois-de-descartes-spectre_Hg.svg"/>
-<figcaption id="Fig2">Spectre d'émission d'une vapeur de Hg.</figcaption>
-</figure></div>
-</div>
-<div>
-<p><strong>Limitations des lois de l’optique géométrique —</strong> Les lois de l’optique géométrique permettent de traiter la lumière dans un cadre approximatif dans lequel les aspects ondulatoires et quantiques peuvent être négligés. Tant que les propriétés des milieux varient peu à l’échelle de la longueur d’onde <em>λ</em>, l’approximation de l’optique géométrique est valide. La notion de rayon est par exemple purement conceptuelle et toute expérience cherchant à isoler un rayon lumineux est vouée à l’échec à cause du phénomène de diffraction.<br/>Si l’on note <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math> le nombre de photons mis en jeu dans un phénomène optique, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi></mrow><annotation encoding="application/x-tex">D</annotation></semantics></math> la dimension caractéristique des obstacles (miroirs, trous, lentilles...) et <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> la longueur d’onde, l’approximation de l’optique géométrique est bonne si <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≫</mo><mtext> </mtext><mn>1</mn></mrow><annotation encoding="application/x-tex">N\gg 1</annotation></semantics></math> et <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>≫</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">D\gg\lambda</annotation></semantics></math>.</p>
-<div class="figure-entry" data-series="pdf" id="entry-figure-1-3"><figure data-series="pdf" id="figure-1-3">
-<img alt="diffraction par une pupille rectangulaire" id="illustration-3" src="figures/lois-de-descartes-processing_diffraction200x200.png"/>
-<figcaption id="Fig3">Lumière recueillie sur un écran après avoir traversé une pupille rectangulaire. Ce phénomène de diffraction ne peut pas s'expliquer avec les lois de l’optique géométrique.</figcaption>
-</figure></div>
-</div>
+
+<p>La lumière est dite polychromatique quand elle est constituée de plusieurs longueurs d'onde,
+  monochromatique quand elle est constituée d'une seule. Les sources monochromatiques au sens strict
+  du terme n'existent pas, mais certains lasers produisent une lumière dont le spectre  est très
+  étroit. On les considère donc généralement comme des sources monochromatiques. Ainsi, la très
+  grande majorité, sinon la totalité, des phénomènes lumineux qu'on observe implique une lumière
+  polychromatique.</p>
+
+<figure data-series="pdf" id="figure-1-2">
+  <img alt="spectre du mercure" id="illustration-2" src="figures/lois-de-descartes-spectre_Hg.svg"/>
+  <figcaption id="Fig2">Spectre d'émission d'une vapeur de Hg.</figcaption>
+</figure>
+
+<p><strong>Limitations des lois de l’optique géométrique —</strong> Les lois de l’optique
+  géométrique permettent de traiter la lumière dans un cadre approximatif dans lequel les aspects
+  ondulatoires et quantiques peuvent être négligés. Tant que les propriétés des milieux varient peu
+  à l’échelle de la longueur d’onde <em>λ</em>,
+  l’approximation de l’optique géométrique est valide. La notion de rayon est par exemple purement
+  conceptuelle et toute expérience cherchant à isoler un rayon lumineux est vouée à l’échec à cause
+  du phénomène de diffraction.<br/>Si
+  l’on note <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math> le
+  nombre de photons mis en jeu dans un phénomène optique, <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi></mrow><annotation encoding="application/x-tex">D</annotation></semantics></math> la
+  dimension caractéristique des obstacles (miroirs, trous, lentilles...) et <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> la
+  longueur d’onde, l’approximation de l’optique géométrique est bonne si <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≫</mo><mtext> </mtext><mn>1</mn></mrow><annotation encoding="application/x-tex">N\gg 1</annotation></semantics></math> et <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>≫</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">D\gg\lambda</annotation></semantics></math>.</p>
+
+<figure data-series="pdf" id="figure-1-3">
+  <img alt="diffraction par une pupille rectangulaire" id="illustration-3" src="figures/lois-de-descartes-processing_diffraction200x200.png"/>
+  <figcaption id="Fig3">Lumière recueillie sur un écran après avoir traversé une pupille
+    rectangulaire. Ce phénomène de diffraction ne peut pas s'expliquer avec les lois de l’optique
+    géométrique.</figcaption>
+</figure>
+
 <h3 id="indice-de-réfraction">Indice de réfraction</h3>
-<div>
-<div>
-<p>Dans le vide, la lumière se propage en ligne droite à la vitesse <span><em>c</em></span>. C’est en 1676 que Rømer réussit à estimer cette vitesse grâce aux éclipses de quatre satellites de Jupiter (à différentes périodes de l’année : plus la Terre s'éloigne rapidement de Jupiter, plus la durée entre deux éclipses successives augmente). Il obtint alors environ <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>212</mn><mtext> </mtext><mn>000</mn><mtext>  </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">212\,000\;\mathrm{km.s^{-1}}</annotation></semantics></math>.	Ce résultat astronomique fut confirmé en 1728 par Bradley qui utilisa l’influence de la vitesse de la Terre sur son orbite autour du Soleil (phénomène d’aberration des étoiles qui lui permit, indirectement, d’estimer la vitesse de la lumière). Il obtint alors environ <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>280</mn><mtext> </mtext><mn>000</mn><mtext>  </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">280\,000\;\mathrm{km.s^{-1}}</annotation></semantics></math>. En 1849 Fizeau obtint environ <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>315</mn><mtext> </mtext><mn>000</mn><mtext>  </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">315\,000\;\mathrm{km.s^{-1}}</annotation></semantics></math> en utilisant un système mécanique de miroirs et une roue dentée en rotation (la vitesse de la roue était ajustée pour permettre le passage du rayon lumineux à l’aller, puis au retour après une réflexion sur un miroir). Ensuite, Foucault reprit le même genre d’expérience (la roue dentée fut remplacée  par un miroir en rotation) et sa mesure la plus précise, en 1862, s’approcha de la valeur actuelle (avec moins de 1 % de différence : soit environ <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>300</mn><mtext> </mtext><mn>000</mn><mtext>  </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">300\,000\;\mathrm{km.s^{-1}}</annotation></semantics></math>). On pourra retenir que cette vitesse correspond à environ 7,5 circonférences de la Terre parcourues en 1 s !</p>
-<p>Il a fallut attendre les travaux de Léon Foucault en 1850 pour montrer que la lumière se propage moins vite dans les milieux matériels transparents, comme l'eau.</p>
+
+<p>Dans le vide, la lumière se propage en ligne droite à la vitesse <span><em>c</em></span>. C’est
+  en 1676 que Rømer réussit à estimer cette vitesse grâce aux éclipses de quatre satellites de
+  Jupiter (à différentes périodes de l’année : plus la Terre s'éloigne rapidement de Jupiter, plus
+  la durée entre deux éclipses successives augmente). Il obtint alors environ <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>212</mn><mtext> </mtext><mn>000</mn><mtext>  </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">212\,000\;\mathrm{km.s^{-1}}</annotation></semantics></math>.	Ce
+  résultat astronomique fut confirmé en 1728 par Bradley qui utilisa l’influence de la vitesse de la
+  Terre sur son orbite autour du Soleil (phénomène d’aberration des étoiles qui lui permit,
+  indirectement, d’estimer la vitesse de la lumière). Il obtint alors environ <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>280</mn><mtext> </mtext><mn>000</mn><mtext>  </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">280\,000\;\mathrm{km.s^{-1}}</annotation></semantics></math>.
+  En 1849 Fizeau obtint environ <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>315</mn><mtext> </mtext><mn>000</mn><mtext>  </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">315\,000\;\mathrm{km.s^{-1}}</annotation></semantics></math> en
+  utilisant un système mécanique de miroirs et une roue dentée en rotation (la vitesse de la roue
+  était ajustée pour permettre le passage du rayon lumineux à l’aller, puis au retour après une
+  réflexion sur un miroir). Ensuite, Foucault reprit le même genre d’expérience (la roue dentée fut
+  remplacée  par un miroir en rotation) et sa mesure la plus précise, en 1862, s’approcha de la
+  valeur actuelle (avec moins de 1 % de différence : soit environ <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>300</mn><mtext> </mtext><mn>000</mn><mtext>  </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">300\,000\;\mathrm{km.s^{-1}}</annotation></semantics></math>).
+  On pourra retenir que cette vitesse correspond à environ 7,5 circonférences de la Terre parcourues
+  en 1 s !</p>
+
+<p>Il a fallut attendre les travaux de Léon Foucault en 1850 pour montrer que la lumière se propage
+  moins vite dans les milieux matériels transparents, comme l'eau.</p>
+
+<tp-post-it class="history-aside" heading="Histoire : l'hypothèse de l'Ether" lite="">
+  <p>La lumière est une onde et, à l’instar des ondes acoustiques qui ont besoin d’un milieu élastique
+    pour se propager, la question	du support de propagation s’est naturellement posée. Cet
+    hypothétique milieu fut appelé Ether. Deux physiciens, Michelson et Morley  tentèrent de mettre
+    en évidence expérimentalement un mouvement terrestre par rapport à l’Ether à l’aide d’un
+    interféromètre. Leurs  expériences furent négatives. Peu après, Einstein va s’inspirer de ces <q>expériences
+      négatives</q> et
+    osera formuler le postulat selon lequel l’éther n’existe pas et la lumière se propage dans le
+    vide à la vitesse <var>c</var> <em>quel
+      que soit le référentiel d’observation</em>.
+    C’est pourquoi la vitesse de la lumière dans le vide est une constante fondamentale de la
+    Physique :</p>
+  <tp-equanum data-series="web" id="eq-W1-3" ref="eq-W1-3"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mover><mo>=</mo><mtext>def</mtext></mover><mn>299</mn><mtext> </mtext><mn>792</mn><mtext> </mtext><mn>458</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><mo>≃</mo><mn>3</mn><mo>⋅</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">c\stackrel{\text{def}} = 299\,792\,458\,\mathrm{m.s^{-1}}\simeq 3\cdot10^8\,\mathrm{m.s^{-1}}</annotation></semantics></math></tp-equanum>
+</tp-post-it>
+
 <p>On retiendra :</p>
-</div>
-<div>
-<h3>Histoire : l'hypothèse de l'Ether</h3>
-<p>La lumière est une onde et, à l’instar des ondes acoustiques qui ont besoin d’un milieu élastique pour se propager, la question	du support de propagation s’est naturellement posée. Cet hypothétique milieu fut appelé Ether. Deux physiciens, Michelson et Morley  tentèrent de mettre en évidence expérimentalement un mouvement terrestre par rapport à l’Ether à l’aide d’un interféromètre. Leurs  expériences furent négatives. Peu après, Einstein va s’inspirer de ces <q>expériences négatives</q> et osera formuler le postulat selon lequel l’éther n’existe pas et la lumière se propage dans le vide à la vitesse <var>c</var> <em>quel que soit le référentiel d’observation</em>. C’est pourquoi la vitesse de la lumière dans le vide est une constante fondamentale de la Physique :</p>
-<tp-equanum data-series="web" id="eq-W1-3" ref="eq-W1-3"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo><mover><mo><mo>=</mo></mo><mtext>def</mtext></mover></mo><mn>299</mn><mtext> </mtext><mn>792</mn><mtext> </mtext><mn>458</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><mo>≃</mo><mn>3</mn><mo>⋅</mo><msup><mn>10</mn><mn>8</mn></msup><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">.</mi><msup><mi mathvariant="normal">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding="application/x-tex">c\stackrel{\text{def}} = 299\,792\,458\,\mathrm{m.s^{-1}}\simeq 3\cdot10^8\,\mathrm{m.s^{-1}}</annotation></semantics></math></tp-equanum>
-</div>
-</div>
-<div>
-<h3>Indice de réfraction</h3>
-<p>Dans un milieu transparent, homogène et isotrope, la lumière se propage en ligne droite mais à une vitesse</p>
-<tp-equanum data-series="pdf" id="eq-1-2" ref="eq-1-2"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mfrac><mi>c</mi><mi>n</mi></mfrac></mrow><annotation encoding="application/x-tex">v=\frac{c}{n}</annotation></semantics></math></tp-equanum>
-<p>où le scalaire	<math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math> est une grandeur sans dimension, appelé <strong>indice de réfraction</strong>.</p>
-</div>
-<p>Il est caractéristique du milieu. Le tableau donne quelques valeurs d’indice. On retiendra que <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math> est de l’ordre de l’unité pour les milieux transparents les plus courants.</p>
-<table data-series="pdf" id="tableau-1-1">
-<caption>Quelques indices de réfraction</caption>
-<tbody>
-<tr>
-<th>Milieu</th>
-<td>air</td>
-<td>eau</td>
-<td>verre</td>
-<td>Polyester</td>
-<td>diamant</td>
-</tr>
-<tr>
-<th>Indice n</th>
-<td>1,0003</td>
-<td>1,33</td>
-<td>1,5 - 1,8</td>
-<td>1,57</td>
-<td>2,42</td>
-</tr>
-</tbody>
+
+<tp-card class="optics-definition">
+  <dl>
+    <dt>header</dt>
+    <dd>Indice de réfraction</dd>
+    <dt>main</dt>
+    <dd>
+      <p>Dans un milieu transparent, homogène et isotrope, la lumière se propage en ligne droite mais à
+        une vitesse</p>
+      <tp-equanum data-series="pdf" id="eq-1-2" ref="eq-1-2"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mfrac><mi>c</mi><mi>n</mi></mfrac></mrow><annotation encoding="application/x-tex">v=\frac{c}{n}</annotation></semantics></math></tp-equanum>
+      <p>où le scalaire	<math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math> est
+        une grandeur sans dimension, appelé <strong>indice
+          de réfraction</strong>.</p>
+    </dd>
+  </dl>
+</tp-card>
+
+<p>Il est caractéristique du milieu. Le tableau donne quelques valeurs d’indice. On retiendra que <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math> est
+  de l’ordre de l’unité pour les milieux transparents les plus courants.</p>
+
+<table class="refractive-indices" data-series="pdf" id="tableau-1-1">
+  <caption>Quelques indices de réfraction</caption>
+  <tbody>
+    <tr>
+      <th>Milieu</th>
+      <td>air</td>
+      <td>eau</td>
+      <td>verre</td>
+      <td>Polyester</td>
+      <td>diamant</td>
+    </tr>
+    <tr>
+      <th>Indice n</th>
+      <td>1,0003</td>
+      <td>1,33</td>
+      <td>1,5 - 1,8</td>
+      <td>1,57</td>
+      <td>2,42</td>
+    </tr>
+  </tbody>
 </table>
-<h2 id="lois-de-snell-descartes">LOIS DE SNELL-DESCARTES</h2>
+
+<h2 id="lois-de-snell-descartes">Lois de Snell-Descartes</h2>
+
 <h3 id="réflexion">Réflexion </h3>
-<div>
-<div>
-<p>Lorsqu’un rayon arrive à l’interface entre deux milieux <em>isotropes et homogènes</em> <em>différents</em>, il donne naissance à un rayon réfléchi et à un rayon transmis (réfracté). On distingue deux types de réflexion :</p>
+
+<p>Lorsqu’un rayon arrive à l’interface entre deux milieux <em>isotropes et homogènes</em> <em>différents</em>,
+  il donne naissance à un rayon réfléchi et à un rayon transmis (réfracté). On distingue deux types
+  de réflexion :</p>
+
 <ul>
-<li>La réflexion diffuse est produite par une surface irrégulière. Elle ne produit pas d’image discernable. C’est cependant cette sorte de réflexion qui nous permet de voir le monde qui nous entoure.</li>
-<li>La réflexion spéculaire est produite par une surface très lisse (ex. : miroir ou surface d’eau très calme). Elle produit une image discernable d’un objet.</li>
+  <li>La réflexion diffuse est produite par une surface irrégulière. Elle ne produit pas d’image
+    discernable. C’est cependant cette sorte de réflexion qui nous permet de voir le monde qui nous
+    entoure.</li>
+  <li>La réflexion spéculaire est produite par une surface très lisse (ex. : miroir ou surface d’eau
+    très calme). Elle produit une image discernable d’un objet.</li>
 </ul>
-<p>On s’intéresse ici à la réflexion spéculaire. On définit le plan d’incidence comme le plan contenant le rayon incident et la normale à l’interface. L’angle d’incidence <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">i_1</annotation></semantics></math> est l’angle que forme le rayon incident avec la normale.</p>
-</div>
-<div class="figure-entry" data-series="pdf" id="entry-figure-1-4"><figure data-series="pdf" id="figure-1-4">
-<img alt="Réflexion d’un rayon sur une interface" id="illustration-4" src="figures/lois-de-descartes-fondements_00002.svg"/>
-<figcaption>Réflexion d’un rayon sur une interface.</figcaption>
-</figure></div>
-</div>
-<div>
-<h3>Lois de la réflexion</h3>
-<ul>
-<li>Le rayon réfléchi est dans le plan d’incidence. On définit alors l’angle de réflexion <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>i</mi><mn>1</mn><mo lspace="0em" mathvariant="normal" rspace="0em">′</mo></msubsup></mrow><annotation encoding="application/x-tex">i_{1}'</annotation></semantics></math>.</li>
-<li>Le rayon réfléchi est symétrique du rayon incident par rapport à la normale : 
-					<tp-equanum data-series="pdf" id="eq-1-3" ref="eq-1-3"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><msubsup><mi>i</mi><mn>1</mn><mo lspace="0em" mathvariant="normal" rspace="0em">′</mo></msubsup></mrow><annotation encoding="application/x-tex">i_{1}=i_{1}'</annotation></semantics></math></tp-equanum></li>
-</ul>
-</div>
-<p><strong>Pouvoir Réflecteur —</strong> La lumière réfléchie n’emporte pas entièrement l’énergie incidente. On définit le pouvoir réflecteur <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math> d’une interface comme étant le rapport de l’énergie lumineuse réfléchie sur l’énergie lumineuse incidente. En , on a</p>
+
+<p>On s’intéresse ici à la réflexion spéculaire. On définit le plan d’incidence comme le plan
+  contenant le rayon incident et la normale à l’interface. L’angle d’incidence <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">i_1</annotation></semantics></math> est
+  l’angle que forme le rayon incident avec la normale.</p>
+
+<figure data-series="pdf" id="figure-1-4">
+  <tp-tikz id="illustration-4" label="Réflexion d’un rayon sur une interface" libraries="decorations.markings">
+    <script type="tp/tikz">% Jimmy Roussel, Femto-physique
+\tikzset{>=stealth,inner sep=0pt, outer sep=2pt,}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\begin{tikzpicture}[scale=1.25,x={(-0.353cm,-0.353cm)}, y={(1cm,0cm)}, z={(0cm,1cm)},>=stealth,decoration={markings,mark=at position 1cm with {\arrow{stealth};}}]   
+\coordinate (O) at (0, 0, 0);
+\coordinate (A) at (2,2,0);
+\coordinate (M) at (3,4,0);
+\coordinate (B) at (2,2,-2);
+\draw[verre] (O) -- ++(4, 0, 0) ;
+\draw[verre] (O) -- +(0, 4, 0) ;
+\draw[verre](O) --++(4,0,0)--++(0,4,0)--++(-4,0,0)--cycle;
+\draw[verre](0,4,0) --++(0,0,-0.5)--++(4,0,0)--++(0,0,0.5)--cycle;
+\draw[verre](4,0,0) --++(0,0,-0.5)--++(0,4,0)--++(0,0,0.5)--cycle;
+\draw[](4,2,-2)--++(0,0,4)--++(-4,0,0)--++(0,0,-4)--cycle;
+\draw[] (4,2,-2) node[rotate=45,below right]{\small plan d'incidence};
+\draw[dashed] (A) ++(2,0,0)--++(-4, 0, 0) ;
+\draw[->,thick,postaction={decorate},red] (4,2,1.5)--(A)--(0,2,1.5);
+\draw[dashed] (B)--++(0,0,4)node[rotate=90,above left,fill=white]{\small normale};%la normale
+\draw (2,2,0.5) to[bend right] (2.65,2,0.5);
+\draw (2.55,2,0.8) node{$i_{1}$};
+\draw (2,2,0.75) to[bend left] (1.25,2,0.6);
+\draw (1.55,2,0.9) node{$i'_{1}$};
+\draw (2,0,1) node{indice $n_{1}$};
+\draw (2,0,-1) node{indice $n_{2}$};
+\end{tikzpicture}
+</script>
+  </tp-tikz>
+  <figcaption>Réflexion d’un rayon sur une interface.</figcaption>
+</figure>
+
+<tp-card class="optics-definition">
+  <dl>
+    <dt>header</dt>
+    <dd>Lois de la réflexion</dd>
+    <dt>main</dt>
+    <dd>
+      <ul>
+        <li>Le rayon réfléchi est dans le plan d’incidence. On définit alors l’angle de réflexion <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>i</mi><mn>1</mn><mo lspace="0em" mathvariant="normal" rspace="0em">′</mo></msubsup></mrow><annotation encoding="application/x-tex">i_{1}'</annotation></semantics></math>.</li>
+        <li>Le rayon réfléchi est symétrique du rayon incident par rapport à la normale :
+          <tp-equanum data-series="pdf" id="eq-1-3" ref="eq-1-3"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><msubsup><mi>i</mi><mn>1</mn><mo lspace="0em" mathvariant="normal" rspace="0em">′</mo></msubsup></mrow><annotation encoding="application/x-tex">i_{1}=i_{1}'</annotation></semantics></math></tp-equanum>
+        </li>
+      </ul>
+    </dd>
+  </dl>
+</tp-card>
+
+<p><strong>Pouvoir Réflecteur —</strong> La lumière réfléchie n’emporte pas entièrement l’énergie
+  incidente. On définit le pouvoir réflecteur <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math> d’une
+  interface comme étant le rapport de l’énergie lumineuse réfléchie sur l’énergie lumineuse
+  incidente. En , on a</p>
+
 <tp-equanum data-series="web" id="eq-W1-4" ref="eq-W1-4"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">R</mi><mo>=</mo><msup><mrow><mo fence="true">(</mo><mfrac><mrow><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><msub><mi>n</mi><mn>2</mn></msub></mrow><mrow><msub><mi>n</mi><mn>1</mn></msub><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub></mrow></mfrac><mo fence="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\mathcal{R}=\left(\frac{n_{1}-n_{2}}{n_{1}+n_{2}}\right)^{2}</annotation></semantics></math></tp-equanum>
-<p>Pour une interface verre-air <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">R</mi></mrow><annotation encoding="application/x-tex">\mathcal{R}</annotation></semantics></math> vaut 4%. En déposant une couche mince métallique sur l’interface on ramène le pouvoir réflecteur très proche de 100% : on parle alors de miroir. On peut aussi déposer une couche mince de MgF<sub>2</sub> pour réduire le pouvoir réflecteur ; on parle alors de couche anti-reflet<tp-ref href="@bib-Roussel-2017"></tp-ref>.</p>
-<section class="optics-lab" id="experience-10"><h3 data-numbering-caption="">Réflexion sur un miroir plan</h3><p>Prévoyez la direction du rayon réfléchi. Changez l’orientation de S de 20° à 30° et comparez les deux trajets.</p><tp-graph-geometric-optics grid=""><script type="tp/graph">{"version": 1, "title": "Réflexion sur un miroir plan", "data": {"axisY": 240}, "nodes": [{"id": "S", "label": "S", "type": "optics-point-source", "x": 160, "y": 240, "data": {"rayCount": 1, "openingAngle": 0, "orientationAngle": 20}}, {"id": "M", "label": "M", "type": "optics-mirror", "x": 320, "y": 240, "data": {"height": 260}}], "edges": []}</script></tp-graph-geometric-optics><details><summary>Piste de vérification</summary><p>La normale au miroir est horizontale. Les angles d’incidence et de réflexion mesurés depuis cette normale sont égaux.</p></details></section><h3 id="réfraction">Réfraction</h3>
-<p>La réfraction est la déviation de la lumière lorsqu’elle traverse l’interface entre deux milieux transparents d’indices optiques différents.</p>
-<div>
-<div>
-<h3>Lois de la réfraction</h3>
-<ul>
-<li>Le rayon réfracté est dans le plan d’incidence. On définit alors l’angle de réfraction <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">i_2</annotation></semantics></math>.</li>
-<li>Le rayon réfracté est tel que : 
-						<tp-equanum data-series="pdf" id="eq-1-4" ref="eq-1-4"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>1</mn></msub><mi>sin</mi><mo>⁡</mo><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mi>sin</mi><mo>⁡</mo><msub><mi>i</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">n_{1}\sin i_{1}=n_{2}\sin i_{2}</annotation></semantics></math></tp-equanum>
-</li>
-</ul>
-</div>
-<div class="figure-entry" data-series="pdf" id="entry-figure-1-5"><figure data-series="pdf" id="figure-1-5">
-<img alt="Réfraction d’un rayon sur une interface" id="illustration-5" src="figures/lois-de-descartes-fondements_00003.svg"/>
-<figcaption>Réfraction d’un rayon sur une interface.</figcaption>
-</figure></div>
-</div>
+
+<p>Pour une interface verre-air <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">R</mi></mrow><annotation encoding="application/x-tex">\mathcal{R}</annotation></semantics></math> vaut
+  4%. En déposant une couche mince métallique sur l’interface on ramène le pouvoir réflecteur très
+  proche de 100% : on parle alors de miroir. On peut aussi déposer une couche mince de MgF<sub>2</sub> pour
+  réduire le pouvoir réflecteur ; on parle alors de couche anti-reflet<tp-ref href="@bib-Roussel-2017"></tp-ref>.</p>
+
+<tp-exercise lang="fr" open>
+  <dl>
+    <dt>Title</dt>
+    <dd><span class="simulation-title" id="experience-10"><span data-numbering-caption="">Réflexion
+          sur un miroir plan</span></span></dd>
+    <dt>Context</dt>
+    <dd>
+      <p>On cherche à vérifier la loi de la réflexion.</p>
+      <p>Depuis la palette, placer une
+        source ponctuelle en (300, 0) et un miroir plan en (500, 0). Sélectionner la source,
+        régler le nombre de rayons sur 1 et l'angle d'ouverture à 0°.</p>
+      <tp-graph-geometric-optics grid palette>
+        <!--<script type="tp/graph">{"version": 1, "title": "Réflexion sur un miroir plan", "data": {"axisY": 240}, "nodes": [], "edges": []}</script>-->
+      </tp-graph-geometric-optics>
+    </dd>
+    <dt>Questions</dt>
+    <dd>
+      <ol>
+        <li>
+          <tp-question open="input">
+            <dl>
+              <dt>Title</dt>
+              <dd>Mesures</dd>
+              <dt>Prompt</dt>
+              <dd>
+								<p>Orienter le rayon successivement de 0° à +30° par pas de 5°. Pour chaque orientation,
+                activer l’outil de mesure des angles optiques <tp-icon-button name="perpendicular" library="geometry"></tp-icon-button> et
+                sélectionner le point d’impact sur le miroir.</p>
+								
+								<p>Dans la feuille de calcul ci-dessous, relever les angles d’incidence <tp-math>i</tp-math> et de
+                réflexion <tp-math>i'</tp-math> par rapport à la normale.</p>
+								
+								<tp-spreadsheet-editor columns="8" rows="2" src="/data/reflexion.csv"></tp-spreadsheet-editor>
+
+								<p>Quelle relation vérifiez-vous ?</p>
+							</dd>
+              <dt>Form</dt>
+              <dd><tp-textfield label="Vos observations" multiline=""></tp-textfield></dd>
+              <dt>Solution</dt>
+              <dd>
+                <p><strong>Piste de vérification</strong></p>
+                <p>La normale au miroir est
+                  horizontale. Les angles d’incidence et de réflexion mesurés depuis cette normale
+                  sont égaux.</p>
+              </dd>
+            </dl>
+          </tp-question>
+        </li>
+      </ol>
+    </dd>
+  </dl>
+</tp-exercise>
+
+<h3 id="réfraction">Réfraction</h3>
+
+<p>La réfraction est la déviation de la lumière lorsqu’elle traverse l’interface entre deux milieux
+  transparents d’indices optiques différents.</p>
+
+<tp-card class="optics-definition">
+  <dl>
+    <dt>header</dt>
+    <dd>Lois de la réfraction</dd>
+    <dt>main</dt>
+    <dd>
+      <ul>
+        <li>Le rayon réfracté est dans le plan d’incidence. On définit alors l’angle de réfraction <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">i_2</annotation></semantics></math>.</li>
+        <li>Le rayon réfracté est tel que :
+          <tp-equanum data-series="pdf" id="eq-1-4" ref="eq-1-4"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>1</mn></msub><mi>sin</mi><mo>⁡</mo><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><msub><mi>n</mi><mn>2</mn></msub><mi>sin</mi><mo>⁡</mo><msub><mi>i</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">n_{1}\sin i_{1}=n_{2}\sin i_{2}</annotation></semantics></math></tp-equanum>
+        </li>
+      </ul>
+    </dd>
+  </dl>
+</tp-card>
+
+<figure data-series="pdf" id="figure-1-5">
+  <tp-tikz id="illustration-5" label="Réfraction d’un rayon sur une interface" libraries="decorations.markings">
+    <script type="tp/tikz">% Jimmy Roussel, Femto-physique
+\tikzset{>=stealth,inner sep=0pt, outer sep=2pt,}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\begin{tikzpicture}[scale=1.25,x={(-0.353cm,-0.353cm)}, y={(1cm,0cm)}, z={(0cm,1cm)},>=stealth,decoration={markings,mark=at position 1cm with {\arrow{stealth};}}]   
+\coordinate (O) at (0, 0, 0);
+\coordinate (A) at (2,2,0);
+\coordinate (M) at (3,4,0);
+\coordinate (B) at (2,2,-2);
+\draw[verre] (O) -- ++(4, 0, 0) ;
+\draw[verre] (O) -- +(0, 4, 0) ;
+\draw[verre](O) --++(4,0,0)--++(0,4,0)--++(-4,0,0)--cycle;
+\draw[verre](0,4,0) --++(0,0,-2)--++(4,0,0)--++(0,0,2)--cycle;
+\draw[verre](4,0,0) --++(0,0,-2)--++(0,4,0)--++(0,0,2)--cycle;
+\draw[](4,2,-2)--++(0,0,4)--++(-4,0,0)--++(0,0,-4)--cycle;
+\draw[] (4,2,-2) node[rotate=45,below right]{\small plan d'incidence};
+\draw[dashed] (A) ++(2,0,0)--++(-4, 0, 0) ;
+\draw[->,thick,postaction={decorate},red] (4,2,1.5)--(A)--(0.4,2,-2);
+\draw[dashed] (B)--++(0,0,4)node[rotate=90,below left]{\small normale};%la normale
+\draw (2,2,0.5) to[bend right] (2.65,2,0.5);
+\draw (2.55,2,0.8) node{$i_{1}$};
+\draw (2,2,-0.5) to[bend right] (1.5,2,-0.6);
+\draw (1.55,2,-0.8) node{$i_{2}$};
+\draw (2,0,1) node{indice $n_{1}$};
+\draw (2,0,-2) node{indice $n_{2}$};
+\end{tikzpicture}
+</script>
+  </tp-tikz>
+  <figcaption>Réfraction d’un rayon sur une interface.</figcaption>
+</figure>
+
 <p>Il s’en suit plusieurs conséquences :</p>
+
 <ul>
-<li><em>Principe du retour inverse de la lumière</em>. Tout trajet suivi par la lumière dans un sens peut l’être en sens opposé.</li>
-<li><em>Réflexion totale</em>. Lorsque le milieu 2 est moins réfringent que le milieu 1 (c’est-à-dire <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>2</mn></msub><mo>&lt;</mo><msub><mi>n</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">n_2\lt n_1</annotation></semantics></math>), le rayon réfracté s’éloigne de la normale. Il existe alors un <em>angle limite</em> d’incidence <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi mathvariant="normal">ℓ</mi></msub></mrow><annotation encoding="application/x-tex">i_{\ell}</annotation></semantics></math> tel que
-				<tp-equanum data-series="pdf" id="eq-1-5" ref="eq-1-5"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><msub><mi>i</mi><mi mathvariant="normal">ℓ</mi></msub><mo>=</mo><mfrac><msub><mi>n</mi><mn>2</mn></msub><msub><mi>n</mi><mn>1</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">\sin i_{\ell}=\frac{n_{2}}{n_{1}}</annotation></semantics></math></tp-equanum>
-				de sorte que si <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>&gt;</mo><msub><mi>i</mi><mi mathvariant="normal">ℓ</mi></msub></mrow><annotation encoding="application/x-tex">i&gt;i_{\ell}</annotation></semantics></math> le rayon réfracté disparaît ; seul le rayon réfléchi existe : on parle alors de réflexion totale car toute l’énergie se retrouve dans le rayon réfléchi.</li>
+  <li><em>Principe du retour inverse de la lumière</em>. Tout trajet suivi par la lumière dans un sens
+    peut l’être en sens opposé.</li>
+  <li><em>Réflexion totale</em>. Lorsque le milieu 2 est moins réfringent que le milieu 1
+    (c’est-à-dire <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>2</mn></msub><mo>&lt;</mo><msub><mi>n</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">n_2\lt n_1</annotation></semantics></math>),
+    le rayon réfracté s’éloigne de la normale. Il existe alors un <em>angle
+      limite</em> d’incidence <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi mathvariant="normal">ℓ</mi></msub></mrow><annotation encoding="application/x-tex">i_{\ell}</annotation></semantics></math> tel
+    que
+    <tp-equanum data-series="pdf" id="eq-1-5" ref="eq-1-5"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><msub><mi>i</mi><mi mathvariant="normal">ℓ</mi></msub><mo>=</mo><mfrac><msub><mi>n</mi><mn>2</mn></msub><msub><mi>n</mi><mn>1</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">\sin i_{\ell}=\frac{n_{2}}{n_{1}}</annotation></semantics></math></tp-equanum>
+				de sorte que si <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>&gt;</mo><msub><mi>i</mi><mi mathvariant="normal">ℓ</mi></msub></mrow><annotation encoding="application/x-tex">i&gt;i_{\ell}</annotation></semantics></math> le
+    rayon réfracté disparaît ; seul le rayon réfléchi existe : on parle alors de réflexion totale
+    car toute l’énergie se retrouve dans le rayon réfléchi.
+  </li>
 </ul>
-<div class="figure-entry" data-series="pdf" id="entry-figure-1-6"><figure data-series="pdf" id="figure-1-6"><img alt="Phénomène de réflexion totale." src="figures/pdf-1.6.png"/><figcaption>Phénomène de réflexion totale.</figcaption></figure></div><div class="figure-entry" data-series="web" id="entry-figure-W1-1"><figure data-series="web" id="figure-W1-1">
-<a href="https://femto-physique.fr/optique/lois-de-descartes.php">Consulter cette animation sur Femto-physique</a>
-<noscript><p>JavaScript is required to view the contents of this page.</p></noscript>
-<div>
-<form>
+
+<figure data-series="pdf" id="figure-1-6">
+  <tp-tikz label="Phénomène de réflexion totale.">
+    <script type="tp/tikz">% Jimmy Roussel, Femto-physique
+\tikzset{>=stealth,inner sep=0pt, outer sep=2pt,}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\begin{tikzpicture} [scale=1]
+\begin{scope}
+\def \indice{1.65};%indice de réfraction
+\def \incidence {25};% angle d'incidence
+\def \refraction {asin(\indice*sin(\incidence))};
+\def \anglim{asin(1/(\indice))};
+\coordinate (O) at (0,0);
+\clip (-2.5,-2.5) rectangle(2.5,3);
+\draw[verre](-3,0)--++(6,0)--++(0,-3)--++(-6,0)--cycle;
+\draw[gray] (0,-1) node[below left]{$i_{\rm \ell}$} arc(-90:-90-\anglim:1);
+\draw[thin,dashed] (0,-2)--(0,2) node[above]{R\'efraction : $i<i_{\rm \ell}$};
+\draw (-2,-1) node[right]{$n_1$} (-2,1) node[right]{$n_2<n_1$};
+\draw[-<,ultra thick,red] (O)--++({90-\refraction}:3)--++({-90-\refraction}:1);
+\draw[->,ultra thick,red] (O)--++({-90-\incidence}:3)--++({90-\incidence}:1);
+\draw[dashed,gray] (O)--++({-90-\anglim}:3);
+\draw (0,-0.5) node[below left]{$i$} arc(-90:-90-\incidence:0.5);
+\end{scope}
+\begin{scope}[xshift=6cm]
+\def \indice{1.65};%indice de réfraction
+\def \anglim{asin(1/(\indice))};
+\coordinate (O) at (0,0);
+\clip (-2.5,-2.5) rectangle(2.5,3);
+\draw[verre](-3,0)--++(6,0)--++(0,-3)--++(-6,0)--cycle;
+\draw[thin,dashed] (0,-2)--(0,2) node[above]{R\'efraction limite : $i=i_{\rm \ell}$};
+\draw[-<,ultra thick,red] (O)--++(0:3)--++(180:1);
+\draw[->,ultra thick,red] (O)--++({-90-\anglim}:3)--++({90-\anglim}:1);
+\draw (0,-0.5) node[below left]{$i_{\rm \ell}$} arc(-90:-90-\anglim:0.5);
+\end{scope}
+\begin{scope}[xshift=12cm]
+\def \indice{1.65};%indice de réfraction
+\def \anglim{asin(1/(\indice))};
+\coordinate (O) at (0,0);
+\clip (-2.5,-2.5) rectangle(2.5,3);
+\draw[verre](-3,0)--++(6,0)--++(0,-3)--++(-6,0)--cycle;
+\draw[thin,dashed] (0,-2)--(0,2) node[above]{R\'eflexion totale : $i>i_{\rm \ell}$};
+\draw[dashed,gray] (O)--++({-90-\anglim}:3);
+\draw[->,ultra thick,red] (O)--++(-150:3)--++(30:1);
+\draw[-<,ultra thick,red] (O)--++(-30:3)--++(150:1);
+\draw (0,-0.5) node[below left]{$i$} arc(-90:-150:0.5);
+\draw[gray] (0,-1) node[below left]{$i_{\rm \ell}$} arc(-90:-90-\anglim:1);
+\end{scope}
+\end{tikzpicture}
+</script>
+  </tp-tikz>
+  <figcaption>Phénomène de réflexion totale.</figcaption>
+</figure>
+
+<figure data-series="web" id="figure-W1-1">
+  <a href="https://femto-physique.fr/optique/lois-de-descartes.php">Consulter cette animation sur
+    Femto-physique</a>
+  <noscript>
+    <p>JavaScript is required to view the contents of this page.</p>
+  </noscript>
+  <form>
 <label>Incidence du rayon</label>
 <output>30</output>°
 				</form>
-<form>
+  <form>
 <label>milieu plus réfringent</label>
 <label>milieu moins réfringent</label>
 </form>
-</div>
-<figcaption>Jouez avec la loi de Snell-Descartes en modifiant l'incidence et/ou le type de milieu.</figcaption>
-</figure></div>
-<section class="optics-lab" id="experience-11"><h3 data-numbering-caption="">Passage de l’air au verre</h3><p>Prévoyez si le rayon se rapproche de la normale dans le verre. Réglez ensuite l’indice de droite sur 1 et observez la trajectoire.</p><tp-graph-geometric-optics grid=""><script type="tp/graph">{"version": 1, "title": "Passage de l’air au verre", "data": {"axisY": 240}, "nodes": [{"id": "S", "label": "S", "type": "optics-point-source", "x": 160, "y": 240, "data": {"rayCount": 1, "openingAngle": 0, "orientationAngle": 20}}, {"id": "D", "label": "D", "type": "optics-plane-interface", "x": 320, "y": 240, "data": {"leftIndex": 1, "rightIndex": 1.5, "height": 260}}], "edges": []}</script></tp-graph-geometric-optics><details><summary>Piste de vérification</summary><p>À 20° d’incidence, la loi des sinus donne environ 13,2° dans le verre d’indice 1,5. Avec deux indices égaux, le rayon continue en ligne droite.</p></details></section><h3 id="dispersion">Dispersion</h3>
-<p>En 1660, Newton réalisa ses fameuses expériences autour de la décomposition de la lumière par un prisme. Lorsque l’on envoie un pinceau de lumière blanche à travers un prisme, on voit apparaître en sortie du prisme un faisceau divergeant et . Chaque composante spectrale est déviée différemment ; on dit qu’il y a <strong>dispersion</strong>.</p>
-<p>Ce phénomène provient du fait que l’indice de réfraction dépend de la longueur d’onde de la lumière. La relation <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false">(</mo><mi>λ</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">n(\lambda)</annotation></semantics></math> s’appelle <em>relation de dispersion</em>. Dans la plupart des milieux transparents, dans le domaine visible, l’indice suit la loi de Cauchy :</p>
+  <figcaption>Jouez avec la loi de Snell-Descartes en modifiant l'incidence et/ou le type de milieu.</figcaption>
+</figure>
+
+<tp-exercise lang="fr" open="">
+  <dl>
+    <dt>Title</dt>
+    <dd><span class="simulation-title" id="experience-11"><span data-numbering-caption="">Passage
+          de l’air au verre</span></span></dd>
+    <dt>Context</dt>
+    <dd>
+      <p>Placez une source ponctuelle en (160, 0) et un dioptre plan en (320, 0).
+        Réglez la source sur un seul rayon orienté à 20°. Sur le dioptre, réglez l’indice de gauche
+        à 1 (air) et celui de droite à 1,5 (verre).</p>
+      <tp-graph-geometric-optics grid="" palette="">
+        <script type="tp/graph">{"version": 1, "title": "Passage de l’air au verre", "data": {"axisY": 240}, "nodes": [], "edges": []}</script>
+      </tp-graph-geometric-optics>
+    </dd>
+    <dt>Questions</dt>
+    <dd>
+      <ol>
+        <li>
+          <tp-question open="input">
+            <dl>
+              <dt>Title</dt>
+              <dd>À vous de simuler</dd>
+              <dt>Prompt</dt>
+              <dd>Prévoyez si le rayon se rapproche de la normale dans le verre. Réglez ensuite
+                l’indice de droite sur 1 et observez la trajectoire.</dd>
+              <dt>Form</dt>
+              <dd><tp-textfield label="Vos observations" multiline=""></tp-textfield></dd>
+              <dt>Solution</dt>
+              <dd>
+                <p><strong>Piste de vérification</strong></p>
+                <p>À 20° d’incidence, la loi des
+                  sinus donne environ 13,2° dans le verre d’indice 1,5. Avec deux indices égaux, le
+                  rayon continue en ligne droite.</p>
+              </dd>
+            </dl>
+          </tp-question>
+        </li>
+      </ol>
+    </dd>
+  </dl>
+</tp-exercise>
+
+<h3 id="dispersion">Dispersion</h3>
+
+<p>En 1660, Newton réalisa ses fameuses expériences autour de la décomposition de la lumière par un
+  prisme. Lorsque l’on envoie un pinceau de lumière blanche à travers un prisme, on voit apparaître
+  en sortie du prisme un faisceau divergeant et . Chaque composante spectrale est déviée
+  différemment ; on dit qu’il y a <strong>dispersion</strong>.</p>
+
+<p>Ce phénomène provient du fait que l’indice de réfraction dépend de la longueur d’onde de la
+  lumière. La relation <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false">(</mo><mi>λ</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">n(\lambda)</annotation></semantics></math> s’appelle <em>relation
+    de dispersion</em>.
+  Dans la plupart des milieux transparents, dans le domaine visible, l’indice suit la loi de
+  Cauchy :</p>
+
 <tp-equanum data-series="web" id="eq-W1-5" ref="eq-W1-5"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false">(</mo><mi>λ</mi><mo stretchy="false">)</mo><mo>=</mo><mi>A</mi><mo>+</mo><mfrac><mi>B</mi><msup><mi>λ</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding="application/x-tex">n(\lambda)=A+\frac{B}{\lambda^{2}}</annotation></semantics></math></tp-equanum>
-<p>avec <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> et <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math> des paramètres propres à chaque matériau. En général, ces paramètres sont tous les deux positifs ; la lumière rouge est alors plus rapide que la lumière bleue : on parle de dispersion normale.</p>
-<div class="figure-entry" data-series="pdf" id="entry-figure-1-7"><figure data-series="pdf" id="figure-1-7"><img alt="Dispersion de la lumière dans une goutte d’eau." src="figures/pdf-1.7.png"/><figcaption>Dispersion de la lumière dans une goutte d’eau.</figcaption></figure></div><div class="figure-entry" data-series="web" id="entry-figure-W1-2"><figure data-series="web" id="figure-W1-2">
-<div>
-<a href="https://femto-physique.fr/optique/lois-de-descartes.php">Consulter cette animation sur Femto-physique</a>
-</div>
-<figcaption>Dispersion de la lumière au travers d'une goutte d'eau [Poser la souris sur la goutte d'eau pour la déplacer].</figcaption>
-</figure></div>
-<p><strong>Application : le phénomène d'arc-en-ciel —</strong> L’observation d’un arc-en-ciel est possible quand le Soleil éclaire une zone humide constituée par un ensemble de fines gouttelettes d’eau et que l’observateur se situe entre le Soleil et la zone humide. C’est Descartes qui, le premier, a donné une explication satisfaisante du phénomène en s’appuyant sur les lois de l’optique géométrique. Lorsqu’un rayon lumineux arrive sur une gouttelette, une partie de l’énergie lumineuse (98%) y pénètre puis en sort, soit directement (98%), soit après avoir subit une réflexion interne (2%). On montre alors que chaque goutte se comporte comme un réflecteur déviant la lumière d’un angle <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi></mrow><annotation encoding="application/x-tex">D</annotation></semantics></math> fonction de l’incidence et de l’indice de réfraction mais indépendant de la taille des gouttes. Si l’on effectue un lancer de rayons sur une goutte d’eau, la lumière diffusée se répartie essentiellement le long d’un arc. Le phénomène de dispersion donne alors naissance à des arcs irisés comme le montre la simulation ci-dessous. Un observateur attentif remarquera la présence d’un arc secondaire moins intense dont les couleurs sont inversées par rapport à l’arc primaire : cet arc provient d’une double réflexion à l’intérieur des gouttes d'eau.</p>
-<div class="figure-entry" data-series="web" id="entry-figure-W1-3"><figure data-series="web" id="figure-W1-3">
-<div>
-<a href="https://femto-physique.fr/optique/lois-de-descartes.php">Consulter cette animation sur Femto-physique</a>
-</div>
-<figcaption>Simulation Monte Carlo d'un arc-en-ciel obtenu par N lancers de rayons lumineux dont la longueur d'onde est choisie aléatoirement dans le spectre visible.</figcaption>
-</figure></div>
+
+<p>avec <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math> et <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math> des
+  paramètres propres à chaque matériau. En général, ces paramètres sont tous les deux positifs ; la
+  lumière rouge est alors plus rapide que la lumière bleue : on parle de dispersion normale.</p>
+
+<figure data-series="pdf" id="figure-1-7">
+  <img alt="Dispersion de la lumière dans une goutte d’eau." src="figures/pdf-1.7.png"/>
+  <figcaption>Dispersion
+    de la lumière dans une goutte d’eau.</figcaption>
+</figure>
+
+<figure data-series="web" id="figure-W1-2">
+  <tp-graph-geometric-optics grid="">
+    <script type="tp/graph">{"version": 1, "title": "Dispersion dans une goutte d’eau", "data": {"axisY": 240}, "nodes": [{"id": "S", "type": "optics-point-source", "x": 115, "y": 150, "data": {"rayCount": 1, "orientationAngle": 0, "openingAngle": 0}}, {"id": "G", "type": "optics-water-drop", "x": 470, "y": 250, "data": {"radius": 115}}], "edges": []}</script>
+  </tp-graph-geometric-optics>
+  <p>Déplacez
+    la goutte verticalement. Comparez le faisceau transmis et celui qui ressort après une réflexion
+    interne. Que deviennent les couleurs quand le rayon passe par le centre ?</p>
+  <figcaption>Dispersion d’un rayon lumineux par une goutte d’eau sphérique.</figcaption>
+</figure>
+
+<p><strong>Application : le phénomène d'arc-en-ciel —</strong> L’observation d’un arc-en-ciel est
+  possible quand le Soleil éclaire une zone humide constituée par un ensemble de fines gouttelettes
+  d’eau et que l’observateur se situe entre le Soleil et la zone humide. C’est Descartes qui, le
+  premier, a donné une explication satisfaisante du phénomène en s’appuyant sur les lois de
+  l’optique géométrique. Lorsqu’un rayon lumineux arrive sur une gouttelette, une partie de
+  l’énergie lumineuse (98%) y pénètre puis en sort, soit directement (98%), soit après avoir subit
+  une réflexion interne (2%). On montre alors que chaque goutte se comporte comme un réflecteur
+  déviant la lumière d’un angle <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi></mrow><annotation encoding="application/x-tex">D</annotation></semantics></math> fonction
+  de l’incidence et de l’indice de réfraction mais indépendant de la taille des gouttes. Si l’on
+  effectue un lancer de rayons sur une goutte d’eau, la lumière diffusée se répartie essentiellement
+  le long d’un arc. Le phénomène de dispersion donne alors naissance à des arcs irisés comme le
+  montre la simulation ci-dessous. Un observateur attentif remarquera la présence d’un arc
+  secondaire moins intense dont les couleurs sont inversées par rapport à l’arc primaire : cet arc
+  provient d’une double réflexion à l’intérieur des gouttes d'eau.</p>
+
+<figure data-series="web" id="figure-W1-3">
+  <canvas aria-label="Arc-en-ciel primaire et secondaire" height="240" width="480"></canvas>
+  <p>Chaque exécution de <code>lancer(100000)</code> ajoute cent mille rayons à l’image. Adapté du <a href="https://femto-physique.fr/optique/simu/arcenciel3.pde">programme
+      de Jimmy Roussel</a>.</p>
+  <tp-python filename="arc_en_ciel.py" query="lancer(100000)">
+<script type="tp/python">
+"""Arc-en-ciel de Monte-Carlo, d'après la simulation de Jimmy Roussel."""
+from js import window
+from pyodide.ffi import to_js
+from pyodide_js import loadPackage
+
+await loadPackage("numpy")
+import numpy as np
+
+canvas = window.frameElement.closest("figure").querySelector("canvas")
+largeur, hauteur = canvas.width, canvas.height
+contexte = canvas.getContext("2d")
+image = contexte.createImageData(largeur, hauteur)
+energie = np.zeros((hauteur * largeur, 3))
+hasard = np.random.default_rng()
+total = 0
+
+
+def lancer(n=10000):
+    """Ajouter n rayons au ciel et renvoyer le nombre cumulé de tirages."""
+    global total
+    if not isinstance(n, int) or n < 1:
+        raise ValueError("Le nombre de rayons doit être un entier positif.")
+    for debut in range(0, n, 10000):
+        taille = min(10000, n - debut)
+        longueur = hasard.uniform(380, 780, taille)  # nanomètres
+        indice = 1.32 + 10000 / longueur**2
+        impact = np.sqrt(hasard.random(taille))  # uniforme en aire
+        azimut = hasard.uniform(0, 2 * np.pi, taille)
+        i = np.arcsin(impact)
+        r = np.arcsin(impact / indice)
+
+        # Réflexion de Fresnel pour les deux polarisations.
+        a, b = np.cos(i), np.cos(r)
+        rs = ((a - indice * b) / (a + indice * b))**2
+        rp = ((indice * a - b) / (indice * a + b))**2
+
+        # Correspondance visuelle approximative entre longueur d'onde et RVB.
+        nm = [380, 440, 490, 510, 580, 645, 700, 780]
+        couleurs = np.column_stack([
+            np.interp(longueur, nm, canal) for canal in (
+                [.3, 0, 0, 0, 1, 1, 1, .3],
+                [0, 0, 1, 1, 1, 0, 0, 0],
+                [.3, 1, 1, 0, 0, 0, 0, 0],
+            )
+        ])
+        for ordre, angle in [(1, 4*r - 2*i), (2, np.pi + 2*i - 6*r)]:
+            intensite = ((1-rs)**2 * rs**ordre + (1-rp)**2 * rp**ordre) / 2
+            x = np.floor(largeur/2 + hauteur * angle * np.cos(azimut)).astype(int)
+            y = np.floor(hauteur * (1 - abs(angle * np.sin(azimut)))).astype(int)
+            visible = (0 <= x) & (x < largeur) & (0 <= y) & (y < hauteur)
+            np.add.at(energie, y[visible]*largeur + x[visible],
+                      couleurs[visible] * intensite[visible, None])
+    total += n
+    pixels = np.full((hauteur * largeur, 4), 255, dtype=np.uint8)
+    pixels[:, :3] = 255 * np.clip(energie * (largeur * hauteur / total) * 3, 0, 1)**0.65
+    image.data.set(to_js(pixels.ravel()))
+    contexte.putImageData(image, 0, 0)
+    return total
+
+
+lancer(100000)
+</script>
+</tp-python>
+  <figcaption>Simulation Monte Carlo d'un arc-en-ciel obtenu par N lancers de rayons lumineux dont la
+    longueur d'onde est choisie aléatoirement dans le spectre visible.</figcaption>
+</figure>
+
 <div id="biblio">
-<h3>Pour en savoir plus...</h3>
-<ol>
-<li id="Roussel:2017">
+  <h3>Pour en savoir plus...</h3>
+  <ol>
+    <li id="Roussel:2017">
 <span>J. Roussel</span>
-<span><a href="https://femto-physique.fr/optique/interference-a-deux-ondes.php">Interférence à deux ondes</a></span>[en ligne], 2017. Disponible sur 
+<span><a href="https://femto-physique.fr/optique/interference-a-deux-ondes.php">Interférence à deux
+          ondes</a></span>[en
+      ligne], 2017. Disponible sur 
 			<span><a href="https://femto-physique.fr">femto-physique.fr</a></span>
-<tp-biblio ref="bib-Roussel-2017">J. Roussel Interférence à deux ondes [en ligne], 2017. Disponible sur femto-physique.fr</tp-biblio></li>
-</ol>
+      <tp-biblio ref="bib-Roussel-2017">J. Roussel Interférence à deux ondes [en ligne], 2017. Disponible
+        sur femto-physique.fr</tp-biblio>
+    </li>
+  </ol>
 </div>
+
 <h2 class="unnumbered">Bibliographie</h2>
+
 <tp-listof selector="tp-biblio"></tp-listof>
+
 <h2 class="unnumbered">Notes</h2>
+
 <tp-listof selector="tp-note"></tp-listof>
+
 <h2 class="unnumbered">Liste des figures</h2>
-<tp-listof selector=".figure-entry"></tp-listof>
-</article>
+
+<tp-listof selector="figure[data-series]"></tp-listof>

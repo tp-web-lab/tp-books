@@ -1,23 +1,25 @@
-.optics-lab { padding:1rem; border-inline-start:4px solid var(--tp-brand-stroke-mid); margin:2rem auto; }
-.optics-text { min-inline-size:0; overflow-wrap:break-word; }
-.optics-text figure { margin:1.25rem auto; text-align:center; }
-.optics-text img { max-inline-size:100%; block-size:auto; background:white; }
-.optics-text math[display=block], .optics-text table { max-inline-size:100%; overflow-x:auto; }
-.optics-text table { display:block; }
-.optics-text tp-equanum { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.6em; margin-block:1em; }
-.optics-text tp-equanum math { margin:0; }
+.tp-markup-multi-pages-html-output:has(> figure[data-series]) { min-inline-size:0; overflow-wrap:break-word; }
+.tp-markup-multi-pages-html-output:has(> figure[data-series]) figure { margin:1.25rem auto; text-align:center; }
+.tp-markup-multi-pages-html-output:has(> figure[data-series]) img { max-inline-size:100%; block-size:auto; background:white; }
+.tp-markup-multi-pages-html-output:has(> figure[data-series]) table { display:block; max-inline-size:100%; overflow-x:auto; }
+.tp-markup-multi-pages-html-output:has(> figure[data-series]) .refractive-indices { display:table; margin-inline:auto; overflow:visible; overflow-wrap:anywhere; }
+/* Size the row to the MathML box; scroll the row only when it is too wide. */
+.tp-markup-multi-pages-html-output:has(> figure[data-series]) tp-equanum { display:grid; grid-template-columns:minmax(max-content,1fr) auto; align-items:center; gap:.6em; margin-block:1em; max-inline-size:100%; overflow-x:auto; }
+.tp-markup-multi-pages-html-output:has(> figure[data-series]) tp-equanum math { margin:0; }
 [data-tp-global-figure] img { max-inline-size:100%; height:auto; }
-.optics-text iframe { display:block; inline-size:100%; border:0; }
-.history-heading { display:flex; align-items:center; gap:.75em; }
-.history-heading h3 { min-inline-size:0; }
-.history-pin { position:relative; inset-block-start:-1em; flex:0 0 4em; block-size:3em; margin-inline-start:auto; display:grid; grid-template-columns:minmax(0,1fr); place-items:center end; }
-.history-pin tp-post-it[lite] { inline-size:max-content; max-inline-size:none; }
-.history-pin tp-post-it[lite] > [data-post-it-paper] { padding:0; border:0; }
-.history-pin tp-post-it:not(:defined) { visibility:hidden; }
-tp-card.optics-postulate { display:flex; flex-direction:column; box-sizing:border-box; inline-size:50%; margin:1.25em auto; }
-.optics-postulate h4 { margin:0; }
-/* Measure the page containing both the float and article, so text can flow beneath the outline. */
-:has(> tp-toc + .optics-text .optics-postulate) { container:optics-reading / inline-size; }
+.tp-markup-multi-pages-html-output:has(> figure[data-series]) iframe { display:block; inline-size:100%; border:0; }
+.history-heading { display:flex; align-items:center; gap:.75em; min-block-size:3em; }
+.history-heading > h3 { min-inline-size:0; }
+.history-heading > tp-post-it:not([data-post-it-floating]) { position:relative; inset-block-start:-1em; margin-inline-start:auto; }
+tp-post-it.history-aside:not([data-post-it-floating]) { margin-inline-start:auto; }
+tp-post-it.history-aside[data-post-it-floating] + p { padding-block-start:4em; }
+.history-heading > tp-post-it:not(:defined), tp-post-it.history-aside:not(:defined) { visibility:hidden; }
+tp-card.optics-definition { display:flex; flex-direction:column; box-sizing:border-box; inline-size:50%; margin:1.25em auto; }
+/* Size definition cards against the chapter viewport. */
+.tp-markup-multi-pages-html-output:has(> figure[data-series]):has(.optics-definition) { container:optics-reading / inline-size; }
 @container optics-reading (max-width:48rem) {
-  tp-card.optics-postulate { inline-size:100%; }
+  tp-card.optics-definition { inline-size:100%; }
 }
+
+#figure-W1-3 > canvas { display:block; max-inline-size:100%; block-size:auto; margin-inline:auto; background:black; }
+#figure-W1-3 > tp-python { text-align:start; }

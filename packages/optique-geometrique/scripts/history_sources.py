@@ -14,6 +14,9 @@ SOURCES = [
  ('fresnel','American Physical Society, « July 1816: Fresnel’s Evidence for the Wave Theory of Light », APS News, juillet 2016.','Synthèse sur le modèle corpusculaire et la réception des travaux de Young et de Fresnel.','https://www.aps.org/apsnews/2016/07/fresnel-wave-theory-light'),
  ('young','Thomas Young, « On the Theory of Light and Colours », Philosophical Transactions 92 (1802), p. 12–48.','Conférence de 1801 publiée en 1802, jalon de la reprise de la théorie ondulatoire.','https://doi.org/10.1098/rstl.1802.0004'),
  ('discours','René Descartes, Discours de la méthode, suivi de La Dioptrique, Les Météores et La Géométrie, Leyde, Jan Maire, 1637.','Notice de l’édition originale au catalogue de la Bibliothèque nationale de France.','https://catalogue.bnf.fr/ark:/12148/cb30328384x'),
+ ('snell','R. S. Fishman, « Perish, Then Publish: Thomas Harriot and the Sine Law of Refraction », Archives of Ophthalmology, 118 (2000), p. 405–409.','Étude historique sur la loi des sinus et sa circulation manuscrite en 1621.','https://doi.org/10.1001/archopht.118.3.405'),
+ ('fresnel-diffraction','Augustin Fresnel, Mémoire sur la diffraction de la lumière, présenté le 29 juillet 1818, Mémoires de l’Académie des sciences, t. V, p. 339–475.','Mémoire répertorié dans le dossier Fresnel de l’Académie des sciences.','https://www.academie-sciences.fr/pdf/dossiers/Fresnel/Fresnel_pubd1.htm'),
+ ('dioptrice','Johannes Kepler, Dioptrice, Augsbourg, David Franck, 1611.','Exemplaire de l’édition originale numérisé par la bibliothèque de l’université d’Utrecht.','https://dbc.library.uu.nl/handle/20.500.14918/456909'),
  ('taches-solaires','Galileo Galilei, Istoria e dimostrazioni intorno alle macchie solari e loro accidenti, Rome, 1613.','Trois lettres à Mark Welser sur les taches solaires et le mouvement de rotation du Soleil.','https://www2.museogalileo.it/en/library-and-research-institute/projects/meet-galileo/38-works/466-istoria-e-dimostrazioni-intorno-alle-macchie-solari-1613.html'),
  ('fermat','Pierre de Fermat, lettre à Marin Cureau de La Chambre, 1ᵉʳ janvier 1662, Œuvres de Fermat, t. II, Correspondance, lettre CXII.','Fermat y reprend le principe du moindre temps étudié dès 1657 et en tire la loi de la réfraction.','https://rcin.org.pl/impan/Content/180233/PDF/WA35_198817_12629-2_Art123.pdf'),
  ('roemer','Ole Rømer, « Démonstration touchant le mouvement de la lumière », Journal des sçavans, 7 décembre 1676.','Mémoire sur le temps de propagation de la lumière déduit des observations du premier satellite de Jupiter, Io. Fac-similé sur Gallica.','https://gallica.bnf.fr/ark:/12148/bpt6k56527v/f234.item'),
@@ -41,11 +44,9 @@ def annotate(soup):
         after(second,phrase,keys)
     cite(second.em,'principia')
     heading=soup.find(id='aspects-historiques')
-    row=heading.wrap(soup.new_tag('div',attrs={'class':'history-heading'}))
-    slot=soup.new_tag('div',attrs={'class':'history-pin'})
-    row.append(slot)
+    header=heading.wrap(soup.new_tag('header',attrs={'class':'history-heading'}))
     note=soup.new_tag('tp-post-it',attrs={'lite':'','heading':'Précisions historiques de TP Books'})
-    slot.append(note)
+    header.append(note)
     for text,keys in [
         ('Les témoignages sur la vision chez les pythagoriciens sont tardifs. L’attribution à Pythagore lui-même reste incertaine','diogene huffman'),
         ('Euclide postule des rayons visuels rectilignes partant de l’œil','euclide'),

@@ -30,14 +30,23 @@ def export_timeline(root):
         for row in csv.DictReader(f):
             headline = row['Headline'].strip()
             text=dict(headline=headlines.get(headline, headline),text=row['Text'].strip())
+            if row['Start Date'] == '1621':
+                text['text'] = 'fait circuler un manuscrit exposant la loi des sinus de la réfraction.'
+            if row['Start Date'] == '1678':
+                text['text'] = ('Christian Huygens propose une construction des fronts d’onde, publiée en 1690 dans son <em>Traité de la lumière</em>. '
+                                'Au XIXᵉ siècle, Thomas Young étudie les interférences dans sa conférence publiée en 1802 <tp-ref href="@hist-young"></tp-ref>. '
+                                'Augustin Fresnel applique la théorie ondulatoire à la diffraction dans son mémoire de 1818 <tp-ref href="@hist-fresnel-diffraction"></tp-ref>.')
             for original, annotated in names.items():
                 text['text'] = text['text'].replace(original, annotated)
-            for title, key in [('Discours de la méthode', 'discours'),
+            if row['Start Date'] == '1611':
+                text['text'] += " Dans la <em>Dioptrice</em>, il décrit une lunette à deux lentilles convergentes."
+            for title, key in [('Traité de la lumière', 'huygens'), ('Dioptrice', 'dioptrice'), ('Discours de la méthode', 'discours'),
                                ('physico-mathesis de lumine, coloribus et iride', 'grimaldi'),
                                ('Opticks', 'opticks')]:
                 mention = f'<em>{title}</em>'
                 text['text'] = text['text'].replace(mention, f'{mention} <tp-ref href="@hist-{key}"></tp-ref>')
             citations = {
+                '1621': ('loi des sinus de la réfraction', 'snell'),
                 '1613': ('taches solaires', 'taches-solaires'),
                 '1657': ('principe du temps minimal en optique', 'fermat'),
                 '1676': ("le diamètre de l'orbite terrestre", 'roemer'),

@@ -81,12 +81,8 @@ def number(body, chapter, root):
         if not cap:
             cap=soup.new_tag('caption' if table else 'figcaption')
             item.insert(0,cap)
-        if not table:
-            # A compact list entry links to the whole figure without duplicating
-            # its images or animation in the front matter.
-            wrapper = soup.new_tag('div', attrs={'id':'entry-'+key, 'class':'figure-entry',
-                'data-series':item['data-series']})
-            item.wrap(wrapper)
+        if table and cap.get_text(strip=True) == 'Quelques indices de réfraction':
+            item['class'] = ['refractive-indices']
         if old:
             cap['id']=old
             for a in soup.select('a[href]'):
@@ -97,4 +93,15 @@ def number(body, chapter, root):
     if chapter == "1":
         from history_sources import annotate
         annotate(soup)
+        timeline = soup.find('tp-timeline')
+        if timeline:
+            figure = timeline.wrap(soup.new_tag('figure', attrs={'id': 'frise-histoire-optique', 'data-series': 'web'}))
+            caption = soup.new_tag('figcaption')
+            caption.string = 'Frise chronologique de l’histoire de l’optique.'
+            figure.append(caption)
+        from tikz_figures import embed_tikz_figures
+        embed_tikz_figures(soup, root)
+    for wrapper in soup.find_all("div"):
+        if not wrapper.attrs:
+            wrapper.unwrap()
     return str(soup)

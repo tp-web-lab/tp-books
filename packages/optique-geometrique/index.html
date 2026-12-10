@@ -17,13 +17,14 @@
     "symboles": {"label": "Tableau", "prefix": "S", "within": false, "selector": "table.symbols"},
     "formule": {"selector": "tp-equanum[data-series=pdf]"},
     "formule-web": {"selector": "tp-equanum[data-series=web]", "prefix": "W"},
-    "experience": {"selector": ".optics-lab", "label": "Expérience TP Books"},
+    "simulation": {"selector": ".simulation-title", "label": "Simulation"},
     "bibliographie": {"selector": "tp-biblio:not(.history-source)", "within": false},
     "historique": {"selector": "tp-biblio.history-source", "within": false, "prefix": "H"}
   }' repository="./docs" label="Optique géométrique" lang="fr" langs="fr"></tp-html-multi-pages>
   <script>
     // Preserve bookmarks from the initial Markdown edition.
-    const route = location.hash.replace(/^(#\/[a-z-]+)\.md(?=#|$)/, "$1.html");
+    const route = location.hash.replace(/^(#\/[a-z-]+)\.md(?=#|$)/, "$1.html")
+      .replace(/#entry-(figure-[^#]+)$/, "#$1");
     if (route !== location.hash) history.replaceState(history.state, "", route);
     // Resolve against the site directory, including when a book is hosted below home.
     document.querySelector('tp-html-multi-pages').setAttribute(
