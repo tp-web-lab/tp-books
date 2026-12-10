@@ -718,10 +718,36 @@
               <dd><tp-textfield label="Vos observations" multiline=""></tp-textfield></dd>
               <dt>Solution</dt>
               <dd>
-                <p><strong>Piste de vérification</strong></p>
                 <p>La normale au miroir est
                   horizontale. Les angles d’incidence et de réflexion mesurés depuis cette normale
                   sont égaux.</p>
+								<tp-csv-table src="/data/reflexion.solution.csv"></tp-csv-table>
+								<img src="/data/reflexion-plan.solution.svg" alt="Solution de la réflexion sur un miroir plan">
+              </dd>
+            </dl>
+          </tp-question>
+        </li>
+				<li>
+          <tp-question open="input">
+            <dl>
+              <dt>Title</dt>
+              <dd>Comparaison miroirs concave et convexe</dd>
+              <dt>Prompt</dt>
+              <dd>
+								<p>Comparer les angles d’incidence et de réflexion pour un miroir concave et un miroir convexe lorsque l'orientation du rayon incident est de +30°.</p>
+							</dd>
+              <dt>Form</dt>
+              <dd>
+								<tp-numberfield label="Miroir concave"></tp-numberfield>
+								<tp-numberfield label="Miroir convexe"></tp-numberfield>
+							</dd>
+              <dt>Solution</dt>
+              <dd>
+                <tp-numberfield label="Miroir concave" readonly value="2.8"></tp-numberfield>
+								<tp-numberfield label="Miroir convexe" readonly value="72"></tp-numberfield>
+
+								<img src="/data/reflexion-concave.solution.svg" alt="Solution de la réflexion sur un miroir concave">
+								<img src="/data/reflexion-convexe.solution.svg" alt="Solution de la réflexion sur un miroir convexe">
               </dd>
             </dl>
           </tp-question>
