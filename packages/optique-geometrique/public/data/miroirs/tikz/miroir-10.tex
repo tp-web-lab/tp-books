@@ -1,0 +1,73 @@
+% Jimmy Roussel, Femto-physique
+% Source : COURS_miroirs.tex, dessin 10
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+% %======== styles TIKZ ==============================================
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\tikzset{
+rayA/.style={->,red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayAA/.style={->,red,thick,opacity=.5},
+rayAAA/.style={red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayB/.style={->>,red,opacity=.5,thick,decoration={markings,mark= at position 7mm with{\arrow[red,>=stealth]{>>}}},postaction=decorate},
+rayC/.style={red,thick,opacity=.5,decoration={markings,mark=at position 5mm with{\arrowreversed[red]{stealth}},mark=at position -15mm with {\arrowreversed[red]{stealth}}},postaction=decorate},
+rayD/.style={red,thick,opacity=.5,decoration={markings,mark=at position 7mm with {\arrow[red]{stealth}},mark=at position -7mm with {\arrow[red]{stealth}}},postaction=decorate}
+}
+
+% Commande \oeil 
+\newcommand{\oeil}[1] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners,fill=white] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+
+
+
+% commande \mconcave{options} pour un miroir concave 3cm de hauteur
+\newcommand{\mconcave}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(135:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-135:5pt);
+}
+
+% commande \mconvexe{options} pour un miroir convexe 3cm de hauteur
+\newcommand{\mconvexe}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(45:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-45:5pt);
+}
+% =========================================================
+% Quelques exemples de sources ponctuelles
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize]
+\def \rayon {4}% angle d'incidence
+\coordinate (S) at (0,0);
+\coordinate (F) at ({(-0.5)*\rayon},0);%foyer
+\coordinate (C) at ({-\rayon},0);%centre de courbure
+\foreach \y in {2,1.85,...,0}{
+	\draw[rayAAA] (-5,\y)--({sqrt(\rayon^2-\y^2)-\rayon},\y)--++({2*asin(\y/(\rayon))-180}:\rayon);
+	\draw[rayAAA] (-5,-\y)--({sqrt(\rayon^2-\y^2)-\rayon},-\y)--++({2*asin(-\y/(\rayon))-180}:\rayon);
+}
+\foreach \xtext in {F,C}
+\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {\xtext};
+\shadedraw[very thin,right color=black,left color=lightgray] (S) arc(0:30:\rayon)--++(1,0)--++(0,{-\rayon})--++(-1,0) arc(-30:0:\rayon);
+\draw[thin,->](-5,0)--++(6,0);
+\begin{scope}[shift={(9,0)}]
+\coordinate (S) at (0,0);
+\coordinate (F) at ({(-0.5)*\rayon},0);%foyer
+\coordinate (C) at ({-\rayon},0);%centre de courbure
+\foreach \y in {0.7,0.55,...,0}{
+	\draw[rayAAA] (-5,\y)--({sqrt(\rayon^2-\y^2)-\rayon},\y)--++({2*asin(\y/(\rayon))-180}:\rayon);
+	\draw[rayAAA] (-5,-\y)--({sqrt(\rayon^2-\y^2)-\rayon},-\y)--++({2*asin(-\y/(\rayon))-180}:\rayon);
+}
+\foreach \xtext in {F,C}
+\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {\xtext};
+\shadedraw[very thin,right color=black,left color=lightgray] (S) arc(0:30:\rayon)--++(1,0)--++(0,{-\rayon})--++(-1,0) arc(-30:0:\rayon);
+\draw[thin,->](-5,0)--++(6,0);
+\shadedraw[very thin,right color=black,left color=lightgray] (S) arc(0:30:\rayon)--++(1,0)--++(0,{-\rayon})--++(-1,0) arc(-30:0:\rayon);
+\end{scope}
+
+\end{tikzpicture}

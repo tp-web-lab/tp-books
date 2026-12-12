@@ -1,0 +1,66 @@
+% Jimmy Roussel, Femto-physique
+% Source : COURS_miroirs.tex, dessin 1
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+% %======== styles TIKZ ==============================================
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\tikzset{
+rayA/.style={->,red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayAA/.style={->,red,thick,opacity=.5},
+rayAAA/.style={red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayB/.style={->>,red,opacity=.5,thick,decoration={markings,mark= at position 7mm with{\arrow[red,>=stealth]{>>}}},postaction=decorate},
+rayC/.style={red,thick,opacity=.5,decoration={markings,mark=at position 5mm with{\arrowreversed[red]{stealth}},mark=at position -15mm with {\arrowreversed[red]{stealth}}},postaction=decorate},
+rayD/.style={red,thick,opacity=.5,decoration={markings,mark=at position 7mm with {\arrow[red]{stealth}},mark=at position -7mm with {\arrow[red]{stealth}}},postaction=decorate}
+}
+
+% Commande \oeil 
+\newcommand{\oeil}[1] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners,fill=white] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+
+
+
+% commande \mconcave{options} pour un miroir concave 3cm de hauteur
+\newcommand{\mconcave}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(135:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-135:5pt);
+}
+
+% commande \mconvexe{options} pour un miroir convexe 3cm de hauteur
+\newcommand{\mconvexe}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(45:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-45:5pt);
+}
+% =========================================================
+% Quelques exemples de sources ponctuelles
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize]
+\coordinate (O) at (0,0);
+\begin{scope}
+\foreach \alphaM in {180,160,...,-160}
+\draw[rayA] (O)--(\alphaM:2);
+\draw (O) node{$\bullet$};
+\draw (0,-2) node[below,text width=3cm]{Source ponctuelle isotrope};
+\end{scope}
+\begin{scope}[shift={(4,0)}]
+\coordinate (O) at (0,0);
+\foreach \alphaM in {90,80,...,-90}
+\draw[rayA,opacity={cos(\alphaM)^3}] (O)--(\alphaM:2);
+\draw (O) node{$\bullet$};
+\draw (0,-2) node[below right,text width=3cm]{Source ponctuelle anisotrope};
+\end{scope}
+\begin{scope}[shift={(8,0)}]
+\coordinate (O) at (0,0);
+\foreach \y in {1,0.7,...,-1}
+\draw[rayA] (0,\y)--++(3,0);
+\draw (0,-2) node[below right,text width=3cm]{Source ponctuelle à l'infini};
+\end{scope}
+\end{tikzpicture}

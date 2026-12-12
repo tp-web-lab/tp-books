@@ -1,0 +1,92 @@
+% Jimmy Roussel, Femto-physique
+% Source : COURS_miroirs.tex, dessin 13
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+% %======== styles TIKZ ==============================================
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\tikzset{
+rayA/.style={->,red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayAA/.style={->,red,thick,opacity=.5},
+rayAAA/.style={red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayB/.style={->>,red,opacity=.5,thick,decoration={markings,mark= at position 7mm with{\arrow[red,>=stealth]{>>}}},postaction=decorate},
+rayC/.style={red,thick,opacity=.5,decoration={markings,mark=at position 5mm with{\arrowreversed[red]{stealth}},mark=at position -15mm with {\arrowreversed[red]{stealth}}},postaction=decorate},
+rayD/.style={red,thick,opacity=.5,decoration={markings,mark=at position 7mm with {\arrow[red]{stealth}},mark=at position -7mm with {\arrow[red]{stealth}}},postaction=decorate}
+}
+
+% Commande \oeil 
+\newcommand{\oeil}[1] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners,fill=white] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+
+
+
+% commande \mconcave{options} pour un miroir concave 3cm de hauteur
+\newcommand{\mconcave}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(135:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-135:5pt);
+}
+
+% commande \mconvexe{options} pour un miroir convexe 3cm de hauteur
+\newcommand{\mconvexe}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(45:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-45:5pt);
+}
+% =========================================================
+% Quelques exemples de sources ponctuelles
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize]
+	\draw[thin,dashdotted,gray,->](0,0)--++(7.5,0);
+	\draw[line width=4pt,red] (0.5,0)--++(0,1);
+	\draw[line width=4pt,lightgray] (4.11,0)--++(0,.44);
+	% miroir
+	\mconvexe{shift={(3,0)}}
+	\draw[shift={(7,0)}] (0,2pt)--(0,-2pt)node[below]{C};
+	\draw[shift={(5,0)}] (0,2pt)--(0,-2pt)node[below]{F};
+	\draw[shift={(3,0)}] (0,2pt)--(0,-2pt)node[right]{S};
+	\node at (3,2){miroir convexe};
+	% rayons
+	\draw[rayB] (.5,1)--(3,1)--++(153.4:2);
+	\draw[rayA] (.5,1)--(3,0)--(.5,-1);
+	\draw[thin,lightgray](5,0)--(3,1);
+	\draw[thin,lightgray](3,0)--++(21.8:2);
+	\begin{scope}[shift={(8,2)}]
+		\draw[thin,dashdotted,gray,->](0,0)--++(7,0);
+		\draw[line width=4pt,red] (0,0)--++(0,1);
+		\draw[line width=4pt,lightgray] (.9,0)--++(0,-.8);
+		% miroir
+		\mconcave{shift={(4.5,0)}}
+		\draw[shift={(.5,0)}] (0,2pt)--(0,-2pt)node[below]{C};
+		\draw[shift={(2.5,0)}] (0,2pt)--(0,-2pt)node[below]{F};
+		\draw[shift={(4.5,0)}] (0,2pt)--(0,-2pt)node[right]{S};
+		\node at (4.5,-2){miroirs concaves};
+		
+		% rayons
+		\draw[rayB] (0,1)--(4.5,1)--++(-153.4:4.5);
+		\draw[rayA] (0,1)--(4.5,-.8)--++(-4.5,0);
+	\end{scope}
+	\begin{scope}[shift={(8,-2)}]
+		\draw[thin,dashdotted,gray,->](0,0)--++(7.5,0);
+		\draw[line width=4pt,red] (3.5,0)--++(0,1);
+		\draw[line width=4pt,lightgray] (6.5,0)--++(0,2);
+		% miroir
+		\mconcave{shift={(4.5,0)}}
+		\draw[shift={(.5,0)}] (0,2pt)--(0,-2pt)node[below]{C};
+		\draw[shift={(2.5,0)}] (0,2pt)--(0,-2pt)node[below]{F};
+		\draw[shift={(4.5,0)}] (0,2pt)--(0,-2pt)node[right]{S};
+		% rayons
+		\draw[thin, lightgray] (4.5,1)--++(26.6:2.5);		
+		\draw[thin, lightgray] (3.5,1)--++(18.4:4);		
+		\draw[rayB] (3.5,1)--(4.5,1)--++(-153.4:4.5);
+		\draw[red, dashed,] (.5,0)--++(18.4:4);				
+		\draw[rayA] (3.5,1)--++(18.4:1.1)--++(198.4:3);
+		% \draw[rayA] (3.5,1)--++(198.4:4);
+	\end{scope}
+\end{tikzpicture}

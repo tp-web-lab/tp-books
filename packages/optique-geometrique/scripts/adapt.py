@@ -158,17 +158,17 @@ for position, ((_,slug,title),source,placements) in enumerate(zip(chapters[1:6],
             '<p>Déplacez la goutte verticalement. Comparez le faisceau transmis et celui qui ressort après une réflexion interne. Que deviennent les couleurs quand le rayon passe par le centre ?</p>'
         ))
     if "RAINBOW_SIMULATION" in body:
-        # Keep the executable source out of the prose and MathML conversions.
-        program = (root / "scripts/arc_en_ciel.py").read_text()
+        # Keep the authored program in its public file, outside page conversions.
+        assert (root / "public/data/lois/arc_en_ciel.py").is_file()
         body = body.replace("RAINBOW_SIMULATION", (
-            '<canvas aria-label="Arc-en-ciel primaire et secondaire" height="240" width="480"></canvas>\n'
-            '<p>Chaque exécution de <code>lancer(100000)</code> ajoute cent mille rayons à l’image. Adapté du <a href="https://femto-physique.fr/optique/simu/arcenciel3.pde">programme de Jimmy Roussel</a>.</p>\n'
-            '<tp-python filename="arc_en_ciel.py" query="lancer(100000)">\n'
-            f'<script type="tp/python">\n{program}</script>\n</tp-python>'
+            '<p>Exécutez <code>lancer(100000)</code> pour afficher le premier arc-en-ciel. Chaque nouvel appel ajoute cent mille rayons et met à jour la même image cumulée. Adapté du <a href="https://femto-physique.fr/optique/simu/arcenciel3.pde">programme de Jimmy Roussel</a>.</p>\n'
+            '<tp-python src="../data/lois/arc_en_ciel.py" filename="arc_en_ciel.py" query="lancer(100000)"></tp-python>'
         ))
     if timeline is not None:
         body=body.replace("</tp-timeline>",timeline_entries+"</tp-timeline>",1)
     if slug == "lois":
+        from external_fragments import externalize_lois
+        body = externalize_lois(body, root)
         for heading, selector in (("Bibliographie", "tp-biblio"), ("Notes", "tp-note"), ("Liste des figures", "figure[data-series]")):
             body += f'\n<h2 class="unnumbered">{heading}</h2>\n<tp-listof selector="{selector}"></tp-listof>'
     appendix = ' data-appendix' if slug == 'fermat' else ''

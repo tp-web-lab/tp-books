@@ -1,23 +1,17 @@
 """Arc-en-ciel de Monte-Carlo, d'après la simulation de Jimmy Roussel."""
-from js import window
-from pyodide.ffi import to_js
-from pyodide_js import loadPackage
+import numpy as np # type: ignore
+import matplotlib.pyplot as plt # type: ignore
 
-await loadPackage("numpy")
-import numpy as np
-
-canvas = window.frameElement.closest("figure").querySelector("canvas")
-largeur, hauteur = canvas.width, canvas.height
-contexte = canvas.getContext("2d")
-image = contexte.createImageData(largeur, hauteur)
+largeur, hauteur = 480, 240
 energie = np.zeros((hauteur * largeur, 3))
 hasard = np.random.default_rng()
 total = 0
+fig = ax = image = None
 
 
 def lancer(n=10000):
-    """Ajouter n rayons au ciel et renvoyer le nombre cumulé de tirages."""
-    global total
+    """Ajouter n rayons, afficher le ciel et renvoyer le total cumulé."""
+    global total, fig, ax, image
     if not isinstance(n, int) or n < 1:
         raise ValueError("Le nombre de rayons doit être un entier positif.")
     for debut in range(0, n, 10000):
@@ -51,11 +45,18 @@ def lancer(n=10000):
             np.add.at(energie, y[visible]*largeur + x[visible],
                       couleurs[visible] * intensite[visible, None])
     total += n
-    pixels = np.full((hauteur * largeur, 4), 255, dtype=np.uint8)
-    pixels[:, :3] = 255 * np.clip(energie * (largeur * hauteur / total) * 3, 0, 1)**0.65
-    image.data.set(to_js(pixels.ravel()))
-    contexte.putImageData(image, 0, 0)
+    pixels = (255 * np.clip(energie * (largeur * hauteur / total) * 3, 0, 1)**0.65).astype(np.uint8)
+    pixels = pixels.reshape(hauteur, largeur, 3)
+    if fig is None or not plt.fignum_exists(fig.number):
+        fig, ax = plt.subplots(figsize=(6, 3.5))
+        image = ax.imshow(pixels, origin="upper", interpolation="nearest")
+        ax.set_axis_off()
+    else:
+        image.set_data(pixels)
+    ax.set_title(f"Arc-en-ciel — {total:,} rayons".replace(",", " "))
+    fig.tight_layout(pad=0.5)
+    plt.show(block=False)
     return total
 
 
-lancer(100000)
+# Exécuter lancer(100000) dans l’interpréteur pour démarrer.

@@ -1,0 +1,27 @@
+% !TEX encoding = UTF-8 Unicode
+% © J.Roussel. Oct. 2016
+
+% code TIKZ pour une figure du cours "Principe de Fermat" situé à la page http://femto-physique.fr/optique/principe_de_fermat.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{styles_optique}
+\begin{document} 
+
+
+
+
+% ====== principe de Fermat ======
+\begin{tikzpicture}[scale=1,decoration={markings,mark=at position 16mm with {\arrow[red]{stealth};}}]
+\draw[domain=0:6.28,smooth,variable=\x,red,postaction=decorate] node{•}node[below=2pt]{A} plot ({\x},{sin(\x r)}) node{•}node[above=2pt]{B};
+\draw[domain=0:6.28,smooth,variable=\x,dashed] plot ({\x},{sin(\x r)+0.2*sin(\x^1.5 r)});
+\draw[domain=2.5:2.75,smooth,variable=\x,thick] plot ({\x},{sin(\x r)})node[above=5pt]{$\mathrm{d}s$};
+\draw[red](3,0)node[above right=5pt]{$\mathcal{C}$};
+\draw (10,0)node{$\mathrm{d}T_\textrm{\footnotesize AB}=0\quad\textrm{avec}\quad\textrm{A et B fixes}$};
+\end{tikzpicture}
+
+
+
+\end{document}
+
+

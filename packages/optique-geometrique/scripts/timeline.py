@@ -61,7 +61,7 @@ def export_timeline(root):
             media=row['Media']
             if row['Start Date']=='1657' and media.startswith('<blockquote>'):
                 text['text'] += ' ' + media + ' <a href="#/fermat.html#figure-A-6">Voir la construction du trajet stationnaire dans l’annexe</a>'
-                event['media']=dict(url='../figures/principe-de-fermat-fermat_stationnaire.svg',
+                event['media']=dict(url='../../figures/principe-de-fermat-fermat_stationnaire.svg',
                                     caption=row['Media Caption'], credit='Jimmy Roussel · Femto-physique')
             elif media.startswith('<blockquote>'):
                 text['text']+=' '+media+' '+row['Media Caption']
@@ -70,8 +70,8 @@ def export_timeline(root):
                 event['media']=dict(url=url,caption='' if row['Start Date']=='1704' else row['Media Caption'],credit=row['Media Credit'])
             events.append(event)
     # The dated title row also describes a historical event.
-    dest=root/'public/data/optics-timeline.json'
-    dest.parent.mkdir(exist_ok=True)
+    dest=root/'public/data/lois/frise-histoire-optique.json'
+    dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(json.dumps(dict(events=events),ensure_ascii=False,indent=2)+'\n')
     return events
 
@@ -109,7 +109,7 @@ def render_entries(events):
         note = (f' <tp-ref href="^{key}"></tp-ref>'
                 f'<tp-note ref="{key}" title="Illustration · {escape(event["text"]["headline"])}">{caption}</tp-note>'
                 if caption else '')
-        image = escape(media['url'].removeprefix('../'), quote=True)
+        image = escape(media['url'], quote=True)
         width, height = image_sizes[image.rsplit('/',1)[-1]]
         title = escape(event['text']['headline'])
         entries.append(f'<dl><dt>Time</dt><dd>{period}</dd><dt>Title</dt><dd>{title}</dd>'

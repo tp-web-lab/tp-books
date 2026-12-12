@@ -14,6 +14,7 @@
     "@tp/tp-components": "link:../../../tp-components"
   },
   "devDependencies": {
+    "katex": "0.16.22",
     "vite": "8.1.5",
     "vite-plugin-static-copy": "4.1.1"
   }

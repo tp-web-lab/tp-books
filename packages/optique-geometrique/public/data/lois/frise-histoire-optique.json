@@ -97,7 +97,7 @@
         "text": "introduit le principe du temps minimal en optique <tp-ref href=\"@hist-fermat\"></tp-ref> <blockquote>La lumière se propage d’un point à un autre sur une trajectoire telle que la durée du parcours soit minimale.</blockquote> <a href=\"#/fermat.html#figure-A-6\">Voir la construction du trajet stationnaire dans l’annexe</a>"
       },
       "media": {
-        "url": "../figures/principe-de-fermat-fermat_stationnaire.svg",
+        "url": "../../figures/principe-de-fermat-fermat_stationnaire.svg",
         "caption": "Principe de Fermat",
         "credit": "Jimmy Roussel · Femto-physique"
       }

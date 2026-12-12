@@ -1,0 +1,59 @@
+% Jimmy Roussel, Femto-physique
+% Source : COURS_miroirs.tex, dessin 5
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+% %======== styles TIKZ ==============================================
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\tikzset{
+rayA/.style={->,red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayAA/.style={->,red,thick,opacity=.5},
+rayAAA/.style={red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayB/.style={->>,red,opacity=.5,thick,decoration={markings,mark= at position 7mm with{\arrow[red,>=stealth]{>>}}},postaction=decorate},
+rayC/.style={red,thick,opacity=.5,decoration={markings,mark=at position 5mm with{\arrowreversed[red]{stealth}},mark=at position -15mm with {\arrowreversed[red]{stealth}}},postaction=decorate},
+rayD/.style={red,thick,opacity=.5,decoration={markings,mark=at position 7mm with {\arrow[red]{stealth}},mark=at position -7mm with {\arrow[red]{stealth}}},postaction=decorate}
+}
+
+% Commande \oeil 
+\newcommand{\oeil}[1] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners,fill=white] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+
+
+
+% commande \mconcave{options} pour un miroir concave 3cm de hauteur
+\newcommand{\mconcave}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(135:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-135:5pt);
+}
+
+% commande \mconvexe{options} pour un miroir convexe 3cm de hauteur
+\newcommand{\mconvexe}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(45:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-45:5pt);
+}
+% =========================================================
+% Quelques exemples de sources ponctuelles
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize,scale=0.75]
+\coordinate (A) at (-3,0);%source ponctuelle
+\coordinate (AA) at (3,0);%image ponctuelle
+\coordinate (B) at (-2.5,0);%source ponctuelle
+\coordinate (BB) at (4,0);%image ponctuelle
+\foreach \incidence in {30,15}
+\draw[rayD](A)--(-1,{2*tan(\incidence)})--(AA);
+\foreach \incidence in {-30,-15}
+\draw[rayD](B)--(-1,{2*tan(\incidence)})--(BB);
+\node[draw,rounded corners=10pt,minimum width=3cm,minimum height=25mm,verre] (SO){};
+\draw (0,-1.5) node[above] {Syst\`eme Optique};
+\draw[->,ultra thick](A) node{$\bullet$}node[below=2pt]{A}--(B)node[below=2pt]{B};
+\draw[->,ultra thick](AA) node{$\bullet$}node[above=2pt]{A'}--(BB) node[above=2pt]{B'};
+\draw[->,thin](-3.5,0)--(4.5,0)node[above]{\scriptsize $+$};
+\end{tikzpicture}

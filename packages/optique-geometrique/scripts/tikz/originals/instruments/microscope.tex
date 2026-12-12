@@ -1,0 +1,46 @@
+% !TEX encoding = UTF-8 Unicode
+% J.Roussel
+% MAJ : 2014-06-03
+
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{../styles_optique}
+\begin{document} 
+% =========================================================
+% Principe du microscope optique
+% =========================================================
+\begin{tikzpicture}[scale=0.5,decoration={markings,mark=at position 2cm with {\arrow[]{stealth};}}] 
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (19.5,0);%centre optique de la deuxième lentille
+\coordinate (A) at (-1.0625,0);%position de l'objet
+\coordinate (B) at (-1.0625,0.5);%sommet de l'objet
+\coordinate (A') at (17,0);%position de l'objet
+\coordinate (B') at (17,-8);%sommet de l'objet
+\def \focaleUn{1};%focale de la première lentille
+\def \focaleDeux{2.5};%focale de la première lentille
+\draw[thin,->](-1.5,0)--++(23,0)node[above right,fill=white]{\tiny +};
+\draw[|->, thick] (A)node[below]{A}--(B)node[above]{B};
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-3)--++(0,6) 	 node[above]{$\mathcal{L}_{1}$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-3)--++(0,6) 	 node[above]{$\mathcal{L}_{2}$};%lentille convergente
+\draw[|->, thick] (A)node[below]{A}--(B)node[above]{B};
+\draw[|->, thick,gray] (A')node[above]{A'}--(B')node[below]{B'};
+\foreach \x/\z in {O1/\focaleUn}
+\draw[shift={(\x)}] (\z,-2pt) --++ (0,4pt) node[above right] {\small F'$_1$};
+\foreach \x/\z in {O2/\focaleDeux}
+\draw[shift={(\x)}] (-\z,2pt) --++ (0,-4pt) node[below right] {\small F$_2$};
+\draw[shift={(B)},red, postaction={decorate}] (0,0)--++(1.0625,0)--(B');
+\draw[shift={(B)},red, postaction={decorate}] (0,0)--(B');
+\draw[shift={(B')},red, postaction={decorate}] (0,0)--++(4,12.8);
+\draw[shift={(B')},red, postaction={decorate}](0,0)--++(2.5,9)--++(1.5,4.8);
+\draw[shift={(B')},dashed,red] (2.5,9)--++(-3,-9.6);
+\draw[shift={(O1)},|<->|,>=latex](1,1)--++(16,0)node[midway,above]{$\Delta$}
+;
+\oeil{fill=white,shift={(21.4,6.44)},scale=2,rotate={180+atan(3.2)}};
+\draw[shift={(O2)}](1,0) arc(0:{atan(3.2)}:1);
+\draw[shift={(O2)}]++({atan(1.6)}:1) node[right=5pt]{$\theta'$};
+\end{tikzpicture}
+
+
+
+\end{document}

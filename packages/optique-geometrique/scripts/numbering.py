@@ -101,6 +101,9 @@ def number(body, chapter, root):
             figure.append(caption)
         from tikz_figures import embed_tikz_figures
         embed_tikz_figures(soup, root)
+    if chapter in {"2", "3", "4", "A"}:
+        from tikz_chapters import embed_chapter_tikz
+        embed_chapter_tikz(soup, root, {"2": "miroirs", "3": "lentilles", "4": "instruments", "A": "fermat"}[chapter])
     for wrapper in soup.find_all("div"):
         if not wrapper.attrs:
             wrapper.unwrap()

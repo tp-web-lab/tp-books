@@ -1,0 +1,31 @@
+% !TEX encoding = UTF-8 Unicode
+% © J.Roussel. Oct. 2016
+
+% code TIKZ pour une figure du cours "Principe de Fermat" situé à la page http://femto-physique.fr/optique/principe_de_fermat.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{styles_optique}
+\begin{document} 
+
+
+
+
+% ====== miroir sphérique ======
+\begin{tikzpicture}[scale=1,decoration={markings,mark=at position 8mm with {\arrow[red]{stealth};},mark=at position -15mm with {\arrow[red]{stealth};}}]
+\clip (-5,-2.5) rectangle(3,2.5);
+\draw[verre] (0,0) circle(6);
+\draw[dashed,red](2,0)--++(159.9:6)node{\scriptsize $\bullet$}node[left=2pt]{N};
+\draw[fill=white,thick] (0,0) circle(4);
+\draw[red,postaction=decorate](0,0)--(-4,0)node[left]{I}--++(6,0);
+\draw[dashed,red,postaction=decorate](0,0)--(150:4)node{\scriptsize $\bullet$}node[above right,fill=white]{M}--(2,0);
+\draw (0,0)node[below right]{C}++(2pt,0)--++(-4pt,0)++(2pt,-2pt)--++(0,4pt);
+\draw[shift={(2,0)}] (0,0)node[below right]{B}++(2pt,0)--++(-4pt,0)++(2pt,-2pt)--++(0,4pt);
+\draw[dashed](2,0) circle(6);
+\end{tikzpicture}
+
+
+
+\end{document}
+
+

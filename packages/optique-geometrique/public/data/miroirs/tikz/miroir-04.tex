@@ -1,0 +1,81 @@
+% Jimmy Roussel, Femto-physique
+% Source : COURS_miroirs.tex, dessin 4
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+% %======== styles TIKZ ==============================================
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\tikzset{
+rayA/.style={->,red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayAA/.style={->,red,thick,opacity=.5},
+rayAAA/.style={red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayB/.style={->>,red,opacity=.5,thick,decoration={markings,mark= at position 7mm with{\arrow[red,>=stealth]{>>}}},postaction=decorate},
+rayC/.style={red,thick,opacity=.5,decoration={markings,mark=at position 5mm with{\arrowreversed[red]{stealth}},mark=at position -15mm with {\arrowreversed[red]{stealth}}},postaction=decorate},
+rayD/.style={red,thick,opacity=.5,decoration={markings,mark=at position 7mm with {\arrow[red]{stealth}},mark=at position -7mm with {\arrow[red]{stealth}}},postaction=decorate}
+}
+
+% Commande \oeil 
+\newcommand{\oeil}[1] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners,fill=white] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+
+
+
+% commande \mconcave{options} pour un miroir concave 3cm de hauteur
+\newcommand{\mconcave}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(135:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-135:5pt);
+}
+
+% commande \mconvexe{options} pour un miroir convexe 3cm de hauteur
+\newcommand{\mconvexe}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(45:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-45:5pt);
+}
+% =========================================================
+% Quelques exemples de sources ponctuelles
+% =========================================================
+\begin{tikzpicture}[scale=0.5,font=\footnotesize]
+\begin{scope}
+\def \parametre {2.5};%parametre de l'ellipse
+\def \excentric {0.6};%excentricitŽé
+\def \alphaM {60};%angle correspondant au point M
+\def \gdaxe {\parametre/(1-\excentric*\excentric)};
+\def \focale {\excentric*\gdaxe};
+\coordinate (O) at ({-\focale},0);
+\coordinate (F) at (0,0);%foyer
+\coordinate (FF) at ({-2*\focale},0);%foyer image
+\coordinate (P) at ({\parametre/(1+\excentric)},0);%PŽérigéŽe
+\clip (-7.25,-4) rectangle (2.56,4);
+\shadedraw[very thin,outer color=white,inner color=gray] (O) circle(8);
+\draw[fill=white,thick,variable=\t , domain=0:360,samples=200] plot ({\parametre*cos(\t)/(1+\excentric*cos(\t))},{\parametre*sin(\t)/(1+\excentric*cos(\t))});
+\foreach \alphaM in {110,100,...,-120}{
+	\draw[rayC] (F)--({\parametre*cos(\alphaM)/(1+\excentric*cos(\alphaM))},{\parametre*sin(\alphaM)/(1+\excentric*cos(\alphaM))})--(FF);
+}
+\draw[shift={(F)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F};
+\draw[shift={(FF)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F'};
+\draw[ultra thin,dashed] (O) --++({\gdaxe+1},0)--++({-2*\gdaxe-2},0);
+\draw (2.56,-4) node[above left]{miroir elliptique};
+\end{scope}
+\begin{scope}[shift={(12,0)}]
+\def \parametre {2.5};%parametre de la parabole
+\def \focale {\parametre*0.5};
+\coordinate (P) at ({\focale},0);
+\coordinate (F) at (0,0);
+\foreach \alphaM in {110,100,...,-110}{
+	\draw[rayC] (F)--({\parametre*cos(\alphaM)/(1+cos(\alphaM))},{\parametre*sin(\alphaM)/(1+cos(\alphaM))})--(-5,{\parametre*sin(\alphaM)/(1+cos(\alphaM))});
+	}
+\draw[shift={(F)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F};
+\shade[right color=lightgray,left color=white,variable=\t , domain=-115:115,samples=200] plot ({\parametre*cos(\t)/(1+cos(\t))},{\parametre*sin(\t)/(1+cos(\t))})--++(4,0)--++(0,{-2*tan(57.5)*\parametre})--cycle;
+\draw[thick,variable=\t , domain=-115:115,samples=200] plot ({\parametre*cos(\t)/(1+cos(\t))},{\parametre*sin(\t)/(1+cos(\t))});
+\draw (0,\parametre)node[right]{miroir parabolique};
+\draw[dashed,->] (-5,0)--(\parametre,0);
+\end{scope}
+\end{tikzpicture}

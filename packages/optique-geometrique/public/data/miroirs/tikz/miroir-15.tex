@@ -1,0 +1,113 @@
+% Jimmy Roussel, Femto-physique
+% Source : COURS_miroirs.tex, dessin 15
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+% %======== styles TIKZ ==============================================
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\tikzset{
+rayA/.style={->,red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayAA/.style={->,red,thick,opacity=.5},
+rayAAA/.style={red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayB/.style={->>,red,opacity=.5,thick,decoration={markings,mark= at position 7mm with{\arrow[red,>=stealth]{>>}}},postaction=decorate},
+rayC/.style={red,thick,opacity=.5,decoration={markings,mark=at position 5mm with{\arrowreversed[red]{stealth}},mark=at position -15mm with {\arrowreversed[red]{stealth}}},postaction=decorate},
+rayD/.style={red,thick,opacity=.5,decoration={markings,mark=at position 7mm with {\arrow[red]{stealth}},mark=at position -7mm with {\arrow[red]{stealth}}},postaction=decorate}
+}
+
+% Commande \oeil 
+\newcommand{\oeil}[1] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners,fill=white] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+
+
+
+% commande \mconcave{options} pour un miroir concave 3cm de hauteur
+\newcommand{\mconcave}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(135:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-135:5pt);
+}
+
+% commande \mconvexe{options} pour un miroir convexe 3cm de hauteur
+\newcommand{\mconvexe}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(45:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-45:5pt);
+}
+% =========================================================
+% Quelques exemples de sources ponctuelles
+% =========================================================
+\begin{tikzpicture}[scale=.75,font=\footnotesize]
+\def \rayon {4}% angle d'incidence
+\def \xA{-6};%position de l'objet
+\def \yB{1.5};%hauteur de l'objet
+\def \f{-0.5*\rayon};%focale
+\def \xAA {{(\f*\f)/(\xA-\f)+\f}};%position de l'image
+\def \yBB {(\f*\yB)/(\f-\xA)};%hauteur de l'image
+\coordinate (S) at (0,0);
+\coordinate (F) at (\f,0);%foyer
+\coordinate (C) at ({-\rayon},0);%centre de courbure
+\coordinate (A) at (\xA,0);
+\coordinate (B) at (\xA,\yB);
+\coordinate (A') at ({\xAA},0);
+\coordinate (B') at ({\xAA},{\yBB});
+\draw[thin,->](-6.5,0)--++(7,0);
+\draw[thick,->,>=latex] (A)node{$\bullet$}--(B);
+\draw[thick,->,>=latex,gray] (A')node{$\bullet$}--(B');
+\draw[rayD] (B)--(0,\yB)node[right]{H}--(B');
+\mconcave{shift={(S)}};
+\foreach \xtext in {A,C,F}
+\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\xtext};
+\foreach \xtext in {A',B}
+\draw[shift={(\xtext)}] node[above=1pt] {\xtext};
+\draw[shift={(B')}] node[below] {B'};
+\draw[shift={(S)}] node[below right] {S};
+\begin{scope}[xshift={8cm}]
+	\coordinate (S) at (0,0);
+	\coordinate (F) at (\f,0);%foyer
+	\coordinate (C) at ({-\rayon},0);%centre de courbure
+	\coordinate (A) at (\xA,0);
+	\coordinate (B) at (\xA,\yB);
+	\coordinate (A') at ({\xAA},0);
+	\coordinate (B') at ({\xAA},{\yBB});
+	\draw[thin,->](-6.5,0)--++(7,0);
+	\draw[thick,->,>=latex] (A)node{$\bullet$}--(B);
+	\draw[thick,->,>=latex,gray] (A')node{$\bullet$}--(B');
+	\draw[rayD] (B)--(0,{\yBB})node[right]{H'}--(B');
+	\mconcave{shift={(S)}};
+	\foreach \xtext in {A,C,F}
+	\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\xtext};
+	\foreach \xtext in {A',B}
+	\draw[shift={(\xtext)}] node[above=1pt] {\xtext};
+	\draw[shift={(B')}] node[below] {B'};
+	\draw[shift={(S)}] node[below right] {S};
+\end{scope}
+
+\begin{scope}[xshift={16cm}]
+	\coordinate (S) at (0,0);
+	\coordinate (F) at (\f,0);%foyer
+	\coordinate (C) at ({-\rayon},0);%centre de courbure
+	\coordinate (A) at (\xA,0);
+	\coordinate (B) at (\xA,\yB);
+	\coordinate (A') at ({\xAA},0);
+	\coordinate (B') at ({\xAA},{\yBB});
+	\coordinate (B'') at ({\xAA},{-\yBB});
+	\draw[thin,->](-6.5,0)--++(7,0);
+	\draw[thick,->,>=latex] (A)node{$\bullet$}--(B);
+	\draw[thick,->,>=latex,gray] (A')node{$\bullet$}--(B');
+	\draw[rayD] (B)--(0,0)--(B');
+	\mconcave{shift={(S)}};
+	\foreach \xtext in {A,C,F}
+	\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\xtext};
+	\draw[shift={(A')}] node[above left] {A'};
+	\draw[shift={(B)}] node[above] {B};
+	\draw[shift={(B')}] node[below] {B'};
+	\draw[shift={(S)}] node[below right] {S};
+	\draw[red,dashed,opacity=.5] (B'')node{$\bullet$}node[above=1pt] {H''}--(A');
+\end{scope}
+\end{tikzpicture}

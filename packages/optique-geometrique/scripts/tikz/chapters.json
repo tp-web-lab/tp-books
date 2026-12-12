@@ -1,0 +1,309 @@
+{
+  "miroirs": {
+    "miroirs-spheriques-COURS_miroirs-01.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        1
+      ],
+      "output": "miroir-01"
+    },
+    "miroirs-spheriques-COURS_miroirs-02.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        2
+      ],
+      "output": "miroir-02"
+    },
+    "miroirs-spheriques-COURS_miroirs-03.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        3
+      ],
+      "output": "miroir-03"
+    },
+    "miroirs-spheriques-COURS_miroirs-05.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        5
+      ],
+      "output": "miroir-05"
+    },
+    "miroirs-spheriques-COURS_miroirs-06.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        6
+      ],
+      "output": "miroir-06"
+    },
+    "miroirs-spheriques-COURS_miroirs-07.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        7
+      ],
+      "output": "miroir-07"
+    },
+    "miroirs-spheriques-COURS_miroirs-08.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        8
+      ],
+      "output": "miroir-08"
+    },
+    "miroirs-spheriques-COURS_miroirs-04.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        4
+      ],
+      "output": "miroir-04"
+    },
+    "miroirs-spheriques-COURS_miroirs-09.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        9
+      ],
+      "output": "miroir-09"
+    },
+    "miroirs-spheriques-COURS_miroirs-10.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        10
+      ],
+      "output": "miroir-10"
+    },
+    "miroirs-spheriques-COURS_miroirs-11.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        11
+      ],
+      "output": "miroir-11"
+    },
+    "miroirs-spheriques-COURS_miroirs-13.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        13
+      ],
+      "output": "miroir-13"
+    },
+    "miroirs-spheriques-COURS_miroirs-14.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        14
+      ],
+      "output": "miroir-14"
+    },
+    "miroirs-spheriques-COURS_miroirs-15.svg": {
+      "source": "COURS_miroirs.tex",
+      "pictures": [
+        15
+      ],
+      "output": "miroir-15"
+    }
+  },
+  "lentilles": {
+    "lentilles-minces-lentille.svg": {
+      "source": "lentilles_optiques.tex",
+      "pictures": [
+        1
+      ],
+      "output": "lentilles-optiques"
+    },
+    "lentilles-minces-lentilles_minces.svg": {
+      "source": "lentilles_minces.tex",
+      "pictures": [
+        1
+      ],
+      "output": "lentilles-minces"
+    },
+    "lentilles-minces-lentille_astigmate.svg": {
+      "source": "aberrations_geometriques.tex",
+      "pictures": [
+        1
+      ],
+      "output": "aberrations-geometriques"
+    },
+    "lentilles-minces-lentille_dispersive.svg": {
+      "source": "aberrations_chromatiques.tex",
+      "pictures": [
+        1
+      ],
+      "output": "aberrations-chromatiques"
+    },
+    "lentilles-minces-foyer_image.svg": {
+      "source": "foyer_image.tex",
+      "pictures": [
+        1
+      ],
+      "output": "foyer-image"
+    },
+    "lentilles-minces-foyer_objet.svg": {
+      "source": "foyer_objet.tex",
+      "pictures": [
+        1
+      ],
+      "output": "foyer-objet"
+    },
+    "lentilles-minces-plans_focaux.svg": {
+      "source": "plans_focaux.tex",
+      "pictures": [
+        1
+      ],
+      "output": "plans-focaux"
+    },
+    "pdf-3.8.png": {
+      "source": "formation_image_convergente.tex",
+      "pictures": [
+        1,
+        2,
+        3
+      ],
+      "output": "formation-image-convergente"
+    },
+    "pdf-3.9.png": {
+      "source": "formation_image_divergente.tex",
+      "pictures": [
+        1,
+        2,
+        3
+      ],
+      "output": "formation-image-divergente"
+    },
+    "lentilles-minces-demo_relation_conjugasion_4.svg": {
+      "source": "demo_relation_conjugasion.tex",
+      "pictures": [
+        4
+      ],
+      "output": "conjugaison-4"
+    },
+    "lentilles-minces-demo_relation_conjugasion_3.svg": {
+      "source": "demo_relation_conjugasion.tex",
+      "pictures": [
+        3
+      ],
+      "output": "conjugaison-3"
+    }
+  },
+  "instruments": {
+    "instruments-punctum_proximum.svg": {
+      "source": "punctum_proximum.tex",
+      "pictures": [
+        1
+      ],
+      "output": "punctum-proximum"
+    },
+    "instruments-loupe.svg": {
+      "source": "loupe.tex",
+      "pictures": [
+        1
+      ],
+      "output": "loupe"
+    },
+    "instruments-principe_microscope.svg": {
+      "source": "microscope.tex",
+      "pictures": [
+        1
+      ],
+      "output": "microscope"
+    },
+    "instruments-lunette_astronomique.gif": {
+      "source": "lunette_astro.tex",
+      "pictures": [
+        10
+      ],
+      "output": "lunette-astronomique",
+      "animation": true
+    },
+    "pdf-4.5.png": {
+      "source": "lunette_astro.tex",
+      "pictures": [
+        15
+      ],
+      "output": "disque-oculaire"
+    },
+    "instruments-reflex.svg": {
+      "source": "appareil_photo.tex",
+      "pictures": [
+        1
+      ],
+      "output": "reflex"
+    },
+    "instruments-champ_angulaire.svg": {
+      "source": "appareil_photo.tex",
+      "pictures": [
+        2
+      ],
+      "output": "champ-angulaire"
+    },
+    "instruments-profondeur_champ.svg": {
+      "source": "appareil_photo.tex",
+      "pictures": [
+        3
+      ],
+      "output": "profondeur-champ"
+    }
+  },
+  "fermat": {
+    "principe-de-fermat-fermat_reflexion.svg": {
+      "source": "fermat_reflexion.tex",
+      "pictures": [
+        1
+      ],
+      "output": "fermat-reflexion"
+    },
+    "principe-de-fermat-fermat_refraction.svg": {
+      "source": "fermat_refraction.tex",
+      "pictures": [
+        1
+      ],
+      "output": "fermat-refraction"
+    },
+    "principe-de-fermat-fermat_miroir_elliptique.svg": {
+      "source": "fermat_miroir_elliptque.tex",
+      "pictures": [
+        1
+      ],
+      "output": "fermat-miroir-elliptique"
+    },
+    "principe-de-fermat-fermat_miroir_spherique.svg": {
+      "source": "fermat_miroir_spherique.tex",
+      "pictures": [
+        1
+      ],
+      "output": "fermat-miroir-spherique"
+    },
+    "principe-de-fermat-fermat_stationnaire.svg": {
+      "source": "rayon_stationnaire.tex",
+      "pictures": [
+        1
+      ],
+      "output": "fermat-stationnaire"
+    },
+    "principe-de-fermat-fermat_lentille.svg": {
+      "source": "fermat_lentille.tex",
+      "pictures": [
+        1
+      ],
+      "output": "fermat-lentille"
+    },
+    "principe-de-fermat-fermat_mirage.svg": {
+      "source": "fermat_mirage.tex",
+      "pictures": [
+        1
+      ],
+      "output": "fermat-mirage"
+    },
+    "principe-de-fermat-fermat_lentille_gravitationnelle.svg": {
+      "source": "fermat_lentille_gravitationnelle.tex",
+      "pictures": [
+        1
+      ],
+      "output": "fermat-lentille-gravitationnelle"
+    },
+    "principe-de-fermat-fermat_calcul_deflexion.svg": {
+      "source": "fermat_calcul_deflexion.tex",
+      "pictures": [
+        1
+      ],
+      "output": "fermat-calcul-deflexion"
+    }
+  }
+}

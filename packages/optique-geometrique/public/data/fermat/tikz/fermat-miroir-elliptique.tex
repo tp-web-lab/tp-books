@@ -1,0 +1,94 @@
+% Jimmy Roussel, Femto-physique
+% Source : fermat_miroir_elliptque.tex, dessin 1
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+%------ styles tikz ---------------
+\tikzset{>=stealth,inner sep=0pt, outer sep=2pt,}
+\tikzset{tiret/.style={gray,dashed}}
+\tikzset{doublefleche/.style={|<->|,>=stealth,thin}}
+\tikzset{bloc/.style={rounded corners=4pt,color=white,ball color=purple,smooth}}
+\tikzset{force/.style={->,ultra thick,rounded corners=4pt,color=blue,smooth,line cap=round}}
+\tikzset{vecteur/.style={->,thick,color=black,smooth}}
+\tikzset{verre/.style={draw=SkyBlue,fill=SkyBlue!30}}
+\tikzset{axis/.style={thin,gray}}
+\tikzset{figure/.style={thick,color=#1,fill=purple, opacity=0.5}}
+\tikzset{ressort/.style={very thick,black,smooth}}
+\tikzset{eau/.style={draw=black,fill=blue,opacity=0.5}}
+% commande \hexagone
+\newcommand{\hexagone}[1]
+{
+\draw[#1] (0:1)--(60:1)--(120:1)--(180:1)--(240:1)--(300:1)--cycle;
+}
+%-----------------------------------
+% Commande \oeil 
+\newcommand{\oeil}[1][] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+% \photon{options}{nombre}{énergie} symbole du photon centré en (0,0)
+\newcommand{\photon}[3]%
+	{
+	\draw[#1] (-0.5,0) node {\tiny $\bullet$};
+   	\draw[#1,decoration={coil,aspect=0,segment length=2mm,amplitude=2mm},decorate] (-0.5,0)--++(1,0)node[midway,above=3mm]{#2};
+   	\draw[#1,->](0.5,0)--++(0.2,0)node[right]{#3};
+	}
+\newcommand{\photongauche}[3]%
+	{
+	\draw[#1] (0.5,0) node {\tiny $\bullet$};
+   	\draw[#1,decoration={coil,aspect=0,segment length=2mm,amplitude=2mm},decorate] (0.5,0)--++(-1,0)node[midway,above=3mm]{#2};
+   	\draw[#1,->](-0.5,0)--++(-0.2,0)node[left]{#3};
+	}
+% Commande \collimateur : collimateur1cmx3cm centré sur la fente d'entrée 
+\newcommand{\collimateur}[1] 
+{
+\draw[#1,thick,|-|](0,0.1)--++(0,0.4)--++(3,0)--++(0,-1)--++(-3,0)--++(0,0.4);
+\draw[#1,<->,>=latex](2.8,-0.5)--++(0,1);
+} 
+% commande \lunette : lunette 4x1cm centrée surle réticule.
+\newcommand{\lunette}[1] 
+{
+\draw[#1,dashed](-1,0)--(4,0);
+\draw[#1,dashed](0,-0.4)--++(0,0.8);
+\draw[#1,gray, thick](-0.4,-0.45)--++(0.8,0);
+\draw[#1,gray, thick](-0.4,0.45)--++(0.8,0);
+\draw[#1,ultra thick](-1,-0.4)--++(0.8,0);
+\draw[#1,ultra thick](-1,0.4)--++(0.8,0);
+\draw[#1,ultra thick](0.2,-0.5)--++(2.8,0);
+\draw[#1,ultra thick](0.2,0.5)--++(2.8,0);
+\draw[#1,<->,>=latex](2.8,-0.5)--++(0,1);
+\draw[#1,<->,>=latex](-0.8,-0.4)--++(0,0.8);
+} 
+% commande \prisme{position}{background}.
+\newcommand{\prisme}[2] 
+{
+\draw[#1,#2](60:1)--(180:1)--(300:1)--cycle;
+\draw[#1](60:1)--(-60:1);
+}
+% ====== miroir eliptique ======
+\begin{tikzpicture}[scale=.7,decoration={markings,mark=at position 8mm with {\arrowreversed[red]{stealth};},mark=at position -15mm with {\arrowreversed[red]{stealth};}}]
+  \def \parametre {1.5};%parametre de l'ellipse
+  \def \excentric {0.8};%excentricitŽé
+  \def \gdaxe {\parametre/(1-\excentric^2)};
+  \def \focale {\excentric*\gdaxe};
+  \def \alphaM {acos{-\excentric}};%angle correspondant au point M
+  \def \alphaN {120};%angle correspondant au point M
+  \coordinate (O) at ({-\focale},0);
+  \coordinate (F) at (0,0);%foyer
+  \coordinate (FF) at ({-2*\focale},0);%foyer image
+  \coordinate (P) at ({\parametre/(1+\excentric)},0);%PŽérigéŽe
+  \clip[shift={({-\focale},0)}] (-4.5,-3) rectangle (4.5,3);
+  \draw[verre] (O) circle(8);
+  % \shadedraw[very thin,outer color=white,inner color=gray] (O) circle(8);
+  \draw[fill=white,thick,variable=\t ,domain=0:360,samples=100] plot ({\parametre*cos(\t)/(1+\excentric*cos(\t))},{\parametre*sin(\t)/(1+\excentric*cos(\t))});
+  \draw[red,postaction={decorate}] (F)--({\parametre*cos(\alphaM)/(1+\excentric*cos(\alphaM))},{\parametre*sin(\alphaM)/(1+\excentric*cos(\alphaM))})node[above]{I}--(FF);
+  \draw[red,postaction={decorate}] (F)--({\parametre*cos(\alphaN)/(1+\excentric*cos(\alphaN))},{\parametre*sin(\alphaN)/(1+\excentric*cos(\alphaN))})node[above]{M}--(FF);
+  \draw[shift={(F)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F'};
+  \draw[shift={(FF)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F};
+  \draw ({-\focale},{\parametre/sqrt(1-\excentric^2)})++({\alphaM-180}:.5) arc({\alphaM-180}:{-90}:.5);
+  \draw ({-\focale},{\parametre/sqrt(1-\excentric^2)})++(-90:.5) arc(-90:{-\alphaM}:.5);
+  \draw[dashed,double=gray,draw=white] ({\gdaxe-\focale},0)--++({-2*\gdaxe},0);
+  \draw[dotted,double=gray,draw=white] ({-\focale},{\parametre/sqrt(1-\excentric^2)})--({-\focale},{-\parametre/sqrt(1-\excentric^2)});
+  \draw (O)node[below left]{O};
+\end{tikzpicture}

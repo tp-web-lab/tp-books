@@ -1,0 +1,55 @@
+% !TEX encoding = UTF-8 Unicode
+% J.Roussel
+% MAJ : 2014-06-03
+% Ce document regroupe les codes TIKZ des figures utilisées pour le cours "Les lentilles minces" situé à la page http://femto-physique.fr/optique_geometrique/opt_C3.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{../styles_optique}
+\begin{document} 
+% =========================================================
+% 
+% =========================================================
+\begin{tikzpicture}[decoration={markings,mark=at position 1cm with {\arrow[red]{stealth};}}] 
+\begin{scope}
+\def \indice {2};%indice du verre
+\def \y {2};%demi hauteur de la lentille
+\def \Rb {5};%rayon de la face de sortie
+\def \angleb {asin(\y/\Rb)};
+\coordinate (B) at (0,\y);
+\coordinate (A) at (0,-\y);
+\coordinate (F) at ({-\Rb/(\indice-1)},0);
+\draw[verre] (A) --(B) arc({\angleb}:{-\angleb}:\Rb);
+\draw[thin,->] (-6,0)--++(8,0);
+\foreach \k in {1}{
+\draw[->,red,postaction={decorate}] (F)--(0,{\k-0.03})--({-sqrt(\Rb*\Rb-\y*\y)+sqrt(\Rb^2-\k^2)},\k)--++(2,0);
+\draw[->,red,postaction={decorate}] (F)--(0,-\k+0.03)--({-sqrt(\Rb*\Rb-\y*\y)+sqrt(\Rb^2-\k^2)},-\k)--++(2,0);
+}
+\foreach \x in {F}
+\draw[shift={(\x)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\x};
+\draw (0,\y) node[above]{\small Lentille convergente};
+\end{scope}
+\begin{scope}[shift={(5,0)}]
+\def \indice {2};%indice du verre
+\def \y {2};%demi hauteur de la lentille
+\def \ep {0.5}; %épaisseur de la lentille divergente
+\def \Rb {5};%rayon de la face de sortie
+\def \angleb {asin(\y/\Rb)};
+\coordinate (B) at (0,\y);
+\coordinate (A) at (0,-\y);
+\coordinate (F) at ({\Rb/(\indice-1)},0);
+\draw[verre] (A) --(B)--++(\ep,0) arc({180-\angleb}:{180+\angleb}:\Rb);
+\draw[thin,->] (-2,0)--++(8,0);
+\foreach \k in {1}{
+\draw[->,red,postaction={decorate},shift={(0,\k)}]  ({180-atan(\k*(\indice-1)/\Rb)}:2)--(0,0)--++(3,0);
+\draw[dashed,shift={(0,\k)}]  (0,0)--(F);
+\draw[->,red,postaction={decorate},shift={(0,-\k)}]  ({180+atan(\k*(\indice-1)/\Rb)}:2)--(0,0)--++(3,0);
+\draw[dashed,shift={(0,-\k)}]  (0,0)--(F);
+}
+\foreach \x in {F}
+\draw[shift={(\x)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\x};
+\draw (0,\y) node[above]{\small Lentille divergente};
+\end{scope}
+\end{tikzpicture}
+
+\end{document}

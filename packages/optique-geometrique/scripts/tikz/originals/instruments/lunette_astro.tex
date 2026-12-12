@@ -1,0 +1,653 @@
+% !TEX encoding = UTF-8 Unicode
+% J.Roussel
+% MAJ : 2018-10-18
+
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{../styles_optique}
+\begin{document} 
+% =========================================================
+% lunette astro (inspiré d'un travail  de julien geandrot )
+% =========================================================
+\tikzstyle simple=[postaction={decorate,decoration={markings,mark=at position .5 with {\arrow[scale=1.5,draw=red,>=stealth]{>}}}}]
+\tikzstyle double=[postaction={decorate,decoration={markings,mark=at position .5 with {\arrow[scale=1.5,>=stealth]{>>}}}}]
+% \newcommand{\lunette}{}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+% \draw [thin, gray!50] (-2,-3.25) grid[step=0.5] (10.25,2.5);
+% \draw [gray!90] (-2,-3.25) grid[step=1] (10.25,2.5);
+% \draw [ultra thin,gray!20] (-2,-3.25) grid[step=0.1] (10.25,2.5);
+
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0)node[above right,fill=white]{\tiny +};
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O1)}] (\fUn,2pt)--++(0,-4pt) node[below]{$\mathrm{F'}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0)node[above right,fill=white]{\tiny +};
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O1)}] (\fUn,2pt)--++(0,-4pt) node[below]{$\mathrm{F'}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+\draw [thick,red, simple,shift={(0,1)}] (-2,0.5) --(0,0); %rayon rouge qui passe par le centre O1
+\draw [thick,red, simple] (-2,0.5) --(0,0); %rayon rouge qui passe par le centre O1
+\draw [thick,red, simple,shift={(0,-1)}] (-2,0.5) --(0,0); %rayon rouge qui passe par le centre O1
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0)node[above right,fill=white]{\tiny +};
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O1)}] (\fUn,2pt)--++(0,-4pt) node[below]{$\mathrm{F'}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+\draw [dashed,gray,shift={(O1)}](\fUn,-1.5)--++(0,3); %plan focal image
+\draw [thick,red, simple,shift={(0,1)}] (-2,0.5) --(0,0); %rayon rouge qui passe par le centre O1
+\draw [thick,red, simple,shift={(0,-1)}] (-2,0.5) --(0,0); %rayon rouge qui passe par le centre O1
+\draw [thick,red, simple] (-2,0.5) --(0,0); %rayon rouge qui passe par le centre O1
+\draw [thick,red, simple] (0,0)--++($3*(0,0)-3*(-2,0.5)$) ; %rayon rouge qui passe par le centre O1
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0)node[above right,fill=white]{\tiny +};
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O1)}] (\fUn,2pt)--++(0,-4pt) node[below]{$\mathrm{F'}_1$};
+
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+\draw [dashed,gray,shift={(O1)}](\fUn,-1.5)--++(0,3); %plan focal image
+% faisceau incident haut
+\draw [thick,red, simple,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple] (-2,0.5) --(0,0);
+\draw [thick,red, simple] (0,0)--(6,-1.5);
+
+\draw [thick,red, simple] (0,1)--(6,-2);
+\draw [thick,red, simple] (0,-1)--(6,-1);
+\draw (4,-1)node[red]{•}node[below=2pt]{B$_1$};
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0)node[above right,fill=white]{\tiny +};
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O1)}] (\fUn,-2pt)--++(0,4pt) node[above]{$\mathrm{F}_2=\mathrm{F'}_1$};
+
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+\draw [dashed,gray,shift={(O1)}](\fUn,-1.5)--++(0,3); %plan focal image
+% faisceau incident haut
+\draw [thick,red, simple,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple] (-2,0.5) --(0,0);
+\draw [thick,red, simple] (0,0)--(6,-1.5);
+
+\draw [thick,red, simple] (0,1)--(6,-2);
+\draw [thick,red, simple] (0,-1)--(6,-1);
+\draw (4,-1)node[red]{•}node[below=2pt]{B$_1$};
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0)node[above right,fill=white]{\tiny +};
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O1)}] (\fUn,-2pt)--++(0,4pt) node[above]{$\mathrm{F}_2=\mathrm{F'}_1$};
+
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+\draw [dashed,gray,shift={(O1)}](\fUn,-1.5)--++(0,3); %plan focal image
+% faisceau incident haut
+\draw [thick,red, simple,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple] (-2,0.5) --(0,0);
+\draw [thick,red, simple] (0,0)--(6,-1.5);
+\draw [thick,red, simple] (0,1)--(6,-2);
+\draw [thick,red, simple] (0,-1)--(6,-1);
+\draw (4,-1)node[red]{•}node[below=2pt]{B$_1$};
+% rayons annexes
+\draw [dashed,red,shift={(O2)}] (-2,-1)--(2,1);
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0)node[above right,fill=white]{\tiny +};
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O1)}] (\fUn,-2pt)--++(0,4pt) node[above]{$\mathrm{F}_2=\mathrm{F'}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+\draw [dashed,gray,shift={(O1)}](\fUn,-1.5)--++(0,3); %plan focal image
+% faisceau incident haut
+\draw [thick,red, simple,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple,shift={(0,-1)}] (-2,0.5) --(0,0);
+
+\draw [thick,red, simple] (-2,0.5) --(0,0);
+
+\draw [thick,red, simple,->] (0,0)--(6,-1.5)--++(4,2);
+\draw [thick,red, simple,->] (0,1)--(6,-2)--++(4,2);
+\draw [thick,red, simple,->] (0,-1)--(6,-1)--++(4,2);
+\draw (4,-1)node[red]{•}node[below=2pt]{B$_1$};
+% rayons annexes
+\draw [dashed,red,shift={(O2)}] (-2,-1)--(2,1);
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0)node[above right,fill=white]{\tiny +};
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O1)}] (\fUn,-2pt)--++(0,4pt) node[above]{$\mathrm{F}_2=\mathrm{F'}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+\draw [dashed,gray,shift={(O1)}](\fUn,-1.5)--++(0,3); %plan focal image
+% faisceau incident haut
+\draw [thick,red, simple,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple] (-2,0.5) --(0,0);
+\draw [thick,red, simple,->] (0,0)--(6,-1.5)--++(4,2);
+\draw [thick,red, simple,->] (0,1)--(6,-2)--++(4,2);
+\draw [thick,red, simple,->] (0,-1)--(6,-1)--++(4,2);
+\draw (4,-1)node[red]{•}node[below=2pt]{B$_1$};
+% faisceau incident bas
+\draw [thick,blue, double,shift={(0,1)}] (-2,-.5) --(0,0);
+\draw [thick,blue, double,shift={(0,-1)}] (-2,-.5) --(0,0);
+\draw [thick,blue, double] (-2,-.5) --(0,0);
+\draw [thick,blue, double,->>] (0,0)--(6,1.5)--++(4,-2);
+\draw [thick,blue, double,->>] (0,1)--(6,1)--++(4,-2);
+\draw [thick,blue, double,->>] (0,-1)--(6,2)--++(4,-2);
+\draw (4,1)node[blue]{•}node[above=2pt]{A$_1$};
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0);
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+% faisceau incident haut
+\draw [thick,red, simple,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple] (-2,0.5) --(0,0);
+\draw [thick,red, simple,->] (0,0)--(6,-1.5)--++(4,2);
+\draw [thick,red, simple,->] (0,1)--(6,-2)--++(4,2);
+\draw [thick,red, simple,->] (0,-1)--(6,-1)--++(4,2);
+% rayons émergeants
+\draw [red,dashed] (6,-1) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [red,dashed] (6,-1.5) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [red,dashed] (6,-2) --++ (-2,-1); %prolongement rayon rouge vers image
+% faisceau incident bas
+\draw [thick,blue, double,shift={(0,1)}] (-2,-.5) --(0,0);
+\draw [thick,blue, double,shift={(0,-1)}] (-2,-.5) --(0,0);
+\draw [thick,blue, double] (-2,-.5) --(0,0);
+\draw [thick,blue, double,->>] (0,0)--(6,1.5)--++(4,-2);
+\draw [thick,blue, double,->>] (0,1)--(6,1)--++(4,-2);
+\draw [thick,blue, double,->>] (0,-1)--(6,2)--++(4,-2);
+%image intermédiaire
+\draw (4,1)node[blue]{•}node[above=2pt]{A$_1$}--(4,-1)node[red]{•}node[below=2pt]{B$_1$};
+
+% rayons émergeants
+\draw [red,dashed] (6,-1) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [red,dashed] (6,-1.5) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [red,dashed] (6,-2) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [thick,->,-latex] (4,-2.5) --++ (-0.5,-0.25)node[left]{\tiny Image B' renversée};
+\draw [blue,dashed] (6,1) --++ (-2,1); %prolongement rayon rouge vers image
+\draw [blue,dashed] (6,1.5) --++ (-2,1); %prolongement rayon rouge vers image
+\draw [blue,dashed] (6,2) --++ (-2,1); %prolongement rayon rouge vers image
+\draw [thick,->,-latex] (4,2.5) --++ (-0.5,0.25)node[left]{\tiny Image A' renversée};
+\oeil{shift={(10.5,0)},rotate=180,scale=1};
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+% lunette
+\fill[white](-2,-3)rectangle(11,3);
+\draw[thin,->](-2,0)--++(12.25,0);
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+% angles
+\fill[gray](0,0)--(14:1)arc(14:-14:1)--cycle; 
+\draw[white](0.75,0)node{\(\theta\)};
+\fill[shift={(8,0)},gray](0,0)--(153.4:1)arc(153.4:206.6:1)--cycle; 
+\draw[white,shift={(8,0)}](-0.75,0)node{\(\theta'\)};
+% faisceau incident haut
+\draw [thick,red, simple,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [thick,red, simple] (-2,0.5) --(0,0);
+\draw [thick,red, simple,->] (0,0)--(6,-1.5)--++(4,2);
+\draw [thick,red, simple,->] (0,1)--(6,-2)--++(4,2);
+\draw [thick,red, simple,->] (0,-1)--(6,-1)--++(4,2);
+% rayons émergeants
+\draw [red,dashed] (6,-1) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [red,dashed] (6,-1.5) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [red,dashed] (6,-2) --++ (-2,-1); %prolongement rayon rouge vers image
+% faisceau incident bas
+\draw [thick,blue, double,shift={(0,1)}] (-2,-.5) --(0,0);
+\draw [thick,blue, double,shift={(0,-1)}] (-2,-.5) --(0,0);
+\draw [thick,blue, double] (-2,-.5) --(0,0);
+\draw [thick,blue, double,->>] (0,0)--(6,1.5)--++(4,-2);
+\draw [thick,blue, double,->>] (0,1)--(6,1)--++(4,-2);
+\draw [thick,blue, double,->>] (0,-1)--(6,2)--++(4,-2);
+%image intermédiaire
+\draw (4,1)node[blue]{•}node[above=2pt]{A$_1$}--(4,-1)node[red]{•}node[below=2pt]{B$_1$};
+
+% rayons émergeants
+\draw [red,dashed] (6,-1) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [red,dashed] (6,-1.5) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [red,dashed] (6,-2) --++ (-2,-1); %prolongement rayon rouge vers image
+\draw [thick,->,-latex] (4,-2.5) --++ (-0.5,-0.25)node[left]{\tiny Image B' renversée};
+\draw [blue,dashed] (6,1) --++ (-2,1); %prolongement rayon rouge vers image
+\draw [blue,dashed] (6,1.5) --++ (-2,1); %prolongement rayon rouge vers image
+\draw [blue,dashed] (6,2) --++ (-2,1); %prolongement rayon rouge vers image
+\draw [thick,->,-latex] (4,2.5) --++ (-0.5,0.25)node[left]{\tiny Image A' renversée};
+\oeil{shift={(10.5,0)},rotate=180,scale=1};
+
+
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+\fill[white](-2,-3)rectangle(11,3);
+% lunette
+\draw[thin,->](-2,0)--++(12.25,0);
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+% faisceau incident haut
+\draw [red,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [red,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [red] (-2,0.5) --(0,0);
+\draw [red] (0,0)--(6,-1.5)--++(4,2);
+\draw [red] (0,1)--(6,-2)--++(4,2);
+\draw [red] (0,-1)--(6,-1)--++(4,2);
+% faisceau incident bas
+\draw [blue,shift={(0,1)}] (-2,-.5) --(0,0);
+\draw [blue,shift={(0,-1)}] (-2,-.5) --(0,0);
+\draw [blue] (-2,-.5) --(0,0);
+\draw [blue] (0,0)--(6,1.5)--++(4,-2);
+\draw [blue] (0,1)--(6,1)--++(4,-2);
+\draw [blue] (0,-1)--(6,2)--++(4,-2);
+%faisceau dans le tube de la lunette
+\fill[red,opacity=0.25] (-2,1.5)--(0,1)--(4,1)--(6,2)--(9,.5)--(10,1)--++(0,-2)--(9,-.5)--(6,-2)--(4,-1)--(0,-1)--(-2,-1.5)--cycle;
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+\fill[white](-2,-3)rectangle(11,3);
+% lunette
+\draw[thin,->](-2,0)--++(12.25,0);
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+% faisceau incident haut
+\draw [red,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [red,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [red] (-2,0.5) --(0,0);
+\draw [red] (0,0)--(6,-1.5)--++(4,2);
+\draw [red] (0,1)--(6,-2)--++(4,2);
+\draw [red] (0,-1)--(6,-1)--++(4,2);
+% faisceau incident bas
+\draw [blue,shift={(0,1)}] (-2,-.5) --(0,0);
+\draw [blue,shift={(0,-1)}] (-2,-.5) --(0,0);
+\draw [blue] (-2,-.5) --(0,0);
+\draw [blue] (0,0)--(6,1.5)--++(4,-2);
+\draw [blue] (0,1)--(6,1)--++(4,-2);
+\draw [blue] (0,-1)--(6,2)--++(4,-2);
+%faisceau dans le tube de la lunette
+\fill[red,opacity=0.25] (-2,1.5)--(0,1)--(4,1)--(6,2)--(9,.5)--(10,1)--++(0,-2)--(9,-.5)--(6,-2)--(4,-1)--(0,-1)--(-2,-1.5)--cycle;
+% disque oculaire
+\draw[thick,opacity=1,red](9,.5)--++(0,-1);
+\draw (9,-.5) node[pin={-90:Disque oculaire}] {};
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+\fill[white](-2,-3)rectangle(11,3);
+% lunette
+\draw[thin,->](-2,0)--++(12.25,0);
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+% faisceau incident haut
+\draw [red,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [red,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [red] (-2,0.5) --(0,0);
+\draw [red] (0,0)--(6,-1.5)--++(4,2);
+\draw [red] (0,-1)--(6,-1)--++(4,2);
+% faisceau incident bas
+\draw [blue,shift={(0,1)}] (-2,-.5) --(0,0);
+\draw [blue,shift={(0,-1)}] (-2,-.5) --(0,0);
+\draw [blue] (-2,-.5) --(0,0);
+\draw [blue] (0,0)--(6,1.5)--++(4,-2);
+\draw [blue] (0,-1)--(6,2)--++(4,-2);
+%faisceau dans le tube de la lunette
+\fill[red,opacity=0.25] (-2,1.5)--(0,1)--(4,1)--(6,2)--(9,.5)--(10,1)--++(0,-2)--(9,-.5)--(6,-2)--(4,-1)--(0,-1)--(-2,-1.5)--cycle;
+% disque oculaire
+\draw[thick,opacity=1,red](9,.5)--++(0,-1)node[black]{•};
+\draw (9,-.5) node[pin={-90:Disque oculaire}] {};
+
+\draw [thick,black] (0,1)node{•}--(6,-2)--++(4,2);
+\draw [thick,black] (0,1)--(6,1)--++(4,-2);
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+\fill[white](-2,-3)rectangle(11,3);
+% lunette
+\draw[thin,->](-2,0)--++(12.25,0);
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+% faisceau incident haut
+\draw [red,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [red,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [red] (-2,0.5) --(0,0);
+\draw [red] (0,0)--(6,-1.5)--++(4,2);
+% faisceau incident bas
+\draw [blue,shift={(0,1)}] (-2,-.5) --(0,0);
+\draw [blue,shift={(0,-1)}] (-2,-.5) --(0,0);
+\draw [blue] (-2,-.5) --(0,0);
+\draw [blue] (0,0)--(6,1.5)--++(4,-2);
+%faisceau dans le tube de la lunette
+\fill[red,opacity=0.25] (-2,1.5)--(0,1)--(4,1)--(6,2)--(9,.5)--(10,1)--++(0,-2)--(9,-.5)--(6,-2)--(4,-1)--(0,-1)--(-2,-1.5)--cycle;
+% disque oculaire
+\draw[thick,opacity=1,red](9,.5)node[black]{•}--++(0,-1)node[black]{•};
+\draw (9,-.5) node[pin={-90:Disque oculaire}] {};
+\draw [thick,black] (0,1)node{•}--(6,-2)--++(4,2);
+\draw [thick,black] (0,1)--(6,1)--++(4,-2);
+\draw [thick,black] (0,-1)--(6,-1)--++(4,2);
+\draw [thick,black] (0,-1)node{•}--(6,2)--++(4,-2);
+\end{tikzpicture}
+
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+\fill[white](-2,-3)rectangle(11,3);
+% lunette
+\draw[thin,->](-2,0)--++(12.25,0);
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+% faisceau incident haut
+\draw [red,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [red,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [red] (-2,0.5) --(0,0);
+\draw [red] (0,0)--(6,-1.5)--++(4,2);
+% faisceau incident bas
+\draw [blue,shift={(0,1)}] (-2,-.5) --(0,0);
+\draw [blue,shift={(0,-1)}] (-2,-.5) --(0,0);
+\draw [blue] (-2,-.5) --(0,0);
+\draw [blue] (0,0)--(6,1.5)--++(4,-2);
+%faisceau dans le tube de la lunette
+\fill[red,opacity=0.25] (-2,1.5)--(0,1)--(4,1)--(6,2)--(9,.5)--(10,1)--++(0,-2)--(9,-.5)--(6,-2)--(4,-1)--(0,-1)--(-2,-1.5)--cycle;
+% disque oculaire
+\draw[thick,opacity=1,red](9,.5)node[black]{•}--++(0,-1)node[black]{•};
+\draw (9,-.5) node[pin={[text width=3.5cm]-90:Le disque oculaire est l'image de la pupille d'entrée par l'oculaire}] {};
+
+\draw [thick,black] (0,1)node{•}--(6,-2)--++(4,2);
+\draw [thick,black] (0,1)--(6,1)--++(4,-2);
+\draw [thick,black] (0,-1)--(6,-1)--++(4,2);
+\draw [thick,black] (0,-1)node{•}--(6,2)--++(4,-2);
+
+% \draw [red,dashed] (6,-1.5) --++ ($1.2*(6,-1.5)-1.2*(8,-0.5)$); %prolongement rayon rouge vers image
+% \draw [blue,dashed] (6,-1.75) --++ ($1.2*(6,-1.75)-1.2*(8,-0.75)$); %prolongement rayon bleu vers image
+% % 13
+% % 14
+% % 15
+% \draw [dashed] (4,-1) --++($2.25*(O2)-2.25*(4,-1)$); %parallèle pointillé noir passant par O2
+% \draw  [->] (5.4,0) to [bend right] (5.5,-0.27);
+% \node at (5.2,-0.15) [] {\scriptsize $\alpha'$};
+%
+% \begin{scope}[rotate=180,shift=({-12.05,0})]
+% \draw [->] (5.4,0) to [bend right] (5.5,-0.27);
+% \node at (5.2,-0.2) [] {\scriptsize $\alpha'$};
+% \end{scope}
+% % 16
+% \draw [->] (-1.2,0) to [bend left] (-1.2,0.3);
+% \node at (-1.4,0.15) [] {\scriptsize $\alpha$};
+%
+% \draw [->] (1.2,0) to [bend left] (1.2,-0.3);
+% \node at (1.4,-0.15) [] {\scriptsize $\alpha$};
+\end{tikzpicture}
+
+
+
+% \end{flushleft}
+%
+%
+% \end{frame}
+%
+% \begin{frame}<1-3>[label=diapo2]
+% \frametitle{\titre{\large Lunette astronomique: calcul du grossissement}}
+%
+% \begin{center}
+% \uncover<2->
+% {
+% Par définition
+% }
+% \uncover<3->
+% {
+%  $\boxed{G = \dfrac{\alpha'}{\alpha}}$
+% }
+%
+% \end{center}
+%
+%
+% \medskip
+%
+% \begin{columns}[c]
+%   \begin{column}[c]{6.4cm}
+% 	  \begin{flushright}
+% 	  \uncover<4->
+% 	  {
+% 	   Or, $\tan \alpha' \simeq \alpha' = \dfrac{\overline{\mathrm{A}_1\mathrm{B}_1}}{-f'_2}$
+% 	  }
+%
+% 	  \medskip
+%
+% 	  \uncover<5->
+% 	  {
+% 	   Et $\tan \alpha \simeq \alpha = \dfrac{\overline{\mathrm{A}_1\mathrm{B}_1}}{f'_1}$
+% 	  }
+% 	  \end{flushright}
+%
+%      \end{column}
+%      \begin{column}[c]{6.4cm}
+% 		 \begin{flushleft}
+% 		 \uncover<6->
+% 		 {
+% 		 Finalement, $G = \dfrac{\dfrac{\overline{\mathrm{A}_1\mathrm{B}_1}}{-f'_2}}{\dfrac{\overline{\mathrm{A}_1\mathrm{B}_1}}{f'_1}} = \dfrac{f'_1}{-f'_2}$
+%
+% 		 }
+% 		 \end{flushleft}
+%
+%
+% 		   \end{column}
+% 		 \end{columns}
+%
+%
+%
+%
+%
+%
+%
+% \end{frame}
+%   \againframe<14-15>{diapo1}
+%   \againframe<3-4>{diapo2}
+%   \againframe<15-16>{diapo1}
+%   \againframe<4->{diapo2}
+%   \againframe<16>{diapo1}
+%
+% \end{document}
+%
+%
+%
+%
+%
+%
+%
+%
+
+
+
+\end{document}
+
+
+
+

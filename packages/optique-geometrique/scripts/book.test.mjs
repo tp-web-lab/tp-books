@@ -4,7 +4,26 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 
 const read = (path) => readFileSync(new URL("../" + path, import.meta.url));
-const docs = (file) => read("public/docs/" + file).toString();
+const rawDocs = (file) => read("public/docs/" + file).toString();
+const timelineData = "public/data/lois/frise-histoire-optique.json";
+const timelineHtml = () => read("public/data/lois/frise-histoire-optique.html").toString();
+// Follow declarative content as the reader does; comments are not active content.
+function expand(html, source, chain = []) {
+ assert.ok(!chain.includes(source), `Recursive inclusion: ${source}`);
+ const base = new URL(source, "https://book.test/");
+ return html.replace(/<!--[\s\S]*?-->/g, "").replace(
+  /<(tp-timeline|tp-exercise|tp-include)\b([^>]*\bsrc="([^"]+)"[^>]*)>[\s\S]*?<\/\1>/g,
+  (_, tag, attributes, src) => {
+   const url = new URL(src, base);
+   assert.equal(url.origin, base.origin, `Unexpected remote fragment ${src}`);
+   const file = url.pathname.slice(1);
+   assert.ok(file.startsWith("data/"), `Unexpected fragment ${file}`);
+   const content = expand(read("public/" + file).toString(), file, [...chain, source]);
+   return `<${tag}${attributes}>${content}</${tag}>`;
+  }
+ ).replace(/src="(?:\.\.\/)+figures\//g, 'src="figures/');
+}
+const docs = file => expand(rawDocs(file), "docs/" + file);
 const chapters = Array.from(docs("sidebar.html").matchAll(/href="([^"]+\.html)"/g), m => docs(m[1])).join("\n");
 
 test("source matches the downloaded 2024 edition", () => {
@@ -20,7 +39,7 @@ test("reading edition contains structured text, MathML and local illustrations",
   assert.match(body, /<math /);
  }
  const images = [...chapters.matchAll(/src="(figures\/[^"]+)"/g)];
- assert.equal(images.length,49);
+ assert.equal(images.length,8); // Photos, anatomy, animation and historical images remain.
  for (const [,src] of images) assert.ok(read("public/"+src).length);
  assert.equal([...chapters.matchAll(/<math /g)].length,441);
 });
@@ -28,13 +47,22 @@ test("reading edition contains structured text, MathML and local illustrations",
 test("the four published TikZ drawings retain their figures and captions", () => {
  const original = read("source/tikz/COURS_fondements.tex").toString();
  const pictures = original.match(/\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}/g);
- const figures = [...docs("lois.html").matchAll(/<figure\b[^>]*id="([^"]+)"[^>]*>\s*<tp-tikz\b[^>]*>([\s\S]*?)<\/tp-tikz>\s*<figcaption\b/g)];
+ const figures = [...docs("lois.html").matchAll(/<figure\b[^>]*id="([^"]+)"[^>]*>\s*<tp-tikz\b([^>]*)>([\s\S]*?)<\/tp-tikz>\s*<figcaption\b/g)];
  assert.deepEqual(figures.map(match => match[1]), ["figure-1-1", "figure-1-4", "figure-1-5", "figure-1-6"]);
+ const files = ["spectre-electromagnetique.tex", "reflexion.tex", "refraction.tex", "reflexion-totale.tex"];
  const spectrum = read("scripts/tikz/spectre.tex").toString().trim();
- assert.ok(figures[0][2].includes(spectrum));
  for (const [index, figure] of figures.entries()) {
-  if (index > 0) assert.ok(figure[2].includes(pictures[index]));
+  const src = figure[2].match(/\bsrc="([^"]+)"/)[1];
+  assert.equal(src, "../data/lois/tikz/" + files[index]);
+  assert.equal(figure[3].trim(), "", "TikZ source belongs in its external file");
+  const code = read("public/data/lois/tikz/" + files[index]).toString();
+  assert.ok(code.includes(index === 0 ? spectrum : pictures[index]));
+  assert.match(code, /Jimmy Roussel/);
+  assert.ok(code.includes("\\tikzset{>=stealth"));
+  if (index === 1 || index === 2) assert.match(figure[2], /libraries="decorations.markings"/);
  }
+ assert.equal([...rawDocs("lois.html").matchAll(/<tp-tikz\b/g)].length, 4);
+ assert.doesNotMatch(rawDocs("lois.html"), /<script[^>]*type="tp\/tikz"/);
 });
 
 test("the seven numbered simulations keep their anchors and start with setup instructions and an empty bench", () => {
@@ -47,21 +75,32 @@ test("the seven numbered simulations keep their anchors and start with setup ins
   const title = exercise.match(/<span class="simulation-title" id="(experience-\d+)"><span data-numbering-caption="">([^<]+)<\/span>/);
   assert.ok(title);
   ids.push(title[1]);
-  const context = exercise.match(/<dt>Context<\/dt>\s*<dd>\s*<p>([^<]+)<\/p>\s*<tp-graph-geometric-optics grid="" palette="">\s*<script type="tp\/graph">([^<]+)<\/script>\s*<\/tp-graph-geometric-optics>\s*<\/dd>/);
-  assert.ok(context);
-  const setup = context[1].replace(/\s+/g," ");
+  const context = exercise.match(/<dt>Context<\/dt>\s*<dd>([\s\S]*?)<dt>Questions<\/dt>/)?.[1];
+  assert.ok(context, title[1]);
+  assert.match(context, /<tp-graph-geometric-optics\b(?=[^>]*\bgrid)(?=[^>]*\bpalette)[^>]*>/);
+  const setup = context.replace(/<[^>]+>/g, " ").replace(/\s+/g," ");
   assert.match(setup, /\(\d+, 0\).*\(\d+, 0\)/);
   if (title[1] === "experience-10") {
-   assert.match(setup, /source ponctuelle en \(200, 0\).*miroir plan en \(500, 0\)/);
-   assert.match(exercise.replace(/\s+/g," "), /angles d’incidence et de réflexion par rapport à la normale/);
+   assert.match(setup, /source ponctuelle en \(300, 0\).*miroir plan en \(500, 0\)/);
+   assert.match(exercise.replace(/<[^>]+>/g, " ").replace(/\s+/g," "), /angles d’incidence.*réflexion.*par rapport à la normale/);
+   assert.match(exercise, /reflexion-mesures\.csv/);
+   assert.match(exercise, /reflexion-mesures\.solution\.csv/);
   }
-  const bench = JSON.parse(context[2]);
-  assert.equal(bench.title, title[2].replace(/\s+/g," ").trim());
-  assert.deepEqual(bench.nodes, []);
-  assert.deepEqual(bench.edges, []);
-  assert.match(exercise, /<dt>Questions<\/dt>\s*<dd>\s*<ol>\s*<li>\s*<tp-question /);
-  assert.match(exercise, /<dt>Prompt<\/dt>\s*<dd>[^<]+<\/dd>/);
-  assert.match(exercise, /<dt>Solution<\/dt>[\s\S]*Piste de vérification/);
+  const graph = context.match(/<tp-graph-geometric-optics\b[^>]*>([\s\S]*?)<\/tp-graph-geometric-optics>/)[1];
+  const script = graph.match(/<script type="tp\/graph">([^<]+)<\/script>/);
+  if (script) {
+   const bench = JSON.parse(script[1]);
+   assert.ok(bench.title.trim().length > 0);
+   assert.deepEqual(bench.nodes, []);
+   assert.deepEqual(bench.edges, []);
+  } else assert.equal(graph.trim(), "", "No authored objects on the initial bench");
+  const questions = [...exercise.matchAll(/<(tp-question|tp-fill-blank-question)\b[^>]*>([\s\S]*?)<\/\1>/g)];
+  assert.ok(questions.length > 0, title[1]);
+  for (const [, , question] of questions) {
+   const prompt = question.match(/<dt>Prompt<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
+   assert.ok(prompt?.replace(/<[^>]+>/g, "").trim());
+   assert.match(question, /<dt>Solution<\/dt>\s*<dd>\s*\S/);
+  }
  }
  assert.deepEqual(ids, [10,11,19,27,30,37,49].map(n => "experience-" + n));
 });
@@ -108,12 +147,13 @@ test("the book declares its counters once and leaves numbering to the reader", (
 test("history uses the published eleven dates in the native player", () => {
  const chapter = docs("lois.html").replace(/\s+/g, " ");
  assert.match(chapter, /<figure data-series="web" id="frise-histoire-optique">\s*<tp-timeline\b[\s\S]*?<\/tp-timeline>\s*<figcaption>Frise chronologique de l’histoire de l’optique\.<\/figcaption>\s*<\/figure>/);
- const player = chapter.match(/<tp-timeline [^>]*interactive=""[^>]*>([\s\S]*?)<\/tp-timeline>/)[1];
+ const player = timelineHtml().replace(/\s+/g, " ");
+ assert.match(chapter, /<tp-timeline\b[^>]*\binteractive(?:="")?(?:\s|>)/);
  assert.equal([...player.matchAll(/<dl>\s*<dt>Time<\/dt>/g)].length,11);
  assert.equal([...player.matchAll(/<img /g)].length,11);
  assert.match(player, /href="#\/fermat.html#figure-A-6"/);
  assert.doesNotMatch(docs("lois.html"), /<iframe/);
- const {events}=JSON.parse(read("public/data/optics-timeline.json"));
+ const {events}=JSON.parse(read(timelineData));
  assert.deepEqual(events.map(e=>e.start_date.year),[1590,1609,1611,1613,1621,1637,1657,1665,1676,1678,1704]);
  assert.deepEqual(events[0].start_date,{year:1590});
  assert.deepEqual(events[1].end_date,{year:1610});
@@ -124,7 +164,7 @@ test("history uses the published eleven dates in the native player", () => {
 
 test("historical citations have unique linked entries and a dedicated bibliography", () => {
  const section = docs("lois.html").split('id="aspects-historiques"')[1].split('id="notion-de-rayon-lumineux"')[0];
- const entries = [...section.matchAll(/<tp-biblio [^>]*ref="(hist-[^"]+)"[^>]*><a href="https:\/\//g)];
+ const entries = [...docs("lois.html").matchAll(/<tp-biblio [^>]*ref="(hist-[^"]+)"[^>]*><a href="https:\/\//g)];
  assert.equal(entries.length,20);
  const keys=new Set(entries.map(m=>m[1]));
  assert.equal(keys.size,20);
@@ -132,11 +172,12 @@ test("historical citations have unique linked entries and a dedicated bibliograp
  assert.deepEqual(citations(section.split("</tp-post-it>")[1]),keys);
  assert.deepEqual(citations(section),keys);
  assert.match(docs("references.html"),/tp-global-listof selector="tp-biblio.history-source"/);
+ assert.match(rawDocs("lois.html"), /<tp-include\b[^>]*src="\.\.\/data\/lois\/biblio.html"/);
 });
 
 test("historical note starts folded beside the heading, with bibliography outside", () => {
  const html=docs("lois.html");
- assert.match(html, /class="history-heading">\s*<h3 id="aspects-historiques">Aspects historiques<\/h3>\s*<tp-post-it heading="Précisions historiques de TP Books" lite=""/);
+ assert.match(html, /class="history-heading">\s*<h3 id="aspects-historiques">Aspects historiques<\/h3>\s*<tp-post-it heading="Précisions historiques" lite=""/);
  assert.match(html, /<\/p>\s*<tp-post-it class="history-aside"[^>]+>[\s\S]*?<\/tp-post-it>\s*<p>On retiendra/);
  const note=html.match(/<tp-post-it\b[^>]*>([\s\S]*?)<\/tp-post-it>/)[1];
  assert.equal([...note.matchAll(/<p>/g)].length,4);
@@ -152,10 +193,62 @@ test("the optics postulate card keeps its heading, statement and numbered equati
 });
 
 test("Fermat in 1657 pairs the original quotation with the local annex figure", () => {
- const event = JSON.parse(read("public/data/optics-timeline.json")).events.find(e=>e.start_date.year===1657);
+ const event = JSON.parse(read(timelineData)).events.find(e=>e.start_date.year===1657);
  const figure = docs("fermat.html").split('id="figure-A-6"')[1].split("</figure>")[0];
- assert.equal(event.media.url, "../"+figure.match(/src="([^"]+)"/)[1]);
- assert.match(read("public/data/"+event.media.url).toString(), /<svg/);
+ assert.equal(event.media.url, "../../figures/principe-de-fermat-fermat_stationnaire.svg");
+ assert.match(figure, /<tp-tikz[^>]*src="\.\.\/data\/fermat\/tikz\/fermat-stationnaire.tex"/);
+ assert.ok(timelineHtml().includes(`src="${event.media.url}"`));
+ assert.match(read("public/data/lois/"+event.media.url).toString(), /<svg/);
  assert.match(event.text.text, /<blockquote>.*<\/blockquote>/);
  assert.match(event.text.text, /href="#\/fermat.html#figure-A-6"/);
+});
+
+
+test("external fragments and local resources resolve below a book subdirectory", () => {
+ const prefix = "https://book.test/collection/optique/";
+ const check = (src, source) => {
+  const url = new URL(src, prefix + source);
+  if (url.origin !== new URL(prefix).origin) return;
+  assert.ok(url.href.startsWith(prefix), `${src} escapes the book directory`);
+  assert.ok(read("public/" + url.href.slice(prefix.length)).length, src);
+ };
+ for (const chapter of ["lois", "miroirs", "lentilles", "instruments", "fermat"])
+  for (const [,src] of rawDocs(chapter+".html").matchAll(/<(?:tp-include|tp-exercise|tp-timeline|tp-python|tp-tikz)\b[^>]*src="([^"]+)"/g))
+   check(src, "docs/"+chapter+".html");
+ for (const file of ["reflexion-exercise.html", "refraction-exercise.html", "frise-histoire-optique.html", "biblio.html"])
+  for (const [,src] of read("public/data/lois/"+file).toString().matchAll(/\bsrc="([^"]+)"/g))
+   check(src, "data/lois/"+file);
+ for (const event of JSON.parse(read(timelineData)).events)
+  check(event.media.url, "data/lois/frise-histoire-optique.json");
+ assert.match(rawDocs("lois.html"), /<tp-include\b[^>]*eager/);
+});
+
+
+test("all four other chapters load the author's TikZ drawings from local source files", () => {
+ const manifest = JSON.parse(read("scripts/tikz/chapters.json"));
+ const counts = {miroirs: 14, lentilles: 15, instruments: 8, fermat: 9};
+ for (const [chapter, entries] of Object.entries(manifest)) {
+  const html = rawDocs(chapter + ".html");
+  const diagrams = [...html.matchAll(/<tp-tikz\b([^>]*)>\s*<\/tp-tikz>/g)];
+  assert.equal(diagrams.length, counts[chapter]);
+  assert.doesNotMatch(html, /\\begin\{tikzpicture\}|type="tp\/tikz"/);
+  for (const [image, entry] of Object.entries(entries)) {
+   const original = read(`scripts/tikz/originals/${chapter}/${entry.source}`).toString();
+   const pictures = original.match(/\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}/g);
+   for (const number of entry.pictures) {
+    const suffix = entry.pictures.length > 1 ? `-${number}` : "";
+    const file = `${chapter}/tikz/${entry.output}${suffix}.tex`;
+    const diagram = diagrams.find(m => m[1].includes(`src="../data/${file}"`));
+    assert.ok(diagram, file);
+    assert.match(diagram[1], /label="[^"]+"/);
+    assert.match(diagram[1], /libraries="[^"]*decorations.markings/);
+    const code = read("public/data/" + file).toString();
+    assert.ok(code.includes(pictures[number-1].replaceAll("•", "$\\bullet$").replaceAll("\\copyright", "(c)")), file);
+    assert.match(code, /Jimmy Roussel/);
+    assert.doesNotMatch(code, /\\(?:input|documentclass|usepackage)\b/);
+   }
+   if (!entry.animation) assert.ok(!html.includes(`src="figures/${image}"`), image);
+  }
+ }
+ assert.match(rawDocs("instruments.html").replace(/\s+/g, " "), /<details>\s*<summary>Voir la construction animée<\/summary>\s*<img[^>]*instruments-lunette_astronomique.gif/);
 });

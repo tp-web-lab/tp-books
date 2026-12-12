@@ -1,0 +1,37 @@
+% !TEX encoding = UTF-8 Unicode
+% J.Roussel
+% MAJ : 2014-06-03
+% Ce document regroupe les codes TIKZ des figures utilisées pour le cours "Les lentilles minces" situé à la page http://femto-physique.fr/optique_geometrique/opt_C3.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{../styles_optique}
+\begin{document} 
+% =========================================================
+% Lentille optique
+% =========================================================
+\begin{tikzpicture} 
+\def \y {2};%demi hauteur de la lentille
+\def \Ra {3};%rayon de la première face
+\def \Rb {5};%rayon de la face de sortie
+\def \anglea {asin(\y/\Ra)};
+\def \angleb {asin(\y/\Rb)};
+\def \ep {\Rb+\Ra-sqrt(\Rb*\Rb-\y*\y)-sqrt(\Ra*\Ra-\y*\y)};
+\coordinate (O) at (0,0);
+\coordinate (B) at (0,\y);
+\coordinate (A) at (0,-\y);
+\coordinate (C1) at ({sqrt(\Ra*\Ra-\y*\y)},0);
+\coordinate (C2) at ({-sqrt(\Rb*\Rb-\y*\y)},0);
+\coordinate (S1) at ({sqrt(\Ra*\Ra-\y*\y)-\Ra},0);
+\coordinate (S2) at ({\Rb-sqrt(\Rb*\Rb-\y*\y)},0);
+\draw (C2)--(B) node[midway,fill=white]{$R_{2}$}--(A)--(C1)node[midway,fill=white]{$R_{1}$};
+\draw[verre] (A) arc({180+\anglea}:{180-\anglea}:\Ra) arc({\angleb}:{-\angleb}:\Rb);
+\draw[thin,->] (-5,0)--++(8,0)node[above]{\small axe optique};
+\foreach \x/\xtex in {C1/$\mathrm{C_{1}}$,C2/$\mathrm{C_{2}}$,S1/$\mathrm{S_{1}}$,S2/$\mathrm{S_{2}}$}
+\draw[shift={(\x)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\xtex};
+\draw[shift={(S1)},|<->|] (0,20pt)--++({\ep},0) node[pos=0.5,above]{e};
+\draw (0,-\y)node[above=20pt]{\small $n$};
+\end{tikzpicture}
+
+
+\end{document}

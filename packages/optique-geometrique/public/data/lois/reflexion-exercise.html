@@ -1,0 +1,88 @@
+<dl>
+  <dt>Title</dt>
+  <dd><span class="simulation-title" id="experience-10"><span data-numbering-caption="">Réflexion
+        sur un miroir plan</span></span></dd>
+  <dt>Context</dt>
+  <dd>
+    <p>On cherche à vérifier la loi de la réflexion.</p>
+    <p>Depuis la palette, placer une
+      source ponctuelle en (300, 0) et un miroir plan en (500, 0). Sélectionner la source,
+      régler le nombre de rayons sur 1 et l'angle d'ouverture à 0°.</p>
+    <tp-graph-geometric-optics grid palette>
+      <!--<script type="tp/graph">{"version": 1, "title": "Réflexion sur un miroir plan", "data": {"axisY": 240}, "nodes": [], "edges": []}</script>-->
+    </tp-graph-geometric-optics>
+  </dd>
+  <dt>Questions</dt>
+  <dd>
+    <ol>
+      <li>
+        <tp-question>
+          <dl>
+            <dt>Title</dt>
+            <dd>Mesures</dd>
+            <dt>Prompt</dt>
+            <dd>
+              <p>Orienter le rayon successivement de 0° à +30° par pas de 5°. Pour chaque orientation,
+              activer l’outil de mesure des angles optiques <tp-icon-button name="perpendicular" library="geometry"></tp-icon-button> et
+              sélectionner le point d’impact sur le miroir.</p>
+              
+              <p>Dans la feuille de calcul ci-dessous, relever les angles d’incidence <tp-math>i</tp-math> et de
+              réflexion <tp-math>i'</tp-math> par rapport à la normale.</p>
+              
+              <tp-spreadsheet-editor columns="8" rows="2" src="./reflexion-mesures.csv"></tp-spreadsheet-editor>
+
+              <p>Quelle relation vérifiez-vous ?</p>
+            </dd>
+            <dt>Form</dt>
+            <dd><tp-textfield label="Vos observations" multiline=""></tp-textfield></dd>
+            <dt>Solution</dt>
+            <dd>
+              <p>La normale au miroir est
+                horizontale. Les angles d’incidence et de réflexion mesurés depuis cette normale
+                sont égaux.</p>
+              <tp-csv-table src="./reflexion-mesures.solution.csv"></tp-csv-table>
+              <img src="./reflexion-plan.solution.svg" alt="Solution de la réflexion sur un miroir plan">
+            </dd>
+          </dl>
+        </tp-question>
+      </li>
+      <li>
+        <tp-fill-blank-question score>
+          <dl>
+            <dt>Title</dt>
+            <dd>Comparaison miroirs concave et convexe</dd>
+            <dt>Answers</dt><dd><ol><li>6.6</li><li>62.2</li></ol></dd>
+            <dt>Prompt</dt>
+            <dd>
+              <p>Mesurer les angles d’incidence et de réflexion pour un miroir concave et un miroir convexe lorsque l'orientation du rayon incident est de +30°. On choisira 260 comme valeur du rayon de courbure des miroirs.</p>
+            </dd>
+            <dt>Form</dt>
+            <dd>
+              <ol>
+                <li>Angle pour le miroir concave : <tp-blank placeholder="angle en degrés" type="number"></tp-blank></li>
+                <li>Angle pour le miroir convexe : <tp-blank placeholder="angle en degrés" type="number"></tp-blank></li>
+              </ol>
+            </dd>
+            <dt>Feedback</dt>
+            <dd>
+              <p>Vérifiez que les angles mesurés correspondent aux valeurs attendues pour chaque type de miroir (orientation du rayon incident : +30°, rayon de courbure du miroir : 260).</p>
+            </dd>
+            <dt>Solution</dt>
+            <dd>
+              <tp-switcher>
+                <tp-stack>
+                  <tp-numberfield label="Miroir concave" readonly value="6.6"></tp-numberfield>
+                  <img src="./reflexion-concave.solution.svg" alt="Solution de la réflexion sur un miroir concave">
+                </tp-stack>
+                <tp-stack>
+                  <tp-numberfield label="Miroir convexe" readonly value="62.2"></tp-numberfield>
+                  <img src="./reflexion-convexe.solution.svg" alt="Solution de la réflexion sur un miroir convexe">
+                </tp-stack>
+              </tp-switcher>
+            </dd>
+          </dl>
+        </tp-fill-blank-question>
+      </li>
+    </ol>
+  </dd>
+</dl>

@@ -1,0 +1,40 @@
+% !TEX encoding = UTF-8 Unicode
+% © J.Roussel. Oct. 2016
+
+% code TIKZ pour une figure du cours "Principe de Fermat" situé à la page http://femto-physique.fr/optique/principe_de_fermat.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{styles_optique}
+\begin{document} 
+
+
+% ====== miroir eliptique ======
+\begin{tikzpicture}[scale=.7,decoration={markings,mark=at position 8mm with {\arrowreversed[red]{stealth};},mark=at position -15mm with {\arrowreversed[red]{stealth};}}]
+  \def \parametre {1.5};%parametre de l'ellipse
+  \def \excentric {0.8};%excentricitŽé
+  \def \gdaxe {\parametre/(1-\excentric^2)};
+  \def \focale {\excentric*\gdaxe};
+  \def \alphaM {acos{-\excentric}};%angle correspondant au point M
+  \def \alphaN {120};%angle correspondant au point M
+  \coordinate (O) at ({-\focale},0);
+  \coordinate (F) at (0,0);%foyer
+  \coordinate (FF) at ({-2*\focale},0);%foyer image
+  \coordinate (P) at ({\parametre/(1+\excentric)},0);%PŽérigéŽe
+  \clip[shift={({-\focale},0)}] (-4.5,-3) rectangle (4.5,3);
+  \draw[verre] (O) circle(8);
+  % \shadedraw[very thin,outer color=white,inner color=gray] (O) circle(8);
+  \draw[fill=white,thick,variable=\t ,domain=0:360,samples=100] plot ({\parametre*cos(\t)/(1+\excentric*cos(\t))},{\parametre*sin(\t)/(1+\excentric*cos(\t))});
+  \draw[red,postaction={decorate}] (F)--({\parametre*cos(\alphaM)/(1+\excentric*cos(\alphaM))},{\parametre*sin(\alphaM)/(1+\excentric*cos(\alphaM))})node[above]{I}--(FF);
+  \draw[red,postaction={decorate}] (F)--({\parametre*cos(\alphaN)/(1+\excentric*cos(\alphaN))},{\parametre*sin(\alphaN)/(1+\excentric*cos(\alphaN))})node[above]{M}--(FF);
+  \draw[shift={(F)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F'};
+  \draw[shift={(FF)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F};
+  \draw ({-\focale},{\parametre/sqrt(1-\excentric^2)})++({\alphaM-180}:.5) arc({\alphaM-180}:{-90}:.5);
+  \draw ({-\focale},{\parametre/sqrt(1-\excentric^2)})++(-90:.5) arc(-90:{-\alphaM}:.5);
+  \draw[dashed,double=gray,draw=white] ({\gdaxe-\focale},0)--++({-2*\gdaxe},0);
+  \draw[dotted,double=gray,draw=white] ({-\focale},{\parametre/sqrt(1-\excentric^2)})--({-\focale},{-\parametre/sqrt(1-\excentric^2)});
+  \draw (O)node[below left]{O};
+\end{tikzpicture}
+
+
+\end{document}

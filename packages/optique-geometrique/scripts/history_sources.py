@@ -45,7 +45,7 @@ def annotate(soup):
     cite(second.em,'principia')
     heading=soup.find(id='aspects-historiques')
     header=heading.wrap(soup.new_tag('header',attrs={'class':'history-heading'}))
-    note=soup.new_tag('tp-post-it',attrs={'lite':'','heading':'Précisions historiques de TP Books'})
+    note=soup.new_tag('tp-post-it',attrs={'lite':'','heading':'Précisions historiques'})
     header.append(note)
     for text,keys in [
         ('Les témoignages sur la vision chez les pythagoriciens sont tardifs. L’attribution à Pythagore lui-même reste incertaine','diogene huffman'),

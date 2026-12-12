@@ -1,0 +1,34 @@
+% !TEX encoding = UTF-8 Unicode
+% J.Roussel
+% MAJ : 2014-06-03
+% Ce document regroupe les codes TIKZ des figures utilisées pour le cours "Les lentilles minces" situé à la page http://femto-physique.fr/optique_geometrique/opt_C3.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{../styles_optique}
+\begin{document} 
+% =========================================================
+% Les différentes formes de lentilles minces
+% =========================================================
+\begin{tikzpicture}[scale=0.9] 
+\begin{scope}
+\draw[verre] (0,-2) to[bend left] (0,2) to [bend left] (0,-2);
+\draw[verre,shift={(2,0)}] (0,-2) to[bend left] (0,2) --cycle;
+\draw[verre,shift={(4,0)}] (0,-2) to[bend left] (0,2) to [bend right=15] (0,-2);
+\draw[ultra thick,<->,>=latex,shift={(5,0)}] (0,-2) -- (0,2);
+\draw (2,-2) node[below,text width=4cm]{\small Lentilles convergentes};
+\draw (5,-2) node[below]{\small Symbole};
+\end{scope}
+\begin{scope}[shift={(8,0)}]
+\draw[verre] (0,-2) -- (0,2) --++(0.7,0) to [bend right] (0.7,-2)--cycle;
+\draw[verre,shift={(2,0)}] (0,-2) to[bend left=10] (0,2) --++(0.7,0) to[bend right=35] (0.7,-2)--cycle;
+\draw[verre,shift={(4,0)}] (0,-2) to[bend right=15] (0,2)  --++(0.7,0) to [bend right=15] (0.7,-2)--cycle;
+\draw[ultra thick,>-<,>=latex,shift={(5.5,0)}] (0,-2) -- (0,2);
+\draw (2,-2) node[below,text width=4cm]{\small Lentilles divergentes};
+\draw (5.5,-2) node[below]{\small Symbole};
+\end{scope}
+\end{tikzpicture}
+
+
+
+\end{document}

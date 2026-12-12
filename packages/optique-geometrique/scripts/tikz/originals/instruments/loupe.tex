@@ -1,0 +1,32 @@
+% !TEX encoding = UTF-8 Unicode
+% J.Roussel
+% MAJ : 2014-06-03
+
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{../styles_optique}
+\begin{document} 
+% =========================================================
+% principe de la loupe
+% =========================================================
+\begin{tikzpicture}[scale=1,decoration={markings,mark=at position 1cm with
+{\arrow[]{stealth};}}] 
+\draw[red,dashed] (-1.5,0.75)--++({180-atan(1/2)}:3);
+\draw[red,dashed] (-1.5,0.85)--++({180-atan(1/2)}:3);
+\draw[red,postaction={decorate}] (-3,0.75)--++(1.5,0)--(0,0);
+\draw[red,postaction={decorate}] (-3,0.75)--++({-atan(1/2)}:3);
+\draw[red,postaction={decorate}] (-3,0.75)--++(1.5,0.1)--(0,0.1);
+\draw[thin](-4,0)--++(4,0); 
+\draw[ultra thick] (-3,0)--++(0,0.75);
+\draw[shift={(-1.5,0)},ultra thick,<->,>=latex] (0,-1.5)--++(0,3) node[above]{$\mathcal{L}$};
+\draw[|<->|] (-3,-1)--++(1.5,0)node[pos=0.5,above]{$f'$};
+\draw (-1,0) arc(180:{180-atan(1/2)}:1);
+\draw (170:1.2) node{$\theta'$}; 
+\oeil{shift={(0.6,-0.2)},rotate=160,fill=white};
+\end{tikzpicture} 
+
+
+
+
+\end{document}

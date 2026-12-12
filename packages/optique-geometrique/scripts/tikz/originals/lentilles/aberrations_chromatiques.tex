@@ -1,0 +1,30 @@
+% !TEX encoding = UTF-8 Unicode
+% J.Roussel
+% MAJ : 2014-06-03
+% Ce document regroupe les codes TIKZ des figures utilisées pour le cours "Les lentilles minces" situé à la page http://femto-physique.fr/optique_geometrique/opt_C3.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{../styles_optique}
+\begin{document} 
+% =========================================================
+% Aberrations chromatiques : le trajet des rayons lumineux dépend de la longueur d'onde.
+% =========================================================
+\begin{tikzpicture}[decoration={markings,mark=at position 1cm with {\arrow[]{stealth};}}] 
+\def \y {2};%demi hauteur de la lentille
+\def \Rb {5};%rayon de la face de sortie
+\def \angleb {asin(\y/\Rb)};
+\def \k {1};%éloignement du rayon par rapport à l'axe optique
+\coordinate (B) at (0,\y);
+\coordinate (A) at (0,-\y);
+\node (P) at (0.1,1) {}; 
+\node (S) at (3,1.5) {\small milieu dispersif};
+\draw[verre] (A) --(B) arc({\angleb}:{-\angleb}:\Rb);
+\draw[thin,->] (-2,0)--++(12,0);
+\foreach \couleur/\indice in {red/1.7,green/1.8,blue/1.9}{
+\draw[->,\couleur,postaction={decorate}] (-2,\k)--({-sqrt(\Rb*\Rb-\y*\y)+sqrt(\Rb^2-\k^2)},\k)--++({asin(\k/\Rb)-asin(\indice*\k/\Rb)}:8);
+\draw[->,\couleur,postaction={decorate}] (-2,-\k)--({-sqrt(\Rb*\Rb-\y*\y)+sqrt(\Rb^2-\k^2)},-\k)--++({asin(\indice*\k/\Rb)-asin(\k/\Rb)}:8);
+}
+\draw[->] (S.west) to[bend right] (P);
+\end{tikzpicture}
+\end{document}

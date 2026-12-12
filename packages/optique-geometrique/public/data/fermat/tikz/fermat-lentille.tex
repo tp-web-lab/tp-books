@@ -1,0 +1,89 @@
+% Jimmy Roussel, Femto-physique
+% Source : fermat_lentille.tex, dessin 1
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+%------ styles tikz ---------------
+\tikzset{>=stealth,inner sep=0pt, outer sep=2pt,}
+\tikzset{tiret/.style={gray,dashed}}
+\tikzset{doublefleche/.style={|<->|,>=stealth,thin}}
+\tikzset{bloc/.style={rounded corners=4pt,color=white,ball color=purple,smooth}}
+\tikzset{force/.style={->,ultra thick,rounded corners=4pt,color=blue,smooth,line cap=round}}
+\tikzset{vecteur/.style={->,thick,color=black,smooth}}
+\tikzset{verre/.style={draw=SkyBlue,fill=SkyBlue!30}}
+\tikzset{axis/.style={thin,gray}}
+\tikzset{figure/.style={thick,color=#1,fill=purple, opacity=0.5}}
+\tikzset{ressort/.style={very thick,black,smooth}}
+\tikzset{eau/.style={draw=black,fill=blue,opacity=0.5}}
+% commande \hexagone
+\newcommand{\hexagone}[1]
+{
+\draw[#1] (0:1)--(60:1)--(120:1)--(180:1)--(240:1)--(300:1)--cycle;
+}
+%-----------------------------------
+% Commande \oeil 
+\newcommand{\oeil}[1][] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+% \photon{options}{nombre}{énergie} symbole du photon centré en (0,0)
+\newcommand{\photon}[3]%
+	{
+	\draw[#1] (-0.5,0) node {\tiny $\bullet$};
+   	\draw[#1,decoration={coil,aspect=0,segment length=2mm,amplitude=2mm},decorate] (-0.5,0)--++(1,0)node[midway,above=3mm]{#2};
+   	\draw[#1,->](0.5,0)--++(0.2,0)node[right]{#3};
+	}
+\newcommand{\photongauche}[3]%
+	{
+	\draw[#1] (0.5,0) node {\tiny $\bullet$};
+   	\draw[#1,decoration={coil,aspect=0,segment length=2mm,amplitude=2mm},decorate] (0.5,0)--++(-1,0)node[midway,above=3mm]{#2};
+   	\draw[#1,->](-0.5,0)--++(-0.2,0)node[left]{#3};
+	}
+% Commande \collimateur : collimateur1cmx3cm centré sur la fente d'entrée 
+\newcommand{\collimateur}[1] 
+{
+\draw[#1,thick,|-|](0,0.1)--++(0,0.4)--++(3,0)--++(0,-1)--++(-3,0)--++(0,0.4);
+\draw[#1,<->,>=latex](2.8,-0.5)--++(0,1);
+} 
+% commande \lunette : lunette 4x1cm centrée surle réticule.
+\newcommand{\lunette}[1] 
+{
+\draw[#1,dashed](-1,0)--(4,0);
+\draw[#1,dashed](0,-0.4)--++(0,0.8);
+\draw[#1,gray, thick](-0.4,-0.45)--++(0.8,0);
+\draw[#1,gray, thick](-0.4,0.45)--++(0.8,0);
+\draw[#1,ultra thick](-1,-0.4)--++(0.8,0);
+\draw[#1,ultra thick](-1,0.4)--++(0.8,0);
+\draw[#1,ultra thick](0.2,-0.5)--++(2.8,0);
+\draw[#1,ultra thick](0.2,0.5)--++(2.8,0);
+\draw[#1,<->,>=latex](2.8,-0.5)--++(0,1);
+\draw[#1,<->,>=latex](-0.8,-0.4)--++(0,0.8);
+} 
+% commande \prisme{position}{background}.
+\newcommand{\prisme}[2] 
+{
+\draw[#1,#2](60:1)--(180:1)--(300:1)--cycle;
+\draw[#1](60:1)--(-60:1);
+}
+
+\begin{tikzpicture}[scale=1,decoration={markings,mark=at position 16mm with {\arrow[red]{stealth};},mark=at position -16mm with {\arrow[red]{stealth};}}]
+	\def \y {2};%demi hauteur de la lentille
+	\def \Rb {5};%rayon de la face de sortie
+	\def \angleb {asin(\y/\Rb)};
+	\coordinate (B) at (0,\y);
+	\coordinate (A) at (0,-\y);
+	\draw[verre] (A) --(B) arc({\angleb}:{-\angleb}:\Rb);%lentille plan-convexe
+	\draw[thin,->] (-5,0)--++(10,0)node[above right,fill=white]{\tiny +};
+	\draw[postaction=decorate,red,-*] (-4,0)node[below=5pt]{A}--(4,0)node[below=5pt]{A'};
+	\draw[postaction=decorate,red] (-4,0)--(0,1)--++(0.3,0)--(4,0);
+	\draw[|<->|](-4,-1.5)--++(4,0)node[midway,fill=white]{$d_1$};
+	\draw[|<->|](0,-1.5)--++(4,0)node[midway,fill=white]{$d_2$};
+	\draw[|->] (-5pt,0)--++(0,1)node[midway,left]{$z$};
+	\draw[red, thick] (0,0)--(.4,0) node[midway,above]{\scriptsize $e_0$};
+	\draw[red, thick] (0,1)--(.3,1);
+	\node[coordinate,pin=45:{\scriptsize $e(z)$}] at (0.1,1) {};
+	\foreach \angle in {30,60,90,120,150,180,210,240,270,300,330}{
+	\draw[red] (-4,0)--++(\angle:5pt);
+	}
+\end{tikzpicture}

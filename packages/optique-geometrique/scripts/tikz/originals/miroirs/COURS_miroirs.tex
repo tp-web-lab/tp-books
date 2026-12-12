@@ -1,0 +1,592 @@
+% J.Roussel
+% MAJ : 2024-12-16
+%-------------------------------------------
+\documentclass[11pt]{article}
+\usepackage[usenames, dvipsnames]{xcolor}
+\usepackage[utf8x]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepgfplotslibrary{fillbetween}
+% \pgfplotsset{compat=1.9}
+\usetikzlibrary{calc,arrows,fadings,decorations.pathreplacing,decorations.markings,patterns,shapes.geometric,circuits.ee.IEC,scopes}
+\usepackage{fp}
+\usepackage{yhmath}% pour les longueurs d'arc
+\usepackage{verbatim}
+\usepackage[active,tightpage]{preview}
+\PreviewEnvironment{tikzpicture}
+\setlength\PreviewBorder{5pt}
+
+% %------ mes couleurs -------
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+% %======== styles TIKZ ==============================================
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\tikzset{
+rayA/.style={->,red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayAA/.style={->,red,thick,opacity=.5},
+rayAAA/.style={red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayB/.style={->>,red,opacity=.5,thick,decoration={markings,mark= at position 7mm with{\arrow[red,>=stealth]{>>}}},postaction=decorate},
+rayC/.style={red,thick,opacity=.5,decoration={markings,mark=at position 5mm with{\arrowreversed[red]{stealth}},mark=at position -15mm with {\arrowreversed[red]{stealth}}},postaction=decorate},
+rayD/.style={red,thick,opacity=.5,decoration={markings,mark=at position 7mm with {\arrow[red]{stealth}},mark=at position -7mm with {\arrow[red]{stealth}}},postaction=decorate}
+}
+
+% Commande \oeil 
+\newcommand{\oeil}[1] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners,fill=white] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+
+
+
+% commande \mconcave{options} pour un miroir concave 3cm de hauteur
+\newcommand{\mconcave}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(135:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-135:5pt);
+}
+
+% commande \mconvexe{options} pour un miroir convexe 3cm de hauteur
+\newcommand{\mconvexe}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(45:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-45:5pt);
+}
+
+
+\begin{document} 
+
+% =========================================================
+% Quelques exemples de sources ponctuelles
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize]
+\coordinate (O) at (0,0);
+\begin{scope}
+\foreach \alphaM in {180,160,...,-160}
+\draw[rayA] (O)--(\alphaM:2);
+\draw (O) node{$\bullet$};
+\draw (0,-2) node[below,text width=3cm]{Source ponctuelle isotrope};
+\end{scope}
+\begin{scope}[shift={(4,0)}]
+\coordinate (O) at (0,0);
+\foreach \alphaM in {90,80,...,-90}
+\draw[rayA,opacity={cos(\alphaM)^3}] (O)--(\alphaM:2);
+\draw (O) node{$\bullet$};
+\draw (0,-2) node[below right,text width=3cm]{Source ponctuelle anisotrope};
+\end{scope}
+\begin{scope}[shift={(8,0)}]
+\coordinate (O) at (0,0);
+\foreach \y in {1,0.7,...,-1}
+\draw[rayA] (0,\y)--++(3,0);
+\draw (0,-2) node[below right,text width=3cm]{Source ponctuelle à l'infini};
+\end{scope}
+\end{tikzpicture}
+
+% =========================================================
+% Formation de l'image d'un objet ponctuel réel par un système optique stigmatique
+% =========================================================
+\begin{tikzpicture}[scale=1,font=\footnotesize]
+\begin{scope}
+\coordinate (A) at (-3,0);%source ponctuelle
+\coordinate (AA) at (3,0);%image ponctuelle
+\foreach \incidence in {-30,-20,...,30}{
+\draw[rayA](A)--(-1,{2*tan(\incidence)});
+\draw[rayA](1,{2*tan(\incidence)})--++({-\incidence}:3);}
+\node[draw,rounded corners=10pt,minimum width=3cm,minimum height=30mm,verre] (SO){};
+\draw (0,-1.5) node[above] {Système Optique};
+\draw (-3,1)node{Objet r\'eel}++(6,0)node{Image réelle};
+\draw(A)node{$\bullet$} node[above=2pt]{A};
+\draw(AA) node{$\bullet$} node[above=2pt]{A'};
+\end{scope}
+\begin{scope}[shift={(9,0)}]
+\coordinate (A) at (-3,0);%source ponctuelle
+\coordinate (AA) at (-1,0);%image ponctuelle
+\foreach \incidence in {-30,-20,...,30}{
+\draw[rayA](A)--(-1,{2*tan(\incidence)});
+\draw[rayA](AA)--++({\incidence}:4);
+}
+\node[draw,rounded corners=10pt,text width=2cm,text centered,minimum width=3cm,minimum height=30mm,verre] (SO) at (0,0){};
+\draw (-3,1)node{Objet réel}++(3,0)node{Image virtuelle};
+\foreach \incidence in {-30,-20,...,30}{
+\draw[dashed,red,opacity=.5](AA)--++({\incidence}:3);
+}
+\oeil{shift={(4,0)},rotate=180}
+\draw (0,-1.5) node[above] {Système Optique};
+\draw(A)node{$\bullet$} node[above=2pt]{A};
+\draw(AA) node{$\bullet$} node[above=2pt]{A'};
+\end{scope}
+\end{tikzpicture}
+
+% =========================================================
+% Formation de l'image d'un objet ponctuel virtuel par un système optique stigmatique.
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize]
+\begin{scope}
+\coordinate (A) at (1,0);%source ponctuelle
+\coordinate (AA) at (3,0);%image ponctuelle
+\foreach \incidence in {-30,-20,...,30}{
+\draw[rayA](-3,{3*tan(\incidence)})--(A);
+\draw[rayAA](1,{2*tan(\incidence)})--++({-\incidence}:3);}
+\node[draw,rounded corners=10pt,text width=2cm,text centered,minimum width=3cm,minimum height=30mm,verre] (SO) at (0,0){};
+\draw (1,1)node{Objet virtuel}++(2.5,0)node{Image r\'eelle};
+\foreach \incidence in {-30,-20,...,30}{
+\draw[dashed,red](-3,{3*tan(\incidence)})--(A);}
+\draw (0,-1.5) node[above] {Système Optique};
+\draw(A)node{$\bullet$} node[above=2pt]{A};
+\draw(AA) node{$\bullet$} node[above=2pt]{A'};
+\end{scope}
+\begin{scope}[shift={(9,0)}]
+\coordinate (A) at (1,0);%source ponctuelle
+\coordinate (AA) at (-1,0);%image ponctuelle
+\foreach \incidence in {-30,-20,-10,10,20,30}{
+\draw[rayA](-3,{3*tan(\incidence)})--(A);
+\draw[rayAA](AA)--++({\incidence}:4);}
+\node[draw,rounded corners=10pt,minimum width=3cm,minimum height=30mm,verre] (SO) at (0,0){};
+\draw (-1,1)node{Objet virtuel}++(2.5,0)node{Image virtuelle};
+\foreach \incidence in {-30,-20,-10,10,20,30}{
+\draw[dashed,red](AA)--++({\incidence}:3);
+\draw[dashed,red](-3,{3*tan(\incidence)})--(A);
+}
+\oeil{shift={(4,0)},rotate=180}
+\draw (0,-1.5) node[above] {Syst\`eme Optique};
+\draw(A)node{$\bullet$} node[above=2pt]{A};
+\draw(AA) node{$\bullet$} node[above=2pt]{A'};
+\end{scope}
+\end{tikzpicture}
+
+% =========================================================
+% Exemples de stigmatisme rigoureux
+% =========================================================
+\begin{tikzpicture}[scale=0.5,font=\footnotesize]
+\begin{scope}
+\def \parametre {2.5};%parametre de l'ellipse
+\def \excentric {0.6};%excentricitŽé
+\def \alphaM {60};%angle correspondant au point M
+\def \gdaxe {\parametre/(1-\excentric*\excentric)};
+\def \focale {\excentric*\gdaxe};
+\coordinate (O) at ({-\focale},0);
+\coordinate (F) at (0,0);%foyer
+\coordinate (FF) at ({-2*\focale},0);%foyer image
+\coordinate (P) at ({\parametre/(1+\excentric)},0);%PŽérigéŽe
+\clip (-7.25,-4) rectangle (2.56,4);
+\shadedraw[very thin,outer color=white,inner color=gray] (O) circle(8);
+\draw[fill=white,thick,variable=\t , domain=0:360,samples=200] plot ({\parametre*cos(\t)/(1+\excentric*cos(\t))},{\parametre*sin(\t)/(1+\excentric*cos(\t))});
+\foreach \alphaM in {110,100,...,-120}{
+	\draw[rayC] (F)--({\parametre*cos(\alphaM)/(1+\excentric*cos(\alphaM))},{\parametre*sin(\alphaM)/(1+\excentric*cos(\alphaM))})--(FF);
+}
+\draw[shift={(F)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F};
+\draw[shift={(FF)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F'};
+\draw[ultra thin,dashed] (O) --++({\gdaxe+1},0)--++({-2*\gdaxe-2},0);
+\draw (2.56,-4) node[above left]{miroir elliptique};
+\end{scope}
+\begin{scope}[shift={(12,0)}]
+\def \parametre {2.5};%parametre de la parabole
+\def \focale {\parametre*0.5};
+\coordinate (P) at ({\focale},0);
+\coordinate (F) at (0,0);
+\foreach \alphaM in {110,100,...,-110}{
+	\draw[rayC] (F)--({\parametre*cos(\alphaM)/(1+cos(\alphaM))},{\parametre*sin(\alphaM)/(1+cos(\alphaM))})--(-5,{\parametre*sin(\alphaM)/(1+cos(\alphaM))});
+	}
+\draw[shift={(F)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {F};
+\shade[right color=lightgray,left color=white,variable=\t , domain=-115:115,samples=200] plot ({\parametre*cos(\t)/(1+cos(\t))},{\parametre*sin(\t)/(1+cos(\t))})--++(4,0)--++(0,{-2*tan(57.5)*\parametre})--cycle;
+\draw[thick,variable=\t , domain=-115:115,samples=200] plot ({\parametre*cos(\t)/(1+cos(\t))},{\parametre*sin(\t)/(1+cos(\t))});
+\draw (0,\parametre)node[right]{miroir parabolique};
+\draw[dashed,->] (-5,0)--(\parametre,0);
+\end{scope}
+\end{tikzpicture}
+
+% =========================================================
+% déformation axiale
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize,scale=0.75]
+\coordinate (A) at (-3,0);%source ponctuelle
+\coordinate (AA) at (3,0);%image ponctuelle
+\coordinate (B) at (-2.5,0);%source ponctuelle
+\coordinate (BB) at (4,0);%image ponctuelle
+\foreach \incidence in {30,15}
+\draw[rayD](A)--(-1,{2*tan(\incidence)})--(AA);
+\foreach \incidence in {-30,-15}
+\draw[rayD](B)--(-1,{2*tan(\incidence)})--(BB);
+\node[draw,rounded corners=10pt,minimum width=3cm,minimum height=25mm,verre] (SO){};
+\draw (0,-1.5) node[above] {Syst\`eme Optique};
+\draw[->,ultra thick](A) node{$\bullet$}node[below=2pt]{A}--(B)node[below=2pt]{B};
+\draw[->,ultra thick](AA) node{$\bullet$}node[above=2pt]{A'}--(BB) node[above=2pt]{B'};
+\draw[->,thin](-3.5,0)--(4.5,0)node[above]{\scriptsize $+$};
+\end{tikzpicture}
+
+% =========================================================
+% Déformation transversale
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize,scale=0.8]
+  \coordinate (A) at (-3,0);%source ponctuelle
+  \coordinate (AA) at (3,0);%image ponctuelle
+  \coordinate (B) at (-3,1.5);%source ponctuelle
+  \coordinate (BB) at (3,-1);%image ponctuelle
+  \foreach \incidence in {-30,-15}
+  \draw[rayD](A)--(-1,{2*tan(\incidence)})--(AA);
+  \foreach \incidence in {30,15}
+  \draw[rayD](B)--(-1,{2*tan(\incidence)})--(BB);
+  \node[draw,rounded corners=10pt,minimum width=3cm,minimum height=25mm,verre] (SO){};
+  \draw (0,-1.5) node[above] {Système Optique};
+  \draw[->,ultra thick](A) node{$\bullet$}node[below=2pt]{A}--(B) node[above=2pt]{B};
+  \draw[->,ultra thick](AA) node{$\bullet$}node[above=2pt]{A'}--(BB) node[below=2pt]{B'};
+  \draw[->,thin](-3.5,0)--(4,0)node[above]{\scriptsize $+$};
+  \draw[->,thin](3.5,0)--++(0,0.5) node[above]{\scriptsize $+$};
+\end{tikzpicture}
+
+% =========================================================
+% miroir plan
+% =========================================================
+\begin{tikzpicture}[scale=0.75,font=\footnotesize]
+\def \ep{1}%épaisseur de la lame
+\def \OA{-2}%distance algébrique OA
+\def \indice{1.75}%indice de réfraction
+%\def \incidence {20}% angle d'incidence
+\coordinate (O) at (0,0);
+\coordinate (A) at ({\OA},0);%source ponctuelle
+\coordinate (AA) at ({-\OA},0);%image ponctuelle
+\draw[->,shift={(2.1,-2)}] (0,0)--++(0.5,0)node[right]{\scriptsize $+$};
+\draw[->,shift={(2.1,-2)}] (0,0)--++(0,0.5)node[above]{\scriptsize $+$};
+\draw[ultra thick] (0,-2.1)--(0,2.1);
+\shadedraw[white,right color=white,left color=gray] (0,-2.1)--++(0,4.2)--++({\ep},0)--++(0,-4.2)--cycle;
+\draw[thin]({\OA-1},0)--({1-\OA},0);
+\foreach \incidence in {-30,-20,-10,10,20,30}{
+\draw[rayA] (A)--(0,{(-\OA)*tan(\incidence)})--++({180-\incidence}:3);
+\draw[dashed] (0,{(-\OA)*tan(\incidence)})--(AA);
+}
+\draw[shift={(A)}]node{$\bullet$}node[above=2pt]{A};
+\draw[shift={(AA)}]node{$\bullet$}node[above=2pt]{A'};
+\oeil{shift={(-4,2)},scale=0.75,rotate=-20}
+\end{tikzpicture}
+
+% =========================================================
+% Formation d'une image avec un miroir plan. L'image est inversée (gauche/droite) mais pas renversée (haut/bas).
+% =========================================================
+\begin{tikzpicture}[scale=.75,font=\footnotesize]
+\def \OA{-2}%distance algébrique OA
+\def \indice{1.75}%indice de réfraction
+\coordinate (O) at (0,0);
+\coordinate (A) at ({\OA},0);%source ponctuelle
+\coordinate (B) at ({\OA},-1.25);%source ponctuelle
+\coordinate (C) at ({\OA},0.25);%source ponctuelle
+\coordinate (AA) at ({-\OA},0);%image ponctuelle
+\coordinate (BB) at ({-\OA},-1.25);%source ponctuelle
+\coordinate (CC) at ({-\OA},0.25);%source ponctuelle
+\draw[ultra thick] (0,-2.1)--(0,2.1);
+\shadedraw[white,right color=white,left color=gray] (0,-2.1)--++(0,4.2)--++(1,0)--++(0,-4.2)--cycle;
+\foreach \incidence in {22,26}{
+\draw[rayA] (A)--(0,{(-\OA)*tan(\incidence)})--++({180-\incidence}:3);
+\draw[dashed] (0,{(-\OA)*tan(\incidence)})--(AA);
+}
+\draw[thick] (C)node[above]{Gauche}--(B)node[below]{Droite} node[pos=0.5,right=-2pt]{$\triangleright$};
+\draw[thick,gray] (CC)node[above]{Droite}--(BB)node[below]{Gauche} node[pos=0.5,left=-2pt]{$\triangleleft$};
+\oeil{shift={(-3.5,2.4)},scale=0.75,rotate=-24}
+\end{tikzpicture}
+
+% =========================================================
+% miroirs concave & convexe
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize]
+\def \rayon {4}% angle d'incidence
+\coordinate (S) at (0,0);
+\coordinate (F) at ({(-0.5)*\rayon},0);%foyer
+\coordinate (C) at ({-\rayon},0);%centre de courbure
+\foreach \y in {1.5,1.3,...,0}{
+\draw[rayAAA] (-4,\y)--({sqrt(\rayon^2-\y^2)-\rayon},\y)--(F);
+\draw[rayAAA] (-4,-\y)--({sqrt(\rayon^2-\y^2)-\rayon},-\y)--(F);
+}
+\foreach \xtext in {F,C}
+\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {\xtext};
+\shadedraw[very thin,right color=black,left color=lightgray] (S) arc(0:30:\rayon)--++(1,0)--++(0,{-\rayon})--++(-1,0) arc(-30:0:\rayon);
+\draw[thin,->](-4.5,0)--++(5.5,0) node[above]{\scriptsize $+$};
+\begin{scope}[shift={(6,0)}]
+\def \rayon {4}% angle d'incidence
+\coordinate (S) at (0,0);
+\coordinate (F) at ({(0.5)*\rayon},0);%foyer
+\coordinate (C) at ({\rayon},0);%centre de courbure
+\foreach \y in {1.3,1.1,...,0}{
+	\draw[rayA] (-2,\y)--({-sqrt(\rayon^2-\y^2)+\rayon},\y)--++({180-2*asin(\y/(\rayon))}:1);
+	\draw[rayA] (-2,-\y)--({-sqrt(\rayon^2-\y^2)+\rayon},-\y)--++({2*asin(\y/(\rayon))-180}:1);
+	\draw[lightgray] ({-sqrt(\rayon^2-\y^2)+\rayon},\y)--(F)--({-sqrt(\rayon^2-\y^2)+\rayon},-\y);
+}
+\foreach \xtext in {F,C}
+	\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {\xtext};
+\shadedraw[very thin,right color=black,left color=lightgray] (S) arc(180:150:\rayon)--++(0,{-\rayon}) arc(-150:-180:\rayon);
+\draw[thin,->](-2,0)--++(6.5,0)node[above]{\scriptsize $+$};
+\end{scope}
+\end{tikzpicture}
+
+% =========================================================
+% défauts stigmatiques
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize]
+\def \rayon {4}% angle d'incidence
+\coordinate (S) at (0,0);
+\coordinate (F) at ({(-0.5)*\rayon},0);%foyer
+\coordinate (C) at ({-\rayon},0);%centre de courbure
+\foreach \y in {2,1.85,...,0}{
+	\draw[rayAAA] (-5,\y)--({sqrt(\rayon^2-\y^2)-\rayon},\y)--++({2*asin(\y/(\rayon))-180}:\rayon);
+	\draw[rayAAA] (-5,-\y)--({sqrt(\rayon^2-\y^2)-\rayon},-\y)--++({2*asin(-\y/(\rayon))-180}:\rayon);
+}
+\foreach \xtext in {F,C}
+\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {\xtext};
+\shadedraw[very thin,right color=black,left color=lightgray] (S) arc(0:30:\rayon)--++(1,0)--++(0,{-\rayon})--++(-1,0) arc(-30:0:\rayon);
+\draw[thin,->](-5,0)--++(6,0);
+\begin{scope}[shift={(9,0)}]
+\coordinate (S) at (0,0);
+\coordinate (F) at ({(-0.5)*\rayon},0);%foyer
+\coordinate (C) at ({-\rayon},0);%centre de courbure
+\foreach \y in {0.7,0.55,...,0}{
+	\draw[rayAAA] (-5,\y)--({sqrt(\rayon^2-\y^2)-\rayon},\y)--++({2*asin(\y/(\rayon))-180}:\rayon);
+	\draw[rayAAA] (-5,-\y)--({sqrt(\rayon^2-\y^2)-\rayon},-\y)--++({2*asin(-\y/(\rayon))-180}:\rayon);
+}
+\foreach \xtext in {F,C}
+\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below,fill=white] {\xtext};
+\shadedraw[very thin,right color=black,left color=lightgray] (S) arc(0:30:\rayon)--++(1,0)--++(0,{-\rayon})--++(-1,0) arc(-30:0:\rayon);
+\draw[thin,->](-5,0)--++(6,0);
+\shadedraw[very thin,right color=black,left color=lightgray] (S) arc(0:30:\rayon)--++(1,0)--++(0,{-\rayon})--++(-1,0) arc(-30:0:\rayon);
+\end{scope}
+
+\end{tikzpicture}
+
+% =========================================================
+% calcul de la focale
+% =========================================================
+\begin{tikzpicture}[scale=.8,font=\footnotesize]
+\def \rayon {4};% rayon de courbure
+\def \y{1}; %hauteur du rayon incident
+\coordinate (S) at (0,0);
+\coordinate (F') at ({(-0.5)*\rayon},0);%foyer
+\coordinate (C) at ({-\rayon},0);%centre de courbure
+\coordinate (I) at ({sqrt(\rayon^2-\y^2)-\rayon},\y);
+\draw[rayA] (-4.5,\y)--(I)--++({2*asin(\y/(\rayon))-180}:\rayon);
+\draw[dashed] (C)--(I) node[above left]{I};
+\shadedraw[very thin,right color=black,left color=lightgray] (S) arc(0:30:\rayon)--++(1,0)--++(0,{-\rayon})--++(-1,0) arc(-30:0:\rayon);
+\draw[thin,->](-5,0)--++(6,0);
+\draw[-] (C)++(1.2,0) arc(0:14.5:1.2);
+\draw[-] (I)++(194.5:1.2) arc(194.5:209:1.2);
+\draw (C)++(1.2,0) arc(0:7:1.2) node[right]{$\alpha$};
+\foreach \xtext in {F',C,S}
+\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\xtext};
+\draw[<->] (-4.2,0)--++(0,\y) node[pos=0.5,fill=white]{$y$};
+\end{tikzpicture}
+
+% =========================================================
+% Construction d'image avec un miroir concave
+% =========================================================
+\begin{tikzpicture}[scale=.75,font=\footnotesize]
+\def \rayon {4}% angle d'incidence
+\def \xA{-6};%position de l'objet
+\def \yB{1.5};%hauteur de l'objet
+\def \f{-0.5*\rayon};%focale
+\def \xAA {{(\f*\f)/(\xA-\f)+\f}};%position de l'image
+\def \yBB {(\f*\yB)/(\f-\xA)};%hauteur de l'image
+\coordinate (S) at (0,0);
+\coordinate (F) at (\f,0);%foyer
+\coordinate (C) at ({-\rayon},0);%centre de courbure
+\coordinate (A) at (\xA,0);
+\coordinate (B) at (\xA,\yB);
+\coordinate (A') at ({\xAA},0);
+\coordinate (B') at ({\xAA},{\yBB});
+\draw[thin,->](-6.5,0)--++(7,0);
+\draw[thick,->,>=latex] (A)node{$\bullet$}--(B);
+\draw[thick,->,>=latex,gray] (A')node{$\bullet$}--(B');
+\draw[rayD] (B)--(0,\yB)--(B');
+\draw[rayD] (B)--(0,{\yBB})--(B');
+\draw[rayD] (B)--(0,0)--(B');
+\mconcave{shift={(S)}}
+% \draw[ultra thick] (S)--++(0,2)--++(120:0.2);
+% \draw[ultra thick] (S)--++(0,-2)--++(-120:0.2);
+\foreach \xtext in {A,C,F}
+\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\xtext};
+\foreach \xtext in {A',B}
+\draw[shift={(\xtext)}] node[above] {\xtext};
+\draw[shift={(B')}] node[below] {B'};
+\draw[shift={(S)}] node[below right] {S};
+\end{tikzpicture}
+
+% =========================================================
+% construction des images avec un miroir (rayon de courbure 4cm)
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize]
+	\draw[thin,dashdotted,gray,->](0,0)--++(7.5,0);
+	\draw[line width=4pt,red] (0.5,0)--++(0,1);
+	\draw[line width=4pt,lightgray] (4.11,0)--++(0,.44);
+	% miroir
+	\mconvexe{shift={(3,0)}}
+	\draw[shift={(7,0)}] (0,2pt)--(0,-2pt)node[below]{C};
+	\draw[shift={(5,0)}] (0,2pt)--(0,-2pt)node[below]{F};
+	\draw[shift={(3,0)}] (0,2pt)--(0,-2pt)node[right]{S};
+	\node at (3,2){miroir convexe};
+	% rayons
+	\draw[rayB] (.5,1)--(3,1)--++(153.4:2);
+	\draw[rayA] (.5,1)--(3,0)--(.5,-1);
+	\draw[thin,lightgray](5,0)--(3,1);
+	\draw[thin,lightgray](3,0)--++(21.8:2);
+	\begin{scope}[shift={(8,2)}]
+		\draw[thin,dashdotted,gray,->](0,0)--++(7,0);
+		\draw[line width=4pt,red] (0,0)--++(0,1);
+		\draw[line width=4pt,lightgray] (.9,0)--++(0,-.8);
+		% miroir
+		\mconcave{shift={(4.5,0)}}
+		\draw[shift={(.5,0)}] (0,2pt)--(0,-2pt)node[below]{C};
+		\draw[shift={(2.5,0)}] (0,2pt)--(0,-2pt)node[below]{F};
+		\draw[shift={(4.5,0)}] (0,2pt)--(0,-2pt)node[right]{S};
+		\node at (4.5,-2){miroirs concaves};
+		
+		% rayons
+		\draw[rayB] (0,1)--(4.5,1)--++(-153.4:4.5);
+		\draw[rayA] (0,1)--(4.5,-.8)--++(-4.5,0);
+	\end{scope}
+	\begin{scope}[shift={(8,-2)}]
+		\draw[thin,dashdotted,gray,->](0,0)--++(7.5,0);
+		\draw[line width=4pt,red] (3.5,0)--++(0,1);
+		\draw[line width=4pt,lightgray] (6.5,0)--++(0,2);
+		% miroir
+		\mconcave{shift={(4.5,0)}}
+		\draw[shift={(.5,0)}] (0,2pt)--(0,-2pt)node[below]{C};
+		\draw[shift={(2.5,0)}] (0,2pt)--(0,-2pt)node[below]{F};
+		\draw[shift={(4.5,0)}] (0,2pt)--(0,-2pt)node[right]{S};
+		% rayons
+		\draw[thin, lightgray] (4.5,1)--++(26.6:2.5);		
+		\draw[thin, lightgray] (3.5,1)--++(18.4:4);		
+		\draw[rayB] (3.5,1)--(4.5,1)--++(-153.4:4.5);
+		\draw[red, dashed,] (.5,0)--++(18.4:4);				
+		\draw[rayA] (3.5,1)--++(18.4:1.1)--++(198.4:3);
+		% \draw[rayA] (3.5,1)--++(198.4:4);
+	\end{scope}
+\end{tikzpicture}
+
+% =========================================================
+% construction des images avec un miroir (rayon de courbure 4cm)
+% =========================================================
+\begin{tikzpicture}[font=\footnotesize]
+	\draw[thin,dashdotted,gray,->](0,0)--++(7.5,0);
+	\draw[line width=4pt,red] (6,0)--++(0,1);
+	\draw[line width=4pt,lightgray] (4.3333,0)--++(0,.666);
+	% miroir
+	\mconcave{shift={(5,0)}}
+	\draw[shift={(1,0)}] (0,2pt)--(0,-2pt)node[below]{C};
+	\draw[shift={(3,0)}] (0,2pt)--(0,-2pt)node[below]{F};
+	\draw[shift={(5,0)}] (0,2pt)--(0,-2pt)node[right]{S};
+	\node at (5,-2){miroir concave};
+	% rayons
+	\draw[red,dashed,opacity=0.5](5,1)--(6,1);
+	\draw[red,dashed,opacity=0.5](5,0)--(6,1);
+	\draw[rayB,shift={(5,0)}] (-135:2)--(0,0)--++(135:2);
+	\draw[rayA] (0,1)--(5,1)--(1,-1);
+	\begin{scope}[shift={(-8,2)}]
+		\draw[thin,dashdotted,gray,->](0,0)--++(7.5,0);
+		\draw[line width=4pt,red] (6,0)--++(0,1);
+		\draw[line width=4pt,lightgray] (7.1667,0)--++(0,-1.333);
+		% miroir
+		\mconvexe{shift={(2.5,0)}}
+		\draw[shift={(6.5,0)}] (0,2pt)--(0,-2pt)node[below]{C};
+		\draw[shift={(4.5,0)}] (0,2pt)--(0,-2pt)node[below]{F};
+		\draw[shift={(2.5,0)}] (0,2pt)--(0,-2pt)node[right]{S};
+		\node at (2.5,-2){miroirs convexes};		
+		% rayons
+		\draw[red, opacity=0.5,dashed](2.5,1)--(6,1);
+		\draw[red, opacity=0.5,dashed](2.5,0)--(6,1);
+		\draw[rayB] (0,1)--(2.5,1)--++(153.4:1);
+		\draw[rayA,shift={(2.5,0)}] (-164.1:2)--(0,0)--(164.1:2);
+		\draw[thin, lightgray](2.5,1)--(7.16667,-1.333);
+		\draw[thin, lightgray](2.5,0)--(7.16667,-1.333);
+	\end{scope}
+	\begin{scope}[shift={(-8,-2)}]
+		\draw[thin,dashdotted,gray,->](0,0)--++(7.5,0);
+		\draw[line width=4pt,red] (3.5,0)--++(0,1);
+		\draw[line width=4pt,lightgray] (.5,0)--++(0,2);
+		% miroir
+		\mconvexe{shift={(2.5,0)}}
+		\draw[shift={(6.5,0)}] (0,2pt)--(0,-2pt)node[below]{C};
+		\draw[shift={(4.5,0)}] (0,2pt)--(0,-2pt)node[below]{F};
+		\draw[shift={(2.5,0)}] (0,2pt)--(0,-2pt)node[right]{S};
+		% rayons
+		\draw[red,dashed,opacity=0.5](2.5,1)--(3.5,1);
+		\draw[red,dashed,opacity=0.5](6.5,0)--(2.5,1.333);	
+		\draw[rayA] (0,1)--(2.5,1)--++(153.4:3);
+		\draw[rayB,shift={(.5,2)}] (161.6:1)--++(-18.4:3.1)--(0,0);
+	\end{scope}
+\end{tikzpicture}
+
+
+% =========================================================
+% Construction d'image avec un miroir concave
+% =========================================================
+\begin{tikzpicture}[scale=.75,font=\footnotesize]
+\def \rayon {4}% angle d'incidence
+\def \xA{-6};%position de l'objet
+\def \yB{1.5};%hauteur de l'objet
+\def \f{-0.5*\rayon};%focale
+\def \xAA {{(\f*\f)/(\xA-\f)+\f}};%position de l'image
+\def \yBB {(\f*\yB)/(\f-\xA)};%hauteur de l'image
+\coordinate (S) at (0,0);
+\coordinate (F) at (\f,0);%foyer
+\coordinate (C) at ({-\rayon},0);%centre de courbure
+\coordinate (A) at (\xA,0);
+\coordinate (B) at (\xA,\yB);
+\coordinate (A') at ({\xAA},0);
+\coordinate (B') at ({\xAA},{\yBB});
+\draw[thin,->](-6.5,0)--++(7,0);
+\draw[thick,->,>=latex] (A)node{$\bullet$}--(B);
+\draw[thick,->,>=latex,gray] (A')node{$\bullet$}--(B');
+\draw[rayD] (B)--(0,\yB)node[right]{H}--(B');
+\mconcave{shift={(S)}};
+\foreach \xtext in {A,C,F}
+\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\xtext};
+\foreach \xtext in {A',B}
+\draw[shift={(\xtext)}] node[above=1pt] {\xtext};
+\draw[shift={(B')}] node[below] {B'};
+\draw[shift={(S)}] node[below right] {S};
+\begin{scope}[xshift={8cm}]
+	\coordinate (S) at (0,0);
+	\coordinate (F) at (\f,0);%foyer
+	\coordinate (C) at ({-\rayon},0);%centre de courbure
+	\coordinate (A) at (\xA,0);
+	\coordinate (B) at (\xA,\yB);
+	\coordinate (A') at ({\xAA},0);
+	\coordinate (B') at ({\xAA},{\yBB});
+	\draw[thin,->](-6.5,0)--++(7,0);
+	\draw[thick,->,>=latex] (A)node{$\bullet$}--(B);
+	\draw[thick,->,>=latex,gray] (A')node{$\bullet$}--(B');
+	\draw[rayD] (B)--(0,{\yBB})node[right]{H'}--(B');
+	\mconcave{shift={(S)}};
+	\foreach \xtext in {A,C,F}
+	\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\xtext};
+	\foreach \xtext in {A',B}
+	\draw[shift={(\xtext)}] node[above=1pt] {\xtext};
+	\draw[shift={(B')}] node[below] {B'};
+	\draw[shift={(S)}] node[below right] {S};
+\end{scope}
+
+\begin{scope}[xshift={16cm}]
+	\coordinate (S) at (0,0);
+	\coordinate (F) at (\f,0);%foyer
+	\coordinate (C) at ({-\rayon},0);%centre de courbure
+	\coordinate (A) at (\xA,0);
+	\coordinate (B) at (\xA,\yB);
+	\coordinate (A') at ({\xAA},0);
+	\coordinate (B') at ({\xAA},{\yBB});
+	\coordinate (B'') at ({\xAA},{-\yBB});
+	\draw[thin,->](-6.5,0)--++(7,0);
+	\draw[thick,->,>=latex] (A)node{$\bullet$}--(B);
+	\draw[thick,->,>=latex,gray] (A')node{$\bullet$}--(B');
+	\draw[rayD] (B)--(0,0)--(B');
+	\mconcave{shift={(S)}};
+	\foreach \xtext in {A,C,F}
+	\draw[shift={(\xtext)}] (0pt,2pt) -- (0pt,-2pt) node[below] {\xtext};
+	\draw[shift={(A')}] node[above left] {A'};
+	\draw[shift={(B)}] node[above] {B};
+	\draw[shift={(B')}] node[below] {B'};
+	\draw[shift={(S)}] node[below right] {S};
+	\draw[red,dashed,opacity=.5] (B'')node{•}node[above=1pt] {H''}--(A');
+\end{scope}
+\end{tikzpicture}
+
+\end{document}

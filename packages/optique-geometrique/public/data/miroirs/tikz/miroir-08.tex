@@ -1,0 +1,64 @@
+% Jimmy Roussel, Femto-physique
+% Source : COURS_miroirs.tex, dessin 8
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+% %======== styles TIKZ ==============================================
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+\tikzset{
+rayA/.style={->,red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayAA/.style={->,red,thick,opacity=.5},
+rayAAA/.style={red,thick,opacity=.5,decoration={markings,mark=at position 10mm with{\arrow[red]{stealth}}},postaction=decorate},
+rayB/.style={->>,red,opacity=.5,thick,decoration={markings,mark= at position 7mm with{\arrow[red,>=stealth]{>>}}},postaction=decorate},
+rayC/.style={red,thick,opacity=.5,decoration={markings,mark=at position 5mm with{\arrowreversed[red]{stealth}},mark=at position -15mm with {\arrowreversed[red]{stealth}}},postaction=decorate},
+rayD/.style={red,thick,opacity=.5,decoration={markings,mark=at position 7mm with {\arrow[red]{stealth}},mark=at position -7mm with {\arrow[red]{stealth}}},postaction=decorate}
+}
+
+% Commande \oeil 
+\newcommand{\oeil}[1] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners,fill=white] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+
+
+
+% commande \mconcave{options} pour un miroir concave 3cm de hauteur
+\newcommand{\mconcave}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(135:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-135:5pt);
+}
+
+% commande \mconvexe{options} pour un miroir convexe 3cm de hauteur
+\newcommand{\mconvexe}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(45:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-45:5pt);
+}
+% =========================================================
+% Quelques exemples de sources ponctuelles
+% =========================================================
+\begin{tikzpicture}[scale=.75,font=\footnotesize]
+\def \OA{-2}%distance algébrique OA
+\def \indice{1.75}%indice de réfraction
+\coordinate (O) at (0,0);
+\coordinate (A) at ({\OA},0);%source ponctuelle
+\coordinate (B) at ({\OA},-1.25);%source ponctuelle
+\coordinate (C) at ({\OA},0.25);%source ponctuelle
+\coordinate (AA) at ({-\OA},0);%image ponctuelle
+\coordinate (BB) at ({-\OA},-1.25);%source ponctuelle
+\coordinate (CC) at ({-\OA},0.25);%source ponctuelle
+\draw[ultra thick] (0,-2.1)--(0,2.1);
+\shadedraw[white,right color=white,left color=gray] (0,-2.1)--++(0,4.2)--++(1,0)--++(0,-4.2)--cycle;
+\foreach \incidence in {22,26}{
+\draw[rayA] (A)--(0,{(-\OA)*tan(\incidence)})--++({180-\incidence}:3);
+\draw[dashed] (0,{(-\OA)*tan(\incidence)})--(AA);
+}
+\draw[thick] (C)node[above]{Gauche}--(B)node[below]{Droite} node[pos=0.5,right=-2pt]{$\triangleright$};
+\draw[thick,gray] (CC)node[above]{Droite}--(BB)node[below]{Gauche} node[pos=0.5,left=-2pt]{$\triangleleft$};
+\oeil{shift={(-3.5,2.4)},scale=0.75,rotate=-24}
+\end{tikzpicture}

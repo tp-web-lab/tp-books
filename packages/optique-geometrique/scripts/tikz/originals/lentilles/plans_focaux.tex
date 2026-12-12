@@ -1,0 +1,54 @@
+% !TEX encoding = UTF-8 Unicode
+% J.Roussel
+% MAJ : 2014-06-03
+% Ce document regroupe les codes TIKZ des figures utilisées pour le cours "Les lentilles minces" situé à la page http://femto-physique.fr/optique_geometrique/opt_C3.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{../styles_optique}
+\begin{document} 
+
+% =========================================================
+% 
+% =========================================================
+\begin{tikzpicture}[scale=1,font=\footnotesize] 
+	\tikzset
+	  {
+	   rayonUn/.style={decoration={markings,mark=at position 1cm with {\arrow[]{stealth}}},postaction=decorate},
+  	   rayonDeux/.style={decoration={markings,mark=at position 1cm with {\arrow[]{>>}}},postaction=decorate}
+	  }
+	\def \focaleUn{2};%focale de la première lentille
+	\coordinate (O1) at (0,0);%centre optique de la première lentille
+	% plans focaux
+	\draw[gray,dashed,shift={(\focaleUn,0)}](0,-2)--(0,2)node[rotate=90,below left]{\tiny plan focal image};
+	% axe optique
+	\draw[thin,->](-3,0)--++(6,0)node[above right,fill=white]{\tiny +};
+	\draw[red,dashed] (150:3)--(-30:3);
+	\draw[->,red,rayonUn,shift={(0,1)}] (150:3)--(0,0)--(-47:3.5);
+	\draw[->>,red,rayonDeux,shift={(0,-1)}] (150:3)--(0,0)--(-4.5:3);
+	\foreach \x/\z in {O1/\focaleUn}{
+	\draw[shift={(\x)}] (0,0) node[below left] {O};
+	\draw[shift={(\x)}] (\z,2pt) --++ (0,-4pt) node[below] {F'};
+	\draw[shift={(\x)}] ({-\z},2pt) --++ (0,-4pt) node[below] {F};
+	}
+	%lentille convergente
+	\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)--++(0,4) node[above]{$\mathcal{L}$};
+	\begin{scope}[shift={(7,0)}]
+		\coordinate (O1) at (0,0);%centre optique de la première lentille
+		% plans focaux
+		\draw[gray,dashed,shift={(-\focaleUn,0)}](0,-2)--(0,2)node[rotate=90,below left]{\tiny plan focal objet};
+		% axe optique
+		\draw[thin,->](-3,0)--++(6,0)node[above right,fill=white]{\tiny +};
+		\draw[red,dashed] (-2,-1.15)--(30:3);
+		\draw[->,red,rayonUn] (-2,-1.15)--(0,1)--++(30:3);
+		\draw[->>,red,rayonDeux] (-2,-1.15)--(0,-1)--++(30:3);
+		\foreach \x/\z in {O1/\focaleUn}{
+		\draw[shift={(\x)}] (0,0) node[below left] {O};
+		\draw[shift={(\x)}] (\z,2pt) --++ (0,-4pt) node[below] {F'};
+		\draw[shift={(\x)}] ({-\z},2pt) --++ (0,-4pt) node[below] {F};
+		}
+		%lentille convergente
+		\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)--++(0,4) node[above]{$\mathcal{L}$};
+	\end{scope}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,31 @@
+% !TEX encoding = UTF-8 Unicode
+% © J.Roussel. Oct. 2016
+
+% code TIKZ pour une figure du cours "Principe de Fermat" situé à la page http://femto-physique.fr/optique/principe_de_fermat.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{styles_optique}
+\begin{document} 
+
+% ====== réflexion ======
+\begin{tikzpicture} [>=stealth,decoration={markings,mark=at position 1cm with {\arrow{stealth};}}]
+	\coordinate (O) at (0,0);
+	\clip (-3,-.5) rectangle(3.5,3);
+	\draw[verre](-3.1,-2pt)--++(7.2,0)--++(0,-3)--++(-7.2,0)--cycle;
+	\draw[ultra thick,red,postaction={decorate}] (130:3)node{•}node[above=2pt]{A($x_1,y_1,0$)}--(O)node[below]{I($x,0,z$)};
+	\draw[ultra thick,red,postaction={decorate}] (O)--++(25:2.5)node{•}node[above=2pt]{B($x_2,y_2,0$)};
+	\draw[ultra thick](-3.1,0)--++(7.2,0);
+	\draw[thin,dashed] (O)--(0,2);
+	\draw[gray](-2.5,.5) node[right]{$v_1$};
+	\draw[gray,thin,->](2,2)--++(.5,0)node[right]{$\vec{u}_x$};
+	\draw[gray,thin,->](2,2)--++(0,.5)node[above]{$\vec{u}_y$};
+	\draw[gray,thin](2,2)node{$\odot$} node[left=2pt]{$\vec{u}_z$};
+	\draw[gray] (90:1)arc(90:130:1) (90:.8)arc(90:25:.8);
+	\draw[gray] (110:1)node[above=2pt]{$i_1$} (55:.8)node[above=2pt]{$i_2$};
+\end{tikzpicture}
+
+
+\end{document}
+
+

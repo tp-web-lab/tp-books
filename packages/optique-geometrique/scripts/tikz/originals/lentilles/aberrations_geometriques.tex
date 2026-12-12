@@ -1,0 +1,53 @@
+% !TEX encoding = UTF-8 Unicode
+% J.Roussel
+% MAJ : 2014-06-03
+% Ce document regroupe les codes TIKZ des figures utilisées pour le cours "Les lentilles minces" situé à la page http://femto-physique.fr/optique_geometrique/opt_C3.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{../styles_optique}
+\begin{document} 
+% =========================================================
+% Aberrations géométriques : simulation du trajet de la lumière traversant deux lentilles convergentes plan-convexe de même rayon de courbure et d'épaisseur différente.
+% =========================================================
+\begin{tikzpicture}[scale=0.8,decoration={markings,mark=at position 1cm with {\arrow[red]{stealth};}}] 
+\begin{scope}
+\def \indice {1.7};%indice du verre
+\def \y {3};%demi hauteur de la lentille
+\def \Rb {5};%rayon de la face de sortie
+\def \angleb {asin(\y/\Rb)};
+\coordinate (B) at (0,\y);
+\coordinate (A) at (0,-\y);
+\coordinate (C2) at ({-sqrt(\Rb*\Rb-\y*\y)},0);
+\coordinate (S1) at (0,0);
+\coordinate (S2) at ({\Rb-sqrt(\Rb*\Rb-\y*\y)},0);
+\draw[thin,->] (-2,0)--++(12,0);
+\draw (0,\y) node[above]{$\frac{e}{R_{2}}=20\%$};
+\foreach \k in {2.7,2.65,...,0}{
+\draw[->,red,postaction={decorate},opacity=0.5] (-2,\k)--({-sqrt(\Rb*\Rb-\y*\y)+sqrt(\Rb^2-\k^2)},\k)--++({asin(\k/\Rb)-asin(\indice*\k/\Rb)}:2*\Rb);
+\draw[->,red,postaction={decorate},opacity=0.5] (-2,-\k)--({-sqrt(\Rb*\Rb-\y*\y)+sqrt(\Rb^2-\k^2)},-\k)--++({asin(\indice*\k/\Rb)-asin(\k/\Rb)}:2*\Rb);
+}
+\draw[verre] (A) --(B) arc({\angleb}:{-\angleb}:\Rb);
+\end{scope}
+\begin{scope}[shift={(0,-6)}]
+\def \indice {1.7};%indice du verre
+\def \y {1.2};%demi hauteur de la lentille
+\def \Rb {5};%rayon de la face de sortie
+\def \angleb {asin(\y/\Rb)};
+\coordinate (B) at (0,\y);
+\coordinate (A) at (0,-\y);
+\coordinate (C2) at ({-sqrt(\Rb*\Rb-\y*\y)},0);
+\coordinate (S1) at (0,0);
+\coordinate (S2) at ({\Rb-sqrt(\Rb*\Rb-\y*\y)},0);
+\draw[thin,->] (-2,0)--++(12,0);
+\foreach \k in {1.1,1.05,...,0}{
+\draw[->,red,postaction={decorate},opacity=0.5] (-2,\k)--({-sqrt(\Rb*\Rb-\y*\y)+sqrt(\Rb^2-\k^2)},\k)--++({asin(\k/\Rb)-asin(\indice*\k/\Rb)}:2*\Rb);
+\draw[->,red,postaction={decorate},opacity=0.5] (-2,-\k)--({-sqrt(\Rb*\Rb-\y*\y)+sqrt(\Rb^2-\k^2)},-\k)--++({asin(\indice*\k/\Rb)-asin(\k/\Rb)}:2*\Rb);
+}
+\draw (0,\y) node[above]{$\frac{e}{R_{2}}=3\%$};
+\draw[verre] (A) --(B) arc({\angleb}:{-\angleb}:\Rb);
+\end{scope}
+\end{tikzpicture}
+
+
+\end{document}

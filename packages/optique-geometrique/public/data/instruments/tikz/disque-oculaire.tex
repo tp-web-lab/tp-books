@@ -1,0 +1,189 @@
+% Jimmy Roussel, Femto-physique
+% Source : lunette_astro.tex, dessin 15
+\definecolor{SkyBlue}{cmyk}{0.62,0,0.12,0}
+%------ mes couleurs -------
+\definecolor{fond}{rgb}{1,0.9,0.75}
+\definecolor{filet}{rgb}{1,0.6,0}
+\definecolor{monOrange}{RGB}{255,157,0}
+% \definecolor{monBleu}{RGB}{54,134,193}
+\definecolor{monBleu}{rgb}{0.2,0.4,0.6}
+\definecolor{monCyan}{RGB}{74,181,247}
+\definecolor{monGris}{RGB}{100,100,100}
+
+%------ styles tikz ---------------
+\tikzset{>=stealth,inner sep=0pt, outer sep=2pt,}
+\tikzset{tiret/.style={gray,dashed}}
+\tikzset{doublefleche/.style={|<->|,>=stealth,thin}}
+\tikzset{bloc/.style={rounded corners=4pt,color=white,ball color=purple,smooth}}
+\tikzset{force/.style={->,ultra thick,rounded corners=4pt,color=blue,smooth,line cap=round}}
+\tikzset{vecteur/.style={->,thick,color=black,smooth}}
+\tikzset{verre/.style={draw=monBleu,fill=monBleu!30}}
+
+% \tikzset{verre/.style={draw=SkyBlue,fill=SkyBlue!30}}
+\tikzset{axis/.style={thin,gray}}
+\tikzset{figure/.style={thick,color=#1,fill=purple, opacity=0.5}}
+\tikzset{ressort/.style={very thick,black,smooth}}
+\tikzset{eau/.style={draw=black,fill=blue,opacity=0.5}}
+\tikzset{rayon/.style={draw=red!66,thick,line join=round}}
+
+% commande \hexagone
+\newcommand{\hexagone}[1]
+{
+\draw[#1] (0:1)--(60:1)--(120:1)--(180:1)--(240:1)--(300:1)--cycle;
+}
+%-----------------------------------
+% Commande \oeil 
+\newcommand{\oeil}[1] % rouge par dÈfaut 
+{
+\draw[#1,thick,rounded corners,fill=white] (-15:1)--(0,0)--(15:1);
+\draw[#1] (-15:0.8) arc (-15:15:0.8);
+\draw[#1,fill=black] (0:0.75) ellipse(0.05 and 0.1);
+} 
+
+% \photon{options}{nombre}{énergie} symbole du photon centré en (0,0)
+\newcommand{\photon}[3]%
+	{
+	\draw[#1] (-0.5,0) node {\tiny $\bullet$};
+   	\draw[#1,decoration={coil,aspect=0,segment length=2mm,amplitude=2mm},decorate] (-0.5,0)--++(1,0)node[midway,above=3mm]{#2};
+   	\draw[#1,->](0.5,0)--++(0.2,0)node[right]{#3};
+	}
+\newcommand{\photongauche}[3]%
+	{
+	\draw[#1] (0.5,0) node {\tiny $\bullet$};
+   	\draw[#1,decoration={coil,aspect=0,segment length=2mm,amplitude=2mm},decorate] (0.5,0)--++(-1,0)node[midway,above=3mm]{#2};
+   	\draw[#1,->](-0.5,0)--++(-0.2,0)node[left]{#3};
+	}
+% Commande \collimateur : collimateur1cmx3cm centré sur la fente d'entrée 
+\newcommand{\collimateur}[1] 
+{
+\draw[#1,thick,|-|](0,0.1)--++(0,0.4)--++(3,0)--++(0,-1)--++(-3,0)--++(0,0.4);
+\draw[#1,<->,>=latex](2.8,-0.5)--++(0,1);
+} 
+% commande \lunette : lunette 4x1cm centrée surle réticule.
+\newcommand{\lunette}[1] 
+{
+\draw[#1,dashed](-1,0)--(4,0);
+\draw[#1,dashed](0,-0.4)--++(0,0.8);
+\draw[#1,gray, thick](-0.4,-0.45)--++(0.8,0);
+\draw[#1,gray, thick](-0.4,0.45)--++(0.8,0);
+\draw[#1,ultra thick](-1,-0.4)--++(0.8,0);
+\draw[#1,ultra thick](-1,0.4)--++(0.8,0);
+\draw[#1,ultra thick](0.2,-0.5)--++(2.8,0);
+\draw[#1,ultra thick](0.2,0.5)--++(2.8,0);
+\draw[#1,<->,>=latex](2.8,-0.5)--++(0,1);
+\draw[#1,<->,>=latex](-0.8,-0.4)--++(0,0.8);
+} 
+% commande \prisme{position}{background}.
+\newcommand{\prisme}[2] 
+{
+\draw[#1,#2](60:1)--(180:1)--(300:1)--cycle;
+\draw[#1](60:1)--(-60:1);
+}
+
+% commande \mconcave{options} pour un miroir concave 3cm de hauteur
+\newcommand{\mconcave}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(135:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-135:5pt);
+}
+
+% commande \mconvexe{options} pour un miroir convexe 3cm de hauteur
+\newcommand{\mconvexe}[1] 
+{
+\fill[#1,pattern= north east lines,pattern color=gray](0,-15mm)rectangle(3pt,15mm);
+\draw[#1,thick](0,0)--(0,15mm)--++(45:5pt);
+\draw[#1,thick](0,0)--(0,-15mm)--++(-45:5pt);
+}
+
+
+% --- support3d{rayon}{hauteur} ---
+\newcommand{\support}[2]{
+ \path [top color=black!25,bottom color=white](0,.05*#1/3) ellipse [x radius = #1-.05,y radius = #1/3-.05*#1/3];
+ \path [left color=black!25,right color=black!25,middle color= white](-#1,0) -- (-#1,-#2) arc (180:360:#1 and #1/3)  -- (#1,0) arc (360:180:#1 and #1/3);
+\foreach \i [evaluate = {\s=30}] in {0,2,...,30}{
+	\fill [black, fill opacity = 1/50](0,0) -- (225+\s-\i:#1 and #1/3) -- ++(0,-#2) arc (225+\s-\i:225-\s+\i:#1 and #1/3) -- ++(0,#2) -- cycle;
+	\fill [black, fill opacity = 1/50](0,0) -- (315+\s-\i:#1 and #1/3) -- ++(0,-#2) arc (315+\s-\i:315-\s+\i:#1 and #1/3) -- ++(0,#2) -- cycle;
+	}
+\foreach \i [evaluate = {\s=30}] in {0,2,...,30}{
+	\fill [black, fill opacity = 0.02](0,0) -- (45+\s-\i:#1 and #1/3) arc (45+\s-\i:45-\s+\i:#1 and #1/3)  -- cycle;
+	\fill [black, fill opacity = 0.02](0,0) -- (135+\s-\i:#1 and #1/3) arc (135+\s-\i:135-\s+\i:#1 and #1/3)  -- cycle;
+	}
+}
+% --- cylindre{rayon}{hauteur}{couleur1}{couleur2}{option}
+\newcommand{\cylindre}[5]{
+ \path [#5,top color=#3!25,bottom color=#4](0,.05*#1/3) ellipse [x radius = #1-.05,y radius = #1/3-.05*#1/3];
+ \path [#5,left color=#3!25,right color=#3!25,middle color= #4](-#1,0) -- (-#1,-#2) arc (180:360:#1 and #1/3)  -- (#1,0) arc (360:180:#1 and #1/3);
+\foreach \i [evaluate = {\s=30}] in {0,2,...,30}{
+	\fill [#5,#3, fill opacity = 1/50](0,0) -- (225+\s-\i:#1 and #1/3) -- ++(0,-#2) arc (225+\s-\i:225-\s+\i:#1 and #1/3) -- ++(0,#2) -- cycle;
+	\fill [#5,#3, fill opacity = 1/50](0,0) -- (315+\s-\i:#1 and #1/3) -- ++(0,-#2) arc (315+\s-\i:315-\s+\i:#1 and #1/3) -- ++(0,#2) -- cycle;
+	}
+\foreach \i [evaluate = {\s=30}] in {0,2,...,30}{
+	\fill [#5,#3, fill opacity = 0.02](0,0) -- (45+\s-\i:#1 and #1/3) arc (45+\s-\i:45-\s+\i:#1 and #1/3)  -- cycle;
+	\fill [#5,#3, fill opacity = 0.02](0,0) -- (135+\s-\i:#1 and #1/3) arc (135+\s-\i:135-\s+\i:#1 and #1/3)  -- cycle;
+	}
+}
+% =========================================================
+% lunette astro (inspiré d'un travail  de julien geandrot )
+% =========================================================
+\tikzstyle simple=[postaction={decorate,decoration={markings,mark=at position .5 with {\arrow[scale=1.5,draw=red,>=stealth]{>}}}}]
+\tikzstyle double=[postaction={decorate,decoration={markings,mark=at position .5 with {\arrow[scale=1.5,>=stealth]{>>}}}}]
+% \newcommand{\lunette}{}
+\begin{tikzpicture}[scale=1.175,font=\footnotesize]
+\coordinate (O1) at (0,0);%centre optique de la première lentille
+\coordinate (O2) at (6,0);%centre optique de la première lentille
+\def \fUn{4};%focale de la première lentille
+\def \fDe{2};%focale de la première lentille
+\def \xAA {(\xA*\fUn)/(\xA+\fUn)};%position de l'image
+\def \yBB {(\xAA*\yB)/(\xA)};%hauteur de l'image
+\fill[white](-2,-3)rectangle(11,3);
+% lunette
+\draw[thin,->](-2,0)--++(12.25,0);
+\draw[shift={(O1)},ultra thick,<->,>=latex] (0,-2)node[below]{Objectif}--++(0,4) node[above]{$\mathcal{L}_1$};%lentille convergente
+\draw[shift={(O2)},ultra thick,<->,>=latex] (0,-2)node[below]{Oculaire}--++(0,4) node[above]{$\mathcal{L}_2$};%lentille convergente 
+\draw[shift={(O1)},ultra thick,-|](-.2,-2)--++(0,1);
+\draw[shift={(O1)},ultra thick,|-](-.2,1)--++(0,1);%Diaphragme
+\draw[shift={(O1)}] node[above right] {$\mathrm{O}_1$};
+\draw[shift={(O2)}] node[above left] {$\mathrm{O}_2$};
+\draw[shift={(O2)}] (\fDe,2pt)--++(0,-4pt) node[below] {$\mathrm{F'}_2$};
+% faisceau incident haut
+\draw [red,shift={(0,1)}] (-2,0.5) --(0,0);
+\draw [red,shift={(0,-1)}] (-2,0.5) --(0,0);
+\draw [red] (-2,0.5) --(0,0);
+\draw [red] (0,0)--(6,-1.5)--++(4,2);
+% faisceau incident bas
+\draw [blue,shift={(0,1)}] (-2,-.5) --(0,0);
+\draw [blue,shift={(0,-1)}] (-2,-.5) --(0,0);
+\draw [blue] (-2,-.5) --(0,0);
+\draw [blue] (0,0)--(6,1.5)--++(4,-2);
+%faisceau dans le tube de la lunette
+\fill[red,opacity=0.25] (-2,1.5)--(0,1)--(4,1)--(6,2)--(9,.5)--(10,1)--++(0,-2)--(9,-.5)--(6,-2)--(4,-1)--(0,-1)--(-2,-1.5)--cycle;
+% disque oculaire
+\draw[thick,opacity=1,red](9,.5)node[black]{$\bullet$}--++(0,-1)node[black]{$\bullet$};
+\draw (9,-.5) node[pin={[text width=3.5cm]-90:Le disque oculaire est l'image de la pupille d'entrée par l'oculaire}] {};
+
+\draw [thick,black] (0,1)node{$\bullet$}--(6,-2)--++(4,2);
+\draw [thick,black] (0,1)--(6,1)--++(4,-2);
+\draw [thick,black] (0,-1)--(6,-1)--++(4,2);
+\draw [thick,black] (0,-1)node{$\bullet$}--(6,2)--++(4,-2);
+
+% \draw [red,dashed] (6,-1.5) --++ ($1.2*(6,-1.5)-1.2*(8,-0.5)$); %prolongement rayon rouge vers image
+% \draw [blue,dashed] (6,-1.75) --++ ($1.2*(6,-1.75)-1.2*(8,-0.75)$); %prolongement rayon bleu vers image
+% % 13
+% % 14
+% % 15
+% \draw [dashed] (4,-1) --++($2.25*(O2)-2.25*(4,-1)$); %parallèle pointillé noir passant par O2
+% \draw  [->] (5.4,0) to [bend right] (5.5,-0.27);
+% \node at (5.2,-0.15) [] {\scriptsize $\alpha'$};
+%
+% \begin{scope}[rotate=180,shift=({-12.05,0})]
+% \draw [->] (5.4,0) to [bend right] (5.5,-0.27);
+% \node at (5.2,-0.2) [] {\scriptsize $\alpha'$};
+% \end{scope}
+% % 16
+% \draw [->] (-1.2,0) to [bend left] (-1.2,0.3);
+% \node at (-1.4,0.15) [] {\scriptsize $\alpha$};
+%
+% \draw [->] (1.2,0) to [bend left] (1.2,-0.3);
+% \node at (1.4,-0.15) [] {\scriptsize $\alpha$};
+\end{tikzpicture}

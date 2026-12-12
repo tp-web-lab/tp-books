@@ -1,0 +1,32 @@
+% !TEX encoding = UTF-8 Unicode
+% © J.Roussel. Oct. 2016
+
+% code TIKZ pour une figure du cours "Principe de Fermat" situé à la page http://femto-physique.fr/optique/principe_de_fermat.php
+
+%-------------------------------------------
+\documentclass[11pt]{article}
+\input{styles_optique}
+\begin{document} 
+
+
+
+% ====== réfraction ======
+\begin{tikzpicture} [scale=0.8,>=stealth,decoration={markings,mark=at position 1cm with {\arrow{stealth};}}]
+	\coordinate (O) at (0,0);
+	\clip (-3,-2) rectangle(3.5,3);
+	\draw[verre](-3.1,0)--(4.1,0)--++(0,-3)--++(-7.2,0)--cycle;
+	\draw[thin,dashed] (0,-2)--(0,2);
+	\draw[gray] (-2.5,-.5) node[right]{$v_2$} (-2.5,.5) node[right]{$v_1$};
+	\draw[ultra thick,red,postaction={decorate}] (130:3)node{•}node[above=2pt]{A($x_1,y_1$)}--(O)node[below left]{I($x,0$)};
+	\draw[ultra thick,red,postaction={decorate}] (O)--++(-25:2.5)node{•}node[below=2pt]{B($x_2,y_2$)};
+	\draw[gray,thin,->](2,2)--++(.5,0)node[right]{$\vec{u}_x$};
+	\draw[gray,thin,->](2,2)--++(0,.5)node[above]{$\vec{u}_y$};
+	\draw[gray] (90:1)arc(90:130:1) (-90:1)arc(-90:-25:1);
+	\draw[gray] (110:1)node[above=5pt]{$i_1$} (-55:1)node[below=5pt]{$i_2$};
+\end{tikzpicture}
+
+
+
+\end{document}
+
+
